@@ -1099,11 +1099,12 @@
     requestAnimationFrame(() => pickEl.classList.add('is-open'));
     if (matchMedia('(hover: hover)').matches) pickSearch.focus();
   }
-  function closePicker(resume) {
+  function closePicker(resume, returnFocus) {
     if (view !== 'picker') return;
     view = 'main'; root.dataset.view = 'main'; $('langBtn').setAttribute('aria-expanded', 'false');
     pickEl.classList.remove('is-open');
     setTimeout(() => { if (view !== 'picker') pickEl.hidden = true; }, 340);
+    if (returnFocus) $('langBtn').focus();
     if (resume !== false && run) teach(cur < 0 ? 0 : cur);
   }
   $('langBtn').addEventListener('click', () => { if (view === 'picker') closePicker(); else openPicker(); });
@@ -1276,13 +1277,14 @@
       clampView(); apply(340);                             // ...and pull back briskly to the full world
     });
   }
-  function closeMap(code) {
+  function closeMap(code, returnFocus) {
     if (view !== 'map') return;
     view = 'main'; root.dataset.view = 'main'; $('mapBtn').setAttribute('aria-expanded', 'false');
     const i = code && at[code] != null ? at[code] : idx, c = list[i];
     if (code) { k = Math.max(k0 * 4, k * 1.5); centre(project(c.lng, c.lat)); apply(240); }       // dive into the country that was picked
     mapEl.classList.remove('is-open');
     setTimeout(() => { if (view !== 'map') mapEl.hidden = true; }, 260);
+    if (returnFocus) $('mapBtn').focus();
     if (i !== idx) jumpTo(i);
     else { paint(c.code); if (run) teach(cur < 0 ? 0 : cur); }
   }
@@ -1337,7 +1339,12 @@
   window.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const key = e.key, onButton = e.target.tagName === 'BUTTON' || e.target.tagName === 'A';
-    if (view !== 'main') { if (key === 'Escape') { if (view === 'map') closeMap(); else closePicker(); } return; }
+    if (view !== 'main') {
+      if (key === 'Escape') { if (view === 'map') closeMap(undefined, true); else closePicker(true, true); }
+      else if (view === 'map' && (key === '+' || key === '=')) { e.preventDefault(); zoomAt(W / 2, HT / 2, 1.7, 220); }
+      else if (view === 'map' && (key === '-' || key === '_')) { e.preventDefault(); zoomAt(W / 2, HT / 2, 1 / 1.7, 220); }
+      return;
+    }
     if (key === 'ArrowRight') { e.preventDefault(); go(aim + 1); }
     else if (key === 'ArrowLeft') { e.preventDefault(); go(aim - 1); }
     else if (key === 'ArrowDown') { e.preventDefault(); if (cur < rows.length) softTick(); onward(); }

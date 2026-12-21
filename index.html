@@ -9,6 +9,10 @@
 <link rel="canonical" href="https://howdoyousayhello.com/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#f35800" id="theme">
+<meta name="application-name" content="Say Hello">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Say Hello">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -17,6 +21,7 @@
 <link rel="manifest" href="/site.webmanifest">
 
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="How Do You Say Hello?">
 <meta property="og:title" content="How Do You Say Hello? | Say Hello in Every Country">
 <meta property="og:description" content="Learn how to say hello, thank you, order coffee, and speak the basics in all 197 countries. Hear each phrase, say it back out loud, and explore the world map.">
@@ -67,8 +72,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#list">Skip to phrases</a>
 <div class="app">
   <header class="head">
+    <h1 class="sr-only">How Do You Say Hello? Learn to say hello in all 197 countries</h1>
     <div class="bar">
       <a class="brand" href="./" title="howdoyousayhello.com">howdoyousayhello.com</a>
       <nav class="az notranslate" id="az" translate="no" aria-label="Jump to a letter"></nav>
@@ -93,7 +100,24 @@
     <div class="prog" aria-hidden="true"><i id="prog"></i></div>
   </header>
 
-  <main class="list" id="list"></main>
+  <main class="list" id="list">
+    <noscript>
+      <div class="noscript-box">
+        <h2>Say hello in all 197 countries</h2>
+        <p>Turn on JavaScript to hear every phrase spoken aloud, practice by speaking back, and explore the interactive world map. Here are a few to start:</p>
+        <ul>
+          <li><strong>Japan:</strong> こんにちは (Konnichiwa)</li>
+          <li><strong>France:</strong> Bonjour</li>
+          <li><strong>Spain:</strong> Hola</li>
+          <li><strong>Brazil:</strong> Olá</li>
+          <li><strong>Italy:</strong> Ciao</li>
+          <li><strong>Germany:</strong> Hallo</li>
+          <li><strong>South Korea:</strong> 안녕하세요 (Annyeonghaseyo)</li>
+          <li><strong>Egypt:</strong> مرحبا (Marhaba)</li>
+        </ul>
+      </div>
+    </noscript>
+  </main>
 
   <footer class="ctl">
     <button type="button" class="go" id="go"><span class="go-ic" aria-hidden="true"></span><span id="goLabel">Start</span></button>
@@ -107,7 +131,7 @@
 </div>
 
 <!-- the whole world, flat: hover a country, click it -->
-<section class="map" id="map" hidden aria-label="World map">
+<section class="map" id="map" hidden role="dialog" aria-modal="true" aria-label="World map">
   <svg id="world" role="img" aria-label="A flat map of the world. Click a country to go there."><g id="land"></g></svg>
   <p class="map-hint" id="mapHint"></p>
   <div class="map-label" aria-live="polite"><div class="map-hello" id="mapHello"></div><div class="map-name" id="mapName"></div></div>
@@ -118,7 +142,7 @@
 </section>
 
 <!-- the language you speak -->
-<section class="picker" id="picker" hidden aria-label="The language you speak">
+<section class="picker" id="picker" hidden role="dialog" aria-modal="true" aria-labelledby="pickTitle">
   <div class="picker-head">
     <h2 id="pickTitle">I speak</h2>
     <input id="pickSearch" type="search" autocomplete="off" spellcheck="false" aria-label="Find a language" placeholder="…">

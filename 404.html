@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f35800">
+<title>Page not found | How Do You Say Hello?</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&display=swap" rel="stylesheet">
+<script>
+  (function () {
+    var p = location.pathname.replace(/^\/+|\/+$/g, '');
+    if (p && p.indexOf('/') === -1 && p.indexOf('.') === -1 && /^[a-z-]+$/i.test(p)) {
+      location.replace('/#' + p.toLowerCase());
+    }
+  })();
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #f35800; color: #fff; font: 800 18px/1.25 "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  body { display: grid; place-items: center; padding: 32px; }
+  main { max-width: 680px; width: 100%; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-size: 16px; margin-bottom: 36px; }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  h1 { margin: 0 0 16px; font-weight: 900; font-size: clamp(54px, 11vw, 118px); line-height: .94; letter-spacing: -.025em; }
+  p { margin: 0 0 32px; font-size: clamp(19px, 2.4vw, 26px); font-weight: 700; opacity: .92; }
+  .pill { display: inline-flex; align-items: center; gap: 10px; height: 60px; padding: 0 28px; border-radius: 999px; background: #fff; color: #f35800; text-decoration: none; font-weight: 900; font-size: 21px; letter-spacing: -.01em; transition: transform .12s; }
+  .pill:hover { transform: scale(1.04); }
+  .pill:active { transform: scale(.96); }
+  .pill:focus-visible { outline: 4px solid #fff; outline-offset: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/">
+    <img src="/favicon.svg" alt="" width="32" height="32">
+    <span>howdoyousayhello.com</span>
+  </a>
+  <h1>404</h1>
+  <p>We could not find that page, but all 197 countries are waiting on the home screen.</p>
+  <a class="pill" href="/">Say hello everywhere &rarr;</a>
+</main>
+</body>
+</html>
