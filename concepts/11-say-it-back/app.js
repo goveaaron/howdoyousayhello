@@ -18,7 +18,7 @@
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 
   const START = 'JP';                       // where a first-time visitor lands
-  const PASS = 0.48, PASS_EARLY = 0.72;     // how close a heard phrase must be: when you stop talking, and while you are still talking
+  const PASS = 0.44, PASS_EARLY = 0.72;     // how close a heard phrase must be: when you stop talking, and while you are still talking
   // the basics, in the order they are taught
   const ORDER = ['hello', 'goodbye', 'my_name_is', 'how_are_you', 'nice_to_meet_you', 'please', 'thank_you', 'youre_welcome', 'yes', 'no',
     'excuse_me', 'sorry', 'good_morning', 'id_like_this', 'one_coffee', 'how_much', 'the_bill', 'delicious', 'cheers',
@@ -84,7 +84,7 @@
   let idx = 0, aim = 0, lang = null, rows = [], rowEls = [], endEl = null, cur = -1;
   let run = false, hearing = false, denied = false, fake = false, token = 0, phase = 'idle', dirty = false;
   let locked = true;                        // true while names are being measured: the strip may not pick a country by itself
-  let view = 'main';                        // 'main', 'map' or 'picker'
+  let view = 'main';                        // 'main', 'map', 'picker' or 'finder'
   let store = {};
   try { store = JSON.parse(localStorage.getItem('hello.sayitback') || '{}') || {}; } catch (e) { /* private mode */ }
   store.done = store.done || {};
@@ -167,6 +167,7 @@
     $('again').textContent = t('again');
     $('skip').textContent = t('next');
     $('pickTitle').textContent = t('speak');
+    $('findTitle').textContent = (UI[from] && UI[from].find) || 'Find';
     $('mapHint').textContent = t('pick');
     $('langBtnLabel').textContent = H.language(from).endonym;
   }
@@ -692,7 +693,7 @@
         this.cancel();
         this.done = res; this.mode = 'phrase'; this.ph = ph; this.onLive = onLive || null;
         this.strict = H.voice.canHear(ph);            // can the browser recognise this language at all?
-        this.lenient = !!lenient || !this.strict;
+        this.lenient = !!lenient || !this.strict || ph.lang === 'yue';
         this.open(this.strict ? ph.tag : 'en-US');
       });
     },
@@ -762,11 +763,12 @@
       }
       let best = { heard: alts[0], score: 0 };
       alts.forEach((a) => { const s = match(a, this.ph); if (s > best.score) best = { heard: a, score: s }; });
-      this.lastHeard = best.heard;
-      caption('“' + best.heard + '”');
-      fill(rowEls[cur], clamp(best.score, 0.06, 0.94), 110);        // your voice fills the word in
-      if (best.score >= PASS_EARLY || (final && (best.score >= PASS || this.lenient))) this.finish({ ok: true, heard: best.heard, score: best.score, exact: best.score >= PASS });
-      else if (final) this.finish({ ok: false, heard: best.heard, score: best.score });
+      const badCantonese = this.ph && this.ph.lang === 'yue' && best.score < 0.25 && /^[A-Za-z\s'.,!?-]+$/.test(best.heard);
+      this.lastHeard = badCantonese ? '' : best.heard;
+      caption(badCantonese ? t('turn') : '“' + best.heard + '”');
+      fill(rowEls[cur], clamp(badCantonese ? 0.35 : best.score, 0.06, 0.94), 110);        // your voice fills the word in
+      if (best.score >= PASS_EARLY || (final && (best.score >= PASS || this.lenient))) this.finish({ ok: true, heard: this.lastHeard, score: best.score, exact: best.score >= PASS });
+      else if (final) this.finish({ ok: false, heard: this.lastHeard, score: best.score });
       else if (this.lenient) {
         this.speechEndT = setTimeout(() => {
           if (this.done && this.mode === 'phrase' && this.lenient) this.finish({ ok: true, heard: this.lastHeard, score: 0 });
@@ -821,7 +823,8 @@
       }
       await wait(160);                                                   // brief speaker-tail guard before opening the mic
       if (tk !== token) return;
-      const r = await ear.phrase(ph, misses >= 2, () => fill(el, 0, 140)); // drain white only once the mic is actually live
+      const easyAfter = H.language(lang).latin ? 2 : 1;
+      const r = await ear.phrase(ph, misses >= easyAfter, () => fill(el, 0, 140)); // drain white only once the mic is actually live
       if (tk !== token || r.cancel) return;
       if (r.ok) {
         fill(el, 1, 180);
@@ -1122,6 +1125,7 @@
   }
   function openPicker() {
     if (view === 'map') closeMap();
+    if (view === 'finder') closeFinder(false);
     if (view !== 'main') return;
     view = 'picker'; root.dataset.view = 'picker'; $('langBtn').setAttribute('aria-expanded', 'true');
     hush();
@@ -1150,6 +1154,72 @@
     if (!b) return;
     closePicker(false);
     setFrom(b.dataset.from);
+  });
+
+  /* ---------------------------------------------------------------- country & language search */
+  const findEl = $('finder'), findList = $('findList'), findSearch = $('findSearch');
+  let findMatches = [];
+  function drawFinder() {
+    const q = H.fold(findSearch.value.trim());
+    const out = [];
+    list.forEach((c) => {
+      const local = label[c.code];
+      const langHits = c.langs.map((id) => ({ id: id, L: H.language(id), ln: langName(id) }));
+      const matchedLang = q ? langHits.find((x) => [x.ln, x.L.name, x.L.endonym, x.L.endonymRoman || ''].some((n) => H.fold(n).indexOf(q) >= 0)) : null;
+      const h = H.hello(c.code);
+      const nameHit = !q || [local, c.name, c.code, c.capital || '', h.t || '', h.r || ''].some((n) => H.fold(n).indexOf(q) >= 0);
+      if (!nameHit && !matchedLang) return;
+      const score = !q ? 0 : (H.fold(local).indexOf(q) === 0 || H.fold(c.name).indexOf(q) === 0 ? 0 : H.fold(local).indexOf(q) > 0 || H.fold(c.name).indexOf(q) > 0 ? 1 : matchedLang && c.langs[0] === matchedLang.id ? 2 : matchedLang && H.fold(matchedLang.ln).indexOf(q) === 0 ? 3 : 4);
+      const pickLang = matchedLang ? matchedLang.id : c.langs[0];
+      const ph = H.phrase(c.code, 'hello', pickLang) || h;
+      out.push({ c: c, local: local, score: score, lang: pickLang, langLabel: matchedLang ? matchedLang.ln : langName(c.langs[0]), hello: ph.t });
+    });
+    out.sort((a, b) => a.score - b.score || a.local.localeCompare(b.local));
+    findMatches = out;
+    findList.innerHTML = out.map((m) =>
+      '<button type="button" data-code="' + m.c.code + '" data-lang="' + esc(m.lang) + '" class="' + (m.c.code === list[idx].code ? 'is-on' : '') + '">' +
+      '<b>' + esc(m.local) + '</b><span>' + esc(m.langLabel) + (m.hello ? ' · ' + esc(m.hello) : '') + '</span></button>'
+    ).join('') || '<p class="finder-empty">No countries or languages matched.</p>';
+  }
+  function openFinder() {
+    if (view === 'map') closeMap();
+    if (view === 'picker') closePicker(false);
+    if (view !== 'main') return;
+    view = 'finder'; root.dataset.view = 'finder'; $('searchBtn').setAttribute('aria-expanded', 'true');
+    hush();
+    findSearch.value = '';
+    drawFinder();
+    findEl.hidden = false; findList.scrollTop = 0;
+    requestAnimationFrame(() => findEl.classList.add('is-open'));
+    if (matchMedia('(hover: hover)').matches) findSearch.focus();
+  }
+  function closeFinder(resume, returnFocus) {
+    if (view !== 'finder') return;
+    view = 'main'; root.dataset.view = 'main'; $('searchBtn').setAttribute('aria-expanded', 'false');
+    findEl.classList.remove('is-open');
+    paint(list[idx].code);
+    setTimeout(() => { if (view !== 'finder') findEl.hidden = true; }, 340);
+    if (returnFocus) $('searchBtn').focus();
+    if (resume !== false && run) teach(cur < 0 ? 0 : cur);
+  }
+  $('searchBtn').addEventListener('click', () => { if (view === 'finder') closeFinder(); else openFinder(); });
+  findSearch.addEventListener('input', () => { drawFinder(); findList.scrollTop = 0; });
+  findSearch.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { const b = findList.querySelector('[data-code]'); if (b) b.click(); }
+    if (e.key !== 'Escape') e.stopPropagation();
+  });
+  findList.addEventListener('pointerover', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const b = e.target.closest('[data-code]');
+    if (b && colourOf[b.dataset.code]) paint(b.dataset.code);
+  });
+  findList.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-code]');
+    if (!b) return;
+    const code = b.dataset.code, pickedLang = b.dataset.lang;
+    closeFinder(false);
+    jumpTo(at[code]);
+    if (pickedLang && pickedLang !== lang) setLang(pickedLang);
   });
 
   /* ---------------------------------------------------------------- the map: the whole world, flat */
@@ -1287,6 +1357,7 @@
   }
   function openMap() {
     if (view === 'picker') closePicker(false);
+    if (view === 'finder') closeFinder(false);
     if (view !== 'main') return;
     view = 'map'; root.dataset.view = 'map'; $('mapBtn').setAttribute('aria-expanded', 'true');
     hush();
@@ -1369,14 +1440,20 @@
   /* ---------------------------------------------------------------- keys */
   let typed = '', typedAt = 0;
   window.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if (view === 'finder') closeFinder(true, true); else openFinder(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const key = e.key, onButton = e.target.tagName === 'BUTTON' || e.target.tagName === 'A';
     if (view !== 'main') {
-      if (key === 'Escape') { if (view === 'map') closeMap(undefined, true); else closePicker(true, true); }
+      if (key === 'Escape') {
+        if (view === 'map') closeMap(undefined, true);
+        else if (view === 'finder') closeFinder(true, true);
+        else closePicker(true, true);
+      }
       else if (view === 'map' && (key === '+' || key === '=')) { e.preventDefault(); zoomAt(W / 2, HT / 2, 1.7, 220); }
       else if (view === 'map' && (key === '-' || key === '_')) { e.preventDefault(); zoomAt(W / 2, HT / 2, 1 / 1.7, 220); }
       return;
     }
+    if (key === '/' && !onButton) { e.preventDefault(); openFinder(); return; }
     if (key === 'ArrowRight') { e.preventDefault(); go(aim + 1); }
     else if (key === 'ArrowLeft') { e.preventDefault(); go(aim - 1); }
     else if (key === 'ArrowDown') { e.preventDefault(); if (cur < rows.length) softTick(); onward(); }
@@ -1466,7 +1543,7 @@
   };
   window.sayItBack = {
     go: go, teach: teach, start: start, pause: pause, colours: colourOf, setFrom: setFrom,
-    openMap: openMap, closeMap: closeMap, openPicker: openPicker, fill: fill,
+    openMap: openMap, closeMap: closeMap, openPicker: openPicker, openFinder: openFinder, closeFinder: closeFinder, fill: fill,
     index: (code) => at[code],
     get row() { return cur; }, get running() { return run; }, get from() { return from; }, get view() { return view; }, get celebrations() { return celebrations; },
     // renders the scroll clicks without playing them and measures peak level, for tests

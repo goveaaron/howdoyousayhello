@@ -80,6 +80,10 @@
       <a class="brand" href="./" title="howdoyousayhello.com">howdoyousayhello.com</a>
       <nav class="az notranslate" id="az" translate="no" aria-label="Jump to a letter"></nav>
       <div class="tools">
+        <button type="button" class="tool" id="searchBtn" aria-haspopup="dialog" aria-expanded="false" aria-label="Search countries">
+          <svg class="ic-search" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <svg class="ic-x" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
         <button type="button" class="tool tool-lang" id="langBtn" aria-haspopup="dialog" aria-expanded="false" aria-label="The language you speak">
           <svg class="ic-globe" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
           <svg class="ic-x" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -139,6 +143,15 @@
     <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
     <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
   </div>
+</section>
+
+<!-- find a country or language -->
+<section class="picker finder" id="finder" hidden role="dialog" aria-modal="true" aria-labelledby="findTitle">
+  <div class="picker-head">
+    <h2 id="findTitle">Find a country</h2>
+    <input id="findSearch" type="search" autocomplete="off" spellcheck="false" aria-label="Find a country or language" placeholder="Country or language…">
+  </div>
+  <div class="picker-list finder-list notranslate" id="findList" translate="no"></div>
 </section>
 
 <!-- the language you speak -->
