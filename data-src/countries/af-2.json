@@ -1,0 +1,205 @@
+[
+  {
+    "code": "DJ",
+    "langs": ["fr", "so", "ar"],
+    "voice": null,
+    "hello": {"t": "السلام عليكم", "r": "As-salāmu ʿalaykum", "p": "ass-sah-LAH-moo ah-LAY-koom", "n": "Peace be upon you. Everyone here opens with it. Reply: Wa alaykum as-salam.", "lang": "ar"},
+    "local": [
+      {"t": "Nabad miyaa?", "r": null, "p": "nah-BAHD mee-YAH", "means": "Is it peace? An everyday Somali hello. Answer: Waa nabad, it is peace.", "lang": "so"},
+      {"t": "Iska warran?", "r": null, "p": "ISS-kah WAR-rahn", "means": "How are you? in Somali. Literally 'give news of yourself'.", "lang": "so"}
+    ],
+    "gesture": "handshake",
+    "tip": "Open with Salaam alaykum, then carry on in French. Men shake hands lightly and touch the heart afterwards; with a woman, wait to see if she offers her hand.",
+    "tz": "Africa/Djibouti",
+    "reviewed": true
+  },
+  {
+    "code": "EG",
+    "langs": ["ar"],
+    "voice": "ar-EG",
+    "hello": {"t": "أهلاً", "r": "Ahlan", "p": "AH-lan", "n": "Short for Ahlan wa sahlan, welcome. The easy everyday hello in Egypt.", "lang": "ar"},
+    "local": [
+      {"t": "إزيك؟", "r": "Izzayyak?", "p": "ez-ZAY-yak", "means": "How are you? in Egyptian Arabic. To a woman it is izzayyik.", "lang": "ar"},
+      {"t": "صباح الفل", "r": "Sabah el-foll", "p": "sah-BAH el-FOLL", "means": "Morning of jasmine. A warm Egyptian good morning, or the answer to one.", "lang": "ar"},
+      {"t": "يا باشا", "r": "Ya basha", "p": "yah BAH-shah", "means": "Friendly 'boss' or 'chief'. How taxi drivers and shopkeepers address a man.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Handshakes are warm and can last a while. Men who know each other kiss on both cheeks. With the opposite sex, wait for a hand to be offered, or put yours on your chest.",
+    "tz": "Africa/Cairo",
+    "reviewed": true
+  },
+  {
+    "code": "GQ",
+    "langs": ["es", "fan"],
+    "voice": "es-ES",
+    "hello": null,
+    "local": [
+      {"t": "Mbolo", "r": null, "p": "mm-BOH-loh", "means": "Hello in Fang, the main local language. To a group, say Mbolani.", "lang": "fan"}
+    ],
+    "gesture": "handshake",
+    "tip": "Start with Buenos días or Buenas tardes and a handshake, and say usted to elders and officials. Friends kiss once on each cheek, as in Spain.",
+    "tz": "Africa/Malabo",
+    "reviewed": true
+  },
+  {
+    "code": "ER",
+    "langs": ["ti", "ar"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "ቻው", "r": "Chaw", "p": "CHOW", "means": "Bye. Italian ciao, still the everyday goodbye in Asmara.", "lang": "ti"},
+      {"t": "ጽቡቕ", "r": "Tsibuq", "p": "tsih-BOOK", "means": "Good, fine. A common answer when someone asks how you are.", "lang": "ti"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake with the right hand, never the left. Friends clasp hands and bump right shoulders, often three times, a greeting made popular by the independence fighters.",
+    "tz": "Africa/Asmara",
+    "reviewed": true
+  },
+  {
+    "code": "SZ",
+    "langs": ["ss", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sanibonani", "r": null, "p": "sah-nee-boh-NAH-nee", "means": "Hello to two or more people. Sawubona is for one person.", "lang": "ss"},
+      {"t": "Yebo", "r": null, "p": "YEH-boh", "means": "Yes, and the standard reply to Sawubona. You will hear it all day.", "lang": "ss"},
+      {"t": "Nkhosi", "r": null, "p": "n-KOH-see", "means": "Literally 'king'. Added to a greeting or a thank you to show respect: Yebo, Nkhosi.", "lang": "ss"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake with your right hand while your left hand holds your right forearm, a sign of respect. Then ask 'Unjani?' and wait for the answer.",
+    "tz": "Africa/Mbabane",
+    "reviewed": true
+  },
+  {
+    "code": "ET",
+    "langs": ["am", "om", "ti"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "ታዲያስ", "r": "Tadiyas", "p": "tah-dee-YAHS", "means": "Casual 'hey, what's up?' among friends. Too relaxed for elders.", "lang": "am"},
+      {"t": "እሺ", "r": "Ishi", "p": "ISH-ee", "means": "OK, sure, alright. You will hear it in every conversation.", "lang": "am"},
+      {"t": "ቻው", "r": "Chaw", "p": "CHOW", "means": "Bye. Borrowed from Italian ciao and used by everyone.", "lang": "am"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands lightly and bow a little to elders. Friends bump right shoulders or kiss cheeks three times, then ask after health and family.",
+    "tz": "Africa/Addis_Ababa",
+    "reviewed": true
+  },
+  {
+    "code": "GA",
+    "langs": ["fr", "fan"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Mbolo", "r": null, "p": "mm-BOH-loh", "means": "Hello in Fang, understood all over Gabon. To a group: Mbolani.", "lang": "fan"},
+      {"t": "C'est comment?", "r": null, "p": "say koh-MAHN", "means": "How's it going? The usual follow-up to bonjour. Answer: On est là.", "lang": "fr"},
+      {"t": "On est ensemble", "r": null, "p": "oh-nay tahn-SAHM-bluh", "means": "We are together. A warm way to say goodbye among friends.", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone in the room when you arrive and say bonjour before any question. Older people are called papa or maman as a mark of respect.",
+    "tz": "Africa/Libreville",
+    "reviewed": true
+  },
+  {
+    "code": "GM",
+    "langs": ["en", "mnk", "wo"],
+    "voice": "en-GB",
+    "hello": {"t": "Salaam aleekum", "r": null, "p": "sah-LAHM ah-LAY-koom", "n": "Peace be upon you. Every conversation starts with it. Reply: Maaleekum salaam.", "lang": "mnk"},
+    "local": [
+      {"t": "Kayira be?", "r": null, "p": "KAH-yee-rah beh", "means": "Is there peace? A Mandinka how-are-you. Answer: Kayira dorong, peace only.", "lang": "mnk"},
+      {"t": "Jaama rek", "r": null, "p": "JAH-mah rek", "means": "Peace only. The Wolof answer to any question about how you are.", "lang": "wo"},
+      {"t": "It's nice to be nice", "r": null, "p": "its NYSS too bee NYSS", "means": "A Gambian catchphrase. You will hear it on the beach, in taxis and at the market.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet before anything else: Salaam aleekum, then ask after the family. Shake with the right hand; some devout Muslims do not shake hands with the opposite sex.",
+    "tz": "Africa/Banjul",
+    "reviewed": true
+  },
+  {
+    "code": "GH",
+    "langs": ["en", "ak"],
+    "voice": "en-GB",
+    "hello": null,
+    "local": [
+      {"t": "Akwaaba", "r": null, "p": "ah-KWAH-bah", "means": "Welcome in Twi. You will hear it from the airport onwards. Easy reply: Medaase, thanks.", "lang": "ak"},
+      {"t": "Chale", "r": null, "p": "CHAH-lay", "means": "Mate, friend. 'Chale, how far?' is the casual hello among young Ghanaians.", "lang": "en"},
+      {"t": "You are invited", "r": null, "p": "yoo ar in-VY-tid", "means": "Said by anyone eating when you walk up. Thank them; you need not join in.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Right hand only, and in a group greet each person from right to left. Friends finish the handshake with a finger snap.",
+    "tz": "Africa/Accra",
+    "reviewed": true
+  },
+  {
+    "code": "GN",
+    "langs": ["fr", "ff"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "On jaaraama", "r": null, "p": "ohn jah-RAH-mah", "means": "Hello and thank you in Pular, the language of the Fouta Djallon highlands.", "lang": "ff"},
+      {"t": "Jam tun", "r": null, "p": "jahm TOON", "means": "Peace only. The Pular answer to any question about how you are.", "lang": "ff"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings take time: ask after health, family and work before any request. Shake with the right hand; if it is wet or dirty, people offer the wrist instead.",
+    "tz": "Africa/Conakry",
+    "reviewed": true
+  },
+  {
+    "code": "GW",
+    "langs": ["pov", "pt"],
+    "voice": "pt-PT",
+    "hello": null,
+    "local": [
+      {"t": "Kuma di kurpu?", "r": null, "p": "KOO-mah dee KOOR-poo", "means": "How's the body? The everyday how-are-you. Answer: N sta bon, I'm fine.", "lang": "pov"},
+      {"t": "Kuma ku bu mansi?", "r": null, "p": "KOO-mah koo boo MAHN-see", "means": "How did you wake up? What people ask each other first thing in the morning.", "lang": "pov"},
+      {"t": "Mantenha", "r": null, "p": "mahn-TEN-yah", "means": "Greetings, regards. What you send to someone's family when you say goodbye.", "lang": "pov"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone present and ask after health and family before anything else. In Bissau, friends often add a kiss on each cheek, the Portuguese way.",
+    "tz": "Africa/Bissau",
+    "reviewed": true
+  },
+  {
+    "code": "KE",
+    "langs": ["sw", "en"],
+    "voice": "sw-KE",
+    "hello": null,
+    "local": [
+      {"t": "Sasa?", "r": null, "p": "SAH-sah", "means": "Casual hi, literally 'now?'. The answer is Poa, cool.", "lang": "sw"},
+      {"t": "Niaje?", "r": null, "p": "nee-AH-jeh", "means": "What's up? in Sheng, Nairobi street slang. Answer: Poa or Fiti.", "lang": "sw"}
+    ],
+    "gesture": "handshake",
+    "tip": "A handshake is expected every time you meet, and it lingers. With an elder, hold your right forearm with your left hand as you shake.",
+    "tz": "Africa/Nairobi",
+    "reviewed": true
+  },
+  {
+    "code": "LS",
+    "langs": ["st", "en"],
+    "voice": null,
+    "hello": {"t": "Lumela", "r": null, "p": "doo-MEH-lah", "n": "Written with an L in Lesotho but said with a D. To a group: Lumelang.", "lang": "st"},
+    "local": [
+      {"t": "Lumela ntate", "r": null, "p": "doo-MEH-lah n-TAH-teh", "means": "Hello, sir. Ntate means father and is how you address any man.", "lang": "st"},
+      {"t": "Lumela 'm'e", "r": null, "p": "doo-MEH-lah m-MEH", "means": "Hello, madam. 'M'e means mother and is how you address any woman.", "lang": "st"},
+      {"t": "Khotso", "r": null, "p": "HOH-tsoh", "means": "Peace. An informal hello and the first word of the national motto. Kh is a throaty h.", "lang": "st"}
+    ],
+    "gesture": "handshake",
+    "tip": "Always add a title: ntate for a man, 'm'e for a woman. Shake hands gently and ask 'U phela joang?' before getting to the point.",
+    "tz": "Africa/Maseru",
+    "reviewed": true
+  },
+  {
+    "code": "LR",
+    "langs": ["en"],
+    "voice": "en-US",
+    "hello": null,
+    "local": [
+      {"t": "How da body?", "r": null, "p": "how dah BAH-dee", "means": "How are you? in Liberian English. Usual answers: Body fine, or Tryin' small.", "lang": "en"},
+      {"t": "Ya hello-o", "r": null, "p": "yah heh-LOH-oh", "means": "Hello, everybody. Said to a group as you walk in; the long o adds warmth.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "The Liberian handshake ends with a snap: as you let go, your middle fingers catch and click. Greet everyone you meet; skipping it is rude.",
+    "tz": "Africa/Monrovia",
+    "reviewed": true
+  }
+]

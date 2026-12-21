@@ -1,0 +1,101 @@
+{
+ "id": "zu",
+ "name": "Zulu",
+ "endonym": "isiZulu",
+ "endonym_roman": null,
+ "bcp47": "zu-ZA",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 28 million",
+ "confidence": "medium",
+ "note": "Three click sounds: c is a tut, q a pop, x a click at the side of the mouth. Nobody minds if you skip them at first.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Sawubona",
+   "r": null,
+   "p": "sah-woo-BOH-nah",
+   "n": "'I see you.' To several people: Sanibonani."
+  },
+  "how_are_you": {
+   "t": "Unjani?",
+   "r": null,
+   "p": "oon-JAH-nee",
+   "n": "Answer: Ngiyaphila."
+  },
+  "my_name_is": {
+   "t": "Igama lami ngu ...",
+   "r": null,
+   "p": "ee-GAH-mah LAH-mee ngoo ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Sala kahle",
+   "r": null,
+   "p": "SAH-lah GAH-hleh",
+   "n": "'Stay well', said by the one leaving. To someone leaving: Hamba kahle."
+  },
+  "please": {
+   "t": "Ngiyacela",
+   "r": null,
+   "p": "ngee-yah-TSEH-lah",
+   "n": "The c is a soft tutting click."
+  },
+  "thank_you": {
+   "t": "Ngiyabonga",
+   "r": null,
+   "p": "ngee-yah-BOHN-gah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Uxolo",
+   "r": null,
+   "p": "oo-KOH-loh",
+   "n": "The x is a click at the side of the mouth."
+  },
+  "sorry": {
+   "t": "Ngiyaxolisa",
+   "r": null,
+   "p": "ngee-yah-koh-LEE-sah",
+   "n": null
+  },
+  "how_much": {
+   "t": "Yimalini?",
+   "r": null,
+   "p": "yee-mah-LEE-nee",
+   "n": null
+  },
+  "delicious": {
+   "t": "Kumnandi!",
+   "r": null,
+   "p": "koom-NAHN-dee",
+   "n": null
+  },
+  "yes": {
+   "t": "Yebo",
+   "r": null,
+   "p": "YEH-boh",
+   "n": null
+  },
+  "no": {
+   "t": "Cha",
+   "r": null,
+   "p": "TSAH",
+   "n": "The c is a soft tutting click."
+  },
+  "dont_understand": {
+   "t": "Angizwa",
+   "r": null,
+   "p": "ahn-GEE-zwah",
+   "n": null
+  },
+  "help": {
+   "t": "Ngisize!",
+   "r": null,
+   "p": "ngee-SEE-zeh",
+   "n": null
+  }
+ }
+}

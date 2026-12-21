@@ -1,0 +1,155 @@
+{
+ "id": "hr",
+ "name": "Croatian",
+ "endonym": "Hrvatski",
+ "endonym_roman": null,
+ "bcp47": "hr-HR",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Slavic",
+ "speakers": "about 5.5 million",
+ "confidence": "high",
+ "note": "Spelled as it sounds: every letter is pronounced, and j is always a y sound.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Bok",
+   "r": null,
+   "p": "BOHK",
+   "n": "Casual and everywhere. Polite: Dobar dan."
+  },
+  "good_morning": {
+   "t": "Dobro jutro",
+   "r": null,
+   "p": "DOH-broh YOO-troh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Kako ste?",
+   "r": null,
+   "p": "KAH-koh steh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Zovem se ...",
+   "r": null,
+   "p": "ZOH-vem seh ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Drago mi je",
+   "r": null,
+   "p": "DRAH-goh mee yeh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Doviđenja",
+   "r": null,
+   "p": "doh-vee-JEH-nyah",
+   "n": null
+  },
+  "please": {
+   "t": "Molim",
+   "r": null,
+   "p": "MOH-leem",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Hvala",
+   "r": null,
+   "p": "HVAH-lah",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Nema na čemu",
+   "r": null,
+   "p": "NEH-mah nah CHEH-moo",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Oprostite",
+   "r": null,
+   "p": "oh-PROS-tee-teh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Žao mi je",
+   "r": null,
+   "p": "ZHOW mee yeh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Htio bih ovo, molim",
+   "r": null,
+   "p": "HTEE-oh bee OH-voh MOH-leem",
+   "n": "Women say htjela bih."
+  },
+  "one_coffee": {
+   "t": "Jednu kavu, molim",
+   "r": null,
+   "p": "YED-noo KAH-voo MOH-leem",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Račun, molim",
+   "r": null,
+   "p": "RAH-choon MOH-leem",
+   "n": null
+  },
+  "how_much": {
+   "t": "Koliko košta?",
+   "r": null,
+   "p": "KOH-lee-koh KOSH-tah",
+   "n": null
+  },
+  "delicious": {
+   "t": "Ukusno!",
+   "r": null,
+   "p": "OO-koos-noh",
+   "n": null
+  },
+  "cheers": {
+   "t": "Živjeli!",
+   "r": null,
+   "p": "ZHEE-vyeh-lee",
+   "n": null
+  },
+  "yes": {
+   "t": "Da",
+   "r": null,
+   "p": "DAH",
+   "n": null
+  },
+  "no": {
+   "t": "Ne",
+   "r": null,
+   "p": "NEH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Govorite li engleski?",
+   "r": null,
+   "p": "goh-VOH-ree-teh lee EN-gles-kee",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Ne razumijem",
+   "r": null,
+   "p": "neh rah-ZOO-mee-yem",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Gdje je WC?",
+   "r": null,
+   "p": "gdyeh yeh VEH-tseh",
+   "n": null
+  },
+  "help": {
+   "t": "Upomoć!",
+   "r": null,
+   "p": "OO-poh-mohch",
+   "n": null
+  }
+ }
+}

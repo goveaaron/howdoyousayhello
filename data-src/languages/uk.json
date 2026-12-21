@@ -1,0 +1,155 @@
+{
+ "id": "uk",
+ "name": "Ukrainian",
+ "endonym": "Українська",
+ "endonym_roman": "Ukrainska",
+ "bcp47": "uk-UA",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Indo-European, Slavic",
+ "speakers": "about 40 million",
+ "confidence": "high",
+ "note": "Not the same as Russian: г is an h sound and и is a short i. Using Ukrainian matters to people.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Добрий день",
+   "r": "Dobryi den",
+   "p": "DOH-bry DEN",
+   "n": "Polite daytime hello. With friends: Привіт (pryvit)."
+  },
+  "good_morning": {
+   "t": "Доброго ранку",
+   "r": "Dobroho ranku",
+   "p": "DOH-broh-hoh RAHN-koo",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Як справи?",
+   "r": "Yak spravy?",
+   "p": "yahk SPRAH-vih",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Мене звати ...",
+   "r": "Mene zvaty ...",
+   "p": "meh-NEH ZVAH-tih ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Дуже приємно",
+   "r": "Duzhe pryiemno",
+   "p": "DOO-zheh prih-YEM-noh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "До побачення",
+   "r": "Do pobachennia",
+   "p": "doh poh-BAH-chen-nyah",
+   "n": null
+  },
+  "please": {
+   "t": "Будь ласка",
+   "r": "Bud laska",
+   "p": "bood LAHS-kah",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Дякую",
+   "r": "Diakuiu",
+   "p": "DYAH-koo-yoo",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Будь ласка",
+   "r": "Bud laska",
+   "p": "bood LAHS-kah",
+   "n": "Or Прошу (proshu)."
+  },
+  "excuse_me": {
+   "t": "Перепрошую",
+   "r": "Pereproshuiu",
+   "p": "peh-reh-PROH-shoo-yoo",
+   "n": null
+  },
+  "sorry": {
+   "t": "Вибачте",
+   "r": "Vybachte",
+   "p": "VIH-bahch-teh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Мені ось це, будь ласка",
+   "r": "Meni os tse, bud laska",
+   "p": "meh-NEE ohs tseh bood LAHS-kah",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Одну каву, будь ласка",
+   "r": "Odnu kavu, bud laska",
+   "p": "ohd-NOO KAH-voo bood LAHS-kah",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Рахунок, будь ласка",
+   "r": "Rakhunok, bud laska",
+   "p": "rah-KHOO-nok bood LAHS-kah",
+   "n": null
+  },
+  "how_much": {
+   "t": "Скільки коштує?",
+   "r": "Skilky koshtuie?",
+   "p": "SKEEL-kih KOSH-too-yeh",
+   "n": null
+  },
+  "delicious": {
+   "t": "Дуже смачно!",
+   "r": "Duzhe smachno!",
+   "p": "DOO-zheh SMAHCH-noh",
+   "n": null
+  },
+  "cheers": {
+   "t": "Будьмо!",
+   "r": "Budmo!",
+   "p": "BOOD-moh",
+   "n": "'Let us be.' The classic Ukrainian toast."
+  },
+  "yes": {
+   "t": "Так",
+   "r": "Tak",
+   "p": "TAHK",
+   "n": null
+  },
+  "no": {
+   "t": "Ні",
+   "r": "Ni",
+   "p": "NEE",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Ви розмовляєте англійською?",
+   "r": "Vy rozmovliaiete anhliiskoiu?",
+   "p": "vih roz-mov-LYAH-yeh-teh ahn-HLEEY-skoh-yoo",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Я не розумію",
+   "r": "Ya ne rozumiiu",
+   "p": "yah neh roh-zoo-MEE-yoo",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Де туалет?",
+   "r": "De tualet?",
+   "p": "deh too-ah-LET",
+   "n": null
+  },
+  "help": {
+   "t": "Допоможіть!",
+   "r": "Dopomozhit!",
+   "p": "doh-poh-moh-ZHEET",
+   "n": null
+  }
+ }
+}

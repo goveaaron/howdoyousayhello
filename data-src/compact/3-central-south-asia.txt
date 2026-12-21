@@ -1,0 +1,292 @@
+# Central and South Asia. Written by the main agent, not independently reviewed.
+=kk|Kazakh|Қазақ тілі|Qazaq tili|kk-KZ|Cyrillic|ltr|Turkic|about 14 million|medium|Russian is widely spoken too, but Kazakh is the language of the heart. Stress falls on the last syllable.
+h|Сәлеметсіз бе|Sälemetsiz be|sa-leh-met-SIZ beh|Polite. Casual: Сәлем (sälem).
+gm|Қайырлы таң|Qaiyrly tañ|kai-yr-LUH TAHNG
+hay|Қалайсыз?|Qalaisyz?|kah-lai-SUHZ
+mn|Менің атым ...|Meniñ atym ...|meh-NING ah-TUHM ...
+bye|Сау болыңыз|Sau bolyñyz|SOW boh-luh-nguhz
+pls|Өтінемін|Ötinemin|ur-tee-neh-MEEN
+ty|Рақмет|Raqmet|rahk-MET
+yw|Оқасы жоқ|Oqasy joq|oh-kah-SUH ZHOK
+exc|Кешіріңіз|Keshiriñiz|keh-shee-ree-NGIZ
+sry|Кешіріңіз|Keshiriñiz|keh-shee-ree-NGIZ
+much|Қанша тұрады?|Qansha turady?|kahn-SHAH too-rah-DUH
+del|Дәмді!|Dämdi!|dam-DEE
+yes|Иә|Iä|ee-YA
+no|Жоқ|Joq|ZHOK
+eng|Ағылшынша сөйлейсіз бе?|Aghylshynsha söileisiz be?|ah-ghuhl-shuhn-SHAH suy-lay-SIZ beh
+und|Түсінбеймін|Tüsinbeimin|tew-sin-BAY-min
+wc|Дәретхана қайда?|Däretkhana qaida?|da-ret-khah-NAH kai-DAH
+help|Көмектесіңіз!|Kömektesiñiz!|kur-mek-teh-see-NGIZ
+
+=ky|Kyrgyz|Кыргызча|Kyrgyzcha|ky-KG|Cyrillic|ltr|Turkic|about 5 million|medium|Close to Kazakh. Russian is common in Bishkek, Kyrgyz everywhere else.
+h|Саламатсызбы|Salamatsyzby|sah-lah-maht-SUHZ-buh|Polite. Casual: Салам (salam).
+hay|Кандайсыз?|Kandaisyz?|kahn-DAI-suhz
+mn|Менин атым ...|Menin atym ...|meh-NEEN ah-TUHM ...
+bye|Жакшы калыңыз|Jakshy kalyngyz|jahk-SHUH kah-luh-NGUHZ|Said by the one leaving.
+pls|Сураныч|Suranych|soo-rah-NUHCH
+ty|Рахмат|Rakhmat|rahkh-MAHT
+exc|Кечиресиз|Kechiresiz|keh-chee-reh-SIZ
+sry|Кечиресиз|Kechiresiz|keh-chee-reh-SIZ
+much|Канча турат?|Kancha turat?|kahn-CHAH too-RAHT
+del|Даамдуу!|Daamduu!|dahm-DOO
+yes|Ооба|Ooba|oh-BAH
+no|Жок|Jok|JOK
+und|Түшүнбөй жатам|Tüshünböy jatam|tew-shewn-BURY jah-TAHM
+wc|Даараткана кайда?|Daaratkana kaida?|dah-raht-kah-NAH kai-DAH
+help|Жардам бериңиз!|Jardam beringiz!|jar-DAHM beh-ree-NGIZ
+
+=uz|Uzbek|Oʻzbekcha||uz-UZ|Latin|ltr|Turkic|about 35 million|medium|Written in Latin letters now, though Cyrillic is still on older signs. X is a throaty kh, q a deep k.
+h|Assalomu alaykum|ah-sah-LOH-moo ah-LAY-koom|Casual: Salom.
+gm|Xayrli tong|khai-r-LEE TONG
+hay|Qalaysiz?|kah-LAI-siz
+mn|Mening ismim ...|meh-NING is-MIM ...
+ntm|Tanishganimdan xursandman|tah-nish-gah-nim-DAHN khoor-SAHND-mahn
+bye|Xayr|KHAIR
+pls|Iltimos|il-tee-MOS
+ty|Rahmat|rah-MAHT
+yw|Arzimaydi|ar-zee-MAI-dee
+exc|Kechirasiz|keh-chee-RAH-siz
+sry|Kechirasiz|keh-chee-RAH-siz
+like|Menga mana buni bering, iltimos|men-GAH mah-NAH boo-NEE beh-RING il-tee-MOS
+cof|Bitta qahva, iltimos|bit-TAH kah-VAH il-tee-MOS
+bill|Hisobni keltiring, iltimos|hee-sob-NEE kel-tee-RING il-tee-MOS
+much|Qancha turadi?|kahn-CHAH too-rah-DEE
+del|Juda mazali!|joo-DAH mah-zah-LEE
+yes|Ha|HAH
+no|Yoʻq|YOK
+eng|Inglizcha gapirasizmi?|ing-liz-CHAH gah-pee-RAH-siz-mee
+und|Tushunmayapman|too-shoon-MAH-yahp-mahn
+wc|Hojatxona qayerda?|hoh-jaht-khoh-NAH kah-YER-dah
+help|Yordam bering!|yor-DAHM beh-ring
+
+=tk|Turkmen|Türkmençe||tk-TM|Latin|ltr|Turkic|about 7 million|medium|Sag boluň does double duty as thank you and goodbye. Ý is a y sound, ň is ng.
+h|Salam|sah-LAHM|More formal: Salawmaleýkim.
+hay|Ýagdaýlaryňyz nähili?|yahg-dai-lah-ruh-NGUHZ na-hee-LEE
+mn|Meniň adym ...|meh-NING ah-DUHM ...
+bye|Sag boluň|SAHG boh-loong|Also the everyday thank you.
+ty|Sag boluň|SAHG boh-loong
+exc|Bagyşlaň|bah-guhsh-LAHNG
+sry|Bagyşlaň|bah-guhsh-LAHNG
+much|Näçe durýar?|na-CHEH door-YAR
+yes|Hawa|hah-WAH
+no|Ýok|YOK
+wc|Hajathana nirede?|hah-jaht-hah-NAH nee-reh-DEH
+
+=tg|Tajik|Тоҷикӣ|Tojiki|tg-TJ|Cyrillic|ltr|Indo-European, Iranian|about 9 million|medium|A form of Persian written in Cyrillic. A Persian speaker and a Tajik can chat without trouble.
+h|Салом|Salom|sah-LOM|More formal: Ассалому алейкум (assalomu aleykum).
+gm|Субҳ ба хайр|Subh ba khayr|SOOB-h bah KHAIR
+hay|Шумо чӣ хел?|Shumo chi khel?|shoo-MOH chee KHEL
+mn|Номи ман ...|Nomi man ...|NOH-mee mahn ...
+bye|Хайр|Khayr|KHAIR
+pls|Лутфан|Lutfan|loot-FAHN
+ty|Раҳмат|Rahmat|rah-MAHT|Also Ташаккур (tashakkur).
+exc|Бубахшед|Bubakhshed|boo-BAHKH-shed
+sry|Бубахшед|Bubakhshed|boo-BAHKH-shed
+cof|Як қаҳва, лутфан|Yak qahva, lutfan|yahk kah-VAH loot-FAHN
+much|Чанд пул аст?|Chand pul ast?|chahnd POOL ahst
+del|Бомазза!|Bomazza!|boh-mahz-ZAH
+yes|Ҳа|Ha|HAH
+no|Не|Ne|NEH
+und|Ман намефаҳмам|Man namefahmam|mahn nah-meh-FAH-mahm
+wc|Ҳоҷатхона куҷост?|Hojatkhona kujost?|hoh-jaht-khoh-NAH koo-JOST
+
+=mn|Mongolian|Монгол хэл|Mongol khel|mn-MN|Cyrillic|ltr|Mongolic|about 6 million|medium|Vowels in a word all come from the same family, back or front. Double vowels are simply held longer.
+h|Сайн байна уу|Sain baina uu|sain BAI-noh|Literally 'are you well?'. The reply is Сайн (sain).
+gm|Өглөөний мэнд|Öglöönii mend|ug-LUH-nee MEND
+hay|Сонин юу байна?|Sonin yuu baina?|soh-NEEN yoo bain|'What's new?' The usual answer: Тайван (taivan), peaceful.
+mn|Миний нэр ...|Minii ner ...|mee-NEE ner ...
+bye|Баяртай|Bayartai|bah-yar-TAI
+ty|Баярлалаа|Bayarlalaa|bah-yar-LAH
+yw|Зүгээр|Zügeer|zoo-GEHR
+exc|Уучлаарай|Uuchlaarai|OOCH-lah-rai
+sry|Уучлаарай|Uuchlaarai|OOCH-lah-rai
+much|Энэ ямар үнэтэй вэ?|Ene yamar ünetei ve?|en YAH-mar oon-TAY veh
+del|Амттай!|Amttai!|AHMT-tai
+chr|Эрүүл мэндийн төлөө!|Erüül mendiin tölöö!|eh-ROOL men-DEEN tuh-LUH|'To health.'
+yes|Тийм|Tiim|TEEM
+no|Үгүй|Ügüi|oo-GWEE
+eng|Та англиар ярьдаг уу?|Ta angliar yaridag uu?|tah ahn-glee-AR YAR-dahg oo
+und|Би ойлгохгүй байна|Bi oilgokhgüi baina|bee OIL-gokh-gwee bain
+wc|Бие засах газар хаана вэ?|Bie zasakh gazar khaana ve?|bee ZAH-sakh GAH-zar KHAH-nah veh
+help|Туслаарай!|Tuslaarai!|TOOS-lah-rai
+
+=ps|Pashto|پښتو|Pashto|ps-AF|Arabic (Pashto)|rtl|Indo-European, Iranian|about 50 million|medium|Greetings run long: expect several rounds of asking after your health and family.
+h|سلام|Salām|sah-LAHM|The full form is as-salāmu alaykum.
+gm|سهار مو پخیر|Sahār mo pakhayr|sah-HAHR moh pah-KHAIR
+hay|څنګه یې؟|Tsanga ye?|TSAHN-gah yeh
+mn|زما نوم ... دی|Zmā num ... day|zmah NOOM ... day
+bye|د خدای په امان|Da khudāy pa amān|dah khoo-DAI pah ah-MAHN|'In God's protection.'
+ty|مننه|Manana|mah-NAH-nah
+exc|بښنه غواړم|Bakhana ghwāram|bah-KHAH-nah GHWAH-rahm
+sry|بښنه غواړم|Bakhana ghwāram|bah-KHAH-nah GHWAH-rahm
+much|دا په څو دی؟|Dā pa tso day?|dah pah TSOH day
+yes|هو|Ho|HOH
+no|نه|Na|NAH
+und|زه نه پوهېږم|Za na pohegam|zah nah poh-HEH-gam
+wc|تشناب چېرته دی؟|Tashnāb cherta day?|tash-NAHB CHEHR-tah day
+help|مرسته!|Mrasta!|MRAHS-tah
+
+=prs|Dari (Afghan Persian)|دری|Dari|fa-AF|Arabic (Persian)|rtl|Indo-European, Iranian|about 35 million|medium|The Persian of Afghanistan, and the language people from different regions share.
+h|سلام|Salām|sah-LAHM
+gm|صبح بخیر|Sobh bakhayr|SOHB bah-KHAIR
+hay|چطور هستید؟|Chetor hasted?|cheh-TOR hahs-TEHD
+mn|نام من ... است|Nām-e man ... ast|NAH-meh mahn ... ahst
+bye|خدا حافظ|Khodā hāfez|khoh-DAH hah-FEZ|'May God protect you.'
+pls|لطفاً|Lotfan|loht-FAHN
+ty|تشکر|Tashakor|tah-shah-KOR
+exc|ببخشید|Bebakhshed|beh-bahkh-SHEHD
+sry|ببخشید|Bebakhshed|beh-bahkh-SHEHD
+cof|یک قهوه لطفاً|Yak qahwa lotfan|yak kah-WAH loht-FAHN
+much|قیمتش چند است؟|Qimatesh chand ast?|kee-mah-TESH chahnd ahst
+del|خوشمزه است!|Khoshmaza ast!|khosh-mah-ZAH ahst
+yes|بلی|Bale|bah-LEH
+no|نه|Na|NAH
+und|نمی‌فهمم|Namefahmam|nah-meh-FAH-mahm
+wc|تشناب کجاست؟|Tashnāb kojāst?|tash-NAHB koh-JAHST
+help|کمک!|Komak!|koh-MAK
+
+=hi|Hindi|हिन्दी|Hindī|hi-IN|Devanagari|ltr|Indo-European, Indo-Aryan|about 600 million|high|Add 'ji' after yes, no or a name to make it polite. Everyday Hindi borrows English words freely.
+h|नमस्ते|Namaste|nuh-muh-STAY|Palms together. Works for hello and goodbye.
+gm|सुप्रभात|Suprabhāt|soo-pruh-BHAHT|Bookish. Most people just say namaste.
+hay|आप कैसे हैं?|Āp kaise hain?|ahp KAY-seh hain|To a woman: āp kaisī hain?
+mn|मेरा नाम ... है|Merā nām ... hai|MAY-rah nahm ... hay
+ntm|आपसे मिलकर खुशी हुई|Āpse milkar khushī huī|AHP-seh MIL-kar khoo-SHEE hoo-ee
+bye|नमस्ते|Namaste|nuh-muh-STAY|Also फिर मिलेंगे (phir milenge), see you again.
+pls|कृपया|Kripayā|KRIP-yah|Formal. In speech, adding ji or 'please' is more common.
+ty|धन्यवाद|Dhanyavād|dhun-yuh-VAHD|In cities, shukriyā or thank you is just as common.
+yw|कोई बात नहीं|Koī bāt nahīn|KOH-ee baht nuh-HEEN
+exc|सुनिए|Sunie|soo-nee-YEH|'Please listen', to get attention.
+sry|माफ़ कीजिए|Māf kījie|mahf KEE-jee-yeh
+like|मुझे यह चाहिए|Mujhe yah chāhie|MOO-jheh yeh CHAH-hee-yeh
+cof|एक कॉफ़ी दीजिए|Ek kŏfī dījie|ek KOH-fee DEE-jee-yeh
+bill|बिल दीजिए|Bil dījie|BIL DEE-jee-yeh
+much|यह कितने का है?|Yah kitne kā hai?|yeh KIT-neh kah hay
+del|बहुत स्वादिष्ट!|Bahut svādisht!|buh-HOOT swah-DISHT
+yes|हाँ|Hān|HAHN|Politer: jī hān.
+no|नहीं|Nahīn|nuh-HEEN
+eng|क्या आप अंग्रेज़ी बोलते हैं?|Kyā āp angrezī bolte hain?|kyah ahp un-GRAY-zee BOL-teh hain
+und|मुझे समझ नहीं आया|Mujhe samajh nahīn āyā|MOO-jheh suh-MUJH nuh-HEEN AH-yah
+wc|शौचालय कहाँ है?|Shauchālay kahān hai?|show-CHAH-lay kuh-HAHN hay|Asking for the toilet or washroom is just as common.
+help|बचाओ!|Bachāo!|buh-CHOW
+
+=ur|Urdu|اردو|Urdū|ur-PK|Arabic (Nastaliq)|rtl|Indo-European, Indo-Aryan|about 230 million|high|Spoken Urdu and Hindi are close to one language. The script and the formal vocabulary differ.
+h|السلام علیکم|As-salāmu alaykum|ahs-sah-LAH-moo ah-LAY-koom|'Peace be upon you.' Reply: wa alaykum as-salām.
+gm|صبح بخیر|Subah bakhair|SOO-bah bah-KHAIR
+hay|آپ کیسے ہیں؟|Āp kaise hain?|ahp KAY-seh hain|To a woman: āp kaisī hain?
+mn|میرا نام ... ہے|Merā nām ... hai|MAY-rah nahm ... hay
+ntm|آپ سے مل کر خوشی ہوئی|Āp se mil kar khushī huī|ahp seh MIL kar khoo-SHEE hoo-ee
+bye|خدا حافظ|Khudā hāfiz|khoo-DAH HAH-fiz|'May God protect you.'
+pls|براہ مہربانی|Barāh-e-mehrbānī|bah-RAH-eh meh-r-bah-NEE
+ty|شکریہ|Shukriyā|SHOOK-ree-yah
+yw|کوئی بات نہیں|Koī bāt nahīn|KOH-ee baht nuh-HEEN
+exc|معاف کیجیے|Māf kījie|mahf KEE-jee-yeh
+sry|معاف کیجیے|Māf kījie|mahf KEE-jee-yeh
+like|مجھے یہ چاہیے|Mujhe yeh chāhie|MOO-jheh yeh CHAH-hee-yeh
+cof|ایک کافی دیجیے|Ek kāfī dījie|ek KAH-fee DEE-jee-yeh
+bill|بل دیجیے|Bil dījie|BIL DEE-jee-yeh
+much|یہ کتنے کا ہے؟|Yeh kitne kā hai?|yeh KIT-neh kah hay
+del|بہت مزیدار!|Bahut mazedār!|buh-HOOT muh-zeh-DAHR
+yes|جی ہاں|Jī hān|jee HAHN
+no|جی نہیں|Jī nahīn|jee nuh-HEEN
+eng|کیا آپ انگریزی بولتے ہیں؟|Kyā āp angrezī bolte hain?|kyah ahp un-GRAY-zee BOL-teh hain
+und|مجھے سمجھ نہیں آئی|Mujhe samajh nahīn āī|MOO-jheh suh-MUJH nuh-HEEN AH-ee
+wc|باتھ روم کہاں ہے؟|Bāthrūm kahān hai?|BAHTH-room kuh-HAHN hay
+help|بچاؤ!|Bachāo!|buh-CHOW
+
+=bn|Bengali|বাংলা|Bangla|bn-BD|Bengali|ltr|Indo-European, Indo-Aryan|about 270 million|high|The written a is often said as o: Bangla, not Bengali. Hindus say nomoshkar, Muslims assalamu alaikum.
+h|নমস্কার|Nomoshkar|noh-mosh-KAR|Muslims, the majority in Bangladesh, say আসসালামু আলাইকুম (assalamu alaikum).
+gm|সুপ্রভাত|Suprobhat|shoo-proh-BHAHT
+hay|কেমন আছেন?|Kemon achhen?|KEH-mon AH-chen
+mn|আমার নাম ...|Amar nam ...|AH-mar nahm ...
+ntm|আপনার সাথে দেখা হয়ে ভালো লাগলো|Apnar shathe dekha hoye bhalo laglo|AHP-nar SHAH-theh DEH-kha hoy-eh BHAH-loh LAHG-loh
+bye|আবার দেখা হবে|Abar dekha hobe|AH-bar DEH-kha HOH-beh|'We will meet again.' Muslims often say খোদা হাফেজ (Khoda hafez).
+pls|দয়া করে|Doya kore|DOY-ah KOH-reh
+ty|ধন্যবাদ|Dhonnobad|DHON-noh-bahd
+exc|মাফ করবেন|Maf korben|mahf KOR-ben
+sry|দুঃখিত|Dukkhito|DOOK-khee-toh
+like|আমি এটা চাই|Ami eta chai|AH-mee EH-tah chai
+cof|এক কাপ কফি দিন|Ek kap kofi din|ek kahp KOH-fee deen
+bill|বিলটা দিন|Bilta din|BIL-tah deen
+much|এটার দাম কত?|Etar dam koto?|EH-tar dahm KOH-toh
+del|খুব মজা!|Khub moja!|khoob MOH-jah
+yes|হ্যাঁ|Hyan|HAEN
+no|না|Na|NAH
+eng|আপনি কি ইংরেজি বলেন?|Apni ki ingreji bolen?|AHP-nee kee ING-reh-jee BOH-len
+und|আমি বুঝতে পারছি না|Ami bujhte parchhi na|AH-mee BOOJH-teh PAR-chee nah
+wc|টয়লেট কোথায়?|Toilet kothay?|TOY-let KOH-thai
+help|বাঁচাও!|Banchao!|BAHN-chow
+
+=ne|Nepali|नेपाली|Nepālī|ne-NP|Devanagari|ltr|Indo-European, Indo-Aryan|about 30 million|medium|Namaste with palms together opens every door. Add 'ji' after a name for respect.
+h|नमस्ते|Namaste|nuh-muh-STAY|Palms together. More respectful: Namaskār.
+gm|शुभ प्रभात|Shubha prabhāt|SHOO-bhuh pruh-BHAHT
+hay|तपाईंलाई कस्तो छ?|Tapāīnlāī kasto chha?|tuh-PAI-lai KUS-toh chuh
+mn|मेरो नाम ... हो|Mero nām ... ho|MEH-roh nahm ... hoh
+ntm|तपाईंलाई भेटेर खुशी लाग्यो|Tapāīnlāī bhetera khushī lāgyo|tuh-PAI-lai BHEH-teh-ruh khoo-SHEE LAHG-yoh
+bye|नमस्ते|Namaste|nuh-muh-STAY|Also फेरि भेटौंला (pheri bhetaunla), see you again.
+pls|कृपया|Kripayā|KRIP-yah
+ty|धन्यवाद|Dhanyabād|dhun-yuh-BAHD
+exc|माफ गर्नुहोस्|Māph garnuhos|mahf GAR-noo-hos
+sry|माफ गर्नुहोस्|Māph garnuhos|mahf GAR-noo-hos
+like|मलाई यो चाहियो|Malāī yo chāhiyo|muh-LAI yoh CHAH-hee-yoh
+cof|एक कप कफी दिनुहोस्|Ek kap kaphī dinuhos|ek kup KUH-fee DEE-noo-hos
+bill|बिल दिनुहोस्|Bil dinuhos|BIL DEE-noo-hos
+much|यसको कति हो?|Yasko kati ho?|YUS-koh KUH-tee hoh
+del|मीठो छ!|Mītho chha!|MEE-toh chuh
+yes|हो|Ho|HOH
+no|होइन|Hoina|HOY-nuh
+und|मैले बुझिनँ|Maile bujhina|MAI-leh BOO-jhee-nuh
+wc|शौचालय कहाँ छ?|Shauchālaya kahān chha?|show-CHAH-luh-yuh kuh-HAHN chuh
+help|गुहार!|Guhār!|goo-HAR
+
+=si|Sinhala|සිංහල|Sinhala|si-LK|Sinhala|ltr|Indo-European, Indo-Aryan|about 17 million|medium|The round letters come from writing on palm leaves, where straight lines would split the leaf.
+h|ආයුබෝවන්|Āyubōvan|ah-yoo-BOH-wahn|'May you live long.' Said with palms together.
+hay|කොහොමද?|Kohomada?|KOH-hoh-mah-dah
+mn|මගේ නම ...|Magē nama ...|MAH-geh NAH-mah ...
+bye|ගිහින් එන්නම්|Gihin ennam|GEE-hin EN-nahm|'I will go and come back.'
+pls|කරුණාකර|Karunākara|kah-roo-NAH-kah-rah
+ty|ස්තූතියි|Stūtiyi|STOO-tee-yee
+exc|සමාවෙන්න|Samāvenna|sah-MAH-wen-nah
+sry|සමාවෙන්න|Samāvenna|sah-MAH-wen-nah
+much|මේක කීයද?|Mēka kīyada?|MEH-kah KEE-yah-dah
+del|හරිම රසයි!|Harima rasayi!|hah-REE-mah rah-SAI
+yes|ඔව්|Ov|OW
+no|නැහැ|Nehe|NAE-hae
+und|මට තේරෙන්නේ නැහැ|Mata tērennē nehe|MAH-tah TEH-ren-neh NAE-hae
+wc|වැසිකිළිය කොහෙද?|Vesikiliya koheda?|wae-see-KEE-lee-yah KOH-heh-dah
+help|උදව්!|Udav!|oo-DOW
+
+=ta|Tamil|தமிழ்|Tamil|ta-IN|Tamil|ltr|Dravidian|about 85 million|medium|One of the oldest living languages. The zh in Tamil is a curled r-like sound found almost nowhere else.
+h|வணக்கம்|Vanakkam|vah-NAHK-kahm
+gm|காலை வணக்கம்|Kālai vanakkam|KAH-lai vah-NAHK-kahm
+hay|எப்படி இருக்கிறீர்கள்?|Eppadi irukkirīrkal?|EP-pah-dee ee-ROOK-kee-reer-gahl
+mn|என் பெயர் ...|En peyar ...|en PEH-yar ...
+bye|போய் வருகிறேன்|Pōy varukirēn|poy vah-ROO-gee-rehn|'I will go and come back.'
+pls|தயவு செய்து|Tayavu seydu|TAH-yah-voo SAY-doo
+ty|நன்றி|Nandri|NAHN-dree
+exc|மன்னிக்கவும்|Mannikkavum|MAHN-nik-kah-voom
+sry|மன்னிக்கவும்|Mannikkavum|MAHN-nik-kah-voom
+like|எனக்கு இது வேண்டும்|Enakku idu vēndum|eh-NAHK-koo EE-doo VEHN-doom
+cof|ஒரு காபி கொடுங்கள்|Oru kāpi kodungal|OH-roo KAH-pee koh-DOONG-gahl
+much|இது எவ்வளவு?|Idu evvalavu?|EE-doo EV-vah-lah-voo
+yes|ஆம்|Ām|AHM|In speech: ஆமா (āmā).
+no|இல்லை|Illai|IL-lai
+und|எனக்கு புரியவில்லை|Enakku puriyavillai|eh-NAHK-koo POO-ree-yah-vil-lai
+wc|கழிப்பறை எங்கே?|Kazhipparai engē?|kah-ZHIP-pah-rai ENG-geh
+help|உதவி!|Udavi!|OO-dah-vee
+
+=dv|Dhivehi (Maldivian)|ދިވެހި|Dhivehi|dv-MV|Thaana|rtl|Indo-European, Indo-Aryan|about 400,000|medium|Written right to left in Thaana, a script found nowhere else. Its closest relative is Sinhala.
+h|އައްސަލާމު ޢަލައިކުމް|Assalāmu alaikum|ahs-sah-LAH-moo ah-LAI-koom|'Peace be upon you.'
+hay|ހާލު ކިހިނެއް؟|Hālu kihineh?|HAH-loo kee-hee-NEH
+ty|ޝުކުރިއްޔާ|Shukuriyyā|shoo-koo-REE-yah
+bye|ދަނީ|Danī|dah-NEE|'I'm going.' The everyday goodbye.
+sry|މާފުކުރޭ|Māfu kurē|MAH-foo koo-REH
+yes|އާނ|Ān|AHN
+no|ނޫން|Nūn|NOON
+
+=dz|Dzongkha (Bhutan)|རྫོང་ཁ|Dzongkha|dz-BT|Tibetan|ltr|Sino-Tibetan|about 640,000|medium|Ending a sentence with 'la' makes it polite. Many letters in the spelling are silent.
+h|སྐུ་གཟུགས་བཟང་པོ་ལགས།|Kuzu zangpo la|koo-zoo ZAHNG-poh lah
+ty|བཀའ་དྲིན་ཆེ་ལགས།|Kadrin chhe la|kah-drin CHEH lah
+bye|ལོག་མཇལ་གེ།|Log jay ge|lohg JAY geh|'We will meet again.'
+yes|ཨིན།|Ing|ING
+no|མེན།|Men|MEN

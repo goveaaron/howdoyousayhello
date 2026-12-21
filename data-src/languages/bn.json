@@ -1,0 +1,143 @@
+{
+ "id": "bn",
+ "name": "Bengali",
+ "endonym": "বাংলা",
+ "endonym_roman": "Bangla",
+ "bcp47": "bn-BD",
+ "script": "Bengali",
+ "dir": "ltr",
+ "family": "Indo-European, Indo-Aryan",
+ "speakers": "about 270 million",
+ "confidence": "high",
+ "note": "The written a is often said as o: Bangla, not Bengali. Hindus say nomoshkar, Muslims assalamu alaikum.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "নমস্কার",
+   "r": "Nomoshkar",
+   "p": "noh-mosh-KAR",
+   "n": "Muslims, the majority in Bangladesh, say আসসালামু আলাইকুম (assalamu alaikum)."
+  },
+  "good_morning": {
+   "t": "সুপ্রভাত",
+   "r": "Suprobhat",
+   "p": "shoo-proh-BHAHT",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "কেমন আছেন?",
+   "r": "Kemon achhen?",
+   "p": "KEH-mon AH-chen",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "আমার নাম ...",
+   "r": "Amar nam ...",
+   "p": "AH-mar nahm ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "আপনার সাথে দেখা হয়ে ভালো লাগলো",
+   "r": "Apnar shathe dekha hoye bhalo laglo",
+   "p": "AHP-nar SHAH-theh DEH-kha hoy-eh BHAH-loh LAHG-loh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "আবার দেখা হবে",
+   "r": "Abar dekha hobe",
+   "p": "AH-bar DEH-kha HOH-beh",
+   "n": "'We will meet again.' Muslims often say খোদা হাফেজ (Khoda hafez)."
+  },
+  "please": {
+   "t": "দয়া করে",
+   "r": "Doya kore",
+   "p": "DOY-ah KOH-reh",
+   "n": null
+  },
+  "thank_you": {
+   "t": "ধন্যবাদ",
+   "r": "Dhonnobad",
+   "p": "DHON-noh-bahd",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "মাফ করবেন",
+   "r": "Maf korben",
+   "p": "mahf KOR-ben",
+   "n": null
+  },
+  "sorry": {
+   "t": "দুঃখিত",
+   "r": "Dukkhito",
+   "p": "DOOK-khee-toh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "আমি এটা চাই",
+   "r": "Ami eta chai",
+   "p": "AH-mee EH-tah chai",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "এক কাপ কফি দিন",
+   "r": "Ek kap kofi din",
+   "p": "ek kahp KOH-fee deen",
+   "n": null
+  },
+  "the_bill": {
+   "t": "বিলটা দিন",
+   "r": "Bilta din",
+   "p": "BIL-tah deen",
+   "n": null
+  },
+  "how_much": {
+   "t": "এটার দাম কত?",
+   "r": "Etar dam koto?",
+   "p": "EH-tar dahm KOH-toh",
+   "n": null
+  },
+  "delicious": {
+   "t": "খুব মজা!",
+   "r": "Khub moja!",
+   "p": "khoob MOH-jah",
+   "n": null
+  },
+  "yes": {
+   "t": "হ্যাঁ",
+   "r": "Hyan",
+   "p": "HAEN",
+   "n": null
+  },
+  "no": {
+   "t": "না",
+   "r": "Na",
+   "p": "NAH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "আপনি কি ইংরেজি বলেন?",
+   "r": "Apni ki ingreji bolen?",
+   "p": "AHP-nee kee ING-reh-jee BOH-len",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "আমি বুঝতে পারছি না",
+   "r": "Ami bujhte parchhi na",
+   "p": "AH-mee BOOJH-teh PAR-chee nah",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "টয়লেট কোথায়?",
+   "r": "Toilet kothay?",
+   "p": "TOY-let KOH-thai",
+   "n": null
+  },
+  "help": {
+   "t": "বাঁচাও!",
+   "r": "Banchao!",
+   "p": "BAHN-chow",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "pau",
+ "name": "Palauan",
+ "endonym": "Tekoi er a Belau",
+ "endonym_roman": null,
+ "bcp47": "pau-PW",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austronesian",
+ "speakers": "about 17,000",
+ "confidence": "medium",
+ "note": "Ch is written but said as a catch in the throat, so Alii is close to how it looks.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Alii",
+   "r": null,
+   "p": "ah-LEE",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Ke ua ngerang?",
+   "r": null,
+   "p": "keh wah ngeh-RAHNG",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Sulang",
+   "r": null,
+   "p": "soo-LAHNG",
+   "n": "Stronger: Ke kmal mesaul."
+  },
+  "goodbye": {
+   "t": "Mechikung",
+   "r": null,
+   "p": "meh-ee-KOONG",
+   "n": null
+  },
+  "yes": {
+   "t": "Choi",
+   "r": null,
+   "p": "OY",
+   "n": null
+  },
+  "no": {
+   "t": "Ng diak",
+   "r": null,
+   "p": "ng dee-AHK",
+   "n": null
+  }
+ }
+}

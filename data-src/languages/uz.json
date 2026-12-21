@@ -1,0 +1,149 @@
+{
+ "id": "uz",
+ "name": "Uzbek",
+ "endonym": "Oʻzbekcha",
+ "endonym_roman": null,
+ "bcp47": "uz-UZ",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Turkic",
+ "speakers": "about 35 million",
+ "confidence": "medium",
+ "note": "Written in Latin letters now, though Cyrillic is still on older signs. X is a throaty kh, q a deep k.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Assalomu alaykum",
+   "r": null,
+   "p": "ah-sah-LOH-moo ah-LAY-koom",
+   "n": "Casual: Salom."
+  },
+  "good_morning": {
+   "t": "Xayrli tong",
+   "r": null,
+   "p": "khai-r-LEE TONG",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Qalaysiz?",
+   "r": null,
+   "p": "kah-LAI-siz",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Mening ismim ...",
+   "r": null,
+   "p": "meh-NING is-MIM ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Tanishganimdan xursandman",
+   "r": null,
+   "p": "tah-nish-gah-nim-DAHN khoor-SAHND-mahn",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Xayr",
+   "r": null,
+   "p": "KHAIR",
+   "n": null
+  },
+  "please": {
+   "t": "Iltimos",
+   "r": null,
+   "p": "il-tee-MOS",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Rahmat",
+   "r": null,
+   "p": "rah-MAHT",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Arzimaydi",
+   "r": null,
+   "p": "ar-zee-MAI-dee",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Kechirasiz",
+   "r": null,
+   "p": "keh-chee-RAH-siz",
+   "n": null
+  },
+  "sorry": {
+   "t": "Kechirasiz",
+   "r": null,
+   "p": "keh-chee-RAH-siz",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Menga mana buni bering, iltimos",
+   "r": null,
+   "p": "men-GAH mah-NAH boo-NEE beh-RING il-tee-MOS",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Bitta qahva, iltimos",
+   "r": null,
+   "p": "bit-TAH kah-VAH il-tee-MOS",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Hisobni keltiring, iltimos",
+   "r": null,
+   "p": "hee-sob-NEE kel-tee-RING il-tee-MOS",
+   "n": null
+  },
+  "how_much": {
+   "t": "Qancha turadi?",
+   "r": null,
+   "p": "kahn-CHAH too-rah-DEE",
+   "n": null
+  },
+  "delicious": {
+   "t": "Juda mazali!",
+   "r": null,
+   "p": "joo-DAH mah-zah-LEE",
+   "n": null
+  },
+  "yes": {
+   "t": "Ha",
+   "r": null,
+   "p": "HAH",
+   "n": null
+  },
+  "no": {
+   "t": "Yoʻq",
+   "r": null,
+   "p": "YOK",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Inglizcha gapirasizmi?",
+   "r": null,
+   "p": "ing-liz-CHAH gah-pee-RAH-siz-mee",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Tushunmayapman",
+   "r": null,
+   "p": "too-shoon-MAH-yahp-mahn",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Hojatxona qayerda?",
+   "r": null,
+   "p": "hoh-jaht-khoh-NAH kah-YER-dah",
+   "n": null
+  },
+  "help": {
+   "t": "Yordam bering!",
+   "r": null,
+   "p": "yor-DAHM beh-ring",
+   "n": null
+  }
+ }
+}

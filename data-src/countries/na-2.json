@@ -1,0 +1,165 @@
+[
+  {
+    "code": "HT",
+    "langs": ["ht", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sak pase?", "r": null, "p": "sahk pah-SAY", "means": "What's up? The everyday casual hello between friends.", "lang": "ht"},
+      {"t": "N ap boule", "r": null, "p": "nahp boo-LAY", "means": "The reply to Sak pase. Literally 'we're burning', meaning doing fine.", "lang": "ht"},
+      {"t": "Onè", "r": null, "p": "oh-NEH", "means": "'Honour'. Called out at a country gate instead of knocking. The host answers Respè.", "lang": "ht"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Bonjou before noon and Bonswa after, to everyone, as you walk in. Strangers shake hands. Friends give one kiss on the cheek; men shake hands with men.",
+    "tz": "America/Port-au-Prince",
+    "reviewed": true
+  },
+  {
+    "code": "HN",
+    "langs": ["es"],
+    "voice": "es-HN",
+    "hello": null,
+    "local": [
+      {"t": "Cheque", "r": null, "p": "CHEH-keh", "means": "Honduran for OK, all good. '¿Todo cheque?' asks if everything is fine.", "lang": "es"},
+      {"t": "Vaya pues", "r": null, "p": "VAH-yah pwes", "means": "Alright then. How Hondurans agree, wrap up a chat and say bye.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Buenos días or Buenas tardes to the room when you enter a shop or office. Men shake hands; with a woman, wait for her to offer hers. Use usted with strangers.",
+    "tz": "America/Tegucigalpa",
+    "reviewed": true
+  },
+  {
+    "code": "JM",
+    "langs": ["jam", "en"],
+    "voice": "en-JM",
+    "hello": null,
+    "local": [
+      {"t": "Mi deh yah", "r": null, "p": "mee deh YAH", "means": "Reply to Wah gwaan: 'I'm here', meaning I'm doing all right.", "lang": "jam"},
+      {"t": "Respect", "r": null, "p": "ri-SPEK", "means": "Said as hello, thanks or goodbye, often with a fist bump.", "lang": "jam"},
+      {"t": "Bless up", "r": null, "p": "bles UP", "means": "Warm hello or goodbye: 'blessings'. Used well beyond Rastafari circles.", "lang": "jam"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet before anything else: Good morning, Good afternoon, or Good night after dark. Shake hands with strangers. Wah gwaan is for peers, not elders or officials.",
+    "tz": "America/Jamaica",
+    "reviewed": true
+  },
+  {
+    "code": "MX",
+    "langs": ["es"],
+    "voice": "es-MX",
+    "hello": null,
+    "local": [
+      {"t": "¿Qué onda?", "r": null, "p": "keh OHN-dah", "means": "Casual 'what's up?' between friends. Too relaxed for elders or officials.", "lang": "es"},
+      {"t": "¿Mande?", "r": null, "p": "MAHN-deh", "means": "Polite 'pardon?' when you didn't catch something. Softer than a blunt ¿Qué?", "lang": "es"},
+      {"t": "Provecho", "r": null, "p": "proh-VEH-choh", "means": "Enjoy your meal. Said to anyone eating, even strangers as you pass their table.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands when you arrive and again when you leave. Among friends, women greet with one light kiss on the right cheek. Say Buenos días before any request.",
+    "tz": "America/Mexico_City",
+    "reviewed": true
+  },
+  {
+    "code": "NI",
+    "langs": ["es"],
+    "voice": "es-NI",
+    "hello": null,
+    "local": [
+      {"t": "¡Ideay!", "r": null, "p": "ee-deh-EYE", "means": "Very Nicaraguan 'hey, what's up?'. Also 'what happened?' when surprised.", "lang": "es"},
+      {"t": "Dale pues", "r": null, "p": "DAH-leh pwes", "means": "OK then, deal. Also how Nicaraguans end a chat or a phone call.", "lang": "es"},
+      {"t": "Tuani", "r": null, "p": "TWAH-nee", "means": "Cool, great. '¿Todo tuani?' is a casual way to ask if all is well.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Buenas when you walk in anywhere. In the street people greet in passing with Adiós. Call elders Don or Doña plus their first name, and use usted.",
+    "tz": "America/Managua",
+    "reviewed": true
+  },
+  {
+    "code": "PA",
+    "langs": ["es"],
+    "voice": "es-PA",
+    "hello": null,
+    "local": [
+      {"t": "¿Qué xopá?", "r": null, "p": "keh soh-PAH", "means": "Street slang for 'what's up?': qué pasó with the syllables flipped. Friends only.", "lang": "es"},
+      {"t": "Buenas", "r": null, "p": "BWEH-nahs", "means": "Short for buenas tardes or buenas noches, but said at any hour, mornings included.", "lang": "es"},
+      {"t": "Offi", "r": null, "p": "OH-fee", "means": "OK, deal, sounds good. Everyday Panamanian slang for agreeing.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Buenas to the whole room when you step into a lift, shop or waiting room. Handshake with strangers; friends give one kiss on the right cheek, except man to man.",
+    "tz": "America/Panama",
+    "reviewed": true
+  },
+  {
+    "code": "KN",
+    "langs": ["en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Wa you seh?", "r": null, "p": "wah yoo SEH", "means": "Local dialect for 'what's up?', between friends.", "lang": "en"},
+      {"t": "Gone to come back", "r": null, "p": "gawn tuh kum BAK", "means": "See you later, in Kittitian dialect.", "lang": "en"},
+      {"t": "Good night", "r": null, "p": "good NITE", "means": "A hello after dark as well as a goodbye. Say it when you walk in.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet people you pass, even strangers: Good morning, Good afternoon, Good night. Shake hands when introduced, and call elders Mr or Miss until invited otherwise.",
+    "tz": "America/St_Kitts",
+    "reviewed": true
+  },
+  {
+    "code": "LC",
+    "langs": ["en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bonjou", "r": null, "p": "bon-ZHOO", "means": "Good morning in Kwéyòl, the French creole most Saint Lucians speak.", "lang": "fr"},
+      {"t": "Sa ka fèt?", "r": null, "p": "sah kah FET", "means": "Kwéyòl for 'what's happening?'. The casual hello between locals.", "lang": "fr"},
+      {"t": "Mwen la", "r": null, "p": "mwen LAH", "means": "Kwéyòl reply to Sa ka fèt: 'I'm here', meaning I'm fine.", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet before you ask for anything, even when boarding a minibus: Good morning, Good afternoon, Good night. Shake hands when introduced.",
+    "tz": "America/St_Lucia",
+    "reviewed": true
+  },
+  {
+    "code": "VC",
+    "langs": ["en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Wha happening?", "r": null, "p": "wah HAP-nin", "means": "Vincy dialect for 'what's up?', between friends.", "lang": "en"},
+      {"t": "Good night", "r": null, "p": "good NITE", "means": "A hello after dark as well as a goodbye. Say it when you walk in.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Good morning or Good afternoon to people you pass, and to everyone in the van when you board. Shake hands when introduced.",
+    "tz": "America/St_Vincent",
+    "reviewed": true
+  },
+  {
+    "code": "TT",
+    "langs": ["en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Wuz de scene?", "r": null, "p": "wuz dee SEEN", "means": "Trini for 'what's up?', between friends.", "lang": "en"},
+      {"t": "Ah dey", "r": null, "p": "ah DAY", "means": "The usual reply: 'I'm there', meaning I'm getting by.", "lang": "en"},
+      {"t": "Lime", "r": null, "p": "LIME", "means": "To hang out, or the hangout itself. 'We liming later?' is an invitation.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Good morning, Good afternoon or Good night (a hello after dark) when you walk into a room, shop or maxi taxi. Coming in silent is rude.",
+    "tz": "America/Port_of_Spain",
+    "reviewed": true
+  },
+  {
+    "code": "US",
+    "langs": ["en", "es"],
+    "voice": "en-US",
+    "hello": null,
+    "local": [
+      {"t": "What's up?", "r": null, "p": "wuts UP", "means": "Casual hello. Answer 'Not much, you?', not with your actual news.", "lang": "en"},
+      {"t": "Howdy", "r": null, "p": "HOW-dee", "means": "Friendly hello in Texas and much of the rural South and West.", "lang": "en"},
+      {"t": "Have a good one", "r": null, "p": "hav uh GOOD wun", "means": "Easygoing goodbye from cashiers, drivers and pretty much everyone.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "A firm, brief handshake, eye contact and first names right away. 'How are you?' is a hello, not a question: answer 'Good, how are you?'",
+    "tz": "America/New_York",
+    "reviewed": true
+  }
+]

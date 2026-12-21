@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>webgl test</title>
+<body style="margin:0;background:#123"><canvas id="c" width="400" height="300"></canvas><button id="b" style="position:absolute;left:500px;top:100px">click me</button>
+<script>
+const gl = document.getElementById('c').getContext('webgl2') || document.getElementById('c').getContext('webgl');
+window.RESULT = {webgl: !!gl, renderer: gl ? gl.getParameter(gl.RENDERER) : null, voices: speechSynthesis.getVoices().length, clicked: false};
+if (gl) { gl.clearColor(1, .4, .2, 1); gl.clear(gl.COLOR_BUFFER_BIT); }
+document.getElementById('b').onclick = () => { window.RESULT.clicked = true; document.body.style.background = '#284'; };
+</script>

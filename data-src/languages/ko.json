@@ -1,0 +1,155 @@
+{
+ "id": "ko",
+ "name": "Korean",
+ "endonym": "한국어",
+ "endonym_roman": "Hangugeo",
+ "bcp47": "ko-KR",
+ "script": "Hangul",
+ "dir": "ltr",
+ "family": "Koreanic",
+ "speakers": "about 80 million",
+ "confidence": "high",
+ "note": "Hangul was designed to be learned in a morning. Endings change with how much respect you owe the listener.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "안녕하세요",
+   "r": "Annyeonghaseyo",
+   "p": "ahn-nyawng-hah-SEH-yoh",
+   "n": "With a small bow."
+  },
+  "good_morning": {
+   "t": "좋은 아침이에요",
+   "r": "Joeun achimieyo",
+   "p": "JOH-uhn ah-CHEEM-ee-eh-yoh",
+   "n": "Rare. Annyeonghaseyo works all day."
+  },
+  "how_are_you": {
+   "t": "잘 지내세요?",
+   "r": "Jal jinaeseyo?",
+   "p": "jahl jee-NAE-seh-yoh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "제 이름은 ... 입니다",
+   "r": "Je ireumeun ... imnida",
+   "p": "jeh ee-ROOM-uhn ... im-nee-dah",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "만나서 반갑습니다",
+   "r": "Mannaseo bangapseumnida",
+   "p": "mahn-nah-saw bahn-GAHP-soom-nee-dah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "안녕히 계세요",
+   "r": "Annyeonghi gyeseyo",
+   "p": "ahn-nyawng-hee GYEH-seh-yoh",
+   "n": "Said as you leave. To someone leaving: 안녕히 가세요 (annyeonghi gaseyo)."
+  },
+  "please": {
+   "t": "주세요",
+   "r": "Juseyo",
+   "p": "joo-SEH-yoh",
+   "n": "'Please give me.' It goes after the thing you want."
+  },
+  "thank_you": {
+   "t": "감사합니다",
+   "r": "Gamsahamnida",
+   "p": "gahm-sah-HAHM-nee-dah",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "아니에요",
+   "r": "Anieyo",
+   "p": "ah-NEE-eh-yoh",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "저기요",
+   "r": "Jeogiyo",
+   "p": "JAW-gee-yoh",
+   "n": "How you call a waiter."
+  },
+  "sorry": {
+   "t": "죄송합니다",
+   "r": "Joesonghamnida",
+   "p": "chway-song-HAHM-nee-dah",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "이거 주세요",
+   "r": "Igeo juseyo",
+   "p": "ee-GAW joo-seh-yoh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "커피 한 잔 주세요",
+   "r": "Keopi han jan juseyo",
+   "p": "KAW-pee hahn jahn joo-seh-yoh",
+   "n": null
+  },
+  "the_bill": {
+   "t": "계산해 주세요",
+   "r": "Gyesanhae juseyo",
+   "p": "gyeh-SAHN-hae joo-seh-yoh",
+   "n": null
+  },
+  "how_much": {
+   "t": "얼마예요?",
+   "r": "Eolmayeyo?",
+   "p": "awl-MAH-yeh-yoh",
+   "n": null
+  },
+  "delicious": {
+   "t": "맛있어요",
+   "r": "Masisseoyo!",
+   "p": "mah-SHEE-ssaw-yoh",
+   "n": null
+  },
+  "cheers": {
+   "t": "건배",
+   "r": "Geonbae!",
+   "p": "gawn-BAE",
+   "n": null
+  },
+  "yes": {
+   "t": "네",
+   "r": "Ne",
+   "p": "NEH",
+   "n": null
+  },
+  "no": {
+   "t": "아니요",
+   "r": "Aniyo",
+   "p": "ah-NEE-yoh",
+   "n": null
+  },
+  "speak_english": {
+   "t": "영어 하세요?",
+   "r": "Yeongeo haseyo?",
+   "p": "yawng-AW hah-seh-yoh",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "모르겠어요",
+   "r": "Moreugesseoyo",
+   "p": "moh-roo-GESS-aw-yoh",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "화장실이 어디예요?",
+   "r": "Hwajangsiri eodiyeyo?",
+   "p": "hwah-jahng-SHEEL-ee aw-DEE-yeh-yoh",
+   "n": null
+  },
+  "help": {
+   "t": "도와주세요",
+   "r": "Dowajuseyo!",
+   "p": "doh-wah-JOO-seh-yoh",
+   "n": null
+  }
+ }
+}

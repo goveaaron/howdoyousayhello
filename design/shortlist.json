@@ -1,0 +1,157 @@
+[
+ {
+  "n": "01",
+  "slug": "spin-stop-hello",
+  "concept": "play-spin-stop",
+  "name": "Spin, Stop, Hello",
+  "tagline": "Spin the globe. Wherever it stops, say hello.",
+  "tags": [
+   "globe",
+   "momentum",
+   "chance"
+  ],
+  "look": "A big globe on cobalt blue with a coral needle; flick to spin, it ticks and settles on a country.",
+  "direction": "Draw the globe with solid cream land on cobalt rather than thousands of dots, so it spins at 60 frames a second. Keep the needle, the ratchet tick and the settle."
+ },
+ {
+  "n": "02",
+  "slug": "197-keys",
+  "concept": "map-197-keys",
+  "name": "197 Keys",
+  "tagline": "The world as a keyboard. Every country is one key.",
+  "tags": [
+   "tile map",
+   "keyboard",
+   "equal size"
+  ],
+  "look": "A putty-coloured keyboard of 197 keycaps arranged as the world, in mono type with soft region colours.",
+  "direction": "Compute the key layout from real positions so the world stays legible. Keys must press, click and pop up a preview like a phone keyboard. Typing two letters presses that country's key."
+ },
+ {
+  "n": "03",
+  "slug": "meridian",
+  "concept": "time-meridian",
+  "name": "Meridian",
+  "tagline": "The world is a clock face. One red hand says hello.",
+  "tags": [
+   "polar map",
+   "real time",
+   "clock"
+  ],
+  "look": "An ivory dial with hairline continents seen from above the pole, a 24-hour ring and one vermilion hand.",
+  "direction": "The map turns with the real hour. Sweep the hand to pick a country. Morning countries get good morning. Serif numerals, extreme restraint."
+ },
+ {
+  "n": "04",
+  "slug": "departures",
+  "concept": "object-departures-board",
+  "name": "Departures",
+  "tagline": "A split-flap board of hellos that clatters and answers back.",
+  "tags": [
+   "split-flap",
+   "sound",
+   "airport"
+  ],
+  "look": "A black departure board with off-white flaps and amber lights; rows flip to spell each hello.",
+  "direction": "Build it as a board of rows (destination, hello, how to say it) with a small route map of arcs, not as a grid of country tiles, so it does not repeat 197 Keys. The flap clatter is synthesised."
+ },
+ {
+  "n": "05",
+  "slug": "next-door",
+  "concept": "play-next-door",
+  "name": "Next Door",
+  "tagline": "Every border is one hello away. Hop across.",
+  "tags": [
+   "borders",
+   "constellation",
+   "walk"
+  ],
+  "look": "A deep green night with 197 beads joined by threads wherever two countries touch; your bead glows yellow.",
+  "direction": "No coastlines: the continents appear from the borders alone. Drag your bead towards a neighbour and let go to sling across, or tap. Islands hang on dotted sea threads to their nearest country."
+ },
+ {
+  "n": "06",
+  "slug": "murmuration",
+  "concept": "map-murmuration",
+  "name": "Murmuration",
+  "tagline": "Thousands of dots draw the world, then fly into a word.",
+  "tags": [
+   "particles",
+   "dot matrix",
+   "morph"
+  ],
+  "look": "Pale paper with a world of ink dots that scatter from the pointer and reform as the hello in any script.",
+  "direction": "Dots must really travel from the map to the letterforms and back. Sample the word from an offscreen canvas so every script works. The chosen country's dots glow ember."
+ },
+ {
+  "n": "07",
+  "slug": "your-line",
+  "concept": "voice-your-line",
+  "name": "Your Line",
+  "tagline": "A short play in every country. The next line is yours.",
+  "tags": [
+   "conversation",
+   "role-play",
+   "voice first"
+  ],
+  "look": "A cream script page in typewriter type with stage directions; a tiny globe sits where the full stop would be.",
+  "direction": "Three scenes per country (Meeting, At the cafe, Leaving) built only from phrases the language really has. The site reads the other part; your line waits for you to say it or tap it."
+ },
+ {
+  "n": "08",
+  "slug": "world-band",
+  "concept": "object-world-band-radio",
+  "name": "World Band",
+  "tagline": "Turn the dial until a hello surfaces from the static.",
+  "tags": [
+   "radio",
+   "tuning",
+   "static"
+  ],
+  "look": "A dark shortwave radio with a glowing amber tuning band that runs west to east across the world.",
+  "direction": "The band is the map: a strip of the world by longitude with stations at each country. Dragging the dial tunes through synthesised static, and a hello locks in when you land on a station."
+ },
+ {
+  "n": "09",
+  "slug": "first-light",
+  "concept": "voice-first-light",
+  "name": "First Light",
+  "tagline": "The sun is always rising somewhere. Hear who it is waking.",
+  "tags": [
+   "day and night",
+   "live",
+   "calm"
+  ],
+  "look": "A flat world split by the real edge of night: warm paper in daylight, deep indigo in the dark, a peach line of dawn.",
+  "direction": "Open on the country where the sun is rising right now and say good morning there. Dragging the dawn line moves time. Left alone it follows the sunrise west, country by country."
+ },
+ {
+  "n": "10",
+  "slug": "mother-tongue",
+  "concept": "type-mother-tongue",
+  "name": "Mother Tongue",
+  "tagline": "A world map woven entirely out of hellos.",
+  "tags": [
+   "typography",
+   "scripts",
+   "zoom"
+  ],
+  "look": "Black text on white: every country's shape filled with its own hello in its own script, one red accent.",
+  "direction": "Swiss restraint. The weave must be real text clipped to each country, cached for speed. Choosing a phrase re-weaves the country with that phrase."
+ },
+ {
+  "n": "11",
+  "slug": "say-it-back",
+  "concept": "owner-say-it-back",
+  "name": "Say It Back",
+  "tagline": "One country, one colour. It says it, you say it back, and only then it moves on.",
+  "tags": [
+   "your brief",
+   "call and response",
+   "70 languages"
+  ],
+  "featured": true,
+  "look": "One flat colour per country, huge white letters A to Z along the top, top-right globe picker for 70 visitor languages, and an optional flat 2D world map.",
+  "direction": "Built from the owner's description: full screen, flat, bold white type on a single colour that changes with every country. Countries scroll sideways in alphabetical order; phrases run down the page and move on once it hears you say each one. Updated with a 70-language 'I speak' picker, a full-screen flat 2D world map overlay, and a two-note finish chime."
+ }
+]

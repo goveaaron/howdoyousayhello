@@ -1,0 +1,53 @@
+{
+ "id": "ay",
+ "name": "Aymara",
+ "endonym": "Aymar aru",
+ "endonym_roman": null,
+ "bcp47": "ay-BO",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Aymaran",
+ "speakers": "about 2 million",
+ "confidence": "medium",
+ "note": "Spoken around Lake Titicaca. Its speakers picture the past in front of them and the future behind.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Kamisaki",
+   "r": null,
+   "p": "kah-mee-SAH-kee",
+   "n": "'How are you?' is the hello. Answer: Waliki."
+  },
+  "how_are_you": {
+   "t": "Kamisaki?",
+   "r": null,
+   "p": "kah-mee-SAH-kee",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Yuspajara",
+   "r": null,
+   "p": "yoos-pah-HAH-rah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Jakisiñkama",
+   "r": null,
+   "p": "hah-kee-seen-KAH-mah",
+   "n": "'Until we meet.'"
+  },
+  "yes": {
+   "t": "Jisa",
+   "r": null,
+   "p": "HEE-sah",
+   "n": null
+  },
+  "no": {
+   "t": "Janiwa",
+   "r": null,
+   "p": "hah-NEE-wah",
+   "n": null
+  }
+ }
+}

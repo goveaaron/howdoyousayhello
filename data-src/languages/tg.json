@@ -1,0 +1,113 @@
+{
+ "id": "tg",
+ "name": "Tajik",
+ "endonym": "Тоҷикӣ",
+ "endonym_roman": "Tojiki",
+ "bcp47": "tg-TJ",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Indo-European, Iranian",
+ "speakers": "about 9 million",
+ "confidence": "medium",
+ "note": "A form of Persian written in Cyrillic. A Persian speaker and a Tajik can chat without trouble.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Салом",
+   "r": "Salom",
+   "p": "sah-LOM",
+   "n": "More formal: Ассалому алейкум (assalomu aleykum)."
+  },
+  "good_morning": {
+   "t": "Субҳ ба хайр",
+   "r": "Subh ba khayr",
+   "p": "SOOB-h bah KHAIR",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Шумо чӣ хел?",
+   "r": "Shumo chi khel?",
+   "p": "shoo-MOH chee KHEL",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Номи ман ...",
+   "r": "Nomi man ...",
+   "p": "NOH-mee mahn ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Хайр",
+   "r": "Khayr",
+   "p": "KHAIR",
+   "n": null
+  },
+  "please": {
+   "t": "Лутфан",
+   "r": "Lutfan",
+   "p": "loot-FAHN",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Раҳмат",
+   "r": "Rahmat",
+   "p": "rah-MAHT",
+   "n": "Also Ташаккур (tashakkur)."
+  },
+  "excuse_me": {
+   "t": "Бубахшед",
+   "r": "Bubakhshed",
+   "p": "boo-BAHKH-shed",
+   "n": null
+  },
+  "sorry": {
+   "t": "Бубахшед",
+   "r": "Bubakhshed",
+   "p": "boo-BAHKH-shed",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Як қаҳва, лутфан",
+   "r": "Yak qahva, lutfan",
+   "p": "yahk kah-VAH loot-FAHN",
+   "n": null
+  },
+  "how_much": {
+   "t": "Чанд пул аст?",
+   "r": "Chand pul ast?",
+   "p": "chahnd POOL ahst",
+   "n": null
+  },
+  "delicious": {
+   "t": "Бомазза!",
+   "r": "Bomazza!",
+   "p": "boh-mahz-ZAH",
+   "n": null
+  },
+  "yes": {
+   "t": "Ҳа",
+   "r": "Ha",
+   "p": "HAH",
+   "n": null
+  },
+  "no": {
+   "t": "Не",
+   "r": "Ne",
+   "p": "NEH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Ман намефаҳмам",
+   "r": "Man namefahmam",
+   "p": "mahn nah-meh-FAH-mahm",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Ҳоҷатхона куҷост?",
+   "r": "Hojatkhona kujost?",
+   "p": "hoh-jaht-khoh-NAH koo-JOST",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "si",
+ "name": "Sinhala",
+ "endonym": "සිංහල",
+ "endonym_roman": "Sinhala",
+ "bcp47": "si-LK",
+ "script": "Sinhala",
+ "dir": "ltr",
+ "family": "Indo-European, Indo-Aryan",
+ "speakers": "about 17 million",
+ "confidence": "medium",
+ "note": "The round letters come from writing on palm leaves, where straight lines would split the leaf.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "ආයුබෝවන්",
+   "r": "Āyubōvan",
+   "p": "ah-yoo-BOH-wahn",
+   "n": "'May you live long.' Said with palms together."
+  },
+  "how_are_you": {
+   "t": "කොහොමද?",
+   "r": "Kohomada?",
+   "p": "KOH-hoh-mah-dah",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "මගේ නම ...",
+   "r": "Magē nama ...",
+   "p": "MAH-geh NAH-mah ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "ගිහින් එන්නම්",
+   "r": "Gihin ennam",
+   "p": "GEE-hin EN-nahm",
+   "n": "'I will go and come back.'"
+  },
+  "please": {
+   "t": "කරුණාකර",
+   "r": "Karunākara",
+   "p": "kah-roo-NAH-kah-rah",
+   "n": null
+  },
+  "thank_you": {
+   "t": "ස්තූතියි",
+   "r": "Stūtiyi",
+   "p": "STOO-tee-yee",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "සමාවෙන්න",
+   "r": "Samāvenna",
+   "p": "sah-MAH-wen-nah",
+   "n": null
+  },
+  "sorry": {
+   "t": "සමාවෙන්න",
+   "r": "Samāvenna",
+   "p": "sah-MAH-wen-nah",
+   "n": null
+  },
+  "how_much": {
+   "t": "මේක කීයද?",
+   "r": "Mēka kīyada?",
+   "p": "MEH-kah KEE-yah-dah",
+   "n": null
+  },
+  "delicious": {
+   "t": "හරිම රසයි!",
+   "r": "Harima rasayi!",
+   "p": "hah-REE-mah rah-SAI",
+   "n": null
+  },
+  "yes": {
+   "t": "ඔව්",
+   "r": "Ov",
+   "p": "OW",
+   "n": null
+  },
+  "no": {
+   "t": "නැහැ",
+   "r": "Nehe",
+   "p": "NAE-hae",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "මට තේරෙන්නේ නැහැ",
+   "r": "Mata tērennē nehe",
+   "p": "MAH-tah TEH-ren-neh NAE-hae",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "වැසිකිළිය කොහෙද?",
+   "r": "Vesikiliya koheda?",
+   "p": "wae-see-KEE-lee-yah KOH-heh-dah",
+   "n": null
+  },
+  "help": {
+   "t": "උදව්!",
+   "r": "Udav!",
+   "p": "oo-DOW",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "job": "romance-a",
+  "ok": false,
+  "error": "failed to run agent \"895bd7d9-f249-42f6-8a59-2d2ec355036e\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m54s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m54s."
+ },
+ {
+  "job": "sea-mainland-a",
+  "ok": false,
+  "error": "failed to run agent \"6c0631b6-b17b-4d79-b3d3-68ee3f878fe7\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m9s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m9s."
+ },
+ {
+  "job": "south-asia-a",
+  "ok": false,
+  "error": "failed to run agent \"baae5a58-a9b2-4aac-bca3-044e390f16a5\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h28m42s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h28m42s."
+ },
+ {
+  "job": "southeast-africa",
+  "ok": false,
+  "error": "failed to run agent \"82100fe7-dd1f-40b1-b8cb-1eb4cbe0168a\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m14s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m14s."
+ },
+ {
+  "job": "southern-africa-a",
+  "ok": false,
+  "error": "failed to run agent \"b04af912-4fc8-4f8d-809e-a4affde2281b\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m15s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m15s."
+ },
+ {
+  "job": "west-africa-a",
+  "ok": false,
+  "error": "failed to run agent \"24f6a43e-1c6b-487f-9663-58627f4300cd\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m2s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m2s."
+ },
+ {
+  "job": "balkan-b",
+  "ok": false,
+  "error": "failed to run agent \"7e32b969-6f44-49c3-9fb4-79e2f6c3797b\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m41s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m41s."
+ },
+ {
+  "job": "central-asia-b",
+  "ok": false,
+  "error": "failed to run agent \"721aba23-aeff-450b-9a23-2d337e41c9b7\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m38s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m38s."
+ },
+ {
+  "job": "east-africa-b",
+  "ok": false,
+  "error": "failed to run agent \"1b806657-0a21-4827-b688-16a8da410f2d\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m52s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m52s."
+ },
+ {
+  "job": "romance-b",
+  "ok": false,
+  "error": "failed to run agent \"4984fdfa-ddc0-4325-81cb-438267d9580f\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m22s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m22s."
+ },
+ {
+  "job": "sea-mainland-b",
+  "ok": false,
+  "error": "failed to run agent \"946e294d-295f-4d63-8461-1670e9a0c7dd\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m26s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m26s."
+ },
+ {
+  "job": "south-asia-b",
+  "ok": false,
+  "error": "failed to run agent \"863f33f7-bf65-41fb-8e07-10715514ebff\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m34s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m34s."
+ },
+ {
+  "job": "southern-africa-b",
+  "ok": false,
+  "error": "failed to run agent \"4ad131f5-0021-4d02-94d6-269fe57eee98\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m36s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m36s."
+ },
+ {
+  "job": "west-africa-b",
+  "ok": false,
+  "error": "failed to run agent \"22b5aa83-61b6-44da-9ce6-f322195f4907\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m51s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m51s."
+ },
+ {
+  "job": "caucasus-turkic",
+  "ok": false,
+  "error": "failed to run agent \"cea69d84-3d93-4463-ae76-d63d45216a95\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m33s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m33s."
+ },
+ {
+  "job": "germanic",
+  "ok": false,
+  "error": "failed to run agent \"6a2bed5e-54a7-4b0f-8e81-75210e051d5a\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m31s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m31s."
+ },
+ {
+  "job": "nordic",
+  "ok": false,
+  "error": "failed to run agent \"d892b670-0a1b-45fa-a473-b8fb25407bc1\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m59s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m59s."
+ },
+ {
+  "job": "west-africa-c",
+  "ok": false,
+  "error": "failed to run agent \"59921e4e-23eb-4e55-a9aa-a723e4b19442\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m54s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m54s."
+ },
+ {
+  "job": "central-europe",
+  "ok": false,
+  "error": "failed to run agent \"f4fdb6a0-7e81-4cb8-925e-e1455583e7aa\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m42s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m42s."
+ },
+ {
+  "job": "sea-maritime",
+  "ok": false,
+  "error": "failed to run agent \"3a9fe10b-dff2-4801-988e-ce6f36cc47b9\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m42s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m42s."
+ },
+ {
+  "job": "african-creoles-berber",
+  "ok": false,
+  "error": "failed to run agent \"e224b2f7-58a3-48d5-a395-71a0e84bca1f\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m28s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m28s."
+ },
+ {
+  "job": "americas",
+  "ok": false,
+  "error": "failed to run agent \"172af881-e6c0-4762-90a7-f841a007446d\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m40s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m40s."
+ },
+ {
+  "job": "baltic-east",
+  "ok": false,
+  "error": "failed to run agent \"89bb1eb4-48c7-4ada-9709-b0c4a24ac66c\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m25s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h30m25s."
+ },
+ {
+  "job": "middle-east",
+  "ok": false,
+  "error": "failed to run agent \"e8d959be-8f04-4627-980c-c60cc727141e\": generating and executing: transport error (ResourceExhausted, HTTP 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m42s.: RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 19h31m42s."
+ }
+]

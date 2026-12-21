@@ -1,0 +1,354 @@
+# Western Europe. Written by the main agent, not independently reviewed.
+=en|English|English||en-GB|Latin|ltr|Indo-European, Germanic|about 1.5 billion speakers, 380 million native|high|Understood almost everywhere, but opening in the local language first changes the whole conversation.
+h|Hello|heh-LOH
+gm|Good morning|good MOR-ning
+hay|How are you?|how AR yoo
+mn|My name is ...|my NAYM iz ...
+ntm|Nice to meet you|nyss tuh MEET yoo
+bye|Goodbye|good-BY
+pls|Please|PLEEZ
+ty|Thank you|THANK yoo
+yw|You're welcome|yor WEL-kum
+exc|Excuse me|ek-SKYOOZ mee
+sry|Sorry|SOR-ee
+like|I'd like this, please|eyed LYK this pleez
+cof|One coffee, please|wun KOF-ee pleez
+bill|The bill, please|thuh BIL pleez|In the US and Canada, ask for the check.
+much|How much is it?|how MUCH iz it
+del|Delicious!|dih-LISH-us
+chr|Cheers!|CHEERZ
+yes|Yes|YES
+no|No|NOH
+eng|Do you speak English?|doo yoo speek ING-glish
+und|I don't understand|eye dohnt un-der-STAND
+wc|Where is the toilet?|wair iz thuh TOY-let|In North America, say bathroom or restroom.
+help|Help!|HELP
+
+=de|German|Deutsch||de-DE|Latin|ltr|Indo-European, Germanic|about 130 million|high|Use Sie with strangers and du only when invited. Nouns are always capitalised.
+h|Hallo|HAH-loh|Works everywhere. Guten Tag is the formal version.
+gm|Guten Morgen|GOO-ten MOR-gen
+hay|Wie geht es Ihnen?|vee GAYT ess EE-nen|Formal. To a friend: Wie geht's?
+mn|Ich heiße ...|ikh HY-seh ...
+ntm|Freut mich|FROYT mikh
+bye|Auf Wiedersehen|owf VEE-der-zayn|Casual: Tschüss.
+pls|Bitte|BIT-teh
+ty|Danke|DAHN-keh
+yw|Bitte schön|BIT-teh shurn
+exc|Entschuldigung|ent-SHOOL-di-goong
+sry|Es tut mir leid|ess toot meer LYT
+like|Ich hätte gern das hier, bitte|ikh HET-teh gairn dahs heer BIT-teh
+cof|Einen Kaffee, bitte|EYE-nen KAH-feh BIT-teh
+bill|Die Rechnung, bitte|dee REKH-noong BIT-teh
+much|Was kostet das?|vahs KOS-tet dahs
+del|Lecker!|LEK-er
+chr|Prost!|PROHST|Look the other person in the eye as you clink.
+yes|Ja|YAH
+no|Nein|NYN
+eng|Sprechen Sie Englisch?|SHPREKH-en zee ENG-lish
+und|Ich verstehe nicht|ikh fer-SHTAY-eh nikht
+wc|Wo ist die Toilette?|voh ist dee twah-LET-teh
+help|Hilfe!|HIL-feh
+
+=nl|Dutch|Nederlands||nl-NL|Latin|ltr|Indo-European, Germanic|about 25 million|high|The g is a soft scrape at the back of the throat. Nearly everyone speaks English, and still enjoys the effort.
+h|Hallo|HAH-loh
+gm|Goedemorgen|KHOO-duh-MOR-khun
+hay|Hoe gaat het?|hoo KHAHT ut
+mn|Ik heet ...|ik HAYT ...
+ntm|Aangenaam|AHN-khuh-nahm
+bye|Tot ziens|tot ZEENS
+pls|Alstublieft|AHL-stoo-bleeft
+ty|Dank u wel|DAHNK oo vel|Casual: dank je wel.
+yw|Graag gedaan|KHRAHKH khuh-DAHN
+exc|Pardon|par-DON
+sry|Sorry|SOR-ee
+like|Ik wil dit graag|ik vil dit KHRAHKH
+cof|Eén koffie, alstublieft|ayn KOF-ee AHL-stoo-bleeft
+bill|De rekening, alstublieft|duh RAY-kuh-ning AHL-stoo-bleeft
+much|Hoeveel kost het?|HOO-vayl kost ut
+del|Lekker!|LEK-er
+chr|Proost!|PROHST
+yes|Ja|YAH
+no|Nee|NAY
+eng|Spreekt u Engels?|spraykt oo ENG-uls
+und|Ik begrijp het niet|ik buh-KHRYP ut neet
+wc|Waar is het toilet?|vahr is ut twah-LET
+help|Help!|HELP
+
+=af|Afrikaans|Afrikaans||af-ZA|Latin|ltr|Indo-European, Germanic|about 17 million|high|Grew out of Dutch at the Cape. The g is the same throaty scrape as in Dutch.
+h|Hallo|HAH-loh
+gm|Goeie môre|KHOO-yuh MAW-ruh
+hay|Hoe gaan dit?|hoo KHAHN dit
+mn|My naam is ...|may NAHM iss ...
+ntm|Aangename kennis|AHN-khuh-nah-muh KEN-nis
+bye|Totsiens|tot-SEENS
+pls|Asseblief|ah-suh-BLEEF
+ty|Dankie|DAHN-kee
+yw|Plesier|pluh-SEER
+exc|Verskoon my|fer-SKOHN may
+sry|Jammer|YAH-mer
+like|Ek wil dit graag hê|ek vil dit KHRAHKH heh
+cof|Een koffie, asseblief|ayn KOF-ee ah-suh-BLEEF
+bill|Die rekening, asseblief|dee RAY-kuh-ning ah-suh-BLEEF
+much|Hoeveel kos dit?|HOO-fayl kos dit
+del|Lekker!|LEK-er
+chr|Gesondheid!|khuh-SONT-hayt
+yes|Ja|YAH
+no|Nee|NEE-uh
+eng|Praat jy Engels?|praht yay ENG-uls
+und|Ek verstaan nie|ek fer-STAHN nee
+wc|Waar is die toilet?|vahr iss dee toy-LET
+help|Help!|HELP
+
+=lb|Luxembourgish|Lëtzebuergesch||lb-LU|Latin|ltr|Indo-European, Germanic|about 400,000|medium|People switch between Luxembourgish, French and German all day. A Moien in Luxembourgish is always noticed.
+h|Moien|MOY-en|Said all day, not just in the morning.
+gm|Gudde Moien|GOO-duh MOY-en
+hay|Wéi geet et?|vay GAYT et
+mn|Ech heeschen ...|esh HAY-shen ...
+ntm|Freet mech|FRAYT mesh
+bye|Äddi|AH-dee
+pls|Wann ech gelift|vahn esh guh-LIFT
+ty|Merci|MAIR-see
+yw|Gär geschitt|gair guh-SHIT
+exc|Entschëllegt|ent-SHUL-esht
+sry|Pardon|par-DOHN
+cof|Ee Kaffi, wann ech gelift|ay KAH-fee vahn esh guh-LIFT
+bill|D'Rechnung, wann ech gelift|d REKH-noong vahn esh guh-LIFT
+much|Wéi vill kascht dat?|vay fil KAHSHT daht
+chr|Prost!|PROHST
+yes|Jo|YOH
+no|Neen|NAYN
+eng|Schwätzt Dir Englesch?|shvetst deer ENG-lesh
+und|Ech verstinn net|esh fer-SHTIN net
+wc|Wou ass d'Toilette?|voh ahs d twah-LET
+help|Hëllef!|HUL-ef
+
+=ga|Irish (Gaeilge)|Gaeilge||ga-IE|Latin|ltr|Indo-European, Celtic|about 1.9 million with some Irish, 70,000 daily speakers|medium|Everyone speaks English, but a few words of Irish are warmly received. There are no single words for yes and no.
+h|Dia duit|DEE-uh gwit|Literally 'God to you'. The reply is Dia is Muire duit.
+gm|Maidin mhaith|MAH-jin wah
+hay|Conas atá tú?|KUN-us uh-TAW too
+mn|... is ainm dom|... iss AN-im dum|The name comes first.
+ntm|Deas bualadh leat|jass BOO-luh lat
+bye|Slán|SLAWN
+pls|Le do thoil|leh duh HULL
+ty|Go raibh maith agat|guh rev MAH ug-ut
+yw|Tá fáilte romhat|taw FAWL-cheh ROH-ut
+exc|Gabh mo leithscéal|gov muh LESH-kayl
+sry|Tá brón orm|taw BROHN UR-um
+cof|Caife amháin, le do thoil|KAF-eh uh-WAWN leh duh HULL
+much|Cé mhéad atá air?|kay VAYD uh-TAW air
+del|Blasta!|BLAHS-tuh
+chr|Sláinte!|SLAWN-cheh|'Health.'
+eng|An bhfuil Béarla agat?|un WILL BAYR-luh ug-ut
+und|Ní thuigim|nee HIG-im
+wc|Cá bhfuil an leithreas?|kaw WILL un LEH-russ
+help|Cabhair!|KOW-ir
+
+=es|Spanish|Español||es-ES|Latin|ltr|Indo-European, Romance|about 560 million|high|Questions and exclamations open with an upside-down mark. Usted is the polite you, tú the friendly one.
+h|Hola|OH-lah|The h is silent.
+gm|Buenos días|BWEH-nohs DEE-ahs
+hay|¿Cómo está?|KOH-moh ehs-TAH|To a friend: ¿Cómo estás?
+mn|Me llamo ...|meh YAH-moh ...
+ntm|Mucho gusto|MOO-choh GOOS-toh
+bye|Adiós|ah-DYOHS|Everyday: Hasta luego.
+pls|Por favor|por fah-VOR
+ty|Gracias|GRAH-syahs
+yw|De nada|deh NAH-dah
+exc|Disculpe|dees-KOOL-peh
+sry|Lo siento|loh SYEN-toh
+like|Quisiera esto, por favor|kee-SYEH-rah EHS-toh por fah-VOR
+cof|Un café, por favor|oon kah-FEH por fah-VOR
+bill|La cuenta, por favor|lah KWEN-tah por fah-VOR
+much|¿Cuánto cuesta?|KWAHN-toh KWES-tah
+del|¡Delicioso!|deh-lee-SYOH-soh
+chr|¡Salud!|sah-LOOD
+yes|Sí|SEE
+no|No|NOH
+eng|¿Habla inglés?|AH-blah een-GLEHS
+und|No entiendo|noh en-TYEN-doh
+wc|¿Dónde está el baño?|DOHN-deh ehs-TAH el BAH-nyoh
+help|¡Ayuda!|ah-YOO-dah
+
+=pt|Portuguese|Português||pt-PT|Latin|ltr|Indo-European, Romance|about 260 million|high|Men say obrigado, women obrigada. These are the European forms, also used across Africa.
+h|Olá|oh-LAH
+gm|Bom dia|bohn DEE-ah
+hay|Como está?|KOH-moo shtah
+mn|Chamo-me ...|SHAH-moo-meh ...
+ntm|Muito prazer|MWEEN-too prah-ZEHR
+bye|Adeus|ah-DEH-oosh|Everyday: Tchau.
+pls|Por favor|poor fah-VOR
+ty|Obrigado|oh-bree-GAH-doo|Women say obrigada.
+yw|De nada|deh NAH-dah
+exc|Com licença|kohn lee-SEN-sah
+sry|Desculpe|desh-KOOL-peh
+like|Queria isto, por favor|keh-REE-ah EESH-too poor fah-VOR
+cof|Um café, por favor|oon kah-FEH poor fah-VOR
+bill|A conta, por favor|ah KOHN-tah poor fah-VOR
+much|Quanto custa?|KWAHN-too KOOSH-tah
+del|Delicioso!|deh-lee-see-OH-zoo
+chr|Saúde!|sah-OO-deh
+yes|Sim|SEENG
+no|Não|NOWNG
+eng|Fala inglês?|FAH-lah een-GLEHSH
+und|Não percebo|nowng per-SEH-boo
+wc|Onde é a casa de banho?|OHN-deh eh ah KAH-zah deh BAH-nyoo
+help|Socorro!|soo-KOH-hoo
+
+=ptb|Portuguese (Brazil)|Português||pt-BR|Latin|ltr|Indo-European, Romance|about 215 million in Brazil|high|Brazilian Portuguese is softer and more open than the European kind. Men say obrigado, women obrigada.
+h|Olá|oh-LAH|Among friends everyone says Oi.
+gm|Bom dia|bohn JEE-ah
+hay|Tudo bem?|TOO-doo beng|The answer is also Tudo bem.
+mn|Meu nome é ...|MEH-oo NOH-mee eh ...
+ntm|Muito prazer|MWEEN-too prah-ZEHR
+bye|Tchau|CHOW
+pls|Por favor|por fah-VOR
+ty|Obrigado|oh-bree-GAH-doo|Women say obrigada.
+yw|De nada|jee NAH-dah
+exc|Com licença|kohn lee-SEN-sah
+sry|Desculpe|jis-KOOL-pee
+like|Eu queria isto, por favor|EH-oo keh-REE-ah EES-too por fah-VOR
+cof|Um café, por favor|oon kah-FEH por fah-VOR
+bill|A conta, por favor|ah KOHN-tah por fah-VOR
+much|Quanto custa?|KWAHN-too KOOS-tah
+del|Delicioso!|deh-lee-see-OH-zoo
+chr|Saúde!|sah-OO-jee
+yes|Sim|SEENG
+no|Não|NOWNG
+eng|Você fala inglês?|voh-SEH FAH-lah een-GLEHS
+und|Não entendo|nowng en-TEN-doo
+wc|Onde fica o banheiro?|OHN-jee FEE-kah oo bah-NYAY-roo
+help|Socorro!|soh-KOH-hoo
+
+=fr|French|Français||fr-FR|Latin|ltr|Indo-European, Romance|about 310 million|high|Always say Bonjour before anything else. Skipping it is the one real rudeness.
+h|Bonjour|bohn-ZHOOR|Say it before anything else. After about 6 pm: Bonsoir.
+gm|Bonjour|bohn-ZHOOR|French has no separate good morning.
+hay|Comment allez-vous ?|koh-mahn tah-lay VOO|To a friend: Ça va ?
+mn|Je m'appelle ...|zhuh mah-PEL ...
+ntm|Enchanté|ahn-shahn-TAY
+bye|Au revoir|oh ruh-VWAHR
+pls|S'il vous plaît|seel voo PLEH
+ty|Merci|mair-SEE
+yw|De rien|duh RYEHN
+exc|Excusez-moi|ex-kew-zay MWAH
+sry|Pardon|par-DOHN
+like|Je voudrais ceci, s'il vous plaît|zhuh voo-DREH suh-SEE seel voo PLEH
+cof|Un café, s'il vous plaît|uhn kah-FAY seel voo PLEH
+bill|L'addition, s'il vous plaît|lah-dee-SYOHN seel voo PLEH
+much|C'est combien ?|seh kohm-BYEHN
+del|Délicieux !|day-lee-SYUH
+chr|Santé !|sahn-TAY
+yes|Oui|WEE
+no|Non|NOHN
+eng|Parlez-vous anglais ?|par-lay VOO ahn-GLEH
+und|Je ne comprends pas|zhuh nuh kohm-PRAHN pah
+wc|Où sont les toilettes ?|oo sohn lay twah-LET
+help|Au secours !|oh suh-KOOR
+
+=it|Italian|Italiano||it-IT|Latin|ltr|Indo-European, Romance|about 68 million|high|Double consonants are really held: caffè has a long f. Use Lei with strangers.
+h|Ciao|CHOW|Friendly. With strangers use Buongiorno.
+gm|Buongiorno|bwon-JOR-noh
+hay|Come sta?|KOH-meh STAH|To a friend: Come stai?
+mn|Mi chiamo ...|mee KYAH-moh ...
+ntm|Piacere|pyah-CHEH-reh
+bye|Arrivederci|ah-ree-veh-DEHR-chee
+pls|Per favore|pehr fah-VOH-reh
+ty|Grazie|GRAH-tsyeh
+yw|Prego|PREH-goh
+exc|Mi scusi|mee SKOO-zee
+sry|Mi dispiace|mee dees-PYAH-cheh
+like|Vorrei questo, per favore|vor-RAY KWES-toh pehr fah-VOH-reh
+cof|Un caffè, per favore|oon kahf-FEH pehr fah-VOH-reh|Un caffè is an espresso.
+bill|Il conto, per favore|eel KOHN-toh pehr fah-VOH-reh
+much|Quanto costa?|KWAHN-toh KOS-tah
+del|Buonissimo!|bwoh-NEES-see-moh
+chr|Salute!|sah-LOO-teh|Cin cin is just as common.
+yes|Sì|SEE
+no|No|NOH
+eng|Parla inglese?|PAR-lah een-GLEH-zeh
+und|Non capisco|nohn kah-PEES-koh
+wc|Dov'è il bagno?|doh-VEH eel BAH-nyoh
+help|Aiuto!|ah-YOO-toh
+
+=ca|Catalan|Català||ca-ES|Latin|ltr|Indo-European, Romance|about 10 million|high|Not a dialect of Spanish. In Barcelona and Andorra, a Bon dia in Catalan goes a long way.
+h|Hola|OH-lah
+gm|Bon dia|bon DEE-uh
+hay|Com està?|kom us-TAH
+mn|Em dic ...|um DEEK ...
+ntm|Encantat|un-kun-TAHT|Women say encantada.
+bye|Adéu|uh-DEH-oo
+pls|Si us plau|see oos PLOW
+ty|Gràcies|GRAH-see-us
+yw|De res|duh RESS
+exc|Perdoni|per-DOH-nee
+sry|Ho sento|oo SEN-too
+like|Voldria això, si us plau|vool-DREE-uh uh-SHAW see oos PLOW
+cof|Un cafè, si us plau|oon kuh-FEH see oos PLOW
+bill|El compte, si us plau|ul KOHM-tuh see oos PLOW
+much|Quant costa?|kwahn KOS-tuh
+del|Boníssim!|boo-NEE-seem
+chr|Salut!|suh-LOOT
+yes|Sí|SEE
+no|No|NOH
+eng|Parla anglès?|PAR-luh un-GLESS
+und|No ho entenc|noh oo un-TENK
+wc|On és el lavabo?|on ess ul luh-VAH-boo
+help|Ajuda!|uh-ZHOO-duh
+
+=ro|Romanian|Română||ro-RO|Latin|ltr|Indo-European, Romance|about 25 million|high|A Romance language surrounded by Slavic ones. Speakers of Italian or Spanish will recognise a lot.
+h|Bună ziua|BOO-nuh ZEE-wah|Polite daytime hello. Casual: Salut or Bună.
+gm|Bună dimineața|BOO-nuh dee-mee-NYAH-tsah
+hay|Ce mai faceți?|cheh my FAH-chets
+mn|Mă numesc ...|muh noo-MESK ...
+ntm|Încântat|un-kun-TAHT|Women say încântată.
+bye|La revedere|lah reh-veh-DEH-reh
+pls|Vă rog|vuh ROHG
+ty|Mulțumesc|mool-tsoo-MESK
+yw|Cu plăcere|koo pluh-CHEH-reh
+exc|Scuzați-mă|skoo-ZAHTS-muh
+sry|Îmi pare rău|um PAH-reh RUH-oo
+like|Aș dori asta, vă rog|ahsh doh-REE AHS-tah vuh ROHG
+cof|O cafea, vă rog|oh kah-FYAH vuh ROHG
+bill|Nota, vă rog|NOH-tah vuh ROHG
+much|Cât costă?|kut KOS-tuh
+del|Delicios!|deh-lee-CHOHS
+chr|Noroc!|noh-ROHK
+yes|Da|DAH
+no|Nu|NOO
+eng|Vorbiți engleză?|vor-BEETS en-GLEH-zuh
+und|Nu înțeleg|noo un-tseh-LEG
+wc|Unde este toaleta?|OON-deh YES-teh twah-LEH-tah
+help|Ajutor!|ah-zhoo-TOR
+
+=la|Latin|Lingua Latina||la|Latin|ltr|Indo-European, Italic|no native speakers; the official language of the Holy See|medium|Nobody will expect it, which is the fun. Pronounced here the church way, as in the Vatican.
+h|Salve|SAHL-veh|To several people: Salvete.
+hay|Quid agis?|kwid AH-jees
+mn|Mihi nomen est ...|MEE-kee NOH-men est ...
+bye|Vale|VAH-leh|To several people: Valete.
+pls|Quaeso|KWEH-zoh
+ty|Gratias tibi ago|GRAH-tsee-ahs TEE-bee AH-goh
+exc|Ignosce mihi|ee-NYOH-sheh MEE-kee
+chr|Prosit!|PROH-zit|'May it do good.'
+yes|Ita|EE-tah
+no|Non|NOHN
+
+=mt|Maltese|Malti||mt-MT|Latin|ltr|Afro-Asiatic, Semitic|about 520,000|medium|The only Semitic language written in Latin letters: Arabic roots, Italian and English vocabulary.
+h|Bonġu|BON-joo|Good morning doubles as the daytime hello. Casual: Ħelow.
+gm|Bonġu|BON-joo
+hay|Kif inti?|keef IN-tee
+mn|Jisimni ...|yi-SIM-nee ...
+ntm|Għandi pjaċir|AHN-dee pyah-CHEER
+bye|Saħħa|SAH-hah|Also means health, and cheers.
+pls|Jekk jogħġbok|yek YOH-jbok
+ty|Grazzi|GRAHT-see
+yw|M'hemmx mn'hiex|memsh MNEESH
+exc|Skużani|skoo-ZAH-nee
+sry|Jiddispjaċini|yid-dis-pyah-CHEE-nee
+cof|Kafè, jekk jogħġbok|kah-FEH yek YOH-jbok
+bill|Il-kont, jekk jogħġbok|il KONT yek YOH-jbok
+much|Kemm jiswa?|kem YIS-wah
+chr|Saħħa!|SAH-hah
+yes|Iva|EE-vah
+no|Le|LEH
+eng|Titkellem bl-Ingliż?|tit-KEL-lem blin-GLEEZ
+und|Ma nifhimx|mah nif-IMSH
+wc|Fejn hu t-tojlit?|fayn oo it-TOY-lit
+help|Ajjut!|ay-YOOT

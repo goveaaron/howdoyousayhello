@@ -1,0 +1,53 @@
+{
+ "id": "ss",
+ "name": "siSwati",
+ "endonym": "siSwati",
+ "endonym_roman": null,
+ "bcp47": "ss-SZ",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 2.3 million",
+ "confidence": "medium",
+ "note": "Close to Zulu. The greeting is literally 'I see you'.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Sawubona",
+   "r": null,
+   "p": "sah-woo-BOH-nah",
+   "n": "To several people: Sanibonani."
+  },
+  "how_are_you": {
+   "t": "Unjani?",
+   "r": null,
+   "p": "oon-JAH-nee",
+   "n": "Answer: Ngikhona."
+  },
+  "goodbye": {
+   "t": "Sala kahle",
+   "r": null,
+   "p": "SAH-lah GAH-hleh",
+   "n": "Said by the one leaving."
+  },
+  "thank_you": {
+   "t": "Ngiyabonga",
+   "r": null,
+   "p": "ngee-yah-BOHN-gah",
+   "n": null
+  },
+  "yes": {
+   "t": "Yebo",
+   "r": null,
+   "p": "YEH-boh",
+   "n": null
+  },
+  "no": {
+   "t": "Cha",
+   "r": null,
+   "p": "TSAH",
+   "n": "The c is a soft tutting click."
+  }
+ }
+}

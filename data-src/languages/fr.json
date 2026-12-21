@@ -1,0 +1,155 @@
+{
+ "id": "fr",
+ "name": "French",
+ "endonym": "Français",
+ "endonym_roman": null,
+ "bcp47": "fr-FR",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Romance",
+ "speakers": "about 310 million",
+ "confidence": "high",
+ "note": "Always say Bonjour before anything else. Skipping it is the one real rudeness.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Bonjour",
+   "r": null,
+   "p": "bohn-ZHOOR",
+   "n": "Say it before anything else. After about 6 pm: Bonsoir."
+  },
+  "good_morning": {
+   "t": "Bonjour",
+   "r": null,
+   "p": "bohn-ZHOOR",
+   "n": "French has no separate good morning."
+  },
+  "how_are_you": {
+   "t": "Comment allez-vous ?",
+   "r": null,
+   "p": "koh-mahn tah-lay VOO",
+   "n": "To a friend: Ça va ?"
+  },
+  "my_name_is": {
+   "t": "Je m'appelle ...",
+   "r": null,
+   "p": "zhuh mah-PEL ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Enchanté",
+   "r": null,
+   "p": "ahn-shahn-TAY",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Au revoir",
+   "r": null,
+   "p": "oh ruh-VWAHR",
+   "n": null
+  },
+  "please": {
+   "t": "S'il vous plaît",
+   "r": null,
+   "p": "seel voo PLEH",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Merci",
+   "r": null,
+   "p": "mair-SEE",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "De rien",
+   "r": null,
+   "p": "duh RYEHN",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Excusez-moi",
+   "r": null,
+   "p": "ex-kew-zay MWAH",
+   "n": null
+  },
+  "sorry": {
+   "t": "Pardon",
+   "r": null,
+   "p": "par-DOHN",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Je voudrais ceci, s'il vous plaît",
+   "r": null,
+   "p": "zhuh voo-DREH suh-SEE seel voo PLEH",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Un café, s'il vous plaît",
+   "r": null,
+   "p": "uhn kah-FAY seel voo PLEH",
+   "n": null
+  },
+  "the_bill": {
+   "t": "L'addition, s'il vous plaît",
+   "r": null,
+   "p": "lah-dee-SYOHN seel voo PLEH",
+   "n": null
+  },
+  "how_much": {
+   "t": "C'est combien ?",
+   "r": null,
+   "p": "seh kohm-BYEHN",
+   "n": null
+  },
+  "delicious": {
+   "t": "Délicieux !",
+   "r": null,
+   "p": "day-lee-SYUH",
+   "n": null
+  },
+  "cheers": {
+   "t": "Santé !",
+   "r": null,
+   "p": "sahn-TAY",
+   "n": null
+  },
+  "yes": {
+   "t": "Oui",
+   "r": null,
+   "p": "WEE",
+   "n": null
+  },
+  "no": {
+   "t": "Non",
+   "r": null,
+   "p": "NOHN",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Parlez-vous anglais ?",
+   "r": null,
+   "p": "par-lay VOO ahn-GLEH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Je ne comprends pas",
+   "r": null,
+   "p": "zhuh nuh kohm-PRAHN pah",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Où sont les toilettes ?",
+   "r": null,
+   "p": "oo sohn lay twah-LET",
+   "n": null
+  },
+  "help": {
+   "t": "Au secours !",
+   "r": null,
+   "p": "oh suh-KOOR",
+   "n": null
+  }
+ }
+}

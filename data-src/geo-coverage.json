@@ -1,0 +1,36 @@
+{
+ "no_polygon_110m": [
+  "AD",
+  "AG",
+  "BB",
+  "BH",
+  "CV",
+  "DM",
+  "FM",
+  "GD",
+  "KI",
+  "KM",
+  "KN",
+  "LC",
+  "LI",
+  "MC",
+  "MH",
+  "MT",
+  "MU",
+  "MV",
+  "NR",
+  "PW",
+  "SC",
+  "SG",
+  "SM",
+  "ST",
+  "TO",
+  "TV",
+  "VA",
+  "VC",
+  "WS"
+ ],
+ "no_polygon_50m": [
+  "TV"
+ ]
+}

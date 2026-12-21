@@ -1,0 +1,71 @@
+{
+ "id": "om",
+ "name": "Oromo",
+ "endonym": "Afaan Oromoo",
+ "endonym_roman": null,
+ "bcp47": "om-ET",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Afro-Asiatic, Cushitic",
+ "speakers": "about 40 million",
+ "confidence": "medium",
+ "note": "The most widely spoken first language in Ethiopia. Double letters are held longer.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Akkam",
+   "r": null,
+   "p": "AHK-kahm",
+   "n": "Also asks 'how are you?'. Answer: Nagaa, peace."
+  },
+  "good_morning": {
+   "t": "Akkam bulte",
+   "r": null,
+   "p": "AHK-kahm BOOL-teh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Akkam jirta?",
+   "r": null,
+   "p": "AHK-kahm JEER-tah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Nagaatti",
+   "r": null,
+   "p": "nah-GAHT-tee",
+   "n": null
+  },
+  "please": {
+   "t": "Maaloo",
+   "r": null,
+   "p": "MAH-loh",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Galatoomi",
+   "r": null,
+   "p": "gah-lah-TOH-mee",
+   "n": null
+  },
+  "sorry": {
+   "t": "Dhiifama",
+   "r": null,
+   "p": "DEE-fah-mah",
+   "n": null
+  },
+  "yes": {
+   "t": "Eeyyee",
+   "r": null,
+   "p": "AY-yay",
+   "n": null
+  },
+  "no": {
+   "t": "Lakki",
+   "r": null,
+   "p": "LAHK-kee",
+   "n": null
+  }
+ }
+}

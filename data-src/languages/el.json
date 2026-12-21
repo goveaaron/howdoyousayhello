@@ -1,0 +1,155 @@
+{
+ "id": "el",
+ "name": "Greek",
+ "endonym": "Ελληνικά",
+ "endonym_roman": "Elliniká",
+ "bcp47": "el-GR",
+ "script": "Greek",
+ "dir": "ltr",
+ "family": "Indo-European, Hellenic",
+ "speakers": "about 13 million",
+ "confidence": "high",
+ "note": "The accent mark shows the stressed syllable. A question ends with what looks like a semicolon.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Γεια σας",
+   "r": "Yia sas",
+   "p": "YAH sahs",
+   "n": "Polite or plural. To one friend: Γεια σου (yia sou)."
+  },
+  "good_morning": {
+   "t": "Καλημέρα",
+   "r": "Kaliméra",
+   "p": "kah-lee-MEH-rah",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Τι κάνετε;",
+   "r": "Ti kánete?",
+   "p": "tee KAH-neh-teh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Με λένε ...",
+   "r": "Me léne ...",
+   "p": "meh LEH-neh ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Χάρηκα",
+   "r": "Chárika",
+   "p": "HAH-ree-kah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Αντίο",
+   "r": "Antío",
+   "p": "ahn-DEE-oh",
+   "n": "Γεια σας works for goodbye too."
+  },
+  "please": {
+   "t": "Παρακαλώ",
+   "r": "Parakaló",
+   "p": "pah-rah-kah-LOH",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Ευχαριστώ",
+   "r": "Efcharistó",
+   "p": "ef-hah-ree-STOH",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Παρακαλώ",
+   "r": "Parakaló",
+   "p": "pah-rah-kah-LOH",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Συγγνώμη",
+   "r": "Signómi",
+   "p": "seegh-NOH-mee",
+   "n": null
+  },
+  "sorry": {
+   "t": "Συγγνώμη",
+   "r": "Signómi",
+   "p": "seegh-NOH-mee",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Θα ήθελα αυτό, παρακαλώ",
+   "r": "Tha íthela aftó, parakaló",
+   "p": "thah EE-theh-lah af-TOH pah-rah-kah-LOH",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Έναν καφέ, παρακαλώ",
+   "r": "Énan kafé, parakaló",
+   "p": "EH-nahn kah-FEH pah-rah-kah-LOH",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Τον λογαριασμό, παρακαλώ",
+   "r": "Ton logariasmó, parakaló",
+   "p": "tohn loh-ghah-ryahz-MOH pah-rah-kah-LOH",
+   "n": null
+  },
+  "how_much": {
+   "t": "Πόσο κάνει;",
+   "r": "Póso kánei?",
+   "p": "POH-soh KAH-nee",
+   "n": null
+  },
+  "delicious": {
+   "t": "Πεντανόστιμο!",
+   "r": "Pentanóstimo!",
+   "p": "pen-dah-NOS-tee-moh",
+   "n": null
+  },
+  "cheers": {
+   "t": "Γεια μας!",
+   "r": "Yia mas!",
+   "p": "YAH mahs",
+   "n": null
+  },
+  "yes": {
+   "t": "Ναι",
+   "r": "Nai",
+   "p": "NEH",
+   "n": "Careful: it sounds like 'no' to English ears."
+  },
+  "no": {
+   "t": "Όχι",
+   "r": "Óchi",
+   "p": "OH-hee",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Μιλάτε αγγλικά;",
+   "r": "Miláte angliká?",
+   "p": "mee-LAH-teh ahn-glee-KAH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Δεν καταλαβαίνω",
+   "r": "Den katalavaíno",
+   "p": "then kah-tah-lah-VEH-noh",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Πού είναι η τουαλέτα;",
+   "r": "Poú eínai i toualéta?",
+   "p": "poo EE-neh ee too-ah-LEH-tah",
+   "n": null
+  },
+  "help": {
+   "t": "Βοήθεια!",
+   "r": "Voítheia!",
+   "p": "voh-EE-thee-ah",
+   "n": null
+  }
+ }
+}

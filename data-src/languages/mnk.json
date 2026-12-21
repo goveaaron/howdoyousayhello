@@ -1,0 +1,53 @@
+{
+ "id": "mnk",
+ "name": "Mandinka",
+ "endonym": "Mandinka kango",
+ "endonym_roman": null,
+ "bcp47": "mnk-GM",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Mande",
+ "speakers": "about 2 million",
+ "confidence": "medium",
+ "note": "The main language of the Gambia. Greetings always include a round of asking after the family.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Salaam aleekum",
+   "r": null,
+   "p": "sah-LAHM ah-LAY-koom",
+   "n": "Reply: Maaleekum salaam. Then: I be ñaadii?"
+  },
+  "how_are_you": {
+   "t": "I be ñaadii?",
+   "r": null,
+   "p": "ee beh NYAH-dee",
+   "n": "Answer: Tana te, no trouble."
+  },
+  "thank_you": {
+   "t": "Abaraka",
+   "r": null,
+   "p": "ah-BAH-rah-kah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Fo waati koteŋ",
+   "r": null,
+   "p": "foh WAH-tee koh-TENG",
+   "n": "'Until another time.'"
+  },
+  "yes": {
+   "t": "Haa",
+   "r": null,
+   "p": "HAH",
+   "n": null
+  },
+  "no": {
+   "t": "Hani",
+   "r": null,
+   "p": "HAH-nee",
+   "n": null
+  }
+ }
+}

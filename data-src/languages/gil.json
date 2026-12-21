@@ -1,0 +1,53 @@
+{
+ "id": "gil",
+ "name": "Kiribati (Gilbertese)",
+ "endonym": "Taetae ni Kiribati",
+ "endonym_roman": null,
+ "bcp47": "gil-KI",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austronesian, Micronesian",
+ "speakers": "about 120,000",
+ "confidence": "medium",
+ "note": "Ti is said s, which is why Kiribati is pronounced KIRR-ee-bass.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Mauri",
+   "r": null,
+   "p": "MOW-ree",
+   "n": "'Be well.' Fuller: Ko na mauri."
+  },
+  "how_are_you": {
+   "t": "Ko uara?",
+   "r": null,
+   "p": "koh WAH-rah",
+   "n": "Answer: I marurung."
+  },
+  "thank_you": {
+   "t": "Ko rabwa",
+   "r": null,
+   "p": "koh RAHB-wah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Ti a boo",
+   "r": null,
+   "p": "sah BOH",
+   "n": "'We will meet.' Often written Tia bo."
+  },
+  "yes": {
+   "t": "Eng",
+   "r": null,
+   "p": "ENG",
+   "n": null
+  },
+  "no": {
+   "t": "Tiaki",
+   "r": null,
+   "p": "see-AH-kee",
+   "n": null
+  }
+ }
+}

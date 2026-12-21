@@ -1,0 +1,149 @@
+{
+ "id": "ht",
+ "name": "Haitian Creole",
+ "endonym": "Kreyòl ayisyen",
+ "endonym_roman": null,
+ "bcp47": "ht-HT",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "French-based creole",
+ "speakers": "about 12 million",
+ "confidence": "medium",
+ "note": "French vocabulary with its own grammar and spelling. Every letter is pronounced.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Bonjou",
+   "r": null,
+   "p": "bon-ZHOO",
+   "n": "Until midday. After that: Bonswa."
+  },
+  "good_morning": {
+   "t": "Bonjou",
+   "r": null,
+   "p": "bon-ZHOO",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Kijan ou ye?",
+   "r": null,
+   "p": "kee-ZHAHN oo YEH",
+   "n": "Casual: Sak pase? Answer: N ap boule."
+  },
+  "my_name_is": {
+   "t": "Mwen rele ...",
+   "r": null,
+   "p": "mwen reh-LEH ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Mwen kontan rankontre ou",
+   "r": null,
+   "p": "mwen kon-TAHN rahn-kon-TREH oo",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Orevwa",
+   "r": null,
+   "p": "oh-reh-VWAH",
+   "n": "Casual: Babay."
+  },
+  "please": {
+   "t": "Souple",
+   "r": null,
+   "p": "soo-PLEH",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Mèsi",
+   "r": null,
+   "p": "meh-SEE",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Padekwa",
+   "r": null,
+   "p": "pah-deh-KWAH",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Eskize m",
+   "r": null,
+   "p": "es-kee-ZEH m",
+   "n": null
+  },
+  "sorry": {
+   "t": "Mwen regrèt sa",
+   "r": null,
+   "p": "mwen reh-GRET sah",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Mwen ta renmen sa a",
+   "r": null,
+   "p": "mwen tah ren-MEN sah ah",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Yon kafe, souple",
+   "r": null,
+   "p": "yon kah-FEH soo-PLEH",
+   "n": null
+  },
+  "how_much": {
+   "t": "Konbyen sa koute?",
+   "r": null,
+   "p": "kon-BYEN sah koo-TEH",
+   "n": null
+  },
+  "delicious": {
+   "t": "Li bon anpil!",
+   "r": null,
+   "p": "lee BON ahn-PEEL",
+   "n": null
+  },
+  "cheers": {
+   "t": "Sante!",
+   "r": null,
+   "p": "sahn-TEH",
+   "n": null
+  },
+  "yes": {
+   "t": "Wi",
+   "r": null,
+   "p": "WEE",
+   "n": null
+  },
+  "no": {
+   "t": "Non",
+   "r": null,
+   "p": "NOHN",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Èske ou pale angle?",
+   "r": null,
+   "p": "ES-keh oo pah-LEH ahn-GLEH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Mwen pa konprann",
+   "r": null,
+   "p": "mwen pah kon-PRAHN",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Kote twalèt la ye?",
+   "r": null,
+   "p": "koh-TEH twah-LET lah yeh",
+   "n": null
+  },
+  "help": {
+   "t": "Anmwe!",
+   "r": null,
+   "p": "ahn-MWEH",
+   "n": null
+  }
+ }
+}

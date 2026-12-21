@@ -1,0 +1,47 @@
+{
+ "id": "ff",
+ "name": "Fula (Pulaar / Pular)",
+ "endonym": "Pulaar",
+ "endonym_roman": null,
+ "bcp47": "ff-GN",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Senegambian",
+ "speakers": "about 40 million across West Africa",
+ "confidence": "low",
+ "note": "Spoken from Senegal to Cameroon with strong regional differences. These are Guinea's Pular forms.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "A jaaraama",
+   "r": null,
+   "p": "ah jah-RAH-mah",
+   "n": "Hello and thank you in Guinea's Pular."
+  },
+  "how_are_you": {
+   "t": "Tanaa alaa?",
+   "r": null,
+   "p": "tah-NAH ah-LAH",
+   "n": "'No trouble?' Answer: Jam tun, peace only."
+  },
+  "thank_you": {
+   "t": "A jaaraama",
+   "r": null,
+   "p": "ah jah-RAH-mah",
+   "n": null
+  },
+  "yes": {
+   "t": "Eyyo",
+   "r": null,
+   "p": "AY-yoh",
+   "n": null
+  },
+  "no": {
+   "t": "Alaa",
+   "r": null,
+   "p": "ah-LAH",
+   "n": null
+  }
+ }
+}

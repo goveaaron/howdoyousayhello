@@ -1,0 +1,125 @@
+{
+ "id": "mn",
+ "name": "Mongolian",
+ "endonym": "Монгол хэл",
+ "endonym_roman": "Mongol khel",
+ "bcp47": "mn-MN",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Mongolic",
+ "speakers": "about 6 million",
+ "confidence": "medium",
+ "note": "Vowels in a word all come from the same family, back or front. Double vowels are simply held longer.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Сайн байна уу",
+   "r": "Sain baina uu",
+   "p": "sain BAI-noh",
+   "n": "Literally 'are you well?'. The reply is Сайн (sain)."
+  },
+  "good_morning": {
+   "t": "Өглөөний мэнд",
+   "r": "Öglöönii mend",
+   "p": "ug-LUH-nee MEND",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Сонин юу байна?",
+   "r": "Sonin yuu baina?",
+   "p": "soh-NEEN yoo bain",
+   "n": "'What's new?' The usual answer: Тайван (taivan), peaceful."
+  },
+  "my_name_is": {
+   "t": "Миний нэр ...",
+   "r": "Minii ner ...",
+   "p": "mee-NEE ner ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Баяртай",
+   "r": "Bayartai",
+   "p": "bah-yar-TAI",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Баярлалаа",
+   "r": "Bayarlalaa",
+   "p": "bah-yar-LAH",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Зүгээр",
+   "r": "Zügeer",
+   "p": "zoo-GEHR",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Уучлаарай",
+   "r": "Uuchlaarai",
+   "p": "OOCH-lah-rai",
+   "n": null
+  },
+  "sorry": {
+   "t": "Уучлаарай",
+   "r": "Uuchlaarai",
+   "p": "OOCH-lah-rai",
+   "n": null
+  },
+  "how_much": {
+   "t": "Энэ ямар үнэтэй вэ?",
+   "r": "Ene yamar ünetei ve?",
+   "p": "en YAH-mar oon-TAY veh",
+   "n": null
+  },
+  "delicious": {
+   "t": "Амттай!",
+   "r": "Amttai!",
+   "p": "AHMT-tai",
+   "n": null
+  },
+  "cheers": {
+   "t": "Эрүүл мэндийн төлөө!",
+   "r": "Erüül mendiin tölöö!",
+   "p": "eh-ROOL men-DEEN tuh-LUH",
+   "n": "'To health.'"
+  },
+  "yes": {
+   "t": "Тийм",
+   "r": "Tiim",
+   "p": "TEEM",
+   "n": null
+  },
+  "no": {
+   "t": "Үгүй",
+   "r": "Ügüi",
+   "p": "oo-GWEE",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Та англиар ярьдаг уу?",
+   "r": "Ta angliar yaridag uu?",
+   "p": "tah ahn-glee-AR YAR-dahg oo",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Би ойлгохгүй байна",
+   "r": "Bi oilgokhgüi baina",
+   "p": "bee OIL-gokh-gwee bain",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Бие засах газар хаана вэ?",
+   "r": "Bie zasakh gazar khaana ve?",
+   "p": "bee ZAH-sakh GAH-zar KHAH-nah veh",
+   "n": null
+  },
+  "help": {
+   "t": "Туслаарай!",
+   "r": "Tuslaarai!",
+   "p": "TOOS-lah-rai",
+   "n": null
+  }
+ }
+}

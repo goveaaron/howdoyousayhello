@@ -1,0 +1,356 @@
+# Eastern Europe, Balkans, Caucasus. Written by the main agent, not independently reviewed.
+=ru|Russian|Русский|Russkiy|ru-RU|Cyrillic|ltr|Indo-European, Slavic|about 255 million|high|Unstressed o sounds like a. Use вы (vy) with strangers and ты (ty) only with friends.
+h|Здравствуйте|Zdravstvuyte|ZDRAHST-vooy-tyeh|Polite hello. With friends: Привет (privet).
+gm|Доброе утро|Dobroye utro|DOH-bruh-yeh OO-truh
+hay|Как дела?|Kak dela?|kahk dee-LAH
+mn|Меня зовут ...|Menya zovut ...|mee-NYAH zah-VOOT ...
+ntm|Очень приятно|Ochen priyatno|OH-chen pree-YAHT-nuh
+bye|До свидания|Do svidaniya|duh svee-DAH-nee-yah
+pls|Пожалуйста|Pozhaluysta|pah-ZHAH-loo-stah
+ty|Спасибо|Spasibo|spah-SEE-buh
+yw|Пожалуйста|Pozhaluysta|pah-ZHAH-loo-stah|The same word as please.
+exc|Извините|Izvinite|eez-vee-NEE-tyeh
+sry|Простите|Prostite|prah-STEE-tyeh
+like|Мне вот это, пожалуйста|Mne vot eto, pozhaluysta|mnyeh voht EH-tuh pah-ZHAH-loo-stah
+cof|Один кофе, пожалуйста|Odin kofe, pozhaluysta|ah-DEEN KOH-fyeh pah-ZHAH-loo-stah
+bill|Счёт, пожалуйста|Schyot, pozhaluysta|SHYOHT pah-ZHAH-loo-stah
+much|Сколько стоит?|Skolko stoit?|SKOHL-kuh STOH-eet
+del|Очень вкусно!|Ochen vkusno!|OH-chen FKOOS-nuh
+chr|За здоровье!|Za zdorovye!|zah zdah-ROH-vyeh
+yes|Да|Da|DAH
+no|Нет|Net|NYET
+eng|Вы говорите по-английски?|Vy govorite po-angliyski?|vih guh-vah-REE-tyeh puh ahn-GLEE-skee
+und|Я не понимаю|Ya ne ponimayu|yah nyeh puh-nee-MAH-yoo
+wc|Где туалет?|Gde tualet?|gdyeh too-ah-LYET
+help|Помогите!|Pomogite!|puh-mah-GEE-tyeh
+
+=uk|Ukrainian|Українська|Ukrainska|uk-UA|Cyrillic|ltr|Indo-European, Slavic|about 40 million|high|Not the same as Russian: г is an h sound and и is a short i. Using Ukrainian matters to people.
+h|Добрий день|Dobryi den|DOH-bry DEN|Polite daytime hello. With friends: Привіт (pryvit).
+gm|Доброго ранку|Dobroho ranku|DOH-broh-hoh RAHN-koo
+hay|Як справи?|Yak spravy?|yahk SPRAH-vih
+mn|Мене звати ...|Mene zvaty ...|meh-NEH ZVAH-tih ...
+ntm|Дуже приємно|Duzhe pryiemno|DOO-zheh prih-YEM-noh
+bye|До побачення|Do pobachennia|doh poh-BAH-chen-nyah
+pls|Будь ласка|Bud laska|bood LAHS-kah
+ty|Дякую|Diakuiu|DYAH-koo-yoo
+yw|Будь ласка|Bud laska|bood LAHS-kah|Or Прошу (proshu).
+exc|Перепрошую|Pereproshuiu|peh-reh-PROH-shoo-yoo
+sry|Вибачте|Vybachte|VIH-bahch-teh
+like|Мені ось це, будь ласка|Meni os tse, bud laska|meh-NEE ohs tseh bood LAHS-kah
+cof|Одну каву, будь ласка|Odnu kavu, bud laska|ohd-NOO KAH-voo bood LAHS-kah
+bill|Рахунок, будь ласка|Rakhunok, bud laska|rah-KHOO-nok bood LAHS-kah
+much|Скільки коштує?|Skilky koshtuie?|SKEEL-kih KOSH-too-yeh
+del|Дуже смачно!|Duzhe smachno!|DOO-zheh SMAHCH-noh
+chr|Будьмо!|Budmo!|BOOD-moh|'Let us be.' The classic Ukrainian toast.
+yes|Так|Tak|TAHK
+no|Ні|Ni|NEE
+eng|Ви розмовляєте англійською?|Vy rozmovliaiete anhliiskoiu?|vih roz-mov-LYAH-yeh-teh ahn-HLEEY-skoh-yoo
+und|Я не розумію|Ya ne rozumiiu|yah neh roh-zoo-MEE-yoo
+wc|Де туалет?|De tualet?|deh too-ah-LET
+help|Допоможіть!|Dopomozhit!|doh-poh-moh-ZHEET
+
+=be|Belarusian|Беларуская|Bielaruskaja|be-BY|Cyrillic|ltr|Indo-European, Slavic|about 5 million|medium|Russian is what you mostly hear in the cities, which makes a few words of Belarusian land all the better.
+h|Добры дзень|Dobry dzien|DOH-brih DZYEN
+gm|Добрай раніцы|Dobraj ranicy|DOH-bry RAH-nee-tsih
+hay|Як справы?|Jak spravy?|yahk SPRAH-vih
+mn|Мяне завуць ...|Miane zavuc ...|myah-NEH zah-VOOTS ...
+ntm|Вельмі прыемна|Vielmi pryjemna|VYEL-mee prih-YEM-nah
+bye|Да пабачэння|Da pabachennia|dah pah-bah-CHEN-nyah
+pls|Калі ласка|Kali laska|kah-LEE LAHS-kah
+ty|Дзякуй|Dziakuj|DZYAH-kooy
+yw|Калі ласка|Kali laska|kah-LEE LAHS-kah
+exc|Прабачце|Prabachcie|prah-BAHCH-tseh
+sry|Выбачайце|Vybachajcie|vih-bah-CHAI-tseh
+cof|Адну каву, калі ласка|Adnu kavu, kali laska|ahd-NOO KAH-voo kah-LEE LAHS-kah
+bill|Рахунак, калі ласка|Rachunak, kali laska|rah-KHOO-nahk kah-LEE LAHS-kah
+much|Колькі каштуе?|Kolki kashtuje?|KOL-kee kahsh-TOO-yeh
+del|Вельмі смачна!|Vielmi smachna!|VYEL-mee SMAHCH-nah
+chr|Будзьма!|Budzma!|BOODZ-mah
+yes|Так|Tak|TAHK
+no|Не|Nie|NYEH
+eng|Вы размаўляеце па-англійску?|Vy razmauliajecie pa-anhlijsku?|vih rahz-mow-LYAH-yeh-tseh pah ahn-HLEEY-skoo
+und|Я не разумею|Ja nie razumieju|yah nyeh rah-zoo-MYEH-yoo
+wc|Дзе туалет?|Dzie tualiet?|dzyeh too-ah-LYET
+help|Дапамажыце!|Dapamazhycie!|dah-pah-mah-ZHIH-tseh
+
+=hr|Croatian|Hrvatski||hr-HR|Latin|ltr|Indo-European, Slavic|about 5.5 million|high|Spelled as it sounds: every letter is pronounced, and j is always a y sound.
+h|Bok|BOHK|Casual and everywhere. Polite: Dobar dan.
+gm|Dobro jutro|DOH-broh YOO-troh
+hay|Kako ste?|KAH-koh steh
+mn|Zovem se ...|ZOH-vem seh ...
+ntm|Drago mi je|DRAH-goh mee yeh
+bye|Doviđenja|doh-vee-JEH-nyah
+pls|Molim|MOH-leem
+ty|Hvala|HVAH-lah
+yw|Nema na čemu|NEH-mah nah CHEH-moo
+exc|Oprostite|oh-PROS-tee-teh
+sry|Žao mi je|ZHOW mee yeh
+like|Htio bih ovo, molim|HTEE-oh bee OH-voh MOH-leem|Women say htjela bih.
+cof|Jednu kavu, molim|YED-noo KAH-voo MOH-leem
+bill|Račun, molim|RAH-choon MOH-leem
+much|Koliko košta?|KOH-lee-koh KOSH-tah
+del|Ukusno!|OO-koos-noh
+chr|Živjeli!|ZHEE-vyeh-lee
+yes|Da|DAH
+no|Ne|NEH
+eng|Govorite li engleski?|goh-VOH-ree-teh lee EN-gles-kee
+und|Ne razumijem|neh rah-ZOO-mee-yem
+wc|Gdje je WC?|gdyeh yeh VEH-tseh
+help|Upomoć!|OO-poh-mohch
+
+=bs|Bosnian|Bosanski||bs-BA|Latin|ltr|Indo-European, Slavic|about 2.5 million|high|Very close to Croatian and Serbian, with more Turkish loanwords. Coffee here is kafa, and it is an institution.
+~hr
+h|Zdravo|ZDRAH-voh|Polite: Dobar dan. Many also greet with Selam or Merhaba.
+exc|Izvinite|eez-VEE-nee-teh
+cof|Jednu kafu, molim|YED-noo KAH-foo MOH-leem
+wc|Gdje je toalet?|gdyeh yeh toh-AH-let
+
+=cnr|Montenegrin|Crnogorski||sr-ME|Latin|ltr|Indo-European, Slavic|about 300,000|high|Mutually understood with Serbian, Croatian and Bosnian. Written in both Latin and Cyrillic letters.
+~hr
+h|Zdravo|ZDRAH-voh|Polite: Dobar dan. Casual: Ćao.
+exc|Izvinite|eez-VEE-nee-teh
+cof|Jednu kafu, molim|YED-noo KAH-foo MOH-leem
+wc|Gdje je toalet?|gdyeh yeh toh-AH-let
+
+=sr|Serbian|Српски|Srpski|sr-RS|Cyrillic|ltr|Indo-European, Slavic|about 9 million|high|Written in both Cyrillic and Latin letters, one for one, so the romanization here is how Serbs write it too.
+h|Добар дан|Dobar dan|DOH-bar DAHN|Polite daytime hello. Casual: Ћао (ćao) or Здраво (zdravo).
+gm|Добро јутро|Dobro jutro|DOH-broh YOO-troh
+hay|Како сте?|Kako ste?|KAH-koh steh
+mn|Зовем се ...|Zovem se ...|ZOH-vem seh ...
+ntm|Драго ми је|Drago mi je|DRAH-goh mee yeh
+bye|Довиђења|Doviđenja|doh-vee-JEH-nyah
+pls|Молим|Molim|MOH-leem
+ty|Хвала|Hvala|HVAH-lah
+yw|Нема на чему|Nema na čemu|NEH-mah nah CHEH-moo
+exc|Извините|Izvinite|eez-VEE-nee-teh
+sry|Жао ми је|Žao mi je|ZHOW mee yeh
+like|Хтео бих ово, молим|Hteo bih ovo, molim|HTEH-oh bee OH-voh MOH-leem|Women say htela bih.
+cof|Једну кафу, молим|Jednu kafu, molim|YED-noo KAH-foo MOH-leem
+bill|Рачун, молим|Račun, molim|RAH-choon MOH-leem
+much|Колико кошта?|Koliko košta?|KOH-lee-koh KOSH-tah
+del|Укусно!|Ukusno!|OO-koos-noh
+chr|Живели!|Živeli!|ZHEE-veh-lee
+yes|Да|Da|DAH
+no|Не|Ne|NEH
+eng|Говорите ли енглески?|Govorite li engleski?|goh-VOH-ree-teh lee EN-gles-kee
+und|Не разумем|Ne razumem|neh rah-ZOO-mem
+wc|Где је тоалет?|Gde je toalet?|gdeh yeh toh-AH-let
+help|Упомоћ!|Upomoć!|OO-poh-mohch
+
+=sl|Slovenian|Slovenščina||sl-SI|Latin|ltr|Indo-European, Slavic|about 2.5 million|high|Has a special grammatical form for exactly two people. J is a y sound.
+h|Živjo|ZHEE-vyoh|Casual. Polite: Dober dan.
+gm|Dobro jutro|DOH-broh YOO-troh
+hay|Kako ste?|kah-KOH steh
+mn|Ime mi je ...|ee-MEH mee yeh ...
+ntm|Me veseli|meh veh-seh-LEE
+bye|Nasvidenje|nahs-VEE-den-yeh
+pls|Prosim|PROH-seem
+ty|Hvala|HVAH-lah
+yw|Ni za kaj|nee zah KAI
+exc|Oprostite|oh-pros-TEE-teh
+sry|Žal mi je|ZHOW mee yeh
+like|To bi, prosim|toh bee PROH-seem
+cof|Eno kavo, prosim|EH-noh KAH-voh PROH-seem
+bill|Račun, prosim|rah-CHOON PROH-seem
+much|Koliko stane?|KOH-lee-koh STAH-neh
+del|Odlično!|od-LEECH-noh
+chr|Na zdravje!|nah ZDRAHV-yeh
+yes|Ja|YAH
+no|Ne|NEH
+eng|Govorite angleško?|goh-voh-REE-teh ahn-GLESH-koh
+und|Ne razumem|neh rah-ZOO-mem
+wc|Kje je stranišče?|kyeh yeh strah-NEESH-cheh
+help|Na pomoč!|nah poh-MOHCH
+
+=mk|Macedonian|Македонски|Makedonski|mk-MK|Cyrillic|ltr|Indo-European, Slavic|about 2 million|medium|Stress usually falls three syllables from the end. Close to Bulgarian.
+h|Здраво|Zdravo|ZDRAH-voh
+gm|Добро утро|Dobro utro|DOH-broh OO-troh
+hay|Како сте?|Kako ste?|KAH-koh steh
+mn|Јас се викам ...|Jas se vikam ...|yahs seh VEE-kahm ...
+ntm|Мило ми е|Milo mi e|MEE-loh mee eh
+bye|Довидување|Doviduvanje|doh-vee-DOO-vah-nyeh
+pls|Ве молам|Ve molam|veh MOH-lahm
+ty|Благодарам|Blagodaram|blah-GOH-dah-rahm
+yw|Нема на што|Nema na što|NEH-mah nah shtoh
+exc|Извинете|Izvinete|eez-VEE-neh-teh
+sry|Жал ми е|Žal mi e|ZHAHL mee eh
+cof|Едно кафе, ве молам|Edno kafe, ve molam|ED-noh KAH-feh veh MOH-lahm
+bill|Сметката, ве молам|Smetkata, ve molam|SMET-kah-tah veh MOH-lahm
+much|Колку чини?|Kolku čini?|KOL-koo CHEE-nee
+del|Вкусно!|Vkusno!|FKOOS-noh
+chr|На здравје!|Na zdravje!|nah ZDRAHV-yeh
+yes|Да|Da|DAH
+no|Не|Ne|NEH
+eng|Зборувате ли англиски?|Zboruvate li angliski?|zboh-ROO-vah-teh lee AHN-glees-kee
+und|Не разбирам|Ne razbiram|neh RAHZ-bee-rahm
+wc|Каде е тоалетот?|Kade e toaletot?|KAH-deh eh toh-AH-leh-tot
+help|Помош!|Pomoš!|POH-mosh
+
+=bg|Bulgarian|Български|Balgarski|bg-BG|Cyrillic|ltr|Indo-European, Slavic|about 8 million|high|Cyrillic was born here. Watch the head: a sideways wobble can mean yes and a nod no.
+h|Здравейте|Zdraveyte|zdrah-VAY-teh|Polite or plural. To one friend: Здравей (zdravey).
+gm|Добро утро|Dobro utro|doh-BROH OO-troh
+hay|Как сте?|Kak ste?|kahk steh
+mn|Казвам се ...|Kazvam se ...|KAHZ-vahm seh ...
+ntm|Приятно ми е|Priyatno mi e|pree-YAHT-noh mee eh
+bye|Довиждане|Dovizhdane|doh-VEEZH-dah-neh
+pls|Моля|Molya|MOH-lyah
+ty|Благодаря|Blagodarya|blah-goh-dah-RYAH|Everyday: Мерси (mersi).
+yw|Моля|Molya|MOH-lyah
+exc|Извинете|Izvinete|eez-vee-NEH-teh
+sry|Съжалявам|Sazhalyavam|suh-zhah-LYAH-vahm
+like|Искам това, моля|Iskam tova, molya|EES-kahm toh-VAH MOH-lyah
+cof|Едно кафе, моля|Edno kafe, molya|ed-NOH kah-FEH MOH-lyah
+bill|Сметката, моля|Smetkata, molya|SMET-kah-tah MOH-lyah
+much|Колко струва?|Kolko struva?|KOL-koh STROO-vah
+del|Много вкусно!|Mnogo vkusno!|MNOH-goh FKOOS-noh
+chr|Наздраве!|Nazdrave!|nahz-DRAH-veh
+yes|Да|Da|DAH
+no|Не|Ne|NEH
+eng|Говорите ли английски?|Govorite li angliyski?|goh-VOH-ree-teh lee ahn-GLEEY-skee
+und|Не разбирам|Ne razbiram|neh rahz-BEE-rahm
+wc|Къде е тоалетната?|Kade e toaletnata?|kuh-DEH eh toh-ah-LET-nah-tah
+help|Помощ!|Pomosht!|POH-mosht
+
+=sq|Albanian|Shqip||sq-AL|Latin|ltr|Indo-European, its own branch|about 7.5 million|medium|Ë is a soft uh, q is close to ch, and xh is a j. A branch of its own, related to nothing nearby.
+h|Përshëndetje|per-shen-DET-yeh|Casual: Tungjatjeta, or just Tung.
+gm|Mirëmëngjes|meer-muhn-JESS
+hay|Si jeni?|see YEH-nee
+mn|Unë quhem ...|oon CHOO-hem ...
+ntm|Gëzohem që u njohëm|guh-ZOH-hem chuh oo NYOH-hem
+bye|Mirupafshim|mee-roo-PAHF-sheem
+pls|Ju lutem|yoo LOO-tem
+ty|Faleminderit|fah-leh-meen-DEH-reet
+yw|S'ka përse|skah per-SEH
+exc|Më falni|muh FAHL-nee
+sry|Më vjen keq|muh vyen KECH
+cof|Një kafe, ju lutem|nyuh KAH-feh yoo LOO-tem
+bill|Llogarinë, ju lutem|lloh-gah-REEN yoo LOO-tem
+much|Sa kushton?|sah koosh-TOHN
+del|Shumë e shijshme!|shoom eh SHEEY-shmeh
+chr|Gëzuar!|guh-ZOO-ar
+yes|Po|POH
+no|Jo|YOH
+eng|Flisni anglisht?|FLEES-nee ahn-GLEESHT
+und|Nuk kuptoj|nook koop-TOY
+wc|Ku është tualeti?|koo UHSHT too-ah-LEH-tee
+help|Ndihmë!|NDEE-muh
+
+=el|Greek|Ελληνικά|Elliniká|el-GR|Greek|ltr|Indo-European, Hellenic|about 13 million|high|The accent mark shows the stressed syllable. A question ends with what looks like a semicolon.
+h|Γεια σας|Yia sas|YAH sahs|Polite or plural. To one friend: Γεια σου (yia sou).
+gm|Καλημέρα|Kaliméra|kah-lee-MEH-rah
+hay|Τι κάνετε;|Ti kánete?|tee KAH-neh-teh
+mn|Με λένε ...|Me léne ...|meh LEH-neh ...
+ntm|Χάρηκα|Chárika|HAH-ree-kah
+bye|Αντίο|Antío|ahn-DEE-oh|Γεια σας works for goodbye too.
+pls|Παρακαλώ|Parakaló|pah-rah-kah-LOH
+ty|Ευχαριστώ|Efcharistó|ef-hah-ree-STOH
+yw|Παρακαλώ|Parakaló|pah-rah-kah-LOH
+exc|Συγγνώμη|Signómi|seegh-NOH-mee
+sry|Συγγνώμη|Signómi|seegh-NOH-mee
+like|Θα ήθελα αυτό, παρακαλώ|Tha íthela aftó, parakaló|thah EE-theh-lah af-TOH pah-rah-kah-LOH
+cof|Έναν καφέ, παρακαλώ|Énan kafé, parakaló|EH-nahn kah-FEH pah-rah-kah-LOH
+bill|Τον λογαριασμό, παρακαλώ|Ton logariasmó, parakaló|tohn loh-ghah-ryahz-MOH pah-rah-kah-LOH
+much|Πόσο κάνει;|Póso kánei?|POH-soh KAH-nee
+del|Πεντανόστιμο!|Pentanóstimo!|pen-dah-NOS-tee-moh
+chr|Γεια μας!|Yia mas!|YAH mahs
+yes|Ναι|Nai|NEH|Careful: it sounds like 'no' to English ears.
+no|Όχι|Óchi|OH-hee
+eng|Μιλάτε αγγλικά;|Miláte angliká?|mee-LAH-teh ahn-glee-KAH
+und|Δεν καταλαβαίνω|Den katalavaíno|then kah-tah-lah-VEH-noh
+wc|Πού είναι η τουαλέτα;|Poú eínai i toualéta?|poo EE-neh ee too-ah-LEH-tah
+help|Βοήθεια!|Voítheia!|voh-EE-thee-ah
+
+=tr|Turkish|Türkçe||tr-TR|Latin|ltr|Turkic|about 90 million|high|The dotless ı is a short uh, ş is sh, ç is ch, and ğ just stretches the vowel before it.
+h|Merhaba|MEHR-hah-bah
+gm|Günaydın|gew-nai-DUHN
+hay|Nasılsınız?|NAH-suhl-suh-nuhz
+mn|Benim adım ...|beh-NEEM ah-DUHM ...
+ntm|Memnun oldum|mem-NOON ol-DOOM
+bye|Hoşça kalın|HOSH-chah kah-luhn|Said by the person leaving. The one staying says Güle güle.
+pls|Lütfen|LEWT-fen
+ty|Teşekkür ederim|teh-shek-KEWR eh-deh-reem
+yw|Rica ederim|ree-JAH eh-deh-reem
+exc|Affedersiniz|ahf-feh-DEHR-see-neez
+sry|Özür dilerim|ur-ZEWR dee-leh-reem
+like|Bunu istiyorum, lütfen|boo-NOO ees-TEE-yoh-room LEWT-fen
+cof|Bir kahve, lütfen|beer kah-VEH LEWT-fen
+bill|Hesap, lütfen|heh-SAHP LEWT-fen
+much|Ne kadar?|NEH kah-dar
+del|Çok lezzetli!|chok lez-zet-LEE
+chr|Şerefe!|sheh-reh-FEH
+yes|Evet|eh-VET
+no|Hayır|HAH-yuhr
+eng|İngilizce biliyor musunuz?|een-gee-LEEZ-jeh bee-lee-YOR moo-soo-nooz
+und|Anlamıyorum|ahn-LAH-muh-yoh-room
+wc|Tuvalet nerede?|too-vah-LET NEH-reh-deh
+help|İmdat!|eem-DAHT
+
+=az|Azerbaijani|Azərbaycan dili||az-AZ|Latin|ltr|Turkic|about 24 million|medium|Close to Turkish. The letter ə is the a in cat, x is a throaty kh, and q is a hard g.
+h|Salam|sah-LAHM
+gm|Sabahınız xeyir|sah-bah-huh-NUHZ kheh-YEER
+hay|Necəsiniz?|neh-JA-see-neez
+mn|Mənim adım ...|ma-NEEM ah-DUHM ...
+bye|Sağ olun|SAHGH oh-loon|Also the everyday thank you.
+pls|Zəhmət olmasa|zah-MAT ol-mah-sah
+ty|Təşəkkür edirəm|ta-shak-KEWR eh-dee-ram
+yw|Dəyməz|day-MAZ
+exc|Bağışlayın|bah-ghush-LAH-yuhn
+sry|Üzr istəyirəm|EWZR ees-ta-yee-ram
+cof|Bir qəhvə, zəhmət olmasa|beer gah-VA zah-MAT ol-mah-sah
+bill|Hesabı, zəhmət olmasa|heh-sah-BUH zah-MAT ol-mah-sah
+much|Neçəyədir?|neh-CHA-ya-deer
+del|Çox dadlıdır!|chokh dahd-luh-DUHR
+chr|Sağlığınıza!|sahgh-luh-ghuh-nuh-ZAH
+yes|Bəli|BA-lee
+no|Xeyr|KHAYR
+eng|İngiliscə danışırsınız?|een-gee-LEES-ja dah-nuh-SHUHR-suh-nuhz
+und|Başa düşmürəm|bah-SHAH dewsh-MEW-ram
+wc|Tualet haradadır?|too-ah-LET HAH-rah-dah-duhr
+help|Kömək edin!|kur-MAK eh-deen
+
+=ka|Georgian|ქართული|Kartuli|ka-GE|Georgian (Mkhedruli)|ltr|Kartvelian|about 3.7 million|medium|Its own alphabet with no capital letters, and famous consonant pile-ups. Take them slowly.
+h|გამარჯობა|Gamarjoba|gah-mar-JOH-bah|Literally 'victory to you'.
+gm|დილა მშვიდობისა|Dila mshvidobisa|DEE-lah mshvee-DOH-bee-sah
+hay|როგორ ხართ?|Rogor khart?|ROH-gor khart
+mn|მე მქვია ...|Me mkvia ...|meh MKVEE-ah ...
+ntm|სასიამოვნოა|Sasiamovnoa|sah-see-ah-MOV-noh-ah
+bye|ნახვამდის|Nakhvamdis|NAKH-vahm-dees
+pls|თუ შეიძლება|Tu sheidzleba|too sheh-eedz-LEH-bah
+ty|მადლობა|Madloba|MAHD-loh-bah
+yw|არაფრის|Arapris|ah-RAH-prees
+exc|უკაცრავად|Ukatsravad|oo-KAHTS-rah-vahd
+sry|ბოდიში|Bodishi|BOH-dee-shee
+cof|ერთი ყავა, თუ შეიძლება|Erti qava, tu sheidzleba|ER-tee KAH-vah too sheh-eedz-LEH-bah
+bill|ანგარიში, თუ შეიძლება|Angarishi, tu sheidzleba|AHN-gah-ree-shee too sheh-eedz-LEH-bah
+much|რა ღირს?|Ra ghirs?|rah GHEERS
+del|გემრიელია!|Gemrielia!|gem-ree-EH-lee-ah
+chr|გაუმარჯოს!|Gaumarjos!|gah-oo-MAR-jos|Toasts are long here, led by the tamada, the toastmaster.
+yes|დიახ|Diakh|DEE-akh|Casual: კი (ki).
+no|არა|Ara|AH-rah
+eng|ინგლისურად ლაპარაკობთ?|Inglisurad laparakobt?|een-glee-SOO-rahd lah-pah-RAH-kobt
+und|არ მესმის|Ar mesmis|ar MES-mees
+wc|სად არის ტუალეტი?|Sad aris tualeti?|sahd AH-rees too-ah-LEH-tee
+help|დამეხმარეთ!|Damekhmaret!|dah-mekh-MAH-ret
+
+=hy|Armenian|Հայերեն|Hayeren|hy-AM|Armenian|ltr|Indo-European, its own branch|about 6.7 million|medium|Its own 39-letter alphabet from the year 405. Stress falls on the last syllable.
+h|Բարև ձեզ|Barev dzez|bah-REV DZEZ|Polite. To a friend just Բարև (barev).
+gm|Բարի լույս|Bari luys|bah-REE LOOYS
+hay|Ինչպե՞ս եք|Inchpes ek?|eench-PES ek
+mn|Իմ անունը ... է|Im anuny ... e|eem ah-NOO-nuh ... eh
+bye|Ցտեսություն|Tstesutyun|tsteh-soo-TYOON
+pls|Խնդրում եմ|Khndrum em|khun-DROOM em
+ty|Շնորհակալություն|Shnorhakalutyun|shnor-hah-kah-loo-TYOON|Most people just say Մերսի (mersi).
+yw|Խնդրեմ|Khndrem|khun-DREM
+exc|Ներեցեք|Neretsek|neh-reh-TSEK
+sry|Կներեք|Knerek|kuh-neh-REK
+cof|Մեկ սուրճ, խնդրում եմ|Mek surch, khndrum em|mek SOORCH khun-DROOM em
+bill|Հաշիվը, խնդրում եմ|Hashivy, khndrum em|hah-SHEE-vuh khun-DROOM em
+much|Ի՞նչ արժե|Inch arzhe?|eench ar-ZHEH
+del|Համեղ է|Hamegh e!|hah-MEGH eh
+chr|Կենացդ|Kenatsd!|keh-NAHTSD
+yes|Այո|Ayo|ah-YOH
+no|Ոչ|Voch|VOCH
+eng|Անգլերեն խոսո՞ւմ եք|Angleren khosum ek?|ahn-gleh-REN khoh-SOOM ek
+und|Չեմ հասկանում|Chem haskanum|chem hahs-kah-NOOM
+wc|Որտե՞ղ է զուգարանը|Vortegh e zugarany?|vor-TEGH eh zoo-gah-RAH-nuh
+help|Օգնեցե՛ք|Ognetsek!|og-neh-TSEK

@@ -1,0 +1,149 @@
+{
+ "id": "hi",
+ "name": "Hindi",
+ "endonym": "हिन्दी",
+ "endonym_roman": "Hindī",
+ "bcp47": "hi-IN",
+ "script": "Devanagari",
+ "dir": "ltr",
+ "family": "Indo-European, Indo-Aryan",
+ "speakers": "about 600 million",
+ "confidence": "high",
+ "note": "Add 'ji' after yes, no or a name to make it polite. Everyday Hindi borrows English words freely.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "नमस्ते",
+   "r": "Namaste",
+   "p": "nuh-muh-STAY",
+   "n": "Palms together. Works for hello and goodbye."
+  },
+  "good_morning": {
+   "t": "सुप्रभात",
+   "r": "Suprabhāt",
+   "p": "soo-pruh-BHAHT",
+   "n": "Bookish. Most people just say namaste."
+  },
+  "how_are_you": {
+   "t": "आप कैसे हैं?",
+   "r": "Āp kaise hain?",
+   "p": "ahp KAY-seh hain",
+   "n": "To a woman: āp kaisī hain?"
+  },
+  "my_name_is": {
+   "t": "मेरा नाम ... है",
+   "r": "Merā nām ... hai",
+   "p": "MAY-rah nahm ... hay",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "आपसे मिलकर खुशी हुई",
+   "r": "Āpse milkar khushī huī",
+   "p": "AHP-seh MIL-kar khoo-SHEE hoo-ee",
+   "n": null
+  },
+  "goodbye": {
+   "t": "नमस्ते",
+   "r": "Namaste",
+   "p": "nuh-muh-STAY",
+   "n": "Also फिर मिलेंगे (phir milenge), see you again."
+  },
+  "please": {
+   "t": "कृपया",
+   "r": "Kripayā",
+   "p": "KRIP-yah",
+   "n": "Formal. In speech, adding ji or 'please' is more common."
+  },
+  "thank_you": {
+   "t": "धन्यवाद",
+   "r": "Dhanyavād",
+   "p": "dhun-yuh-VAHD",
+   "n": "In cities, shukriyā or thank you is just as common."
+  },
+  "youre_welcome": {
+   "t": "कोई बात नहीं",
+   "r": "Koī bāt nahīn",
+   "p": "KOH-ee baht nuh-HEEN",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "सुनिए",
+   "r": "Sunie",
+   "p": "soo-nee-YEH",
+   "n": "'Please listen', to get attention."
+  },
+  "sorry": {
+   "t": "माफ़ कीजिए",
+   "r": "Māf kījie",
+   "p": "mahf KEE-jee-yeh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "मुझे यह चाहिए",
+   "r": "Mujhe yah chāhie",
+   "p": "MOO-jheh yeh CHAH-hee-yeh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "एक कॉफ़ी दीजिए",
+   "r": "Ek kŏfī dījie",
+   "p": "ek KOH-fee DEE-jee-yeh",
+   "n": null
+  },
+  "the_bill": {
+   "t": "बिल दीजिए",
+   "r": "Bil dījie",
+   "p": "BIL DEE-jee-yeh",
+   "n": null
+  },
+  "how_much": {
+   "t": "यह कितने का है?",
+   "r": "Yah kitne kā hai?",
+   "p": "yeh KIT-neh kah hay",
+   "n": null
+  },
+  "delicious": {
+   "t": "बहुत स्वादिष्ट!",
+   "r": "Bahut svādisht!",
+   "p": "buh-HOOT swah-DISHT",
+   "n": null
+  },
+  "yes": {
+   "t": "हाँ",
+   "r": "Hān",
+   "p": "HAHN",
+   "n": "Politer: jī hān."
+  },
+  "no": {
+   "t": "नहीं",
+   "r": "Nahīn",
+   "p": "nuh-HEEN",
+   "n": null
+  },
+  "speak_english": {
+   "t": "क्या आप अंग्रेज़ी बोलते हैं?",
+   "r": "Kyā āp angrezī bolte hain?",
+   "p": "kyah ahp un-GRAY-zee BOL-teh hain",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "मुझे समझ नहीं आया",
+   "r": "Mujhe samajh nahīn āyā",
+   "p": "MOO-jheh suh-MUJH nuh-HEEN AH-yah",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "शौचालय कहाँ है?",
+   "r": "Shauchālay kahān hai?",
+   "p": "show-CHAH-lay kuh-HAHN hay",
+   "n": "Asking for the toilet or washroom is just as common."
+  },
+  "help": {
+   "t": "बचाओ!",
+   "r": "Bachāo!",
+   "p": "buh-CHOW",
+   "n": null
+  }
+ }
+}

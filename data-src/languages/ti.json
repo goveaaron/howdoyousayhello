@@ -1,0 +1,59 @@
+{
+ "id": "ti",
+ "name": "Tigrinya",
+ "endonym": "ትግርኛ",
+ "endonym_roman": "Tigrinya",
+ "bcp47": "ti-ER",
+ "script": "Ge'ez (Ethiopic)",
+ "dir": "ltr",
+ "family": "Afro-Asiatic, Semitic",
+ "speakers": "about 10 million",
+ "confidence": "medium",
+ "note": "A cousin of Amharic in the same script. Forms change for men and women.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "ሰላም",
+   "r": "Selam",
+   "p": "seh-LAHM",
+   "n": "'Peace.'"
+  },
+  "how_are_you": {
+   "t": "ከመይ ኣለኻ?",
+   "r": "Kemey aleka?",
+   "p": "keh-MAY ah-leh-KHAH",
+   "n": "To a woman: ከመይ ኣለኺ (kemey aleki)."
+  },
+  "goodbye": {
+   "t": "ደሓን ኩን",
+   "r": "Dehan kun",
+   "p": "deh-HAHN koon",
+   "n": "To a woman: ደሓን ኩኒ (dehan kuni)."
+  },
+  "thank_you": {
+   "t": "የቐንየለይ",
+   "r": "Yekenyeley",
+   "p": "yeh-ken-YEH-lay",
+   "n": null
+  },
+  "sorry": {
+   "t": "ይቕረታ",
+   "r": "Yikreta",
+   "p": "yih-KREH-tah",
+   "n": null
+  },
+  "yes": {
+   "t": "እወ",
+   "r": "Ewe",
+   "p": "uh-WEH",
+   "n": null
+  },
+  "no": {
+   "t": "ኣይፋል",
+   "r": "Ayfal",
+   "p": "eye-FAHL",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "ng",
+ "name": "Oshiwambo (Ndonga)",
+ "endonym": "Oshiwambo",
+ "endonym_roman": null,
+ "bcp47": "ng-NA",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 1.4 million",
+ "confidence": "medium",
+ "note": "The most spoken home language in Namibia. Greetings change through the day.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Wa lala po",
+   "r": null,
+   "p": "wah LAH-lah poh",
+   "n": "Morning hello. Afternoon: Wa uhala po. The reply starts Ee."
+  },
+  "good_morning": {
+   "t": "Wa lala po",
+   "r": null,
+   "p": "wah LAH-lah poh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Kala po nawa",
+   "r": null,
+   "p": "KAH-lah poh NAH-wah",
+   "n": "'Stay well.'"
+  },
+  "thank_you": {
+   "t": "Tangi",
+   "r": null,
+   "p": "TAHN-gee",
+   "n": null
+  },
+  "yes": {
+   "t": "Eeno",
+   "r": null,
+   "p": "EH-noh",
+   "n": null
+  },
+  "no": {
+   "t": "Aawe",
+   "r": null,
+   "p": "AH-weh",
+   "n": null
+  }
+ }
+}

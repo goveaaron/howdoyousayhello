@@ -1,0 +1,210 @@
+[
+  {
+    "code": "LY",
+    "langs": ["ar"],
+    "voice": "ar-LY",
+    "hello": {"t": "السلام عليكم", "r": "As-salamu alaykum", "p": "as-sa-LAH-moo a-LAY-koom", "n": "The standard hello in Libya, for anyone at any hour. Reply: wa alaykum as-salam.", "lang": "ar"},
+    "local": [
+      {"t": "شن حالك؟", "r": "Shin halak?", "p": "shin HAH-lak", "means": "How are you? in Libyan Arabic. To a woman, say shin halik.", "lang": "ar"},
+      {"t": "شن الجو؟", "r": "Shin el-jaw?", "p": "shin el-JOW", "means": "What's up? Literally 'what's the weather?'. Casual, between friends.", "lang": "ar"},
+      {"t": "باهي", "r": "Bahi", "p": "BAH-hee", "means": "Good, fine, OK. You will hear it in almost every Libyan conversation.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands warmly and ask after health and family before anything else. With the opposite sex, wait for a hand to be offered or put yours on your heart.",
+    "tz": "Africa/Tripoli",
+    "reviewed": true
+  },
+  {
+    "code": "MG",
+    "langs": ["mg", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Salama", "r": null, "p": "sa-LAH-ma", "means": "Easy all-purpose hello, understood everywhere and most common on the coasts.", "lang": "mg"},
+      {"t": "Mbola tsara", "r": null, "p": "m-BOO-la TSAH-ra", "means": "Hello in the north, around Diego Suarez and Nosy Be. Literally: still well.", "lang": "mg"},
+      {"t": "Tompoko", "r": null, "p": "TOOM-pook", "means": "Sir or madam. Add it after a hello or a thank you to sound polite.", "lang": "mg"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands lightly and greet the oldest person first. Add tompoko (sir or madam) after your hello, especially with elders.",
+    "tz": "Indian/Antananarivo",
+    "reviewed": true
+  },
+  {
+    "code": "MW",
+    "langs": ["ny", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bho?", "r": null, "p": "BOH", "means": "Slang hi between friends, with a thumbs up. The answer is Bho! Also spelled Bo.", "lang": "ny"},
+      {"t": "Mwaswera bwanji?", "r": null, "p": "mwah-SWEH-rah BWAHN-jee", "means": "Afternoon greeting: how has your day been? Reply: Ndaswera bwino.", "lang": "ny"},
+      {"t": "Odi!", "r": null, "p": "OH-dee", "means": "Called out at a doorway instead of knocking. The answer from inside is Odini!", "lang": "ny"}
+    ],
+    "gesture": "handshake",
+    "tip": "Handshakes are soft and unhurried. Hold your right forearm with your left hand to show respect, and ask Muli bwanji? before any request.",
+    "tz": "Africa/Blantyre",
+    "reviewed": true
+  },
+  {
+    "code": "ML",
+    "langs": ["bm", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "N ba", "r": null, "p": "m-BAH", "means": "A man's answer to any greeting. A woman answers N se (n-SAY).", "lang": "bm"},
+      {"t": "Hɛrɛ sira?", "r": null, "p": "HEH-reh see-RAH", "means": "Morning greeting: did you spend the night in peace? Reply: Hɛrɛ dɔrɔn.", "lang": "bm"},
+      {"t": "I ni baara", "r": null, "p": "ee nee BAH-rah", "means": "Said to anyone at work: 'you and the work'. A hello and a thank you in one.", "lang": "bm"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings are long: ask about health, family and work before anything else. Shake with the right hand, then touch it to your chest.",
+    "tz": "Africa/Bamako",
+    "reviewed": true
+  },
+  {
+    "code": "MR",
+    "langs": ["ar", "fr"],
+    "voice": null,
+    "hello": {"t": "السلام عليكم", "r": "As-salamu alaykum", "p": "as-sa-LAH-moo a-LAY-koom", "n": "The hello for everyone in Mauritania, at any hour. Reply: wa alaykum as-salam.", "lang": "ar"},
+    "local": [
+      {"t": "ياك لاباس؟", "r": "Yak labas?", "p": "yak la-BASS", "means": "Are you well? The Hassaniya opener after salam. Reply: labas, al-hamdu lillah.", "lang": "ar"},
+      {"t": "اشحالك؟", "r": "Ish-halak?", "p": "ish-HAH-lak", "means": "How are you? in Hassaniya Arabic. To a woman: ish-halik?", "lang": "ar"},
+      {"t": "اشطاري؟", "r": "Ish tari?", "p": "ish TAH-ree", "means": "What's new? Reply: ma tari shi (nothing new).", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands lightly and trade several rounds of how-are-you before talking. Men and women rarely touch: put your right hand on your heart instead.",
+    "tz": "Africa/Nouakchott",
+    "reviewed": true
+  },
+  {
+    "code": "MU",
+    "langs": ["mfe", "fr", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Ki manier?", "r": null, "p": "kee man-YAIR", "means": "How are you? The everyday follow-up to Bonzour. Reply: Mo bien.", "lang": "mfe"},
+      {"t": "Korek", "r": null, "p": "ko-REK", "means": "All good, fine, OK. Works as an answer and as a question: Tou korek?", "lang": "mfe"},
+      {"t": "Ki pozision?", "r": null, "p": "kee po-zee-SYON", "means": "What's up? Slang between friends, too casual for elders.", "lang": "mfe"}
+    ],
+    "gesture": "handshake",
+    "tip": "A handshake and Bonzour work with everyone. Friends kiss on both cheeks, French style, and some Hindu Mauritians greet with a namaste. Greet elders first.",
+    "tz": "Indian/Mauritius",
+    "reviewed": true
+  },
+  {
+    "code": "MA",
+    "langs": ["ar", "fr", "zgh"],
+    "voice": "ar-MA",
+    "hello": {"t": "السلام عليكم", "r": "As-salamu alaykum", "p": "as-sa-LAH-moo a-LAY-koom", "n": "The everyday hello in Morocco, in shops, taxis and homes. Friends shorten it to Salam.", "lang": "ar"},
+    "local": [
+      {"t": "لاباس؟", "r": "Labas?", "p": "la-BASS", "means": "How are you? Literally 'no harm?'. Answer: labas, hamdullah.", "lang": "ar"},
+      {"t": "بصحتك", "r": "Bsahtek", "p": "b-SAH-tek", "means": "'To your health': said to someone eating, or after a haircut or the hammam.", "lang": "ar"},
+      {"t": "شكرا بزاف", "r": "Shukran bezzaf", "p": "SHOOK-ran bez-ZAF", "means": "Thanks a lot. Bezzaf (a lot) is everyday Darija, not textbook Arabic.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands lightly, then touch your right hand to your heart. With the opposite sex, wait to see if a hand is offered. Friends of the same sex kiss on both cheeks.",
+    "tz": "Africa/Casablanca",
+    "reviewed": true
+  },
+  {
+    "code": "MZ",
+    "langs": ["pt"],
+    "voice": "pt-PT",
+    "hello": null,
+    "local": [
+      {"t": "Kanimambo", "r": null, "p": "kah-nee-MAHM-boh", "means": "Thank you in Changana, used in Maputo and the south alongside obrigado.", "lang": "pt"},
+      {"t": "Maningue nice", "r": null, "p": "ma-NEEN-ghee NICE", "means": "Really good. Classic Maputo slang: maningue means 'a lot'.", "lang": "pt"},
+      {"t": "Estamos juntos", "r": null, "p": "esh-TAH-moosh ZHOON-toosh", "means": "'We are together.' A warm goodbye, a thank you or a you're welcome.", "lang": "pt"}
+    ],
+    "gesture": "handshake",
+    "tip": "Open with Bom dia, Boa tarde or Boa noite, even for a quick question in a shop. Handshakes are light and unhurried, and people ask after the family.",
+    "tz": "Africa/Maputo",
+    "reviewed": true
+  },
+  {
+    "code": "NA",
+    "langs": ["en", "af", "ng"],
+    "voice": "en-ZA",
+    "hello": null,
+    "local": [
+      {"t": "Howzit", "r": null, "p": "HOW-zit", "means": "Casual hello, shared with South Africa. No real answer needed.", "lang": "en"},
+      {"t": "Lekker", "r": null, "p": "LEK-er", "means": "Nice, good, tasty. An Afrikaans word used all over Namibia, in English too.", "lang": "af"},
+      {"t": "Wa lala po?", "r": null, "p": "wah LAH-lah poh", "means": "Good morning in Oshiwambo. Add meme (ma'am) or tate (sir). The reply is Ee.", "lang": "ng"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say hello and ask How are you? before any request, even at a till. Many use the three-part African handshake; hold your right elbow with your left hand for respect.",
+    "tz": "Africa/Windhoek",
+    "reviewed": true
+  },
+  {
+    "code": "NE",
+    "langs": ["ha", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Lahiya lau", "r": null, "p": "LAH-hee-yah LAOW", "means": "'In good health': the answer to every greeting. Niger says lahiya, Nigeria lafiya.", "lang": "ha"},
+      {"t": "Ina gajiya?", "r": null, "p": "EE-nah gah-JEE-yah", "means": "How is the tiredness? A standard greeting question. Reply: Babu gajiya.", "lang": "ha"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings run long: health, family, work, the heat. Shake with the right hand, then touch it to your chest. In Niamey you will also hear Fofo, the Zarma hello.",
+    "tz": "Africa/Niamey",
+    "reviewed": true
+  },
+  {
+    "code": "NG",
+    "langs": ["en", "ha", "yo"],
+    "voice": "en-NG",
+    "hello": null,
+    "local": [
+      {"t": "How far?", "r": null, "p": "how FAH", "means": "Pidgin for what's up? Reply: I dey. For friends and peers, not for elders.", "lang": "en"},
+      {"t": "Well done", "r": null, "p": "well DUN", "means": "Said in passing to anyone at work. It is a greeting, not praise.", "lang": "en"},
+      {"t": "Kedu?", "r": null, "p": "keh-DOO", "means": "How are you? in Igbo, the everyday hello in the southeast. Reply: Ọ dị mma.", "lang": "ig"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet first and add sir or ma for anyone older. Shake and pass things with the right hand. Yoruba men bow low or prostrate to elders, women kneel or curtsy.",
+    "tz": "Africa/Lagos",
+    "reviewed": true
+  },
+  {
+    "code": "RW",
+    "langs": ["rw", "en", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Mwiriwe", "r": null, "p": "mwee-REE-weh", "means": "Good afternoon and good evening, used from midday on.", "lang": "rw"},
+      {"t": "Amakuru?", "r": null, "p": "ah-mah-KOO-roo", "means": "How are you? Literally 'news?'. Reply: Ni meza (it's good).", "lang": "rw"},
+      {"t": "Bite?", "r": null, "p": "BEE-teh", "means": "What's up? Slang between friends and young people. Reply: Ni byiza.", "lang": "rw"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone present. Touch your left hand to your right forearm to show respect. Close friends hold each other's upper arms in a light embrace.",
+    "tz": "Africa/Kigali",
+    "reviewed": true
+  },
+  {
+    "code": "SN",
+    "langs": ["wo", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Jàmm rekk", "r": null, "p": "JAHM rek", "means": "'Peace only.' The answer to nearly every greeting question.", "lang": "wo"},
+      {"t": "Ana waa kër ga?", "r": null, "p": "AH-na wah KUR ga", "means": "How is the family? Reply: Ñu nga fa (they are there, all is well).", "lang": "wo"},
+      {"t": "Ñoo far", "r": null, "p": "nyoh FAR", "means": "'We are together.' A warm goodbye, or a way to say you are on the same side.", "lang": "wo"}
+    ],
+    "gesture": "handshake",
+    "tip": "Never skip the greeting: shake hands with each person and ask about the family before anything else. Right hand only. Some devout men do not shake women's hands.",
+    "tz": "Africa/Dakar",
+    "reviewed": true
+  },
+  {
+    "code": "SC",
+    "langs": ["crs", "en", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Ki dir?", "r": null, "p": "kee DEER", "means": "What's up? Casual hello between friends. Reply: Mon byen.", "lang": "crs"},
+      {"t": "Konman sava?", "r": null, "p": "kon-MAHN sa-VA", "means": "How are you? The polite follow-up to Bonzour.", "lang": "crs"}
+    ],
+    "gesture": "handshake",
+    "tip": "A handshake, eye contact and Bonzour suit everyone; switch to Bonswar in the evening. Friends and family add a kiss on the cheek.",
+    "tz": "Indian/Mahe",
+    "reviewed": true
+  }
+]

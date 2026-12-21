@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Say It Back · How do you say hello?</title>
+<meta name="description" content="One country at a time, in big white letters on one bright colour. It says hello, you say it back out loud, and only then does it move on to the next phrase.">
+<meta name="theme-color" content="#f35800" id="theme">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f35800'/%3E%3Ctext x='16' y='23' font-family='Arial Black,Arial' font-weight='900' font-size='19' text-anchor='middle' fill='%23fff'%3EHi%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="head">
+    <div class="bar">
+      <a class="brand" href="./" title="howdoyousayhello.com">howdoyousayhello.com</a>
+      <nav class="az notranslate" id="az" translate="no" aria-label="Jump to a letter"></nav>
+      <div class="tools">
+        <button type="button" class="tool tool-lang" id="langBtn" aria-haspopup="dialog" aria-expanded="false" aria-label="The language you speak">
+          <svg class="ic-globe" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+          <svg class="ic-x" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <span id="langBtnLabel">English</span>
+        </button>
+        <button type="button" class="tool" id="mapBtn" aria-haspopup="dialog" aria-expanded="false" aria-label="World map">
+          <svg class="ic-map" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5zM9 4v13.5M15 6.5V20"/></svg>
+          <svg class="ic-x" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Previous country"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="next" aria-label="Next country"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <nav class="ticker" id="ticker" aria-label="Countries, in alphabetical order"><div class="track notranslate" id="track" translate="no"></div></nav>
+    <div class="lang" id="lang"></div>
+    <div class="prog" aria-hidden="true"><i id="prog"></i></div>
+  </header>
+
+  <main class="list" id="list"></main>
+
+  <footer class="ctl">
+    <button type="button" class="go" id="go"><span class="go-ic" aria-hidden="true"></span><span id="goLabel">Start</span></button>
+    <p class="cap" aria-live="polite"><i class="dot" aria-hidden="true"></i><span id="cap"></span></p>
+    <div class="side">
+      <span class="count" id="count"></span>
+      <button type="button" id="again">Again</button>
+      <button type="button" id="skip">Next</button>
+    </div>
+  </footer>
+</div>
+
+<!-- the whole world, flat: hover a country, click it -->
+<section class="map" id="map" hidden aria-label="World map">
+  <svg id="world" role="img" aria-label="A flat map of the world. Click a country to go there."><g id="land"></g></svg>
+  <p class="map-hint" id="mapHint"></p>
+  <div class="map-label" aria-live="polite"><div class="map-hello" id="mapHello"></div><div class="map-name" id="mapName"></div></div>
+  <div class="map-zoom">
+    <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+    <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+  </div>
+</section>
+
+<!-- the language you speak -->
+<section class="picker" id="picker" hidden aria-label="The language you speak">
+  <div class="picker-head">
+    <h2 id="pickTitle">I speak</h2>
+    <input id="pickSearch" type="search" autocomplete="off" spellcheck="false" aria-label="Find a language" placeholder="…">
+  </div>
+  <div class="picker-list notranslate" id="pickList" translate="no"></div>
+</section>
+
+<script src="shared/data/hello-data.js"></script>
+<script src="shared/hello.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

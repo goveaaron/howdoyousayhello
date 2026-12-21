@@ -1,0 +1,178 @@
+[
+  {
+    "code": "FR",
+    "langs": ["fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Salut", "r": null, "p": "sah-LEW", "means": "Hi and bye between friends, family and people your own age.", "lang": "fr"},
+      {"t": "Coucou", "r": null, "p": "koo-KOO", "means": "A playful hey for friends and kids, and how a lot of texts start.", "lang": "fr"},
+      {"t": "Bonne journée", "r": null, "p": "bun zhoor-NAY", "means": "Have a good day. Say it as you leave a shop, café or taxi.", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Bonjour before anything else, in every shop, café and lift. Strangers shake hands; friends do la bise, usually two kisses, though the count varies by region.",
+    "tz": "Europe/Paris",
+    "reviewed": true
+  },
+  {
+    "code": "DE",
+    "langs": ["de"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Moin", "r": null, "p": "MOYN", "means": "The all-day hello in Hamburg and the north. It is not just for mornings.", "lang": "de"},
+      {"t": "Servus", "r": null, "p": "ZEHR-voos", "means": "Hi and bye in Bavaria and the south, between people on first-name terms.", "lang": "de"},
+      {"t": "Na?", "r": null, "p": "NAH", "means": "The shortest hello there is: hey, how are things? Only with friends.", "lang": "de"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands firmly and look people in the eye. Stay with Sie and Herr or Frau plus surname until someone offers you du.",
+    "tz": "Europe/Berlin",
+    "reviewed": true
+  },
+  {
+    "code": "GR",
+    "langs": ["el"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Χαίρετε", "r": "Chérete", "p": "HEH-reh-teh", "means": "Polite hello at any time of day, good for shops and older people.", "lang": "el"},
+      {"t": "Έλα", "r": "Éla", "p": "EH-lah", "means": "Literally 'come'. How Greeks answer the phone to friends, and a casual hey.", "lang": "el"},
+      {"t": "Τα λέμε", "r": "Ta léme", "p": "tah LEH-meh", "means": "See you. The easy goodbye between friends.", "lang": "el"}
+    ],
+    "gesture": "handshake",
+    "tip": "Yia sas is polite or plural, Yia sou is for one friend. Shake hands, and never push an open palm towards someone: that is the moutza, a real insult.",
+    "tz": "Europe/Athens",
+    "reviewed": true
+  },
+  {
+    "code": "HU",
+    "langs": ["hu"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sziasztok", "r": null, "p": "SEE-ah-stohk", "means": "Szia for more than one person. Use it when you greet a group.", "lang": "hu"},
+      {"t": "Csókolom", "r": null, "p": "CHOH-koh-lohm", "means": "Short for 'I kiss your hand'. What children say to adults, and some men to older women.", "lang": "hu"},
+      {"t": "Helló", "r": null, "p": "HEL-loh", "means": "Means hi and, confusingly, bye. Szia works both ways too.", "lang": "hu"}
+    ],
+    "gesture": "handshake",
+    "tip": "Hungarians put the family name first: Kovács Anna. Shake hands with strangers; friends swap two cheek kisses. Many older people still won't clink beer glasses.",
+    "tz": "Europe/Budapest",
+    "reviewed": true
+  },
+  {
+    "code": "IS",
+    "langs": ["is"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Hæ", "r": null, "p": "HIGH", "means": "The everyday hi, said just like English 'hi'. Doubled, Hæ hæ, it is extra friendly.", "lang": "is"},
+      {"t": "Sæll", "r": null, "p": "SIGH-tl", "means": "Warm hello to a man. To a woman it is Sæl, without the final tl sound.", "lang": "is"},
+      {"t": "Takk fyrir síðast", "r": null, "p": "TAHK FIH-rir SEE-thast", "means": "'Thanks for last time'. Said when you meet someone again after a get-together.", "lang": "is"}
+    ],
+    "gesture": "handshake",
+    "tip": "Everyone goes by first name, even the president, because most last names are patronymics, not family names. A handshake and a relaxed Hæ is plenty.",
+    "tz": "Atlantic/Reykjavik",
+    "reviewed": true
+  },
+  {
+    "code": "IE",
+    "langs": ["en", "ga"],
+    "voice": "en-IE",
+    "hello": null,
+    "local": [
+      {"t": "Howya", "r": null, "p": "HOW-yeh", "means": "Casual hello, heard most in Dublin. Not a real question, so just say it back.", "lang": "en"},
+      {"t": "What's the craic?", "r": null, "p": "wots the CRACK", "means": "What's up, any news? Craic is fun and good chat. Answer: not much, yourself?", "lang": "en"},
+      {"t": "Sláinte", "r": null, "p": "SLAWN-cheh", "means": "'Health' in Irish. The toast everyone uses when glasses are raised.", "lang": "ga"}
+    ],
+    "gesture": "handshake",
+    "tip": "'How are you?' is a hello, not a question: say 'Grand, and yourself?' and carry on. On country roads, drivers greet you by lifting a finger off the wheel.",
+    "tz": "Europe/Dublin",
+    "reviewed": true
+  },
+  {
+    "code": "IT",
+    "langs": ["it"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Salve", "r": null, "p": "SAHL-veh", "means": "Neutral hello for when Ciao feels too familiar and Buongiorno too stiff.", "lang": "it"},
+      {"t": "Buonasera", "r": null, "p": "bwoh-nah-SEH-rah", "means": "Good evening, used as hello from mid-afternoon onwards.", "lang": "it"},
+      {"t": "Pronto", "r": null, "p": "PROHN-toh", "means": "'Ready'. How Italians answer the phone, never used face to face.", "lang": "it"}
+    ],
+    "gesture": "handshake",
+    "tip": "Ciao is for friends. With strangers say Buongiorno, then Buonasera from mid-afternoon. Shake hands at first; friends give two light cheek kisses.",
+    "tz": "Europe/Rome",
+    "reviewed": true
+  },
+  {
+    "code": "XK",
+    "langs": ["sq", "sr"],
+    "voice": null,
+    "hello": {"t": "Tung", "r": null, "p": "TOONG", "n": "Short for Tungjatjeta. The casual hi and bye among Kosovo Albanians.", "lang": "sq"},
+    "local": [
+      {"t": "Qysh je?", "r": null, "p": "chewsh YEH", "means": "How are you? in Kosovo's Gheg dialect. Standard Albanian says Si je?", "lang": "sq"},
+      {"t": "Mirëdita", "r": null, "p": "meer-DEE-tah", "means": "Good day. The polite hello for shops, elders and people you don't know.", "lang": "sq"}
+    ],
+    "gesture": "handshake",
+    "tip": "A firm handshake, then a string of how-are-yous about you and your family. Greet in Albanian, but use Serbian (Dobar dan) in Serb-majority places like North Mitrovica.",
+    "tz": "Europe/Belgrade",
+    "reviewed": true
+  },
+  {
+    "code": "LV",
+    "langs": ["lv"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Čau", "r": null, "p": "CHOW", "means": "Hi and bye among friends, from Italian ciao. Too familiar for older strangers.", "lang": "lv"},
+      {"t": "Labdien", "r": null, "p": "lahb-DYEN", "means": "Good day. The polite hello in shops, cafés and with people you don't know.", "lang": "lv"},
+      {"t": "Visu labu", "r": null, "p": "VIH-soo LAH-boo", "means": "'All the best'. A friendly goodbye that works with anyone.", "lang": "lv"}
+    ],
+    "gesture": "handshake",
+    "tip": "Sveiki works for anyone; one friend is Sveiks (a man) or Sveika (a woman). Shake hands briefly with eye contact, never across a doorway: that is said to bring bad luck.",
+    "tz": "Europe/Riga",
+    "reviewed": true
+  },
+  {
+    "code": "LI",
+    "langs": ["de"],
+    "voice": "de-CH",
+    "hello": {"t": "Hoi", "r": null, "p": "HOY", "n": "The everyday hello in Liechtenstein's Alemannic dialect, heard all day long.", "lang": "de"},
+    "local": [
+      {"t": "Hoi zemma", "r": null, "p": "hoy TSEH-mah", "means": "Hi everyone, for a group: zemma means 'together'. To one person it is Hoi du.", "lang": "de"}
+    ],
+    "gesture": "handshake",
+    "tip": "People say Hoi to almost everyone here, even walking into a shop. In formal settings use Guten Tag, shake hands and look people in the eye.",
+    "tz": "Europe/Vaduz",
+    "reviewed": true
+  },
+  {
+    "code": "LT",
+    "langs": ["lt"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Laba diena", "r": null, "p": "lah-BAH dyeh-NAH", "means": "Good day. The polite hello for shops, offices and strangers.", "lang": "lt"},
+      {"t": "Sveiki", "r": null, "p": "svay-KEE", "means": "Neutral hello to a group, or a polite one to a single person.", "lang": "lt"},
+      {"t": "Iki", "r": null, "p": "ih-KEE", "means": "Casual bye, short for iki pasimatymo, 'until we meet'.", "lang": "lt"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands firmly with eye contact, but never across a doorway: it is considered bad luck. Laba diena is for strangers, Labas for friends.",
+    "tz": "Europe/Vilnius",
+    "reviewed": true
+  },
+  {
+    "code": "LU",
+    "langs": ["lb", "fr", "de"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bonjour", "r": null, "p": "bohn-ZHOOR", "means": "French hello. Handy in shops and restaurants, where many staff commute from France.", "lang": "fr"},
+      {"t": "Villmools Merci", "r": null, "p": "FIL-mohls MEHR-see", "means": "Thanks a lot. Merci is Luxembourgish too, stressed on the first syllable.", "lang": "lb"}
+    ],
+    "gesture": "handshake",
+    "tip": "Moien works at any time of day. Shop staff often answer in French, so Bonjour is fine too. Strangers shake hands; friends give three light cheek kisses.",
+    "tz": "Europe/Luxembourg",
+    "reviewed": true
+  }
+]

@@ -1,0 +1,333 @@
+# Americas and Pacific languages, then the 43 country records the agents did not reach.
+# Written by the main agent, not independently reviewed.
+=ht|Haitian Creole|Kreyòl ayisyen||ht-HT|Latin|ltr|French-based creole|about 12 million|medium|French vocabulary with its own grammar and spelling. Every letter is pronounced.
+h|Bonjou|bon-ZHOO|Until midday. After that: Bonswa.
+gm|Bonjou|bon-ZHOO
+hay|Kijan ou ye?|kee-ZHAHN oo YEH|Casual: Sak pase? Answer: N ap boule.
+mn|Mwen rele ...|mwen reh-LEH ...
+ntm|Mwen kontan rankontre ou|mwen kon-TAHN rahn-kon-TREH oo
+bye|Orevwa|oh-reh-VWAH|Casual: Babay.
+pls|Souple|soo-PLEH
+ty|Mèsi|meh-SEE
+yw|Padekwa|pah-deh-KWAH
+exc|Eskize m|es-kee-ZEH m
+sry|Mwen regrèt sa|mwen reh-GRET sah
+like|Mwen ta renmen sa a|mwen tah ren-MEN sah ah
+cof|Yon kafe, souple|yon kah-FEH soo-PLEH
+much|Konbyen sa koute?|kon-BYEN sah koo-TEH
+del|Li bon anpil!|lee BON ahn-PEEL
+chr|Sante!|sahn-TEH
+yes|Wi|WEE
+no|Non|NOHN
+eng|Èske ou pale angle?|ES-keh oo pah-LEH ahn-GLEH
+und|Mwen pa konprann|mwen pah kon-PRAHN
+wc|Kote twalèt la ye?|koh-TEH twah-LET lah yeh
+help|Anmwe!|ahn-MWEH
+
+=gn|Guarani (Paraguay)|Avañe'ẽ||gn-PY|Latin|ltr|Tupian|about 6.5 million|medium|Spoken by most Paraguayans, usually mixed with Spanish. The apostrophe is a catch in the throat, and ch is said sh.
+h|Mba'éichapa|mbah-eh-ee-SHAH-pah|'How are you?' is the hello. Answer: Iporã.
+hay|Mba'éichapa reiko?|mbah-eh-ee-SHAH-pah ray-KOH
+mn|Che réra ...|sheh REH-rah ...
+bye|Jajoecha peve|jah-joh-eh-SHAH peh-VEH|'Until we see each other.'
+ty|Aguyje|ah-gwee-JEH
+yes|Heẽ|heh-EH
+no|Nahániri|nah-HAH-nee-ree
+
+=qu|Quechua (Southern / Cusco)|Runa Simi||qu-PE|Latin|ltr|Quechuan|about 8 million|medium|The language of the Inca empire, still spoken across the Andes. Only three vowels: a, i, u.
+h|Rimaykullayki|ree-my-kool-YAI-kee|Formal. Everyday: Allillanchu? Are you well?
+hay|Allillanchu?|ah-yee-YAHN-choo|Answer: Allillanmi.
+mn|Sutiymi ...|soo-TEE-mee ...
+bye|Tupananchiskama|too-pah-nahn-chees-KAH-mah|'Until we meet again.'
+ty|Sulpayki|sool-PAI-kee|Also Añay.
+much|Hayk'an?|HAI-kahn
+yes|Arí|ah-REE
+no|Manan|MAH-nahn
+
+=ay|Aymara|Aymar aru||ay-BO|Latin|ltr|Aymaran|about 2 million|medium|Spoken around Lake Titicaca. Its speakers picture the past in front of them and the future behind.
+h|Kamisaki|kah-mee-SAH-kee|'How are you?' is the hello. Answer: Waliki.
+hay|Kamisaki?|kah-mee-SAH-kee
+ty|Yuspajara|yoos-pah-HAH-rah
+bye|Jakisiñkama|hah-kee-seen-KAH-mah|'Until we meet.'
+yes|Jisa|HEE-sah
+no|Janiwa|hah-NEE-wah
+
+=jam|Jamaican Patois|Patwa||en-JM|Latin|ltr|English-based creole|about 3 million|medium|English is official, Patois is what you hear. Don't put it on: a real Wah gwaan is plenty.
+h|Wah gwaan|wah GWAHN|'What's going on?' Answer: Mi deh yah, I'm here.
+gm|Mawnin|MAW-nin
+mn|Mi name ...|mee NAYM ...
+bye|Likkle more|LIK-ul MOR|'See you in a little while.'
+ty|Tanks|TANGKS|Or Respect, with a fist bump.
+yes|Yeah man|YAH mahn
+no|No sah|noh SAH
+
+=srn|Sranan Tongo (Suriname)|Sranantongo||srn-SR|Latin|ltr|English-based creole|about 500,000, most as a second language|medium|Dutch is official, Sranan is what the whole country shares on the street.
+h|Fa waka?|fah WAH-kah|'How's it going?' Answer: A e go. Also Odi.
+hay|Fa yu tan?|fah yoo TAHN|Answer: Mi de bun.
+mn|Mi nen na ...|mee NEN nah ...
+bye|Mi e go|mee eh GOH|'I'm off.' Also Adyosi.
+ty|Grantangi|grahn-TAHN-gee
+yes|Ai|EYE
+no|Nono|NOH-noh
+
+=mi|Maori|Te Reo Māori||mi-NZ|Latin|ltr|Austronesian, Polynesian|about 190,000 speakers|medium|A line over a vowel means hold it longer. Wh is said f, and ng is the sound in singer.
+h|Kia ora|kee-ah OR-ah|Hello, thanks and cheers in one. Formal, to one person: Tēnā koe.
+gm|Mōrena|MAW-reh-nah|Also Ata mārie.
+hay|Kei te pēhea koe?|kay teh PEH-heh-ah kweh|Answer: Kei te pai.
+mn|Ko ... tōku ingoa|koh ... TAW-koo ING-aw-ah
+bye|Ka kite anō|kah KEE-teh ah-NAW|'See you again.' To someone leaving: Haere rā.
+pls|Koa|KOH-ah|Goes after the request.
+ty|Kia ora|kee-ah OR-ah|Also Ngā mihi.
+exc|Aroha mai|ah-ROH-hah my|Also 'sorry'.
+sry|Aroha mai|ah-ROH-hah my
+del|Reka!|REH-kah
+yes|Āe|EYE
+no|Kāo|KAH-aw
+wc|Kei hea te wharepaku?|kay HEH-ah teh FAH-reh-pah-koo
+
+=sm|Samoan|Gagana Sāmoa||sm-WS|Latin|ltr|Austronesian, Polynesian|about 500,000|medium|G is said ng. The apostrophe is a small catch in the throat.
+h|Tālofa|tah-LOH-fah|Fuller: Tālofa lava. Casual: Mālō.
+hay|O ā mai 'oe?|oh AH my oh-eh|Answer: Manuia, fa'afetai.
+mn|O lo'u igoa o ...|oh LOH-oo ee-NGOH-ah oh ...
+bye|Tōfā|toh-FAH|Fuller: Tōfā soifua.
+pls|Fa'amolemole|fah-ah-moh-leh-MOH-leh
+ty|Fa'afetai|fah-ah-feh-TAI
+exc|Tulou|too-LOH|Said as you pass in front of someone.
+chr|Manuia!|mah-noo-EE-ah
+yes|Ioe|ee-OH-eh
+no|Leai|leh-AI
+
+=to|Tongan|Lea faka-Tonga||to-TO|Latin|ltr|Austronesian, Polynesian|about 190,000|medium|The apostrophe is a catch in the throat, and it counts as a letter.
+h|Mālō e lelei|mah-LOH eh leh-LAY
+hay|Fēfē hake?|feh-FEH HAH-keh|Answer: Sai pē, mālō.
+mn|Ko hoku hingoa ko ...|koh HOH-koo hee-NGOH-ah koh ...
+bye|'Alu ā|AH-loo ah|To someone leaving. The one leaving says Nofo ā.
+pls|Kātaki|KAH-tah-kee|Also 'excuse me'.
+ty|Mālō|mah-LOH|Stronger: Mālō 'aupito.
+exc|Tulou|too-LOH|Said as you pass in front of someone.
+yes|'Io|EE-oh
+no|'Ikai|ee-KAI
+
+=fj|Fijian|Vosa Vakaviti||fj-FJ|Latin|ltr|Austronesian, Oceanic|about 650,000|medium|Spelling surprises: b is mb, d is nd, c is th, g is ng and q is ngg. So Bula starts with a hum.
+h|Bula|MBOO-lah|'Life.' Fuller: Bula vinaka.
+gm|Yadra|YAHN-drah
+hay|Vakacava tiko?|vah-kah-THAH-vah TEE-koh|Answer: Bulabula vinaka.
+bye|Moce|MOH-theh|Also 'good night'.
+pls|Kerekere|keh-reh-KEH-reh
+ty|Vinaka|vee-NAH-kah|Stronger: Vinaka vakalevu.
+exc|Tulou|too-LOH
+yes|Io|EE-oh
+no|Sega|SENG-ah
+
+=tvl|Tuvaluan|Te Gana Tuvalu||tvl-TV|Latin|ltr|Austronesian, Polynesian|about 13,000|medium|A small Polynesian language close to Samoan. G is said ng.
+h|Tālofa|tah-LOH-fah
+ty|Fakafetai|fah-kah-feh-TAI
+bye|Tōfā|toh-FAH
+pls|Fakamolemole|fah-kah-moh-leh-MOH-leh
+yes|Ao|AH-oh
+no|Ikai|ee-KAI
+
+=tpi|Tok Pisin (Papua New Guinea)|Tok Pisin||tpi-PG|Latin|ltr|English-based creole|about 4 million|medium|The bridge between Papua New Guinea's 800 languages. Read it aloud and the English roots appear.
+h|Gude|goo-DEH|From 'good day'. Also Halo.
+gm|Moning|MOH-ning|Fuller: Moning tru.
+hay|Yu stap gut?|yoo stahp GOOT|Answer: Mi stap gut.
+mn|Nem bilong mi ...|nem bee-LONG mee ...
+bye|Lukim yu|LOOK-im yoo|Fuller: Lukim yu bihain.
+pls|Plis|PLEES
+ty|Tenkyu|TENK-yoo|Stronger: Tenkyu tru.
+exc|Sori|SOH-ree
+sry|Sori|SOH-ree|Stronger: Sori tru.
+like|Mi laikim dispela|mee LAIK-im DIS-peh-lah
+cof|Wanpela kopi, plis|WAHN-peh-lah KOH-pee plees
+much|Em i hamas?|em ee hah-MAHS
+del|Em i swit!|em ee SWEET
+yes|Yes|YES
+no|Nogat|noh-GAHT
+eng|Yu save tok Inglis?|yoo SAH-veh tok ING-glis
+und|Mi no save|mee noh SAH-veh
+help|Halivim mi!|hah-LEE-vim mee
+
+=bi|Bislama (Vanuatu)|Bislama||bi-VU|Latin|ltr|English-based creole|about 250,000|medium|An English-based pidgin shared across Vanuatu's 80 islands. 'Blong' (belong) does a lot of work.
+h|Halo|hah-LOH
+gm|Gud moning|good MOH-ning
+hay|Olsem wanem?|OL-sem WAH-nem|Answer: I gud nomo.
+mn|Nem blong mi ...|nem blong mee ...
+bye|Tata|tah-TAH|Also Lukim yu.
+pls|Plis|PLEES
+ty|Tangkyu tumas|TANK-yoo too-MAHS
+exc|Skiusmi|SKYOOS-mee
+sry|Sore|SOH-reh
+like|Mi wantem hemia|mee WAHN-tem HEM-yah
+much|Hamas long hemia?|hah-MAHS long HEM-yah
+del|I gud tumas!|ee GOOD too-MAHS
+yes|Yes|YES
+no|No|NOH
+und|Mi no save|mee noh SAH-veh
+
+=pis|Solomon Islands Pijin|Pijin||pis-SB|Latin|ltr|English-based creole|about 550,000|medium|A sister of Tok Pisin and Bislama, shared across the Solomons' 70 languages.
+h|Halo|hah-LOH
+gm|Gud moning|good MOH-ning
+hay|Hao nao iu?|how now YOO|Answer: Mi oraet nomoa.
+mn|Nem blong mi ...|nem blong mee ...
+bye|Lukim iu|LOOK-im yoo
+pls|Plis|PLEES
+ty|Tanggio tumas|TANG-gee-oh too-MAHS
+sry|Sore|SOH-reh
+yes|Ia|ee-AH
+no|Nomoa|noh-MOH-ah
+
+=gil|Kiribati (Gilbertese)|Taetae ni Kiribati||gil-KI|Latin|ltr|Austronesian, Micronesian|about 120,000|medium|Ti is said s, which is why Kiribati is pronounced KIRR-ee-bass.
+h|Mauri|MOW-ree|'Be well.' Fuller: Ko na mauri.
+hay|Ko uara?|koh WAH-rah|Answer: I marurung.
+ty|Ko rabwa|koh RAHB-wah
+bye|Ti a boo|sah BOH|'We will meet.' Often written Tia bo.
+yes|Eng|ENG
+no|Tiaki|see-AH-kee
+
+=mh|Marshallese|Kajin M̧ajeļ||mh-MH|Latin|ltr|Austronesian, Micronesian|about 55,000|medium|One word, Iọkwe, means hello, goodbye and love.
+h|Iọkwe|YAHK-way|Hello, goodbye and love. Usually written Yokwe.
+ty|Koṃṃool|kom-MOOL|Stronger: Koṃṃool tata.
+bye|Bar lo eok|bar loh YOK|'See you again.'
+yes|Aet|eye-ET
+no|Jaab|JAHB
+
+=pau|Palauan|Tekoi er a Belau||pau-PW|Latin|ltr|Austronesian|about 17,000|medium|Ch is written but said as a catch in the throat, so Alii is close to how it looks.
+h|Alii|ah-LEE
+hay|Ke ua ngerang?|keh wah ngeh-RAHNG
+ty|Sulang|soo-LAHNG|Stronger: Ke kmal mesaul.
+bye|Mechikung|meh-ee-KOONG
+yes|Choi|OY
+no|Ng diak|ng dee-AHK
+
+=na|Nauruan|Dorerin Naoero||na-NR|Latin|ltr|Austronesian, Micronesian|about 9,000|low|Spoken by almost nobody outside Nauru. Only a few well-attested words are given here.
+h|Ekamawir omo|eh-kah-mah-WEER OH-moh
+ty|Tubwa|TOOB-wah
+bye|Tarawong|tah-rah-WONG
+
+=chk|Chuukese (Micronesia)|Chuuk||chk-FM|Latin|ltr|Austronesian, Micronesian|about 50,000|medium|The most spoken of the Federated States' languages. Each of the four states has its own.
+h|Ran annim|rahn ahn-NEEM|'Good day.' Morning: Neesor annim.
+ty|Kinisou|kee-nee-SOW|Stronger: Kinisou chapur.
+bye|Kene nom|keh-neh NOM|'You stay', said by the one leaving.
+
+# ---------------------------------------------------------------- countries
+@MT|mt,en||handshake|Europe/Malta|Everyone switches between Maltese and English mid-sentence, so either works. Handshake for strangers, two cheek kisses once you are friends.
++Mela||MEH-lah|The all-purpose filler: so, well, of course, right then.|mt
+@MD|ro,ru||handshake|Europe/Chisinau|Shake hands on meeting, men especially. As a guest you will be offered house wine, and the first glass is hard to refuse.
++Noroc||noh-ROHK|'Luck.' A casual hi and the toast.|ro
+@MC|fr||handshake|Europe/Monaco|French manners apply: say Bonjour first, always. Shake hands with strangers; cheek kisses are for people you know.
+@ME|cnr||handshake|Europe/Podgorica|A firm handshake and eye contact. Friends kiss three times on alternating cheeks. Expect to be offered coffee or rakija.
++Ćao||CHOW|Casual hi and bye.|cnr
+@NL|nl||handshake|Europe/Amsterdam|Shake hands and say your name. Friends kiss three times on alternating cheeks. Being direct is polite here.
+!Hoi||HOY|Casual hi, used with almost everyone. Hallo is a notch more neutral.|nl
++Doei||DOO-ee|The cheerful everyday bye.|nl
++Gezellig||khuh-ZEL-ikh|Cosy, good company, a nice time. The highest praise for an evening.|nl
+@MK|mk,sq||handshake|Europe/Skopje|Handshake with eye contact. Friends kiss on the cheek. In the west of the country you will hear Albanian as often as Macedonian.
++Што има?|Što ima?|shtoh EE-mah|What's up? Casual, between friends.|mk
+@NO|no||handshake|Europe/Oslo|A brief, firm handshake and first names for everyone, the boss included. Small talk with strangers is rare, so quiet is not coldness.
++Takk for sist||tahk for SIST|'Thanks for last time.' Said when you meet someone again.|no
++Ha det||HAH deh|The everyday bye.|no
+@PL|pl||handshake|Europe/Warsaw|Shake hands with everyone on arriving and leaving. Use Pan or Pani with strangers until invited to first names.
++Cześć||CHESHCH|Hi and bye among friends.|pl
++Na zdrowie||nah ZDROH-vyeh|Cheers, and bless you after a sneeze.|pl
+@PT|pt|pt-PT|handshake|Europe/Lisbon|Handshake for strangers, two cheek kisses between friends. Greet by time of day: Bom dia, Boa tarde, Boa noite.
++Tudo bem?||TOO-doo BENG|All good? The casual follow-up to any hello.|pt
++Boa tarde||BOH-ah TARD|Good afternoon, the hello from lunch until dark.|pt
+@RO|ro||handshake|Europe/Bucharest|Shake hands firmly. Older men may still greet a woman with Sărut mâna, 'I kiss your hand'.
++Salut||sah-LOOT|Casual hi.|ro
++Servus||SEHR-voos|Hi and bye in Transylvania.|ro
++Noroc||noh-ROHK|'Luck.' The toast.|ro
+@RU|ru||handshake|Europe/Moscow|Firm handshake, but never across a doorway: step in first. Smiling at strangers is unusual; warmth comes once you know each other.
++Привет|Privet|pree-VYET|Hi, for friends and people your age.|ru
++Пока|Poka|pah-KAH|Bye, casual.|ru
+@SM|it||handshake|Europe/San_Marino|Italian manners: Buongiorno to strangers until afternoon, then Buonasera. Handshake first, two cheek kisses with friends.
+!Buongiorno||bwon-JOR-noh|The right hello for strangers until mid-afternoon. Ciao is for friends.|it
+@RS|sr||handshake|Europe/Belgrade|Handshake with eye contact. Friends kiss three times on alternating cheeks. Both alphabets are in use, so signs may be in either.
++Ћао|Ćao|CHOW|Casual hi and bye.|sr
++Где си?|Gde si?|gdeh see|'Where are you?' It really means hey, what's up.|sr
+@SL|kri,en||handshake|Africa/Freetown|Greet before anything else and ask after the person. A handshake often ends with a touch to your own chest.
++Aw di bɔdi?||ow dee BAW-dee|'How's the body?' The everyday how are you.|kri
+@SK|sk||handshake|Europe/Bratislava|Shake hands with everyone, look them in the eye, and say Dobrý deň to strangers. Shoes come off at the door in homes.
++Ahoj||AH-hoy|Hi and bye with friends.|sk
++Na zdravie||nah ZDRAH-vyeh|Cheers.|sk
+@SI|sl||handshake|Europe/Ljubljana|Handshake and eye contact. Say Dober dan when you pass hikers on a trail or walk into a small shop.
++Dober dan||DOH-ber DAHN|The polite hello for strangers and shops.|sl
++Na zdravje||nah ZDRAHV-yeh|Cheers.|sl
+@SO|so,ar||hand_on_heart|Africa/Mogadishu|Men shake hands with men, women with women. Across genders, put your hand on your chest instead. Always ask for someone's news.
++Iska warran?||IS-kah WAR-rahn|'Tell me your news.' The everyday how are you.|so
++Nabad||NAH-bahd|'Peace.' A short hello, and the answer to most greetings.|so
+@ZA|en,zu,af|en-ZA|handshake|Africa/Johannesburg|Eleven official languages, so hellos mix freely. The handshake often has three parts: shake, grip thumbs, shake again.
+!Howzit||HOW-zit|The all-purpose South African hello. Just say Howzit back.|en
++Sawubona||sah-woo-BOH-nah|'I see you.' The Zulu hello.|zu
++Lekker||LEK-er|Nice, good, tasty. Afrikaans, used by everyone.|af
++Sharp sharp||SHAHP shahp|All good, okay, bye.|en
+@SS|en,ar||handshake|Africa/Juba|Handshakes are long and warm, sometimes after a touch to the shoulder. Ask about family and health before any business.
+@ES|es,ca|es-ES|cheek_kiss|Europe/Madrid|Two kisses, right cheek first, between women and between a man and a woman. Men shake hands or hug. Dinner is at nine or later.
++Buenas||BWEH-nahs|Short all-day hello for shops and bars.|es
++¿Qué tal?||keh TAHL|How's things? Hello and how are you in one.|es
++Vale||BAH-leh|Okay. You will hear it constantly.|es
+@SD|ar||handshake|Africa/Khartoum|Greetings are long: a handshake, a pat on the shoulder, and several rounds of asking after health and family.
+!السلام عليكم|As-salāmu alaykum|ahs-sah-LAH-moo ah-LAY-koom|'Peace be upon you.' Reply: wa alaykum as-salām.|ar
++تمام|Tamām|tah-MAHM|Fine, all good. The stock answer to how are you.|ar
+@SE|sv||handshake|Europe/Stockholm|A quick handshake and first names for everyone. Take your shoes off indoors, and say tack often.
++Tjena||SHEH-nah|Casual hey.|sv
++Fika||FEE-kah|Coffee, something sweet and a proper break. An institution.|sv
+@CH|de,fr,it|de-CH|handshake|Europe/Zurich|Four languages, so the hello changes by region. Shake hands and say names; friends do three cheek kisses. Be on time.
+!Grüezi||GROO-eh-tsee|The Swiss German hello to strangers. In Bern: Grüessech.|de
++Merci vilmal||MAIR-see FEEL-mahl|Thanks a lot, Swiss German style.|de
++Salut||sah-LEW|Hi and bye in the French-speaking part.|fr
++Ciao||CHOW|Hi and bye in Ticino, and often elsewhere too.|it
+@ST|pt||handshake|Africa/Sao_Tome|Unhurried is the rule. Shake hands, ask how someone is, and wait for the full answer.
++Leve-leve||LEH-veh LEH-veh|'Easy, easy.' The island answer to how are you, and a way of life.|pt
+@TW|zht|zh-TW|nod|Asia/Taipei|A nod and a smile, or a light handshake. Hand things over with both hands. 'Have you eaten?' is a friendly hello.
++哩賀|Lí-hó|lee HOH|Hello in Taiwanese Hokkien.|zht
+@TJ|tg,ru||hand_on_heart|Asia/Dushanbe|Men shake hands with the right hand, left hand on the heart. With women, a hand on the heart and a nod unless she offers hers.
+@TZ|sw,en|sw-TZ|handshake|Africa/Dar_es_Salaam|Greetings are long and they matter. Handshakes linger. To anyone older say Shikamoo, and they answer Marahaba.
++Mambo||MAHM-boh|Casual hi among the young. Answer: Poa, cool.|sw
++Shikamoo||shee-kah-MOH|Respectful hello to an elder. The reply is Marahaba.|sw
++Karibu||kah-REE-boo|Welcome. You will hear it everywhere.|sw
+@TH|th||wai|Asia/Bangkok|Press your palms together at chest height and dip your head: the wai. The younger person goes first. Never touch anyone's head.
++หวัดดี|Watdi|waht-DEE|Short, casual hello among friends.|th
++กินข้าวหรือยัง|Kin khao rue yang?|gin KOW ruh yahng|'Have you eaten yet?' A caring hello.|th
+@TL|tet,pt||handshake|Asia/Dili|A soft handshake, then often a hand to the chest. Greet by time of day: Bondia, Botarde, Bonoite.
+!Bondia||bon-DEE-ah|Good morning. From midday Botarde, after dark Bonoite.|tet
+@TG|fr,ee||handshake|Africa/Lome|Shake hands with everyone present; friends finish with a finger snap. Ask after health and family before anything else.
++Woezɔ||way-ZOH|'Welcome' in Ewe. The answer is Yoo.|ee
+@TN|ar,fr|ar-TN|handshake|Africa/Tunis|Handshake, then a hand to the heart. Friends kiss on both cheeks. Tunisian Arabic is mixed with French, so Bonjour works too.
+!عسلامة|Aslāma|ahs-LEH-mah|The Tunisian hello.|ar
++يعيشك|Yaishek|yah-EESH-ek|'May He give you life.' Tunisian for thank you and please.|ar
++بسلامة|Bislāma|bis-LEH-mah|Goodbye, 'in safety'.|ar
+@TM|tk,ru||handshake|Asia/Ashgabat|Men shake hands, sometimes with both hands. Wait for a woman to offer hers. Elders are greeted first.
+@TR|tr||handshake|Europe/Istanbul|Handshake for strangers, a kiss on each cheek for friends. Tea is offered almost everywhere, and accepting it is the polite thing.
++Selam||seh-LAHM|Casual hi.|tr
++Kolay gelsin||koh-LAI gel-SEEN|'May it come easy.' Said to anyone at work, as hello or goodbye.|tr
++Afiyet olsun||ah-fee-YET ol-SOON|Enjoy your meal. Said before, during and after.|tr
+@UG|en,lg,sw|en-UG|handshake|Africa/Kampala|Handshakes are long, and people may keep hold of your hand as you talk. Always greet and ask how someone is before a request.
++Oli otya?||oh-lee OH-tyah|How are you? The Luganda hello. Answer: Gyendi.|lg
++Weebale||weh-BAH-leh|Thank you in Luganda.|lg
+@UA|uk||handshake|Europe/Kyiv|Firm handshake, never across a doorway. Bring an odd number of flowers if invited home: even numbers are for funerals.
++Привіт|Pryvit|prih-VEET|Hi, for friends.|uk
++Слава Україні|Slava Ukraini|SLAH-vah oo-krah-YEE-nee|'Glory to Ukraine.' A greeting and salute. The reply: Heroiam slava.|uk
+@AE|ar,en|ar-AE|handshake|Asia/Dubai|Men shake hands gently and for a long time. Wait for a woman to offer her hand first; otherwise put yours on your heart.
+!السلام عليكم|As-salāmu alaykum|ahs-sah-LAH-moo ah-LAY-koom|'Peace be upon you.' Reply: wa alaykum as-salām.|ar
++هلا|Hala|HAH-lah|Casual hi all over the Gulf.|ar
++شحالك؟|Shahālak?|shah-HAH-lahk|How are you? Emirati style. To a woman: shahālich.|ar
+@GB|en|en-GB|handshake|Europe/London|A light handshake when you first meet, then usually nothing. 'Alright?' is a hello, not a question: say 'Alright' back.
++Alright?||awl-RYT|Hello. No real answer expected.|en
++Cheers||CHEERZ|Thanks, bye, and the toast.|en
++Ta||TAH|Thanks, casual.|en
+@UZ|uz,ru||hand_on_heart|Asia/Tashkent|Men shake hands with the right hand, left hand over the heart. With women, a hand on the heart and a small bow.
++Yaxshimisiz?||yahkh-shee-MEE-siz|'Are you well?' It follows every hello.|uz
+@VA|it,la||handshake|Europe/Vatican|Italian is the working language, Latin the official one. Handshake, and Buongiorno until afternoon, then Buonasera.
+!Buongiorno||bwon-JOR-noh|The right hello for strangers until mid-afternoon.|it
++Pax vobiscum||pahks voh-BEES-koom|'Peace be with you' in Latin.|la
+@VN|vi||nod|Asia/Ho_Chi_Minh|A slight bow or nod, a handshake between men. Greet the oldest person first. People are addressed by age: anh, chị, em, cô, chú.
++Chào anh||chow AHN|Hello to a man a bit older than you. To a woman: Chào chị.|vi
++Ăn cơm chưa?||ahn kuhm CHOO-ah|'Have you eaten yet?' A warm everyday hello.|vi
+@YE|ar||handshake|Asia/Aden|Men shake hands and may touch cheeks. Do not offer your hand to a woman unless she does first. Use the right hand for everything.
+!السلام عليكم|As-salāmu alaykum|ahs-sah-LAH-moo ah-LAY-koom|'Peace be upon you.' Reply: wa alaykum as-salām.|ar
++كيف حالك؟|Kayf hālak?|kayf HAH-lahk|How are you? To a woman: kayf hālik.|ar
+@ZM|en,bem,ny|en-ZM|handshake|Africa/Lusaka|Shake hands while supporting your right elbow with your left hand, a sign of respect. Ask 'How are you?' and wait for the answer.
++Muli shani?||MOO-lee SHAH-nee|How are you? Bemba, the hello of Lusaka and the Copperbelt.|bem
++Muli bwanji?||MOO-lee BWAHN-jee|How are you? Nyanja, heard across the capital and the east.|ny
+@ZW|sn,nd,en||handshake|Africa/Harare|Shake hands, then a soft clap as thanks or respect: women with cupped hands, men with flat palms. Always ask how someone is.
++Makadii?||mah-kah-DEE|How are you? The respectful Shona follow-up.|sn
++Salibonani||sah-lee-boh-NAH-nee|Hello in Ndebele, the language of Bulawayo and the south-west.|nd

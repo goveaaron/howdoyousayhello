@@ -1,0 +1,59 @@
+{
+ "id": "jam",
+ "name": "Jamaican Patois",
+ "endonym": "Patwa",
+ "endonym_roman": null,
+ "bcp47": "en-JM",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "English-based creole",
+ "speakers": "about 3 million",
+ "confidence": "medium",
+ "note": "English is official, Patois is what you hear. Don't put it on: a real Wah gwaan is plenty.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Wah gwaan",
+   "r": null,
+   "p": "wah GWAHN",
+   "n": "'What's going on?' Answer: Mi deh yah, I'm here."
+  },
+  "good_morning": {
+   "t": "Mawnin",
+   "r": null,
+   "p": "MAW-nin",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Mi name ...",
+   "r": null,
+   "p": "mee NAYM ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Likkle more",
+   "r": null,
+   "p": "LIK-ul MOR",
+   "n": "'See you in a little while.'"
+  },
+  "thank_you": {
+   "t": "Tanks",
+   "r": null,
+   "p": "TANGKS",
+   "n": "Or Respect, with a fist bump."
+  },
+  "yes": {
+   "t": "Yeah man",
+   "r": null,
+   "p": "YAH mahn",
+   "n": null
+  },
+  "no": {
+   "t": "No sah",
+   "r": null,
+   "p": "noh SAH",
+   "n": null
+  }
+ }
+}

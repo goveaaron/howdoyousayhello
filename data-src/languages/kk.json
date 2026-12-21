@@ -1,0 +1,125 @@
+{
+ "id": "kk",
+ "name": "Kazakh",
+ "endonym": "Қазақ тілі",
+ "endonym_roman": "Qazaq tili",
+ "bcp47": "kk-KZ",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Turkic",
+ "speakers": "about 14 million",
+ "confidence": "medium",
+ "note": "Russian is widely spoken too, but Kazakh is the language of the heart. Stress falls on the last syllable.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Сәлеметсіз бе",
+   "r": "Sälemetsiz be",
+   "p": "sa-leh-met-SIZ beh",
+   "n": "Polite. Casual: Сәлем (sälem)."
+  },
+  "good_morning": {
+   "t": "Қайырлы таң",
+   "r": "Qaiyrly tañ",
+   "p": "kai-yr-LUH TAHNG",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Қалайсыз?",
+   "r": "Qalaisyz?",
+   "p": "kah-lai-SUHZ",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Менің атым ...",
+   "r": "Meniñ atym ...",
+   "p": "meh-NING ah-TUHM ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Сау болыңыз",
+   "r": "Sau bolyñyz",
+   "p": "SOW boh-luh-nguhz",
+   "n": null
+  },
+  "please": {
+   "t": "Өтінемін",
+   "r": "Ötinemin",
+   "p": "ur-tee-neh-MEEN",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Рақмет",
+   "r": "Raqmet",
+   "p": "rahk-MET",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Оқасы жоқ",
+   "r": "Oqasy joq",
+   "p": "oh-kah-SUH ZHOK",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Кешіріңіз",
+   "r": "Keshiriñiz",
+   "p": "keh-shee-ree-NGIZ",
+   "n": null
+  },
+  "sorry": {
+   "t": "Кешіріңіз",
+   "r": "Keshiriñiz",
+   "p": "keh-shee-ree-NGIZ",
+   "n": null
+  },
+  "how_much": {
+   "t": "Қанша тұрады?",
+   "r": "Qansha turady?",
+   "p": "kahn-SHAH too-rah-DUH",
+   "n": null
+  },
+  "delicious": {
+   "t": "Дәмді!",
+   "r": "Dämdi!",
+   "p": "dam-DEE",
+   "n": null
+  },
+  "yes": {
+   "t": "Иә",
+   "r": "Iä",
+   "p": "ee-YA",
+   "n": null
+  },
+  "no": {
+   "t": "Жоқ",
+   "r": "Joq",
+   "p": "ZHOK",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Ағылшынша сөйлейсіз бе?",
+   "r": "Aghylshynsha söileisiz be?",
+   "p": "ah-ghuhl-shuhn-SHAH suy-lay-SIZ beh",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Түсінбеймін",
+   "r": "Tüsinbeimin",
+   "p": "tew-sin-BAY-min",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Дәретхана қайда?",
+   "r": "Däretkhana qaida?",
+   "p": "da-ret-khah-NAH kai-DAH",
+   "n": null
+  },
+  "help": {
+   "t": "Көмектесіңіз!",
+   "r": "Kömektesiñiz!",
+   "p": "kur-mek-teh-see-NGIZ",
+   "n": null
+  }
+ }
+}

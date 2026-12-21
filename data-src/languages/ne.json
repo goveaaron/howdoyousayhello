@@ -1,0 +1,137 @@
+{
+ "id": "ne",
+ "name": "Nepali",
+ "endonym": "नेपाली",
+ "endonym_roman": "Nepālī",
+ "bcp47": "ne-NP",
+ "script": "Devanagari",
+ "dir": "ltr",
+ "family": "Indo-European, Indo-Aryan",
+ "speakers": "about 30 million",
+ "confidence": "medium",
+ "note": "Namaste with palms together opens every door. Add 'ji' after a name for respect.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "नमस्ते",
+   "r": "Namaste",
+   "p": "nuh-muh-STAY",
+   "n": "Palms together. More respectful: Namaskār."
+  },
+  "good_morning": {
+   "t": "शुभ प्रभात",
+   "r": "Shubha prabhāt",
+   "p": "SHOO-bhuh pruh-BHAHT",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "तपाईंलाई कस्तो छ?",
+   "r": "Tapāīnlāī kasto chha?",
+   "p": "tuh-PAI-lai KUS-toh chuh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "मेरो नाम ... हो",
+   "r": "Mero nām ... ho",
+   "p": "MEH-roh nahm ... hoh",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "तपाईंलाई भेटेर खुशी लाग्यो",
+   "r": "Tapāīnlāī bhetera khushī lāgyo",
+   "p": "tuh-PAI-lai BHEH-teh-ruh khoo-SHEE LAHG-yoh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "नमस्ते",
+   "r": "Namaste",
+   "p": "nuh-muh-STAY",
+   "n": "Also फेरि भेटौंला (pheri bhetaunla), see you again."
+  },
+  "please": {
+   "t": "कृपया",
+   "r": "Kripayā",
+   "p": "KRIP-yah",
+   "n": null
+  },
+  "thank_you": {
+   "t": "धन्यवाद",
+   "r": "Dhanyabād",
+   "p": "dhun-yuh-BAHD",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "माफ गर्नुहोस्",
+   "r": "Māph garnuhos",
+   "p": "mahf GAR-noo-hos",
+   "n": null
+  },
+  "sorry": {
+   "t": "माफ गर्नुहोस्",
+   "r": "Māph garnuhos",
+   "p": "mahf GAR-noo-hos",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "मलाई यो चाहियो",
+   "r": "Malāī yo chāhiyo",
+   "p": "muh-LAI yoh CHAH-hee-yoh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "एक कप कफी दिनुहोस्",
+   "r": "Ek kap kaphī dinuhos",
+   "p": "ek kup KUH-fee DEE-noo-hos",
+   "n": null
+  },
+  "the_bill": {
+   "t": "बिल दिनुहोस्",
+   "r": "Bil dinuhos",
+   "p": "BIL DEE-noo-hos",
+   "n": null
+  },
+  "how_much": {
+   "t": "यसको कति हो?",
+   "r": "Yasko kati ho?",
+   "p": "YUS-koh KUH-tee hoh",
+   "n": null
+  },
+  "delicious": {
+   "t": "मीठो छ!",
+   "r": "Mītho chha!",
+   "p": "MEE-toh chuh",
+   "n": null
+  },
+  "yes": {
+   "t": "हो",
+   "r": "Ho",
+   "p": "HOH",
+   "n": null
+  },
+  "no": {
+   "t": "होइन",
+   "r": "Hoina",
+   "p": "HOY-nuh",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "मैले बुझिनँ",
+   "r": "Maile bujhina",
+   "p": "MAI-leh BOO-jhee-nuh",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "शौचालय कहाँ छ?",
+   "r": "Shauchālaya kahān chha?",
+   "p": "show-CHAH-luh-yuh kuh-HAHN chuh",
+   "n": null
+  },
+  "help": {
+   "t": "गुहार!",
+   "r": "Guhār!",
+   "p": "goo-HAR",
+   "n": null
+  }
+ }
+}

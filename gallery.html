@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How do you say hello? Eleven concepts</title>
+<meta name="description" content="Eleven working concepts for howdoyousayhello.com: how to say hello in every country, on a map you can talk to.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%91%8B%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f5f2ea; --ink: #17150f; --soft: #6d675b; --line: #dcd6c8; --card: #fbf9f4; --accent: #d9482b;
+    --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+
+  header { padding: 72px 0 40px; }
+  .eyebrow { font: 500 12px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--soft); display: flex; gap: 10px; align-items: center; }
+  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); display: inline-block; }
+  h1 { font: 300 clamp(44px, 7.2vw, 104px)/0.98 var(--serif); letter-spacing: -0.025em; margin: 26px 0 0; max-width: 12ch; }
+  .hello { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; margin-top: 30px; min-height: 76px; cursor: pointer; border: 0; background: none; padding: 0; color: inherit; text-align: left; }
+  .hello .word { font: 400 clamp(34px, 4.6vw, 60px)/1.15 var(--serif); color: var(--accent); transition: opacity .35s ease, transform .35s ease; }
+  .hello .where { font: 400 15px/1.4 var(--sans); color: var(--soft); transition: opacity .35s ease; }
+  .hello.out .word { opacity: 0; transform: translateY(8px); }
+  .hello.out .where { opacity: 0; }
+  .lede { max-width: 62ch; color: #3d392f; font-size: 17px; margin: 30px 0 0; }
+  .lede a { text-decoration-color: var(--line); text-underline-offset: 3px; }
+  .lede a:hover { text-decoration-color: var(--accent); }
+
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; padding: 28px 0 40px; }
+  .card { display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s ease, border-color .35s ease; }
+  .card:hover, .card:focus-visible { transform: translateY(-4px); box-shadow: 0 18px 40px -22px rgba(23, 21, 15, .45); border-color: #c9c1ae; outline: none; }
+  .card:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+  .shot { aspect-ratio: 16 / 10; background: #e9e4d8; position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  .card:hover .shot img { transform: scale(1.025); }
+  .shot .wait { position: absolute; inset: 0; display: grid; place-items: center; color: var(--soft); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+  .meta { padding: 20px 22px 22px; display: grid; grid-template-columns: auto 1fr auto; column-gap: 16px; align-items: start; }
+  .num { font: 300 34px/1 var(--serif); color: var(--accent); font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .meta h2 { font: 500 21px/1.2 var(--serif); margin: 0 0 6px; letter-spacing: -0.01em; }
+  .meta p { margin: 0; color: #4b463b; font-size: 14.5px; line-height: 1.5; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .tags span { font-size: 11.5px; letter-spacing: .04em; color: var(--soft); border: 1px solid var(--line); border-radius: 99px; padding: 3px 9px; }
+  .card.featured { grid-column: 1 / -1; }
+  .card.featured .shot { aspect-ratio: 16 / 7.4; }
+  .go { font-size: 20px; color: var(--soft); transition: transform .3s ease, color .3s ease; padding-top: 6px; }
+  .card:hover .go { transform: translateX(4px); color: var(--accent); }
+
+  .how { border-top: 1px solid var(--line); padding: 44px 0 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .how h3 { font: 500 12px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--soft); margin: 0 0 12px; }
+  .how p { margin: 0 0 10px; font-size: 14.5px; color: #3d392f; }
+  .how a { text-underline-offset: 3px; text-decoration-color: var(--line); }
+  .how a:hover { text-decoration-color: var(--accent); }
+  footer { padding: 26px 0 60px; color: var(--soft); font-size: 13px; }
+
+  @media (max-width: 860px) {
+    .wrap { padding: 0 20px; }
+    header { padding: 44px 0 24px; }
+    .grid { grid-template-columns: 1fr; gap: 20px; }
+    .how { grid-template-columns: 1fr; gap: 26px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow"><i></i> howdoyousayhello.com</div>
+    <h1>How do you say hello?</h1>
+    <button class="hello" id="hello" title="Tap to hear it" aria-live="polite">
+      <span class="word" id="word">Hello</span>
+      <span class="where" id="where"></span>
+    </button>
+    <p class="lede">Eleven working concepts for the site. The first one here, <a href="concepts/11-say-it-back/">Say It Back</a>, is built
+      from your own description: one country and one bright colour at a time, and it only moves on once it hears you say each
+      phrase out loud. The other ten are different answers to the original brief, each on a map you can play with and talk to.
+      They all share one set of phrases for <span id="count">197</span> countries. The thirty ideas the ten were picked from are in the
+      <a href="design/">design room</a>.</p>
+  </header>
+
+  <main class="grid" id="grid"></main>
+
+  <section class="how">
+    <div>
+      <h3>Talk to it</h3>
+      <p>Every concept listens. Tap its microphone once, then try “Japan”, “how do you say thank you in Brazil?”, “next”,
+        “again”, “slower”, “surprise me”, “teach me everything” or “my turn”.</p>
+      <p>Voice needs Chrome, Edge or Safari. Everything also works by tap and click.</p>
+    </div>
+    <div>
+      <h3>What is real</h3>
+      <p>All ten run on the same data: <span id="langs">about 130</span> languages, up to 23 everyday phrases each, a local hello and a greeting
+        tip for every country. Speech comes from the voices on your device.</p>
+      <p>The phrases were written by AI and only partly cross-checked. They need a native speaker’s eye before launch,
+        the smaller languages most of all. <a href="README.md">Details</a>.</p>
+    </div>
+    <div>
+      <h3>How they were made</h3>
+      <p>Five designer agents pitched twenty-five concepts through five lenses before the agent quota ran out. The lead agent
+        wrote the last five, scored all thirty, chose ten that are as unlike each other as possible, and built them.</p>
+      <p><a href="design/">See all thirty and the scores</a>.</p>
+    </div>
+  </section>
+  <footer>Local preview. Nothing here is published yet.</footer>
+</div>
+
+<script src="shared/data/hello-data.js"></script>
+<script src="shared/hello.js"></script>
+<script>
+(async function () {
+  // the rotating hello in the header
+  const btn = document.getElementById('hello'), word = document.getElementById('word'), where = document.getElementById('where');
+  let cur = null;
+  function show(c) {
+    const h = Hello.hello(c.code);
+    cur = h;
+    word.textContent = h.t; word.lang = h.lang || 'en'; word.dir = h.dir;
+    where.textContent = (h.r ? h.r + ' · ' : '') + (h.p ? h.p + ' · ' : '') + c.name;
+  }
+  function next() {
+    btn.classList.add('out');
+    setTimeout(() => { show(Hello.random((c) => !c.draft, cur && cur.country)); btn.classList.remove('out'); }, 360);
+  }
+  if (window.Hello) {
+    show(Hello.random((c) => !c.draft) || Hello.random());
+    setInterval(next, 3200);
+    btn.addEventListener('click', () => { if (cur) Hello.speak(cur); });
+    document.getElementById('count').textContent = Hello.countries.length;
+    document.getElementById('langs').textContent = Hello.meta.languages;
+  }
+
+  // the ten cards
+  const grid = document.getElementById('grid');
+  let list = [];
+  try { list = await (await fetch('design/shortlist.json')).json(); } catch (e) { /* not chosen yet */ }
+  if (!list.length) { grid.innerHTML = '<p style="color:#6d675b">The ten concepts are still being chosen.</p>'; return; }
+  list.sort((x, y) => (y.featured ? 1 : 0) - (x.featured ? 1 : 0));        // the owner's own concept leads
+  list.forEach((s) => {
+    const a = document.createElement('a');
+    a.className = 'card' + (s.featured ? ' featured' : '');
+    a.href = 'concepts/' + s.n + '-' + s.slug + '/';
+    const tags = (s.tags || []).map((t) => '<span>' + t + '</span>').join('');
+    a.innerHTML =
+      '<div class="shot"><div class="wait">Being built</div><img alt="" loading="lazy" src="shots/gallery/' + s.n + '.png" onload="this.previousElementSibling.remove()" onerror="this.remove()"></div>' +
+      '<div class="meta"><div class="num">' + s.n + '</div><div><h2>' + s.name + '</h2><p>' + s.tagline + '</p><div class="tags">' + tags + '</div></div><div class="go" aria-hidden="true">→</div></div>';
+    a.setAttribute('aria-label', s.n + ' ' + s.name + ': ' + s.tagline);
+    grid.appendChild(a);
+  });
+})();
+</script>
+</body>
+</html>

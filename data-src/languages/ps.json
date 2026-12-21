@@ -1,0 +1,101 @@
+{
+ "id": "ps",
+ "name": "Pashto",
+ "endonym": "پښتو",
+ "endonym_roman": "Pashto",
+ "bcp47": "ps-AF",
+ "script": "Arabic (Pashto)",
+ "dir": "rtl",
+ "family": "Indo-European, Iranian",
+ "speakers": "about 50 million",
+ "confidence": "medium",
+ "note": "Greetings run long: expect several rounds of asking after your health and family.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "سلام",
+   "r": "Salām",
+   "p": "sah-LAHM",
+   "n": "The full form is as-salāmu alaykum."
+  },
+  "good_morning": {
+   "t": "سهار مو پخیر",
+   "r": "Sahār mo pakhayr",
+   "p": "sah-HAHR moh pah-KHAIR",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "څنګه یې؟",
+   "r": "Tsanga ye?",
+   "p": "TSAHN-gah yeh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "زما نوم ... دی",
+   "r": "Zmā num ... day",
+   "p": "zmah NOOM ... day",
+   "n": null
+  },
+  "goodbye": {
+   "t": "د خدای په امان",
+   "r": "Da khudāy pa amān",
+   "p": "dah khoo-DAI pah ah-MAHN",
+   "n": "'In God's protection.'"
+  },
+  "thank_you": {
+   "t": "مننه",
+   "r": "Manana",
+   "p": "mah-NAH-nah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "بښنه غواړم",
+   "r": "Bakhana ghwāram",
+   "p": "bah-KHAH-nah GHWAH-rahm",
+   "n": null
+  },
+  "sorry": {
+   "t": "بښنه غواړم",
+   "r": "Bakhana ghwāram",
+   "p": "bah-KHAH-nah GHWAH-rahm",
+   "n": null
+  },
+  "how_much": {
+   "t": "دا په څو دی؟",
+   "r": "Dā pa tso day?",
+   "p": "dah pah TSOH day",
+   "n": null
+  },
+  "yes": {
+   "t": "هو",
+   "r": "Ho",
+   "p": "HOH",
+   "n": null
+  },
+  "no": {
+   "t": "نه",
+   "r": "Na",
+   "p": "NAH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "زه نه پوهېږم",
+   "r": "Za na pohegam",
+   "p": "zah nah poh-HEH-gam",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "تشناب چېرته دی؟",
+   "r": "Tashnāb cherta day?",
+   "p": "tash-NAHB CHEHR-tah day",
+   "n": null
+  },
+  "help": {
+   "t": "مرسته!",
+   "r": "Mrasta!",
+   "p": "MRAHS-tah",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "mk",
+ "name": "Macedonian",
+ "endonym": "Македонски",
+ "endonym_roman": "Makedonski",
+ "bcp47": "mk-MK",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Indo-European, Slavic",
+ "speakers": "about 2 million",
+ "confidence": "medium",
+ "note": "Stress usually falls three syllables from the end. Close to Bulgarian.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Здраво",
+   "r": "Zdravo",
+   "p": "ZDRAH-voh",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Добро утро",
+   "r": "Dobro utro",
+   "p": "DOH-broh OO-troh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Како сте?",
+   "r": "Kako ste?",
+   "p": "KAH-koh steh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Јас се викам ...",
+   "r": "Jas se vikam ...",
+   "p": "yahs seh VEE-kahm ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Мило ми е",
+   "r": "Milo mi e",
+   "p": "MEE-loh mee eh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Довидување",
+   "r": "Doviduvanje",
+   "p": "doh-vee-DOO-vah-nyeh",
+   "n": null
+  },
+  "please": {
+   "t": "Ве молам",
+   "r": "Ve molam",
+   "p": "veh MOH-lahm",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Благодарам",
+   "r": "Blagodaram",
+   "p": "blah-GOH-dah-rahm",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Нема на што",
+   "r": "Nema na što",
+   "p": "NEH-mah nah shtoh",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Извинете",
+   "r": "Izvinete",
+   "p": "eez-VEE-neh-teh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Жал ми е",
+   "r": "Žal mi e",
+   "p": "ZHAHL mee eh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Едно кафе, ве молам",
+   "r": "Edno kafe, ve molam",
+   "p": "ED-noh KAH-feh veh MOH-lahm",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Сметката, ве молам",
+   "r": "Smetkata, ve molam",
+   "p": "SMET-kah-tah veh MOH-lahm",
+   "n": null
+  },
+  "how_much": {
+   "t": "Колку чини?",
+   "r": "Kolku čini?",
+   "p": "KOL-koo CHEE-nee",
+   "n": null
+  },
+  "delicious": {
+   "t": "Вкусно!",
+   "r": "Vkusno!",
+   "p": "FKOOS-noh",
+   "n": null
+  },
+  "cheers": {
+   "t": "На здравје!",
+   "r": "Na zdravje!",
+   "p": "nah ZDRAHV-yeh",
+   "n": null
+  },
+  "yes": {
+   "t": "Да",
+   "r": "Da",
+   "p": "DAH",
+   "n": null
+  },
+  "no": {
+   "t": "Не",
+   "r": "Ne",
+   "p": "NEH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Зборувате ли англиски?",
+   "r": "Zboruvate li angliski?",
+   "p": "zboh-ROO-vah-teh lee AHN-glees-kee",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Не разбирам",
+   "r": "Ne razbiram",
+   "p": "neh RAHZ-bee-rahm",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Каде е тоалетот?",
+   "r": "Kade e toaletot?",
+   "p": "KAH-deh eh toh-AH-leh-tot",
+   "n": null
+  },
+  "help": {
+   "t": "Помош!",
+   "r": "Pomoš!",
+   "p": "POH-mosh",
+   "n": null
+  }
+ }
+}

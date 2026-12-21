@@ -1,0 +1,155 @@
+{
+ "id": "ca",
+ "name": "Catalan",
+ "endonym": "Català",
+ "endonym_roman": null,
+ "bcp47": "ca-ES",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Romance",
+ "speakers": "about 10 million",
+ "confidence": "high",
+ "note": "Not a dialect of Spanish. In Barcelona and Andorra, a Bon dia in Catalan goes a long way.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Hola",
+   "r": null,
+   "p": "OH-lah",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Bon dia",
+   "r": null,
+   "p": "bon DEE-uh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Com està?",
+   "r": null,
+   "p": "kom us-TAH",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Em dic ...",
+   "r": null,
+   "p": "um DEEK ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Encantat",
+   "r": null,
+   "p": "un-kun-TAHT",
+   "n": "Women say encantada."
+  },
+  "goodbye": {
+   "t": "Adéu",
+   "r": null,
+   "p": "uh-DEH-oo",
+   "n": null
+  },
+  "please": {
+   "t": "Si us plau",
+   "r": null,
+   "p": "see oos PLOW",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Gràcies",
+   "r": null,
+   "p": "GRAH-see-us",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "De res",
+   "r": null,
+   "p": "duh RESS",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Perdoni",
+   "r": null,
+   "p": "per-DOH-nee",
+   "n": null
+  },
+  "sorry": {
+   "t": "Ho sento",
+   "r": null,
+   "p": "oo SEN-too",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Voldria això, si us plau",
+   "r": null,
+   "p": "vool-DREE-uh uh-SHAW see oos PLOW",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Un cafè, si us plau",
+   "r": null,
+   "p": "oon kuh-FEH see oos PLOW",
+   "n": null
+  },
+  "the_bill": {
+   "t": "El compte, si us plau",
+   "r": null,
+   "p": "ul KOHM-tuh see oos PLOW",
+   "n": null
+  },
+  "how_much": {
+   "t": "Quant costa?",
+   "r": null,
+   "p": "kwahn KOS-tuh",
+   "n": null
+  },
+  "delicious": {
+   "t": "Boníssim!",
+   "r": null,
+   "p": "boo-NEE-seem",
+   "n": null
+  },
+  "cheers": {
+   "t": "Salut!",
+   "r": null,
+   "p": "suh-LOOT",
+   "n": null
+  },
+  "yes": {
+   "t": "Sí",
+   "r": null,
+   "p": "SEE",
+   "n": null
+  },
+  "no": {
+   "t": "No",
+   "r": null,
+   "p": "NOH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Parla anglès?",
+   "r": null,
+   "p": "PAR-luh un-GLESS",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "No ho entenc",
+   "r": null,
+   "p": "noh oo un-TENK",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "On és el lavabo?",
+   "r": null,
+   "p": "on ess ul luh-VAH-boo",
+   "n": null
+  },
+  "help": {
+   "t": "Ajuda!",
+   "r": null,
+   "p": "uh-ZHOO-duh",
+   "n": null
+  }
+ }
+}

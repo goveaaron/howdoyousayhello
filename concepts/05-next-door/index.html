@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Next Door · How do you say hello?</title>
+<meta name="description" content="Every border is one hello away. Hop from country to country across the borders of the world and learn to say hello in each. Or just say where you want to go.">
+<meta name="theme-color" content="#0f3b2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f3b2e'/%3E%3Cpath d='M8 22L16 10L25 19' stroke='%23f3eedd' stroke-width='1.6' fill='none' opacity='.7'/%3E%3Ccircle cx='8' cy='22' r='2.6' fill='%23f3eedd'/%3E%3Ccircle cx='25' cy='19' r='2.6' fill='%23f3eedd'/%3E%3Ccircle cx='16' cy='10' r='4.2' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <aside class="side">
+    <a class="brand" href="../../" title="All ten concepts">howdoyousayhello.com</a>
+    <div class="finder" id="finder"></div>
+    <article class="sheet" id="sheet"></article>
+    <div class="dock" id="dock"></div>
+  </aside>
+  <section class="stage" id="stage">
+    <canvas id="sky" role="img" aria-label="A constellation of 197 countries joined wherever two share a border. Drag your bead towards a neighbour and let go, or tap any bead."></canvas>
+    <p class="count" id="count" aria-live="polite"></p>
+    <p class="how" id="how">Drag the yellow bead towards a neighbour and let go. Or tap any bead.</p>
+    <button class="world" id="world" type="button">Whole world</button>
+  </section>
+</main>
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<script src="../../shared/guide.js"></script>
+<script src="../../shared/vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

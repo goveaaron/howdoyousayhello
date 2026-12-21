@@ -1,0 +1,83 @@
+{
+ "id": "bm",
+ "name": "Bambara",
+ "endonym": "Bamanankan",
+ "endonym_roman": null,
+ "bcp47": "bm-ML",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Mande",
+ "speakers": "about 14 million",
+ "confidence": "medium",
+ "note": "Greetings name the time of day and run through family, health and work. I ni ce is both hello and thank you.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "I ni ce",
+   "r": null,
+   "p": "ee nee CHEH",
+   "n": "Any time. Morning: I ni sɔgɔma. Midday: I ni tile. Afternoon: I ni wula."
+  },
+  "good_morning": {
+   "t": "I ni sɔgɔma",
+   "r": null,
+   "p": "ee nee SOH-goh-mah",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "I ka kɛnɛ wa?",
+   "r": null,
+   "p": "ee kah KEH-neh wah",
+   "n": "Answer: Tɔɔrɔ tɛ, no trouble."
+  },
+  "my_name_is": {
+   "t": "Ne tɔgɔ ye ...",
+   "r": null,
+   "p": "neh TOH-goh yeh ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Kan bɛn",
+   "r": null,
+   "p": "kahm BEN",
+   "n": "'Until we meet.'"
+  },
+  "thank_you": {
+   "t": "I ni ce",
+   "r": null,
+   "p": "ee nee CHEH",
+   "n": "The same words as hello."
+  },
+  "sorry": {
+   "t": "Hakɛ to",
+   "r": null,
+   "p": "HAH-keh toh",
+   "n": null
+  },
+  "how_much": {
+   "t": "Joli ye?",
+   "r": null,
+   "p": "JOH-lee yeh",
+   "n": null
+  },
+  "delicious": {
+   "t": "A ka di!",
+   "r": null,
+   "p": "ah kah DEE",
+   "n": null
+  },
+  "yes": {
+   "t": "Awɔ",
+   "r": null,
+   "p": "AH-woh",
+   "n": null
+  },
+  "no": {
+   "t": "Ayi",
+   "r": null,
+   "p": "AH-yee",
+   "n": null
+  }
+ }
+}

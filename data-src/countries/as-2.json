@@ -1,0 +1,196 @@
+[
+  {
+    "code": "IR",
+    "langs": ["fa"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "خسته نباشید", "r": "Khaste nabâshid", "p": "khas-TEH NAH-bah-sheed", "means": "'Don't be tired.' Hello or thanks to a driver, shopkeeper or anyone at work.", "lang": "fa"},
+      {"t": "مرسی", "r": "Mersi", "p": "mer-SEE", "means": "The everyday thank you, borrowed from French. Lighter than the formal words.", "lang": "fa"},
+      {"t": "بفرمایید", "r": "Befarmâyid", "p": "BEH-far-mah-yeed", "means": "'Please, go ahead.' Said when offering a seat, food or the way through a door.", "lang": "fa"}
+    ],
+    "gesture": "hand_on_heart",
+    "tip": "Men shake hands with men, women with women. Across genders, a hand on the chest and a nod, unless a hand is offered. Taarof: refuse an offer once before accepting.",
+    "tz": "Asia/Tehran",
+    "reviewed": true
+  },
+  {
+    "code": "IQ",
+    "langs": ["ar"],
+    "voice": "ar-IQ",
+    "hello": {"t": "السلام عليكم", "r": "As-salamu alaykum", "p": "as-sa-LAH-moo a-LAY-koom", "n": "The hello that works with anyone in Iraq. Reply: wa alaykum as-salam.", "lang": "ar"},
+    "local": [
+      {"t": "هلو", "r": "Halaw", "p": "ha-LAOW", "means": "The casual Iraqi hi, from English hello. It rhymes with 'allow'.", "lang": "ar"},
+      {"t": "شلونك؟", "r": "Shlonak?", "p": "SHLOH-nak", "means": "'How are you?', literally 'what's your colour?'. Say shlonich to a woman.", "lang": "ar"},
+      {"t": "شكو ماكو؟", "r": "Shaku maku?", "p": "SHA-koo MA-koo", "means": "'What's up?', literally 'what is there, what isn't there?'. Pure Iraqi.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands, then often touch the right hand to the heart. Wait for a woman to offer her hand. In the Kurdistan Region the Kurdish hello is slaw.",
+    "tz": "Asia/Baghdad",
+    "reviewed": true
+  },
+  {
+    "code": "IL",
+    "langs": ["he", "ar"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "אהלן", "r": "Ahlan", "p": "AH-lan", "means": "Casual hi borrowed from Arabic. Everyone uses it with friends and in shops.", "lang": "he"},
+      {"t": "שבת שלום", "r": "Shabbat shalom", "p": "sha-BAT sha-LOM", "means": "The hello and goodbye from Friday afternoon until Saturday night.", "lang": "he"},
+      {"t": "סבבה", "r": "Sababa", "p": "sa-BA-ba", "means": "'Cool, fine, no problem.' The stock answer to how are you or to any plan.", "lang": "he"}
+    ],
+    "gesture": "handshake",
+    "tip": "Informal and direct: first names, a quick handshake, steady eye contact. Strictly observant Jews and Muslims may not touch the opposite sex, so let them lead.",
+    "tz": "Asia/Jerusalem",
+    "reviewed": true
+  },
+  {
+    "code": "JP",
+    "langs": ["ja"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "どうも", "r": "Dōmo", "p": "DOH-moh", "means": "Casual all-purpose word: a quick hi, thanks or bye, usually with a small nod.", "lang": "ja"},
+      {"t": "いらっしゃいませ", "r": "Irasshaimase", "p": "ee-rah-shy-MAH-seh", "means": "'Welcome!' Shop and restaurant staff call it out. No reply needed, a nod is fine.", "lang": "ja"},
+      {"t": "いただきます", "r": "Itadakimasu", "p": "ee-tah-dah-kee-MAHS", "means": "Said before eating, roughly 'I gratefully receive'. Often with palms together.", "lang": "ja"}
+    ],
+    "gesture": "bow",
+    "tip": "Bow rather than shake hands: a short dip of the head and shoulders is enough. Use the family name plus -san, and never add -san to your own name.",
+    "tz": "Asia/Tokyo",
+    "reviewed": true
+  },
+  {
+    "code": "JO",
+    "langs": ["ar"],
+    "voice": "ar-JO",
+    "hello": null,
+    "local": [
+      {"t": "أهلاً وسهلاً", "r": "Ahlan wa sahlan", "p": "AH-lan wa SAH-lan", "means": "'Welcome.' You will hear it all day. Reply ahlan fik, or ahlan fiki to a woman.", "lang": "ar"},
+      {"t": "يعطيك العافية", "r": "Ya'tik il-'afyeh", "p": "ya-TEEK il-AAF-yeh", "means": "'May God give you strength.' Hello or thanks to anyone at work.", "lang": "ar"},
+      {"t": "تفضل", "r": "Tfaddal", "p": "TFAD-dal", "means": "'Please, come in, help yourself.' Tea usually follows. Tfaddali to a woman.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands and ask after your health and family before anything else. If a woman doesn't offer her hand, put your right hand on your heart instead.",
+    "tz": "Asia/Amman",
+    "reviewed": true
+  },
+  {
+    "code": "KZ",
+    "langs": ["kk", "ru"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Сәлем", "r": "Sälem", "p": "sa-LEM", "means": "Casual hi between friends and young people. Too familiar for elders.", "lang": "kk"},
+      {"t": "Ассалаумағалейкүм", "r": "Assalaumağaleiküm", "p": "as-sa-lau-ma-ga-LAY-koom", "means": "How men greet each other and their elders. The reply is uağaleikümassalam.", "lang": "kk"},
+      {"t": "Ас болсын", "r": "As bolsyn", "p": "AHS bol-SUHN", "means": "'May it nourish you.' Said to anyone who is eating, like bon appetit.", "lang": "kk"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands with every man present, using both hands for an elder. Greet the oldest person first. With women, a nod and a hello unless she offers her hand.",
+    "tz": "Asia/Almaty",
+    "reviewed": true
+  },
+  {
+    "code": "KW",
+    "langs": ["ar", "en"],
+    "voice": "ar-KW",
+    "hello": {"t": "السلام عليكم", "r": "As-salamu alaykum", "p": "as-sa-LAH-moo a-LAY-koom", "n": "The everyday hello in Kuwait, for anyone at any hour. Reply: wa alaykum as-salam.", "lang": "ar"},
+    "local": [
+      {"t": "هلا والله", "r": "Hala wallah", "p": "HA-la wal-LAH", "means": "A warm, casual hello among Kuwaitis, roughly 'well, hello there'.", "lang": "ar"},
+      {"t": "شخبارك؟", "r": "Shakhbarak?", "p": "shakh-BAA-rak", "means": "'What's your news?' The usual follow-up to hello. Shakhbarich to a woman.", "lang": "ar"},
+      {"t": "مشكور", "r": "Mashkoor", "p": "mash-KOOR", "means": "The everyday Gulf thank you. Say mashkoora to a woman.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands, standing up to do it, and friends add cheek kisses. Many women don't shake hands with men, so wait for her to offer.",
+    "tz": "Asia/Kuwait",
+    "reviewed": true
+  },
+  {
+    "code": "KG",
+    "langs": ["ky", "ru"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Салам", "r": "Salam", "p": "sa-LAHM", "means": "Casual hi among friends and people your own age.", "lang": "ky"},
+      {"t": "Салам алейкум", "r": "Salam aleykum", "p": "sa-LAHM a-LAY-koom", "means": "How men greet each other, with a handshake. The reply is aleykum salam.", "lang": "ky"},
+      {"t": "Арыбаңыз", "r": "Arybañyz", "p": "ah-RUH-bahng-uhz", "means": "'May you not tire.' A greeting for anyone at work. The reply is bar boluñuz.", "lang": "ky"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands with every man present, elders first. Call an older man baike and an older woman eje. A man waits for a woman to offer her hand.",
+    "tz": "Asia/Bishkek",
+    "reviewed": true
+  },
+  {
+    "code": "LA",
+    "langs": ["lo"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "ກິນເຂົ້າແລ້ວບໍ?", "r": "Kin khao laeo bor?", "p": "kin KOW lay-oh BAW", "means": "'Have you eaten yet?' A friendly hello, not an invitation. Answer kin laeo.", "lang": "lo"},
+      {"t": "ບໍ່ເປັນຫຍັງ", "r": "Bor pen nyang", "p": "baw pen NYAHNG", "means": "'No problem, never mind.' The answer to thanks, sorry and most small troubles.", "lang": "lo"},
+      {"t": "ໂຊກດີ", "r": "Sok dee", "p": "sohk DEE", "means": "'Good luck.' The usual warm goodbye, friendlier than the formal la kon.", "lang": "lo"}
+    ],
+    "gesture": "wai",
+    "tip": "Press your palms together at chest height and dip your head: the nop. Raise your hands higher for elders and monks. Women should never touch a monk.",
+    "tz": "Asia/Vientiane",
+    "reviewed": true
+  },
+  {
+    "code": "LB",
+    "langs": ["ar", "fr", "en"],
+    "voice": "ar-LB",
+    "hello": {"t": "مرحبا", "r": "Marhaba", "p": "MAR-ha-ba", "n": "The neutral hello every community uses. The warm reply is marhabtein, 'two hellos'.", "lang": "ar"},
+    "local": [
+      {"t": "كيفك؟", "r": "Kifak?", "p": "KEE-fak", "means": "'How are you?' Kifik to a woman. Famously strung together as 'Hi, kifak, ça va?'", "lang": "ar"},
+      {"t": "ميرسي كتير", "r": "Merci ktir", "p": "mer-SEE kteer", "means": "'Thanks a lot': French merci plus Arabic ktir. The everyday Lebanese thank you.", "lang": "ar"},
+      {"t": "كاسك", "r": "Kasak", "p": "KAA-sak", "means": "'Your glass': cheers over arak, wine or beer. Kasik to a woman, kaskon to a group.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands the first time; friends get three kisses on alternating cheeks. With observant Muslims of the opposite sex, put your hand on your heart instead.",
+    "tz": "Asia/Beirut",
+    "reviewed": true
+  },
+  {
+    "code": "MY",
+    "langs": ["ms", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sudah makan?", "r": null, "p": "SOO-dah MAH-kahn", "means": "'Have you eaten?' A friendly hello, not an invitation. Answer sudah, 'already'.", "lang": "ms"},
+      {"t": "Jom makan!", "r": null, "p": "johm MAH-kahn", "means": "'Let's go eat!' Jom is the very Malaysian word for 'let's go'.", "lang": "ms"},
+      {"t": "Boss", "r": null, "p": "boss", "means": "How you hail a waiter or stallholder at a mamak eatery. He will call you boss too.", "lang": "en"}
+    ],
+    "gesture": "hand_on_heart",
+    "tip": "Malays clasp hands lightly, then bring the right hand to the heart. Use the right hand only, and let a Muslim woman offer her hand first.",
+    "tz": "Asia/Kuala_Lumpur",
+    "reviewed": true
+  },
+  {
+    "code": "MV",
+    "langs": ["dv", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "ކިހިނެއް؟", "r": "Kihineh?", "p": "KEE-hee-neh", "means": "'How's it going?' The casual hello between friends. Answer rangalhu, 'good'.", "lang": "dv"},
+      {"t": "ރަނގަޅު", "r": "Rangalhu", "p": "RAN-ga-loo", "means": "'Good, fine.' The answer to how are you, and a general OK.", "lang": "dv"}
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands. With women, smile and nod unless she offers her hand. Resort staff use English, but on local islands open with assalaamu alaikum.",
+    "tz": "Indian/Maldives",
+    "reviewed": true
+  },
+  {
+    "code": "MN",
+    "langs": ["mn"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Сайн уу?", "r": "Sain uu?", "p": "SAIN oo", "means": "The short, casual hi for friends and people your age. Not for elders.", "lang": "mn"},
+      {"t": "Сонин сайхан юу байна?", "r": "Sonin saikhan yuu baina?", "p": "SOH-nin SAI-khan yoo BAIN", "means": "'What's new?' The second line of any greeting. Stock answer: taivan, 'all calm'.", "lang": "mn"},
+      {"t": "Амар байна уу?", "r": "Amar baina uu?", "p": "AH-mar BAIN oo", "means": "'Are you at peace?' The respectful greeting to elders, above all at Lunar New Year.", "lang": "mn"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands in town. If you bump someone's foot, shake their hand straight away. Take tea or food with your right hand, left hand supporting the elbow.",
+    "tz": "Asia/Ulaanbaatar",
+    "reviewed": true
+  }
+]

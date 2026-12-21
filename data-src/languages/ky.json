@@ -1,0 +1,107 @@
+{
+ "id": "ky",
+ "name": "Kyrgyz",
+ "endonym": "Кыргызча",
+ "endonym_roman": "Kyrgyzcha",
+ "bcp47": "ky-KG",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Turkic",
+ "speakers": "about 5 million",
+ "confidence": "medium",
+ "note": "Close to Kazakh. Russian is common in Bishkek, Kyrgyz everywhere else.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Саламатсызбы",
+   "r": "Salamatsyzby",
+   "p": "sah-lah-maht-SUHZ-buh",
+   "n": "Polite. Casual: Салам (salam)."
+  },
+  "how_are_you": {
+   "t": "Кандайсыз?",
+   "r": "Kandaisyz?",
+   "p": "kahn-DAI-suhz",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Менин атым ...",
+   "r": "Menin atym ...",
+   "p": "meh-NEEN ah-TUHM ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Жакшы калыңыз",
+   "r": "Jakshy kalyngyz",
+   "p": "jahk-SHUH kah-luh-NGUHZ",
+   "n": "Said by the one leaving."
+  },
+  "please": {
+   "t": "Сураныч",
+   "r": "Suranych",
+   "p": "soo-rah-NUHCH",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Рахмат",
+   "r": "Rakhmat",
+   "p": "rahkh-MAHT",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Кечиресиз",
+   "r": "Kechiresiz",
+   "p": "keh-chee-reh-SIZ",
+   "n": null
+  },
+  "sorry": {
+   "t": "Кечиресиз",
+   "r": "Kechiresiz",
+   "p": "keh-chee-reh-SIZ",
+   "n": null
+  },
+  "how_much": {
+   "t": "Канча турат?",
+   "r": "Kancha turat?",
+   "p": "kahn-CHAH too-RAHT",
+   "n": null
+  },
+  "delicious": {
+   "t": "Даамдуу!",
+   "r": "Daamduu!",
+   "p": "dahm-DOO",
+   "n": null
+  },
+  "yes": {
+   "t": "Ооба",
+   "r": "Ooba",
+   "p": "oh-BAH",
+   "n": null
+  },
+  "no": {
+   "t": "Жок",
+   "r": "Jok",
+   "p": "JOK",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Түшүнбөй жатам",
+   "r": "Tüshünböy jatam",
+   "p": "tew-shewn-BURY jah-TAHM",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Даараткана кайда?",
+   "r": "Daaratkana kaida?",
+   "p": "dah-raht-kah-NAH kai-DAH",
+   "n": null
+  },
+  "help": {
+   "t": "Жардам бериңиз!",
+   "r": "Jardam beringiz!",
+   "p": "jar-DAHM beh-ree-NGIZ",
+   "n": null
+  }
+ }
+}

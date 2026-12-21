@@ -1,0 +1,195 @@
+[
+  {
+    "code": "DZ",
+    "langs": ["ar", "fr", "zgh"],
+    "voice": "ar-DZ",
+    "hello": {"t": "سلام", "r": "Salam", "p": "sa-LAAM", "n": "The everyday hello. The full form is Salam alaykum, answered with Wa alaykum salam.", "lang": "ar"},
+    "local": [
+      {"t": "واش راك؟", "r": "Wesh rak?", "p": "wesh RAHK", "means": "How are you? in Algerian Arabic, to a man. To a woman it is Wesh raki?", "lang": "ar"},
+      {"t": "لاباس", "r": "Labas", "p": "la-BAHS", "means": "Fine, no harm. Both the question and the answer, usually followed by hamdullah.", "lang": "ar"},
+      {"t": "صحيت", "r": "Sahit", "p": "sa-HEET", "means": "Thanks, the Algerian way. Warmer and more local than shukran.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands, then touch your right hand to your heart. Friends of the same sex kiss both cheeks. With the opposite sex, wait to see if a hand is offered.",
+    "tz": "Africa/Algiers"
+  },
+  {
+    "code": "AO",
+    "langs": ["pt"],
+    "voice": "pt-PT",
+    "hello": null,
+    "local": [
+      {"t": "Como é?", "r": null, "p": "KOH-moo EH", "means": "What's up? The casual hello between friends in Luanda.", "lang": "pt"},
+      {"t": "Kamba", "r": null, "p": "KAHM-bah", "means": "Friend or mate, from Kimbundu. 'Como é, kamba?' is how friends greet.", "lang": "pt"},
+      {"t": "Bué fixe", "r": null, "p": "bweh FEESH", "means": "Really cool. Bué (very, a lot) is Angolan slang that spread to Portugal.", "lang": "pt"}
+    ],
+    "gesture": "handshake",
+    "tip": "Always say bom dia or boa tarde before asking for anything. Shake hands, greet elders first, and expect two cheek kisses once you know someone.",
+    "tz": "Africa/Luanda"
+  },
+  {
+    "code": "BJ",
+    "langs": ["fr", "fon"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bonsoir", "r": null, "p": "bohn-SWAHR", "means": "Good evening, but in Benin people switch to it from about midday.", "lang": "fr"},
+      {"t": "Mi kwabɔ", "r": null, "p": "mee KWAH-baw", "means": "Welcome in Fon. You will hear it when you arrive at a home or a village.", "lang": "fon"},
+      {"t": "Yovo", "r": null, "p": "YOH-voh", "means": "Foreigner. Kids chant 'Yovo, yovo, bonsoir!'. Smile and say bonsoir back.", "lang": "fon"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone, right hand only, and ask about health and family first. Among friends the handshake ends with a finger snap.",
+    "tz": "Africa/Porto-Novo"
+  },
+  {
+    "code": "BW",
+    "langs": ["tn", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Dumela rra", "r": null, "p": "doo-MEH-lah RRAH", "means": "Hello, sir. To a woman: Dumela mma. Adding the title is the polite norm.", "lang": "tn"},
+      {"t": "Le kae?", "r": null, "p": "leh KAH-eh", "means": "How are you? Literally 'where are you?'. Answer Re teng: we are here.", "lang": "tn"},
+      {"t": "Pula!", "r": null, "p": "POO-lah", "means": "Rain. The national motto, used as cheers, a blessing and a rallying cry.", "lang": "tn"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet people before anything else, even strangers. Shake hands lightly with your right hand while your left hand holds your right forearm or elbow.",
+    "tz": "Africa/Gaborone"
+  },
+  {
+    "code": "BF",
+    "langs": ["fr", "mos", "bm"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bonne arrivée", "r": null, "p": "bon ah-ree-VAY", "means": "Welcome, said to anyone who has just arrived at a home, a shop or the airport.", "lang": "fr"},
+      {"t": "Laafi bala", "r": null, "p": "LAH-fee BAH-lah", "means": "Only peace, only health. The Moore answer to every how-are-you question.", "lang": "mos"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings take time: shake hands, then ask about health, family and work in turn. Going straight to the point is rude. Use your right hand.",
+    "tz": "Africa/Ouagadougou"
+  },
+  {
+    "code": "BI",
+    "langs": ["rn", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bite?", "r": null, "p": "BEE-teh", "means": "What's up? Casual hello among friends and young people.", "lang": "rn"},
+      {"t": "Ni meza", "r": null, "p": "nee MEH-zah", "means": "All good. The standard answer to Amakuru?, the Kirundi how are you.", "lang": "rn"},
+      {"t": "Kaze", "r": null, "p": "KAH-zeh", "means": "Welcome. Said to a guest arriving at a home.", "lang": "rn"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone, touching your left hand to your right forearm as a sign of respect. Handshakes last, and friends often keep holding hands as they talk.",
+    "tz": "Africa/Bujumbura"
+  },
+  {
+    "code": "CV",
+    "langs": ["kea", "pt"],
+    "voice": "pt-PT",
+    "hello": null,
+    "local": [
+      {"t": "Tudu dretu?", "r": null, "p": "TOO-doo DREH-too", "means": "All good? The everyday greeting. Answer with the same words: Tudu dretu.", "lang": "kea"},
+      {"t": "Sabi", "r": null, "p": "SAH-bee", "means": "Good, tasty, lovely. 'Sta sabi' covers food, music and life in general.", "lang": "kea"},
+      {"t": "Morabeza", "r": null, "p": "moh-rah-BEH-zah", "means": "The Cape Verdean word for easygoing warmth and hospitality. A point of pride.", "lang": "kea"}
+    ],
+    "gesture": "handshake",
+    "tip": "A handshake when you first meet. After that, one kiss on each cheek between women and between men and women. Men stick to handshakes.",
+    "tz": "Atlantic/Cape_Verde"
+  },
+  {
+    "code": "CM",
+    "langs": ["fr", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "C'est comment?", "r": null, "p": "say koh-MAHN", "means": "What's up? The everyday hello in Cameroonian French.", "lang": "fr"},
+      {"t": "Ashia", "r": null, "p": "ah-SHEE-ah", "means": "Pidgin for sorry, take heart or well done. Said to anyone tired, working or unlucky.", "lang": "en"},
+      {"t": "On est ensemble", "r": null, "p": "on ay ahn-SAHM-bluh", "means": "We are together. A warm goodbye, and the reply when someone thanks you.", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with each person when you arrive and again when you leave. Friends finish with a finger snap. Let a chief or an elder offer their hand first.",
+    "tz": "Africa/Douala"
+  },
+  {
+    "code": "CF",
+    "langs": ["sg", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Nzoni gango", "r": null, "p": "n-ZOH-nee GAHN-goh", "means": "Welcome, literally 'good arrival'. Said when you reach a home or a village.", "lang": "sg"},
+      {"t": "Mbi yeke senge", "r": null, "p": "m-BEE YEH-keh SEHN-geh", "means": "I'm fine. The easy answer when someone asks how you are.", "lang": "sg"},
+      {"t": "Ita", "r": null, "p": "EE-tah", "means": "Brother or sister. A friendly way to address someone your own age.", "lang": "sg"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with each person present, oldest first. Friends end the handshake with a finger snap. A greeting in Sango gets a warmer welcome than French.",
+    "tz": "Africa/Bangui"
+  },
+  {
+    "code": "TD",
+    "langs": ["ar", "fr"],
+    "voice": null,
+    "hello": {"t": "السلام عليكم", "r": "Salaam aleekum", "p": "sa-LAAM a-LAY-koom", "n": "The usual opening in Chadian Arabic. The reply is Wa aleekum salaam.", "lang": "ar"},
+    "local": [
+      {"t": "لالي", "r": "Lalê", "p": "LAH-lay", "means": "Hi in Chadian Arabic, to one person. To a group it is Lalêku.", "lang": "ar"},
+      {"t": "عافية؟", "r": "Âfe?", "p": "AH-fay", "means": "How are you? Literally 'health?'. The answer is the same word: Âfe.", "lang": "ar"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings are long: shake hands, touch your chest, and ask after health and family several times. Men should wait for a woman to offer her hand.",
+    "tz": "Africa/Ndjamena"
+  },
+  {
+    "code": "KM",
+    "langs": ["swb", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Kwezi", "r": null, "p": "KWEH-zee", "means": "Respectful hello to someone older than you. They answer Mbona.", "lang": "swb"},
+      {"t": "السلام عليكم", "r": "Salam alaykum", "p": "sa-LAAM a-LAY-koom", "means": "Peace be upon you. Heard everywhere in this Muslim country, often before anything else.", "lang": "ar"},
+      {"t": "Karibu", "r": null, "p": "kah-REE-boo", "means": "Welcome, come in. What a host says when you call Hodi at the door.", "lang": "swb"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet elders first, with Kwezi. Men shake hands and may touch the hand to the heart. A man waits for a woman to offer her hand before shaking it.",
+    "tz": "Indian/Comoro"
+  },
+  {
+    "code": "CG",
+    "langs": ["fr", "ln", "kg"],
+    "voice": null,
+    "hello": {"t": "Mbote", "r": null, "p": "m-BOH-teh", "n": "Hello in both Lingala and Kituba, so it works across the whole country.", "lang": "ln"},
+    "local": [
+      {"t": "Mbote na bino", "r": null, "p": "m-BOH-teh nah BEE-noh", "means": "Hello, everyone, in Lingala. In the Kituba-speaking south it is Mbote na beno.", "lang": "ln"},
+      {"t": "Ça va un peu", "r": null, "p": "sah vah uhn PUH", "means": "Fine, more or less. The modest Congolese answer to ça va?", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone you meet. If your hand is wet or dirty, offer your wrist instead. Older people are addressed as papa or maman out of respect.",
+    "tz": "Africa/Brazzaville"
+  },
+  {
+    "code": "CI",
+    "langs": ["fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "On dit quoi?", "r": null, "p": "on dee KWAH", "means": "What's up? The Abidjan street hello, from Nouchi slang. Answer: On est là.", "lang": "fr"},
+      {"t": "Akwaba", "r": null, "p": "ah-KWAH-bah", "means": "Welcome. An Akan word the whole country uses for visitors.", "lang": "fr"},
+      {"t": "Yako", "r": null, "p": "YAH-koh", "means": "Sorry for your trouble. Said for anything from a stubbed toe to a bereavement.", "lang": "fr"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with each person, elders first. At someone's home you are seated, given water and asked for 'les nouvelles' before any real talk begins.",
+    "tz": "Africa/Abidjan"
+  },
+  {
+    "code": "CD",
+    "langs": ["fr", "ln", "sw"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sango nini?", "r": null, "p": "SAHN-goh NEE-nee", "means": "What's the news? Lingala for what's up. The answer is Sango te: no news, all fine.", "lang": "ln"},
+      {"t": "Jambo sana", "r": null, "p": "JAHM-boh SAH-nah", "means": "The reply to Jambo in Congolese Swahili, where locals really do say Jambo.", "lang": "sw"},
+      {"t": "Aksanti", "r": null, "p": "ahk-SAHN-tee", "means": "Thank you in Congolese Swahili, with a k that East African asante lacks.", "lang": "sw"}
+    ],
+    "gesture": "handshake",
+    "tip": "Mbote opens doors in Kinshasa and the west, Jambo in the east. Men who are friends shake hands, then touch temples three times, side to side.",
+    "tz": "Africa/Kinshasa"
+  }
+]

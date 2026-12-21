@@ -1,0 +1,14 @@
+countries: 197 (197 complete, 0 placeholder)
+languages: 135 of 133 expected, 2117 phrases
+confidence: high 49, medium 78, low 8
+reviewed languages: 0
+reviewed country records: 140 of 197
+countries with their own local hello: 38
+countries with local expressions: 189
+warnings: 2
+size: 378 KB
+
+WARN  language fan: missing goodbye
+WARN  language ff: missing goodbye
+NOTE  language ig (Igbo) is not used by any country
+NOTE  language xh (Xhosa) is not used by any country

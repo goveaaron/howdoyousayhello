@@ -1,0 +1,47 @@
+{
+ "id": "kg",
+ "name": "Kikongo (Kituba)",
+ "endonym": "Kituba",
+ "endonym_roman": null,
+ "bcp47": "kg-CG",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 7 million",
+ "confidence": "low",
+ "note": "A shared trade form of Kikongo spoken in the south of both Congos.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Mbote",
+   "r": null,
+   "p": "m-BOH-teh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Kwenda mbote",
+   "r": null,
+   "p": "KWEN-dah m-BOH-teh",
+   "n": "'Go well.'"
+  },
+  "thank_you": {
+   "t": "Matondo",
+   "r": null,
+   "p": "mah-TOHN-doh",
+   "n": null
+  },
+  "yes": {
+   "t": "Ee",
+   "r": null,
+   "p": "EH",
+   "n": null
+  },
+  "no": {
+   "t": "Ve",
+   "r": null,
+   "p": "VEH",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,473 @@
+# Africa. Written by the main agent, not independently reviewed. Smaller languages carry only what is well attested.
+=sw|Swahili|Kiswahili||sw-KE|Latin|ltr|Niger-Congo, Bantu|about 200 million, mostly as a second language|high|Greetings are an exchange, not a word: ask for news and answer Nzuri. Stress falls on the second-last syllable.
+h|Habari|hah-BAH-ree|'News?' Answer: Nzuri. Tourists hear Jambo. To an elder say Shikamoo.
+gm|Habari za asubuhi|hah-BAH-ree zah ah-soo-BOO-hee
+hay|Habari yako?|hah-BAH-ree YAH-koh|Answer: Nzuri, good.
+mn|Jina langu ni ...|JEE-nah LAHN-goo nee ...
+ntm|Nafurahi kukuona|nah-foo-RAH-hee koo-koo-OH-nah
+bye|Kwaheri|kwah-HEH-ree
+pls|Tafadhali|tah-fah-DHAH-lee
+ty|Asante|ah-SAHN-teh
+yw|Karibu|kah-REE-boo|Also 'welcome' and 'come in'.
+exc|Samahani|sah-mah-HAH-nee
+sry|Pole|POH-leh|Sympathy for someone's trouble. For your own mistake: Samahani.
+like|Naomba hii|nah-OHM-bah HEE
+cof|Naomba kahawa moja|nah-OHM-bah kah-HAH-wah MOH-jah
+bill|Naomba bili|nah-OHM-bah BEE-lee
+much|Ni bei gani?|nee BAY GAH-nee
+del|Tamu sana!|TAH-moo SAH-nah
+chr|Maisha marefu!|mah-EE-shah mah-REH-foo|'Long life!'
+yes|Ndiyo|n-DEE-yoh
+no|Hapana|hah-PAH-nah
+eng|Unasema Kiingereza?|oo-nah-SEH-mah kee-een-geh-REH-zah
+und|Sielewi|see-eh-LEH-wee
+wc|Choo kiko wapi?|CHOH KEE-koh WAH-pee
+help|Nisaidie!|nee-sah-ee-DEE-eh
+
+=am|Amharic|አማርኛ|Amarinya|am-ET|Ge'ez (Ethiopic)|ltr|Afro-Asiatic, Semitic|about 57 million|medium|Each character is a whole syllable. Many forms change depending on whether you speak to a man or a woman.
+h|ሰላም|Selam|seh-LAHM|'Peace.' More formal: ጤና ይስጥልኝ (tena yistilign).
+gm|እንደምን አደሩ|Endemin aderu|en-deh-MIN ah-deh-ROO|Polite form.
+hay|እንደምን ነህ?|Endemin neh?|en-deh-MIN neh|To a woman: እንደምን ነሽ (endemin nesh).
+mn|ስሜ ... ነው|Sime ... new|sih-MEH ... noh
+bye|ቻው|Chaw|CHOW|Everyday. Formal: ደህና ሁኑ (dehna hunu).
+pls|እባክህ|Ebakih|uh-BAH-kih|To a woman: እባክሽ (ebakish).
+ty|አመሰግናለሁ|Ameseginalehu|ah-meh-seh-gih-NAH-leh-hoo
+yw|ምንም አይደል|Minim aydel|mih-NIM eye-DEL
+exc|ይቅርታ|Yikirta|yih-KIR-tah
+sry|ይቅርታ|Yikirta|yih-KIR-tah
+cof|አንድ ቡና እባክህ|And buna ebakih|ahnd BOO-nah uh-BAH-kih|Coffee was born here, and the coffee ceremony is an honour.
+bill|ሂሳብ እባክህ|Hisab ebakih|hee-SAHB uh-BAH-kih
+much|ስንት ነው?|Sint new?|SINT noh
+del|ይጣፍጣል|Yitafital!|yih-TAH-fih-tahl
+chr|ለጤናችን|Letenachin!|leh-TEH-nah-chin|'To our health.'
+yes|አዎ|Awo|AH-woh
+no|አይ|Ay|EYE
+und|አልገባኝም|Algebanyim|ahl-geh-BAH-nyim
+wc|ሽንት ቤት የት ነው?|Shint bet yet new?|SHINT bet YET noh
+help|እርዳኝ|Erdagn!|uhr-DAHNY
+
+=ti|Tigrinya|ትግርኛ|Tigrinya|ti-ER|Ge'ez (Ethiopic)|ltr|Afro-Asiatic, Semitic|about 10 million|medium|A cousin of Amharic in the same script. Forms change for men and women.
+h|ሰላም|Selam|seh-LAHM|'Peace.'
+hay|ከመይ ኣለኻ?|Kemey aleka?|keh-MAY ah-leh-KHAH|To a woman: ከመይ ኣለኺ (kemey aleki).
+bye|ደሓን ኩን|Dehan kun|deh-HAHN koon|To a woman: ደሓን ኩኒ (dehan kuni).
+ty|የቐንየለይ|Yekenyeley|yeh-ken-YEH-lay
+sry|ይቕረታ|Yikreta|yih-KREH-tah
+yes|እወ|Ewe|uh-WEH
+no|ኣይፋል|Ayfal|eye-FAHL
+
+=so|Somali|Af-Soomaali||so-SO|Latin|ltr|Afro-Asiatic, Cushitic|about 22 million|medium|X is a breathy h from deep in the throat, c a tight catch. Poetry is the national art.
+h|Salaam alaykum|sah-LAHM ah-LAY-koom|Reply: Wa alaykum salaam. Casual: Iska warran?
+gm|Subax wanaagsan|SOO-bah wah-NAHG-sahn
+hay|Sidee tahay?|sih-DAY tah-HAY
+mn|Magacaygu waa ...|mah-gah-AY-goo wah ...
+bye|Nabad gelyo|NAH-bahd GEL-yoh|'Go in peace.'
+pls|Fadlan|FAHD-lahn
+ty|Mahadsanid|mah-hahd-SAH-nid
+yw|Adaa mudan|ah-DAH moo-DAHN
+sry|Waan ka xumahay|wahn kah HOO-mah-hay
+much|Waa imisa?|wah ih-MEE-sah
+del|Waa macaan!|wah mah-AHN
+yes|Haa|HAH
+no|Maya|MAH-yah
+und|Ma fahmin|mah FAH-min
+help|I caawi!|ee AH-wee
+
+=om|Oromo|Afaan Oromoo||om-ET|Latin|ltr|Afro-Asiatic, Cushitic|about 40 million|medium|The most widely spoken first language in Ethiopia. Double letters are held longer.
+h|Akkam|AHK-kahm|Also asks 'how are you?'. Answer: Nagaa, peace.
+gm|Akkam bulte|AHK-kahm BOOL-teh
+hay|Akkam jirta?|AHK-kahm JEER-tah
+bye|Nagaatti|nah-GAHT-tee
+pls|Maaloo|MAH-loh
+ty|Galatoomi|gah-lah-TOH-mee
+sry|Dhiifama|DEE-fah-mah
+yes|Eeyyee|AY-yay
+no|Lakki|LAHK-kee
+
+=rw|Kinyarwanda|Ikinyarwanda||rw-RW|Latin|ltr|Niger-Congo, Bantu|about 15 million|medium|One language for the whole country. Greetings depend on how long it is since you last met.
+h|Muraho|moo-RAH-hoh|For someone you have not seen in a while. In the morning: Mwaramutse.
+gm|Mwaramutse|mwah-rah-MOOT-seh
+hay|Amakuru?|ah-mah-KOO-roo|'News?' Answer: Ni meza.
+mn|Nitwa ...|NEET-wah ...
+bye|Murabeho|moo-rah-BEH-hoh
+ty|Murakoze|moo-rah-KOH-zeh
+yw|Nta kibazo|n-tah kee-BAH-zoh|'No problem.'
+sry|Mbabarira|m-bah-bah-REE-rah
+much|Ni angahe?|nee ahn-GAH-heh
+yes|Yego|YEH-goh
+no|Oya|OH-yah
+und|Simbyumva|seem-BYOOM-vah
+
+=rn|Kirundi|Ikirundi||rn-BI|Latin|ltr|Niger-Congo, Bantu|about 12 million|medium|Close enough to Kinyarwanda that speakers understand each other.
+h|Amahoro|ah-mah-HOH-roh|'Peace.' In the morning: Bwakeye.
+gm|Bwakeye|bwah-KEH-yeh
+hay|Amakuru?|ah-mah-KOO-roo|Answer: Ni meza.
+bye|N'agasaga|nah-gah-SAH-gah
+ty|Urakoze|oo-rah-KOH-zeh
+yes|Ego|EH-goh
+no|Oya|OH-yah
+
+=lg|Luganda|Oluganda||lg-UG|Latin|ltr|Niger-Congo, Bantu|about 11 million|medium|The language of Kampala and the Buganda kingdom. Greetings are a back-and-forth that can last a minute.
+h|Oli otya|oh-lee OH-tyah|'How are you?' is the hello. Answer: Gyendi.
+gm|Wasuze otya nno|wah-SOO-zeh OH-tyah n-noh
+hay|Oli otya?|oh-lee OH-tyah
+bye|Weeraba|weh-RAH-bah
+pls|Mwattu|MWAHT-too
+ty|Weebale|weh-BAH-leh
+sry|Nsonyiwa|n-soh-NYEE-wah
+yes|Yee|YAY
+no|Nedda|NED-dah
+
+=mg|Malagasy|Malagasy||mg-MG|Latin|ltr|Austronesian|about 28 million|medium|Came across the ocean from Borneo. Final vowels are barely breathed, and o is said oo.
+h|Manao ahoana|mah-now OW-nah|Casual: Salama.
+hay|Inona no vaovao?|ee-NOO-nah noo vow-VOW|'What's new?' Answer: Tsy misy, nothing.
+bye|Veloma|veh-LOOM
+pls|Azafady|ah-zah-FAHD|Also 'excuse me'.
+ty|Misaotra|mee-SOW-trah
+exc|Azafady|ah-zah-FAHD
+sry|Miala tsiny|mee-AH-lah TSEEN
+much|Ohatrinona?|oh-ah-TREE-noo-nah
+yes|Eny|EH-nee
+no|Tsia|TSEE-ah
+und|Tsy azoko|tsee AH-zoo-koo
+
+=ny|Chichewa (Nyanja)|Chichewa||ny-MW|Latin|ltr|Niger-Congo, Bantu|about 15 million|medium|Zikomo does the work of thank you, excuse me and hello-is-anyone-home.
+h|Moni|MOH-nee
+gm|Mwadzuka bwanji?|mwah-DZOO-kah BWAHN-jee|'How did you wake?' Answer: Ndadzuka bwino.
+hay|Muli bwanji?|MOO-lee BWAHN-jee|Answer: Ndili bwino.
+mn|Dzina langa ndi ...|DZEE-nah LAHN-gah n-dee ...
+bye|Tionana|tee-oh-NAH-nah|'We'll see each other.'
+pls|Chonde|CHOHN-deh
+ty|Zikomo|zee-KOH-moh
+exc|Zikomo|zee-KOH-moh
+sry|Pepani|peh-PAH-nee
+much|Ndi zingati?|n-dee zeen-GAH-tee
+yes|Inde|EEN-deh
+no|Ayi|AH-yee
+
+=sn|Shona|chiShona||sn-ZW|Latin|ltr|Niger-Congo, Bantu|about 15 million|medium|Greetings change with the time of day, and a soft hand clap goes with thank you.
+h|Mhoro|MOH-roh|To several people or an elder: Mhoroi.
+gm|Mangwanani|mahn-gwah-NAH-nee
+hay|Makadii?|mah-kah-DEE|Answer: Ndiripo, I am here.
+mn|Zita rangu ndi ...|ZEE-tah RAHN-goo n-dee ...
+bye|Chisarai|chee-sah-RAI|Said by the one leaving. Reply: Fambai zvakanaka.
+pls|Ndapota|n-dah-POH-tah
+ty|Ndatenda|n-dah-TEN-dah|Also Maita basa.
+exc|Pamusoroi|pah-moo-soh-ROY
+sry|Ndine urombo|n-DEE-neh oo-ROHM-boh
+much|Imarii?|ee-mah-REE
+del|Zvinonaka!|zvee-noh-NAH-kah
+yes|Hongu|HOHN-goo
+no|Kwete|KWEH-teh
+und|Handinzwisisi|hahn-dee-nzwee-SEE-see
+
+=nd|Northern Ndebele|isiNdebele||nd-ZW|Latin|ltr|Niger-Congo, Bantu|about 2.5 million|medium|Close to Zulu, with the same click sounds written c, q and x.
+h|Salibonani|sah-lee-boh-NAH-nee|To one person: Sawubona.
+hay|Linjani?|leen-JAH-nee|Answer: Sikhona.
+bye|Lisale kuhle|lee-SAH-leh KOO-hleh
+ty|Ngiyabonga|ngee-yah-BOHN-gah
+yes|Yebo|YEH-boh
+no|Hatshi|HAH-chee
+
+=bem|Bemba|Ichibemba||bem-ZM|Latin|ltr|Niger-Congo, Bantu|about 4 million|medium|The everyday language of Lusaka's streets and the Copperbelt.
+h|Muli shani|MOO-lee SHAH-nee|'How are you?' is the hello. Answer: Bwino.
+gm|Mwashibukeni|mwah-shee-boo-KEH-nee
+hay|Muli shani?|MOO-lee SHAH-nee
+bye|Shalenipo|shah-leh-NEE-poh
+ty|Natotela|nah-toh-TEH-lah
+yes|Ee|EH
+no|Awe|AH-weh
+
+=zu|Zulu|isiZulu||zu-ZA|Latin|ltr|Niger-Congo, Bantu|about 28 million|medium|Three click sounds: c is a tut, q a pop, x a click at the side of the mouth. Nobody minds if you skip them at first.
+h|Sawubona|sah-woo-BOH-nah|'I see you.' To several people: Sanibonani.
+hay|Unjani?|oon-JAH-nee|Answer: Ngiyaphila.
+mn|Igama lami ngu ...|ee-GAH-mah LAH-mee ngoo ...
+bye|Sala kahle|SAH-lah GAH-hleh|'Stay well', said by the one leaving. To someone leaving: Hamba kahle.
+pls|Ngiyacela|ngee-yah-TSEH-lah|The c is a soft tutting click.
+ty|Ngiyabonga|ngee-yah-BOHN-gah
+exc|Uxolo|oo-KOH-loh|The x is a click at the side of the mouth.
+sry|Ngiyaxolisa|ngee-yah-koh-LEE-sah
+much|Yimalini?|yee-mah-LEE-nee
+del|Kumnandi!|koom-NAHN-dee
+yes|Yebo|YEH-boh
+no|Cha|TSAH|The c is a soft tutting click.
+und|Angizwa|ahn-GEE-zwah
+help|Ngisize!|ngee-SEE-zeh
+
+=xh|Xhosa|isiXhosa||xh-ZA|Latin|ltr|Niger-Congo, Bantu|about 19 million|medium|The X in Xhosa is itself a click. Nelson Mandela's mother tongue.
+h|Molo|MOH-loh|To several people: Molweni.
+hay|Unjani?|oon-JAH-nee|Answer: Ndiphilile.
+mn|Igama lam ngu ...|ee-GAH-mah lahm ngoo ...
+bye|Sala kakuhle|SAH-lah kah-KOO-hleh|Said by the one leaving. To someone leaving: Hamba kakuhle.
+pls|Nceda|n-TSEH-dah|The c is a soft tutting click.
+ty|Enkosi|en-KOH-see
+exc|Uxolo|oo-KOH-loh
+sry|Ndiyaxolisa|n-dee-yah-koh-LEE-sah
+much|Yimalini?|yee-mah-LEE-nee
+yes|Ewe|EH-weh
+no|Hayi|HAH-yee
+und|Andiqondi|ahn-dee-KOHN-dee|The q is a popping click.
+
+=ss|siSwati|siSwati||ss-SZ|Latin|ltr|Niger-Congo, Bantu|about 2.3 million|medium|Close to Zulu. The greeting is literally 'I see you'.
+h|Sawubona|sah-woo-BOH-nah|To several people: Sanibonani.
+hay|Unjani?|oon-JAH-nee|Answer: Ngikhona.
+bye|Sala kahle|SAH-lah GAH-hleh|Said by the one leaving.
+ty|Ngiyabonga|ngee-yah-BOHN-gah
+yes|Yebo|YEH-boh
+no|Cha|TSAH|The c is a soft tutting click.
+
+=st|Sesotho|Sesotho||st-LS|Latin|ltr|Niger-Congo, Bantu|about 14 million|medium|An l before i or u sounds like d, so Lumela is said doo-MEH-lah.
+h|Lumela|doo-MEH-lah|To several people: Lumelang. Add ntate to a man, 'm'e to a woman.
+hay|U phela joang?|oo PEH-lah JWAHNG|Answer: Ke phela hantle.
+mn|Lebitso la ka ke ...|leh-BEE-tsoh lah kah keh ...
+bye|Sala hantle|SAH-lah HAHN-tleh|Said by the one leaving. To someone leaving: Tsamaea hantle.
+pls|Ka kopo|kah KOH-poh
+ty|Kea leboha|keh-ah leh-BOH-hah
+sry|Ke masoabi|keh mah-SWAH-bee
+much|Ke bokae?|keh boh-KAI
+yes|E|EH
+no|Che|CHEH
+help|Thusa!|TOO-sah
+
+=tn|Setswana|Setswana||tn-BW|Latin|ltr|Niger-Congo, Bantu|about 8 million|medium|G is a soft throaty kh. Add rra for a man or mma for a woman to any greeting.
+h|Dumela|doo-MEH-lah|Add rra to a man, mma to a woman: Dumela rra, Dumela mma.
+hay|O tsogile jang?|oh tsoh-KHEE-leh JAHNG|'How did you rise?' Answer: Ke tsogile sentle.
+mn|Leina la me ke ...|leh-EE-nah lah meh keh ...
+bye|Sala sentle|SAH-lah SEN-tleh|Said by the one leaving. To someone leaving: Tsamaya sentle.
+pls|Tsweetswee|tsweh-TSWEH
+ty|Ke a leboga|keh ah leh-BOH-khah
+sry|Intshwarele|in-tshwah-REH-leh
+much|Ke bokae?|keh boh-KAI
+chr|Pula!|POO-lah|'Rain!' The national blessing, and the toast.
+yes|Ee|EH
+no|Nnyaa|n-NYAH
+help|Thusa!|TOO-sah
+
+=ng|Oshiwambo (Ndonga)|Oshiwambo||ng-NA|Latin|ltr|Niger-Congo, Bantu|about 1.4 million|medium|The most spoken home language in Namibia. Greetings change through the day.
+h|Wa lala po|wah LAH-lah poh|Morning hello. Afternoon: Wa uhala po. The reply starts Ee.
+gm|Wa lala po|wah LAH-lah poh
+bye|Kala po nawa|KAH-lah poh NAH-wah|'Stay well.'
+ty|Tangi|TAHN-gee
+yes|Eeno|EH-noh
+no|Aawe|AH-weh
+
+=ha|Hausa|Hausa||ha-NG|Latin|ltr|Afro-Asiatic, Chadic|about 80 million|medium|The trade language of the Sahel. Greetings are a long chain of questions, all answered Lafiya, fine.
+h|Sannu|SAHN-noo|Muslims often open with Salama alaikum.
+gm|Ina kwana|EE-nah KWAH-nah|'How was the night?' Answer: Lafiya.
+hay|Kana lafiya?|KAH-nah lah-FEE-yah|To a woman: Kina lafiya? Answer: Lafiya lau.
+mn|Sunana ...|soo-NAH-nah ...
+bye|Sai an jima|sai ahn JEE-mah|'Until later.'
+pls|Don Allah|dohn AHL-lah|'For God's sake', the normal please.
+ty|Na gode|nah GOH-deh
+yw|Ba komai|bah koh-MAI
+sry|Yi hakuri|yee hah-KOO-ree
+much|Nawa ne?|NAH-wah neh
+yes|Eh|EH
+no|A'a|AH-ah
+und|Ban gane ba|bahn GAH-neh bah
+
+=yo|Yoruba|Yorùbá||yo-NG|Latin|ltr|Niger-Congo, Volta-Niger|about 45 million|medium|Three tones, marked on the vowels. Ẹ at the start of a greeting shows respect; kneeling or bowing to elders is tradition.
+h|Ẹ n lẹ|eh n LEH|General and polite. More often by time of day: Ẹ káàárọ̀, Ẹ káàsán, Ẹ kúùrọ̀lẹ́.
+gm|Ẹ káàárọ̀|eh KAH-ah-raw
+hay|Báwo ni?|BAH-woh nee|Answer: Dáadáa ni.
+mn|Orúkọ mi ni ...|oh-ROO-kaw mee nee ...
+bye|Ó dàbọ̀|oh DAH-baw
+pls|Ẹ jọ̀ọ́|eh JAW
+ty|Ẹ ṣé|eh SHEH
+exc|Ẹ má bínú|eh mah BEE-noo|Literally 'don't be angry'.
+sry|Ẹ pẹ̀lẹ́|eh KPEH-leh
+much|Èló ni?|eh-LOH nee
+yes|Bẹ́ẹ̀ ni|BEH-eh nee
+no|Rárá|RAH-rah
+und|Kò yé mi|koh YEH mee
+
+=ig|Igbo|Asụsụ Igbo||ig-NG|Latin|ltr|Niger-Congo, Volta-Niger|about 30 million|medium|Tonal, with dotted vowels (ị, ọ, ụ) that sound more open. Kedu is the all-round hello.
+h|Ndewo|n-DEH-woh|Casual: Kedu, which also asks 'how are you?'.
+gm|Ụtụtụ ọma|oo-too-too AW-mah
+hay|Kedu ka ị mere?|keh-DOO kah ee MEH-reh|Answer: Ọ dị mma.
+mn|Aha m bụ ...|AH-hah m boo ...
+bye|Ka ọ dị|kah aw DEE
+pls|Biko|BEE-koh
+ty|Daalụ|DAH-loo|Also Imeela.
+sry|Ndo|n-DOH
+much|Ego ole?|EH-goh OH-leh
+yes|Ee|EH
+no|Mba|m-BAH
+
+=ak|Twi (Akan)|Twi||ak-GH|Latin|ltr|Niger-Congo, Kwa|about 20 million|medium|Greetings follow the clock, and each has its own reply. Akwaaba, welcome, is the word you will hear first.
+h|Maakye|mah-CHEH|Morning. Afternoon: Maaha. Evening: Maadwo. A visitor is met with Akwaaba.
+gm|Maakye|mah-CHEH
+hay|Wo ho te sɛn?|woh hoh teh SEN|Answer: Me ho yɛ.
+mn|Me din de ...|meh DIN deh ...
+bye|Nante yie|NAHN-teh yee-eh|'Walk well', to someone leaving.
+pls|Mepa wo kyɛw|meh-PAH woh CHEW
+ty|Medaase|meh-DAH-seh
+sry|Kafra|KAH-frah
+much|Ɛyɛ sɛn?|eh-yeh SEN
+del|Ɛyɛ dɛ!|eh-yeh DEH
+yes|Aane|AH-neh
+no|Daabi|DAH-bee
+
+=ee|Ewe|Eʋegbe||ee-GH|Latin|ltr|Niger-Congo, Gbe|about 7 million|medium|Spoken across southern Togo and south-east Ghana. A visitor is always greeted with Woezɔ.
+h|Ŋdi|ng-DEE|Morning hello. A visitor is always greeted with Woezɔ, welcome.
+bye|Hede nyuie|heh-deh NYOO-ee-eh|'Go well.'
+ty|Akpe|ahk-PEH
+no|Ao|AH-oh
+
+=fon|Fon (Benin)|Fɔngbè||fon-BJ|Latin|ltr|Niger-Congo, Gbe|about 2.3 million|low|The main language of southern Benin. Only a few well-attested words are given here.
+h|A fɔn ganji a?|ah fon GAHN-jee ah|'Did you wake well?' The morning hello.
+ty|A wa nu|ah WAH noo
+bye|É yi zaanɖe|eh yee ZAHN-deh|'Until soon.'
+
+=mos|Moore (Burkina Faso)|Mòoré||mos-BF|Latin|ltr|Niger-Congo, Gur|about 8 million|low|The language of the Mossi, about half of Burkina Faso. Greetings follow the time of day.
+h|Ne y yibeoogo|neh ee yee-BEH-oh-goh|Morning hello. Afternoon: Ne y windga. Evening: Ne y zaabre.
+hay|Laafi beme?|LAH-fee BEH-meh|'Is there health?' Answer: Laafi bala.
+ty|Barka|BAR-kah
+bye|Wend na kõ-d beoogo|wend nah KOHND BEH-oh-goh|'May God give us tomorrow.'
+
+=wo|Wolof|Wolof||wo-SN|Latin|ltr|Niger-Congo, Senegambian|about 12 million|medium|Skipping the greeting is unthinkable. Expect to ask after someone's peace, family and work before anything else.
+h|Salaam aleekum|sah-LAHM ah-LAY-koom|Reply: Maalekum salaam. Then always ask Nanga def?
+gm|Jaam nga fanaan|jahm ngah fah-NAHN|'Did you pass the night in peace?' Answer: Jaam rekk.
+hay|Nanga def?|NAHN-gah def|Answer: Maa ngi fi, I am here.
+mn|Maa ngi tudd ...|mahn-gee TOOD ...
+bye|Ba beneen yoon|bah beh-NEHN yohn|'Until next time.'
+ty|Jërëjëf|jeh-reh-JEF
+yw|Ñoo ko bokk|nyoh koh BOK|'We share it.'
+exc|Baal ma|BAHL mah|Also 'sorry'.
+sry|Baal ma|BAHL mah
+much|Ñaata la?|NYAH-tah lah
+del|Neex na!|NEKH nah
+yes|Waaw|WOW
+no|Déedéet|DAY-dayt
+und|Dégguma|DEG-goo-mah
+
+=bm|Bambara|Bamanankan||bm-ML|Latin|ltr|Niger-Congo, Mande|about 14 million|medium|Greetings name the time of day and run through family, health and work. I ni ce is both hello and thank you.
+h|I ni ce|ee nee CHEH|Any time. Morning: I ni sɔgɔma. Midday: I ni tile. Afternoon: I ni wula.
+gm|I ni sɔgɔma|ee nee SOH-goh-mah
+hay|I ka kɛnɛ wa?|ee kah KEH-neh wah|Answer: Tɔɔrɔ tɛ, no trouble.
+mn|Ne tɔgɔ ye ...|neh TOH-goh yeh ...
+bye|Kan bɛn|kahm BEN|'Until we meet.'
+ty|I ni ce|ee nee CHEH|The same words as hello.
+sry|Hakɛ to|HAH-keh toh
+much|Joli ye?|JOH-lee yeh
+del|A ka di!|ah kah DEE
+yes|Awɔ|AH-woh
+no|Ayi|AH-yee
+
+=ff|Fula (Pulaar / Pular)|Pulaar||ff-GN|Latin|ltr|Niger-Congo, Senegambian|about 40 million across West Africa|low|Spoken from Senegal to Cameroon with strong regional differences. These are Guinea's Pular forms.
+h|A jaaraama|ah jah-RAH-mah|Hello and thank you in Guinea's Pular.
+hay|Tanaa alaa?|tah-NAH ah-LAH|'No trouble?' Answer: Jam tun, peace only.
+ty|A jaaraama|ah jah-RAH-mah
+yes|Eyyo|AY-yoh
+no|Alaa|ah-LAH
+
+=mnk|Mandinka|Mandinka kango||mnk-GM|Latin|ltr|Niger-Congo, Mande|about 2 million|medium|The main language of the Gambia. Greetings always include a round of asking after the family.
+h|Salaam aleekum|sah-LAHM ah-LAY-koom|Reply: Maaleekum salaam. Then: I be ñaadii?
+hay|I be ñaadii?|ee beh NYAH-dee|Answer: Tana te, no trouble.
+ty|Abaraka|ah-BAH-rah-kah
+bye|Fo waati koteŋ|foh WAH-tee koh-TENG|'Until another time.'
+yes|Haa|HAH
+no|Hani|HAH-nee
+
+=kri|Krio (Sierra Leone)|Krio||kri-SL|Latin|ltr|English-based creole|about 8 million, most as a second language|medium|An English-based creole that nearly everyone in Sierra Leone shares. Say it aloud and much of it comes clear.
+h|Kushɛ|koo-SHEH|Also Kushɛ-o. It doubles as 'well done'.
+gm|Mɔnin-o|MAW-neen oh
+hay|Aw di bɔdi?|ow dee BAW-dee|'How's the body?' Answer: Di bɔdi fayn.
+mn|Mi nem na ...|mee NEM nah ...
+bye|Wi go si bak|wee goh see BAHK
+pls|Duya|DOO-yah
+ty|Tɛnki|TEN-kee
+sry|Ɔsh ya|awsh YAH|Sympathy for someone's trouble.
+much|Ɔmɔs fɔ dis?|aw-MAWS faw DIS
+del|I swit!|ee SWEET
+yes|Yɛs|YES
+no|Nɔ|NAW
+
+=ln|Lingala|Lingála||ln-CD|Latin|ltr|Niger-Congo, Bantu|about 45 million, most as a second language|medium|The language of Kinshasa, Brazzaville and Congolese music. French words are mixed in freely.
+h|Mbote|m-BOH-teh
+hay|Ozali malamu?|oh-ZAH-lee mah-LAH-moo|Answer: Nazali malamu. Also Sango nini? What news?
+mn|Kombo na ngai ...|KOHM-boh nah ngai ...
+bye|Kende malamu|KEN-deh mah-LAH-moo|'Go well', to someone leaving. The one leaving says Tikala malamu.
+pls|Palado|pah-LAH-doh
+ty|Matondo|mah-TOHN-doh|Also Melesi, from French merci.
+exc|Limbisa ngai|leem-BEE-sah ngai|Also 'sorry'.
+sry|Limbisa ngai|leem-BEE-sah ngai
+much|Talo boni?|TAH-loh BOH-nee
+del|Elengi!|eh-LEN-gee
+yes|Ee|EH
+no|Te|TEH
+und|Nayoki te|nah-YOH-kee teh
+help|Salisa ngai!|sah-LEE-sah ngai
+
+=kg|Kikongo (Kituba)|Kituba||kg-CG|Latin|ltr|Niger-Congo, Bantu|about 7 million|low|A shared trade form of Kikongo spoken in the south of both Congos.
+h|Mbote|m-BOH-teh
+bye|Kwenda mbote|KWEN-dah m-BOH-teh|'Go well.'
+ty|Matondo|mah-TOHN-doh
+yes|Ee|EH
+no|Ve|VEH
+
+=sg|Sango (Central African Republic)|Sängö||sg-CF|Latin|ltr|Ngbandi-based creole|about 5 million|medium|The shared national language of the Central African Republic, alongside French.
+h|Bara ala|BAH-rah AH-lah|To one person you know: Bara mo. Many just say Balao.
+hay|Tonga na nyen?|TOHN-gah nah NYEN|Answer: Nzoni, good.
+bye|Gue nzoni|gweh n-ZOH-nee|'Go well.'
+ty|Singila|seen-GEE-lah
+yes|Iin|EEN
+no|En-en|EN-en
+
+=fan|Fang (Equatorial Guinea, Gabon)|Fang||fan-GQ|Latin|ltr|Niger-Congo, Bantu|about 1 million|low|The largest home language in Equatorial Guinea and northern Gabon.
+h|Mbolo|m-BOH-loh|To several people: Mbolani.
+ty|Akiba|ah-KEE-bah
+
+=kea|Cape Verdean Creole (Kriolu)|Kriolu||kea-CV|Latin|ltr|Portuguese-based creole|about 1 million|medium|Portuguese is for paperwork, Kriolu is for life. Each island has its own flavour.
+h|Olá|oh-LAH|Casual: Oi. Then: Modi ki bu sta?
+gm|Bon dia|bon DEE-ah
+hay|Modi ki bu sta?|MOH-dee kee boo STAH|Answer: N sta dretu.
+bye|Txau|CHOW
+pls|Pur favor|poor fah-VOR
+ty|Obrigadu|oh-bree-GAH-doo|Women say obrigada.
+sry|Diskulpa|dees-KOOL-pah
+yes|Sin|SEEN
+no|Nau|NOW
+
+=pov|Guinea-Bissau Creole (Kriol)|Kriol||pov-GW|Latin|ltr|Portuguese-based creole|about 1.5 million|low|The language almost everyone in Guinea-Bissau shares, whatever they speak at home.
+h|Kuma?|KOO-mah|Short for Kuma di kurpu? How is the body? Answer: N sta bon.
+gm|Bon dia|bon DEE-ah
+hay|Kuma di kurpu?|KOO-mah dee KOOR-poo
+bye|Te logu|teh LOH-goo
+ty|Obrigadu|oh-bree-GAH-doo
+yes|Sin|SEEN
+no|Nau|NOW
+
+=swb|Comorian (Shikomori)|Shikomori||swb-KM|Latin|ltr|Niger-Congo, Bantu|about 800,000|low|A cousin of Swahili with four island varieties. Only a few well-attested words are given here.
+h|Jeje?|JEH-jeh|'How is it?' Answer: Ndjema. To an elder say Kwezi.
+ty|Marahaba|mah-rah-HAH-bah
+bye|Kwaheri|kwah-HEH-ree
+
+=crs|Seychellois Creole|Kreol Seselwa||crs-SC|Latin|ltr|French-based creole|about 100,000|medium|French vocabulary, spelled the way it sounds. One of three official languages, and the one everyone speaks.
+h|Bonzour|bon-ZOOR
+gm|Bonzour|bon-ZOOR
+hay|Konman sava?|kon-MAHN sah-VAH|Answer: Mon byen, mersi.
+mn|Mon apel ...|mon ah-PEL ...
+bye|Orevwar|oh-reh-VWAR
+pls|Silvouple|seel-voo-PLEH
+ty|Mersi|mair-SEE
+yes|Wi|WEE
+no|Non|NOHN
+
+=mfe|Mauritian Creole|Kreol Morisien||mfe-MU|Latin|ltr|French-based creole|about 1.3 million|medium|The home language of nearly everyone on the island, whatever their background.
+h|Bonzour|bon-ZOOR|Casual: Alo, or Ki manier?
+gm|Bonzour|bon-ZOOR
+hay|Ki manier?|kee mah-NYEHR|Answer: Korek, all good.
+mn|Mo apel ...|moh ah-PEL ...
+bye|Orevwar|oh-reh-VWAR|Casual: Salam.
+pls|Silvouple|seel-voo-PLEH
+ty|Mersi|mair-SEE
+much|Komie sa?|koh-MYEH sah
+yes|Wi|WEE
+no|Non|NOHN
+
+=zgh|Tamazight (Berber, Morocco / Algeria)|ⵜⴰⵎⴰⵣⵉⵖⵜ|Tamazight|zgh-MA|Tifinagh|ltr|Afro-Asiatic, Berber|about 30 million across North Africa|medium|The language of North Africa before Arabic arrived, now official in Morocco and Algeria. Azul is understood by all Amazigh.
+h|ⴰⵣⵓⵍ|Azul|ah-ZOOL
+ty|ⵜⴰⵏⵎⵎⵉⵔⵜ|Tanemmirt|tah-nem-MEERT
+bye|ⴰⵔ ⵜⵉⵎⵍⵉⵍⵉⵜ|Ar timlilit|ar teem-lee-LEET|'Until we meet.'
+yes|ⵢⴰⵀ|Yah|YAH
+no|ⵓⵀⵓ|Uhu|OO-hoo

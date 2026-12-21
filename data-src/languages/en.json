@@ -1,0 +1,155 @@
+{
+ "id": "en",
+ "name": "English",
+ "endonym": "English",
+ "endonym_roman": null,
+ "bcp47": "en-GB",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Germanic",
+ "speakers": "about 1.5 billion speakers, 380 million native",
+ "confidence": "high",
+ "note": "Understood almost everywhere, but opening in the local language first changes the whole conversation.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Hello",
+   "r": null,
+   "p": "heh-LOH",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Good morning",
+   "r": null,
+   "p": "good MOR-ning",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "How are you?",
+   "r": null,
+   "p": "how AR yoo",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "My name is ...",
+   "r": null,
+   "p": "my NAYM iz ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Nice to meet you",
+   "r": null,
+   "p": "nyss tuh MEET yoo",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Goodbye",
+   "r": null,
+   "p": "good-BY",
+   "n": null
+  },
+  "please": {
+   "t": "Please",
+   "r": null,
+   "p": "PLEEZ",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Thank you",
+   "r": null,
+   "p": "THANK yoo",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "You're welcome",
+   "r": null,
+   "p": "yor WEL-kum",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Excuse me",
+   "r": null,
+   "p": "ek-SKYOOZ mee",
+   "n": null
+  },
+  "sorry": {
+   "t": "Sorry",
+   "r": null,
+   "p": "SOR-ee",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "I'd like this, please",
+   "r": null,
+   "p": "eyed LYK this pleez",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "One coffee, please",
+   "r": null,
+   "p": "wun KOF-ee pleez",
+   "n": null
+  },
+  "the_bill": {
+   "t": "The bill, please",
+   "r": null,
+   "p": "thuh BIL pleez",
+   "n": "In the US and Canada, ask for the check."
+  },
+  "how_much": {
+   "t": "How much is it?",
+   "r": null,
+   "p": "how MUCH iz it",
+   "n": null
+  },
+  "delicious": {
+   "t": "Delicious!",
+   "r": null,
+   "p": "dih-LISH-us",
+   "n": null
+  },
+  "cheers": {
+   "t": "Cheers!",
+   "r": null,
+   "p": "CHEERZ",
+   "n": null
+  },
+  "yes": {
+   "t": "Yes",
+   "r": null,
+   "p": "YES",
+   "n": null
+  },
+  "no": {
+   "t": "No",
+   "r": null,
+   "p": "NOH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Do you speak English?",
+   "r": null,
+   "p": "doo yoo speek ING-glish",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "I don't understand",
+   "r": null,
+   "p": "eye dohnt un-der-STAND",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Where is the toilet?",
+   "r": null,
+   "p": "wair iz thuh TOY-let",
+   "n": "In North America, say bathroom or restroom."
+  },
+  "help": {
+   "t": "Help!",
+   "r": null,
+   "p": "HELP",
+   "n": null
+  }
+ }
+}

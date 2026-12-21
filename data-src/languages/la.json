@@ -1,0 +1,77 @@
+{
+ "id": "la",
+ "name": "Latin",
+ "endonym": "Lingua Latina",
+ "endonym_roman": null,
+ "bcp47": "la",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Italic",
+ "speakers": "no native speakers; the official language of the Holy See",
+ "confidence": "medium",
+ "note": "Nobody will expect it, which is the fun. Pronounced here the church way, as in the Vatican.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Salve",
+   "r": null,
+   "p": "SAHL-veh",
+   "n": "To several people: Salvete."
+  },
+  "how_are_you": {
+   "t": "Quid agis?",
+   "r": null,
+   "p": "kwid AH-jees",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Mihi nomen est ...",
+   "r": null,
+   "p": "MEE-kee NOH-men est ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Vale",
+   "r": null,
+   "p": "VAH-leh",
+   "n": "To several people: Valete."
+  },
+  "please": {
+   "t": "Quaeso",
+   "r": null,
+   "p": "KWEH-zoh",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Gratias tibi ago",
+   "r": null,
+   "p": "GRAH-tsee-ahs TEE-bee AH-goh",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Ignosce mihi",
+   "r": null,
+   "p": "ee-NYOH-sheh MEE-kee",
+   "n": null
+  },
+  "cheers": {
+   "t": "Prosit!",
+   "r": null,
+   "p": "PROH-zit",
+   "n": "'May it do good.'"
+  },
+  "yes": {
+   "t": "Ita",
+   "r": null,
+   "p": "EE-tah",
+   "n": null
+  },
+  "no": {
+   "t": "Non",
+   "r": null,
+   "p": "NOHN",
+   "n": null
+  }
+ }
+}

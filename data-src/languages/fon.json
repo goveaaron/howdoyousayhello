@@ -1,0 +1,35 @@
+{
+ "id": "fon",
+ "name": "Fon (Benin)",
+ "endonym": "Fɔngbè",
+ "endonym_roman": null,
+ "bcp47": "fon-BJ",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Gbe",
+ "speakers": "about 2.3 million",
+ "confidence": "low",
+ "note": "The main language of southern Benin. Only a few well-attested words are given here.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "A fɔn ganji a?",
+   "r": null,
+   "p": "ah fon GAHN-jee ah",
+   "n": "'Did you wake well?' The morning hello."
+  },
+  "thank_you": {
+   "t": "A wa nu",
+   "r": null,
+   "p": "ah WAH noo",
+   "n": null
+  },
+  "goodbye": {
+   "t": "É yi zaanɖe",
+   "r": null,
+   "p": "eh yee ZAHN-deh",
+   "n": "'Until soon.'"
+  }
+ }
+}

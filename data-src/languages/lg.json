@@ -1,0 +1,71 @@
+{
+ "id": "lg",
+ "name": "Luganda",
+ "endonym": "Oluganda",
+ "endonym_roman": null,
+ "bcp47": "lg-UG",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 11 million",
+ "confidence": "medium",
+ "note": "The language of Kampala and the Buganda kingdom. Greetings are a back-and-forth that can last a minute.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Oli otya",
+   "r": null,
+   "p": "oh-lee OH-tyah",
+   "n": "'How are you?' is the hello. Answer: Gyendi."
+  },
+  "good_morning": {
+   "t": "Wasuze otya nno",
+   "r": null,
+   "p": "wah-SOO-zeh OH-tyah n-noh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Oli otya?",
+   "r": null,
+   "p": "oh-lee OH-tyah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Weeraba",
+   "r": null,
+   "p": "weh-RAH-bah",
+   "n": null
+  },
+  "please": {
+   "t": "Mwattu",
+   "r": null,
+   "p": "MWAHT-too",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Weebale",
+   "r": null,
+   "p": "weh-BAH-leh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Nsonyiwa",
+   "r": null,
+   "p": "n-soh-NYEE-wah",
+   "n": null
+  },
+  "yes": {
+   "t": "Yee",
+   "r": null,
+   "p": "YAY",
+   "n": null
+  },
+  "no": {
+   "t": "Nedda",
+   "r": null,
+   "p": "NED-dah",
+   "n": null
+  }
+ }
+}

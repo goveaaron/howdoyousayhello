@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The design room: thirty concepts for howdoyousayhello.com</title>
+<meta name="description" content="All thirty concepts pitched for howdoyousayhello.com, the jury scores, and the ten that were built.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%91%8B%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f5f2ea; --ink: #17150f; --soft: #6d675b; --line: #dcd6c8; --card: #fbf9f4; --accent: #d9482b;
+    --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15.5px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--line); }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 32px 80px; }
+  header { padding: 56px 0 30px; }
+  .back { font-size: 13px; color: var(--soft); text-decoration: none; }
+  h1 { font: 300 clamp(38px, 5.4vw, 68px)/1.02 var(--serif); letter-spacing: -0.02em; margin: 22px 0 16px; }
+  .lede { max-width: 66ch; color: #3d392f; margin: 0; }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 30px 0 8px; position: sticky; top: 0; background: var(--paper); padding: 12px 0; z-index: 5; border-bottom: 1px solid var(--line); }
+  .bar button { font: 500 13px/1 var(--sans); border: 1px solid var(--line); background: transparent; color: var(--ink); padding: 9px 14px; border-radius: 99px; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+  .bar button:hover { border-color: #b9b19d; }
+  .bar button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .bar button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .row { border-bottom: 1px solid var(--line); }
+  .row summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 44px 1fr auto auto; gap: 18px; align-items: center; padding: 18px 4px; }
+  .row summary::-webkit-details-marker { display: none; }
+  .row summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  .rank { font: 300 26px/1 var(--serif); color: var(--soft); font-variant-numeric: tabular-nums; }
+  .row.built .rank { color: var(--accent); }
+  .title { font: 500 19px/1.25 var(--serif); letter-spacing: -0.01em; }
+  .tagline { color: #4b463b; font-size: 14.5px; margin-top: 2px; }
+  .lens { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); border: 1px solid var(--line); border-radius: 99px; padding: 4px 10px; white-space: nowrap; }
+  .score { text-align: right; min-width: 92px; }
+  .score b { font: 500 17px/1 var(--sans); font-variant-numeric: tabular-nums; }
+  .score span { display: block; font-size: 11.5px; color: var(--soft); margin-top: 3px; }
+  .badge { display: inline-block; margin-left: 10px; font: 600 10.5px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 4px 7px; border-radius: 4px; vertical-align: 3px; text-decoration: none; }
+  .body { padding: 2px 4px 26px 66px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 40px; }
+  .body .full { grid-column: 1 / -1; }
+  .body h4 { font: 600 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin: 16px 0 6px; }
+  .body p { margin: 0; color: #2f2b23; font-size: 14.5px; }
+  .jury { display: grid; gap: 8px; }
+  .jury div { font-size: 14px; color: #3d392f; }
+  .jury b { font-weight: 600; }
+  .jury i { font-style: normal; color: var(--soft); font-variant-numeric: tabular-nums; }
+  .empty { color: var(--soft); padding: 40px 0; }
+  @media (max-width: 760px) {
+    .wrap { padding: 0 18px 60px; }
+    .row summary { grid-template-columns: 30px 1fr auto; gap: 12px; }
+    .lens { display: none; }
+    .body { grid-template-columns: 1fr; padding-left: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="../">← The ten concepts</a>
+    <h1>The design room</h1>
+    <p class="lede">Thirty concepts, each a different answer to the same brief. Five designer agents pitched five apiece, each through its
+      own lens: the map, play, time, voice, and the objects of travel. The agent quota ran out before the sixth designer and the
+      three-person jury could run, so the five typography concepts, the scores and the final ten are the lead agent's own. Each is
+      scored out of 60 for beauty, fun, immediacy, feasibility, originality and voice. Open any row to read the full pitch.</p>
+  </header>
+  <div class="bar" id="bar"></div>
+  <div id="list"><p class="empty">The pitches are still coming in.</p></div>
+</div>
+<script>
+(async function () {
+  const get = async (f) => { try { const r = await fetch(f); return r.ok ? await r.json() : null; } catch (e) { return null; } };
+  const [concepts, scores, short] = await Promise.all(['concepts-30.json', 'scores.json', 'shortlist.json'].map(get));
+  if (!concepts) return;
+  const LENS = { map: 'The map is the interface', type: 'Type is the interface', play: 'Play', voice: 'Voice and conversation', time: 'Time, light and atmosphere', object: 'Objects of travel' };
+  const rank = {}; (scores || []).forEach((r, i) => { rank[r.id] = Object.assign({ place: i + 1 }, r); });
+  const built = {}; (short || []).forEach((s) => { built[s.concept] = s; });
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const list = document.getElementById('list'), bar = document.getElementById('bar');
+  let filter = 'all';
+  const filters = [['all', 'All thirty'], ['built', 'The ten built']].concat(Object.keys(LENS).map((k) => [k, LENS[k]]));
+  function draw() {
+    bar.innerHTML = filters.map(([k, label]) => '<button aria-pressed="' + (k === filter) + '" data-k="' + k + '">' + label + '</button>').join('');
+    const rows = concepts.slice().sort((a, b) => ((rank[a.id] || {}).place || 99) - ((rank[b.id] || {}).place || 99))
+      .filter((c) => filter === 'all' || (filter === 'built' ? built[c.id] : c.lens === filter));
+    list.innerHTML = rows.map((c) => {
+      const r = rank[c.id] || {}, b = built[c.id];
+      const fields = [['The map', c.map_form], ['What you do', c.core_interaction], ['First five seconds', c.first_five_seconds], ['A country', c.country_view],
+        ['Going deeper', c.go_deeper], ['Speaking to it', c.voice], ['Look', c.visual_language], ['Motion and sound', c.motion_and_sound],
+        ['On a phone', c.mobile], ['The moment', c.signature_moment], ['How it is built', c.tech_approach], ['Risks', c.risks]];
+      const parts = r.total != null ? 'beauty ' + r.beauty + ' · fun ' + r.fun + ' · immediacy ' + r.immediacy + ' · feasibility ' + r.feasibility + ' · originality ' + r.originality + ' · voice ' + r.voice : '';
+      return '<details class="row' + (b ? ' built' : '') + '"><summary>' +
+        '<div class="rank">' + (r.place || '') + '</div>' +
+        '<div><div class="title">' + esc(c.name) + (b ? '<a class="badge" href="../concepts/' + b.n + '-' + b.slug + '/">Built: ' + b.n + '</a>' : '') + '</div><div class="tagline">' + esc(c.tagline) + '</div></div>' +
+        '<div class="lens">' + esc(LENS[c.lens] || c.lens) + '</div>' +
+        '<div class="score"><b>' + (r.total != null ? r.total : '') + '</b> / 60<span>' + esc(c.by || '') + '</span></div>' +
+        '</summary><div class="body"><div class="full"><p>' + esc(c.summary) + '</p></div>' +
+        (r.comment ? '<div class="full"><h4>Verdict</h4><p>' + esc(r.comment) + ' <span style="color:#6d675b">(' + parts + ')</span></p></div>' : '') +
+        (b && b.direction ? '<div class="full"><h4>Direction for the build</h4><p>' + esc(b.direction) + '</p></div>' : '') +
+        fields.filter((f) => f[1]).map((f) => '<div><h4>' + f[0] + '</h4><p>' + esc(f[1]) + '</p></div>').join('') +
+        '</div></details>';
+    }).join('') || '<p class="empty">Nothing here yet.</p>';
+  }
+  bar.addEventListener('click', (e) => { const k = e.target.dataset && e.target.dataset.k; if (k) { filter = k; draw(); } });
+  draw();
+})();
+</script>
+</body>
+</html>

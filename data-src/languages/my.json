@@ -1,0 +1,101 @@
+{
+ "id": "my",
+ "name": "Burmese",
+ "endonym": "မြန်မာစာ",
+ "endonym_roman": "Myanma sa",
+ "bcp47": "my-MM",
+ "script": "Burmese",
+ "dir": "ltr",
+ "family": "Sino-Tibetan",
+ "speakers": "about 43 million",
+ "confidence": "medium",
+ "note": "Men and women use different words for 'I'. The round script, like Sinhala, was shaped by palm leaves.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "မင်္ဂလာပါ",
+   "r": "Mingalaba",
+   "p": "min-gah-LAH-bah",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "နေကောင်းလား",
+   "r": "Nay kaung la?",
+   "p": "nay KOWN lah",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "ကျွန်တော့်နာမည် ... ပါ",
+   "r": "Kyanaw nanme ... ba",
+   "p": "chuh-NAW nahn-MEH ... bah",
+   "n": "Women say ကျွန်မ (kyama) for 'my'."
+  },
+  "nice_to_meet_you": {
+   "t": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+   "r": "Twe ya da wun tha ba de",
+   "p": "tweh yah dah WOON thah bah deh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "သွားတော့မယ်",
+   "r": "Thwa daw me",
+   "p": "thwah DAW meh",
+   "n": "'I'm off now.'"
+  },
+  "thank_you": {
+   "t": "ကျေးဇူးတင်ပါတယ်",
+   "r": "Kyezu tin ba de",
+   "p": "jay-ZOO tin bah deh",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "ရပါတယ်",
+   "r": "Ya ba de",
+   "p": "yah bah deh",
+   "n": null
+  },
+  "sorry": {
+   "t": "တောင်းပန်ပါတယ်",
+   "r": "Taung ban ba de",
+   "p": "town BAHN bah deh",
+   "n": null
+  },
+  "how_much": {
+   "t": "ဒါ ဘယ်လောက်လဲ",
+   "r": "Da be lauk le?",
+   "p": "dah beh LOWK leh",
+   "n": null
+  },
+  "yes": {
+   "t": "ဟုတ်ကဲ့",
+   "r": "Hoke ke",
+   "p": "HOKE keh",
+   "n": null
+  },
+  "no": {
+   "t": "မဟုတ်ဘူး",
+   "r": "Ma hoke bu",
+   "p": "mah HOKE boo",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "နားမလည်ဘူး",
+   "r": "Na ma le bu",
+   "p": "nah mah LEH boo",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "အိမ်သာ ဘယ်မှာလဲ",
+   "r": "Eintha be hma le?",
+   "p": "ayn-THAH beh mah leh",
+   "n": null
+  },
+  "help": {
+   "t": "ကူညီပါ",
+   "r": "Ku nyi ba!",
+   "p": "koo NYEE bah",
+   "n": null
+  }
+ }
+}

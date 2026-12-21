@@ -1,0 +1,47 @@
+{
+ "id": "zgh",
+ "name": "Tamazight (Berber, Morocco / Algeria)",
+ "endonym": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+ "endonym_roman": "Tamazight",
+ "bcp47": "zgh-MA",
+ "script": "Tifinagh",
+ "dir": "ltr",
+ "family": "Afro-Asiatic, Berber",
+ "speakers": "about 30 million across North Africa",
+ "confidence": "medium",
+ "note": "The language of North Africa before Arabic arrived, now official in Morocco and Algeria. Azul is understood by all Amazigh.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "ⴰⵣⵓⵍ",
+   "r": "Azul",
+   "p": "ah-ZOOL",
+   "n": null
+  },
+  "thank_you": {
+   "t": "ⵜⴰⵏⵎⵎⵉⵔⵜ",
+   "r": "Tanemmirt",
+   "p": "tah-nem-MEERT",
+   "n": null
+  },
+  "goodbye": {
+   "t": "ⴰⵔ ⵜⵉⵎⵍⵉⵍⵉⵜ",
+   "r": "Ar timlilit",
+   "p": "ar teem-lee-LEET",
+   "n": "'Until we meet.'"
+  },
+  "yes": {
+   "t": "ⵢⴰⵀ",
+   "r": "Yah",
+   "p": "YAH",
+   "n": null
+  },
+  "no": {
+   "t": "ⵓⵀⵓ",
+   "r": "Uhu",
+   "p": "OO-hoo",
+   "n": null
+  }
+ }
+}

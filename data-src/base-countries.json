@@ -1,0 +1,4472 @@
+[
+ {
+  "code": "AF",
+  "a3": "AFG",
+  "n3": "004",
+  "name": "Afghanistan",
+  "official": "Islamic Republic of Afghanistan",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Kabul",
+  "lat": 33,
+  "lng": 65,
+  "area": 652230,
+  "borders": [
+   "IR",
+   "PK",
+   "TM",
+   "UZ",
+   "TJ",
+   "CN"
+  ],
+  "langs_ref": {
+   "prs": "Dari",
+   "pus": "Pashto",
+   "tuk": "Turkmen"
+  },
+  "flag": "🇦🇫"
+ },
+ {
+  "code": "AL",
+  "a3": "ALB",
+  "n3": "008",
+  "name": "Albania",
+  "official": "Republic of Albania",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Tirana",
+  "lat": 41,
+  "lng": 20,
+  "area": 28748,
+  "borders": [
+   "ME",
+   "GR",
+   "MK",
+   "XK"
+  ],
+  "langs_ref": {
+   "sqi": "Albanian"
+  },
+  "flag": "🇦🇱"
+ },
+ {
+  "code": "DZ",
+  "a3": "DZA",
+  "n3": "012",
+  "name": "Algeria",
+  "official": "People's Democratic Republic of Algeria",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Algiers",
+  "lat": 28,
+  "lng": 3,
+  "area": 2381741,
+  "borders": [
+   "TN",
+   "LY",
+   "NE",
+   "MR",
+   "ML",
+   "MA"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇩🇿"
+ },
+ {
+  "code": "AD",
+  "a3": "AND",
+  "n3": "020",
+  "name": "Andorra",
+  "official": "Principality of Andorra",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Andorra la Vella",
+  "lat": 42.5,
+  "lng": 1.5,
+  "area": 468,
+  "borders": [
+   "FR",
+   "ES"
+  ],
+  "langs_ref": {
+   "cat": "Catalan"
+  },
+  "flag": "🇦🇩"
+ },
+ {
+  "code": "AO",
+  "a3": "AGO",
+  "n3": "024",
+  "name": "Angola",
+  "official": "Republic of Angola",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Luanda",
+  "lat": -12.5,
+  "lng": 18.5,
+  "area": 1246700,
+  "borders": [
+   "CG",
+   "CD",
+   "ZM",
+   "NA"
+  ],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇦🇴"
+ },
+ {
+  "code": "AG",
+  "a3": "ATG",
+  "n3": "028",
+  "name": "Antigua and Barbuda",
+  "official": "Antigua and Barbuda",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Saint John's",
+  "lat": 17.05,
+  "lng": -61.8,
+  "area": 442,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇦🇬"
+ },
+ {
+  "code": "AR",
+  "a3": "ARG",
+  "n3": "032",
+  "name": "Argentina",
+  "official": "Argentine Republic",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Buenos Aires",
+  "lat": -34,
+  "lng": -64,
+  "area": 2780400,
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "PY",
+   "UY"
+  ],
+  "langs_ref": {
+   "grn": "Guaraní",
+   "spa": "Spanish"
+  },
+  "flag": "🇦🇷"
+ },
+ {
+  "code": "AM",
+  "a3": "ARM",
+  "n3": "051",
+  "name": "Armenia",
+  "official": "Republic of Armenia",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Yerevan",
+  "lat": 40,
+  "lng": 45,
+  "area": 29743,
+  "borders": [
+   "AZ",
+   "GE",
+   "IR",
+   "TR"
+  ],
+  "langs_ref": {
+   "hye": "Armenian"
+  },
+  "flag": "🇦🇲"
+ },
+ {
+  "code": "AU",
+  "a3": "AUS",
+  "n3": "036",
+  "name": "Australia",
+  "official": "Commonwealth of Australia",
+  "region": "oc",
+  "subregion": "Australia and New Zealand",
+  "capital": "Canberra",
+  "lat": -27,
+  "lng": 133,
+  "area": 7692024,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇦🇺"
+ },
+ {
+  "code": "AT",
+  "a3": "AUT",
+  "n3": "040",
+  "name": "Austria",
+  "official": "Republic of Austria",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Vienna",
+  "lat": 47.33333333,
+  "lng": 13.33333333,
+  "area": 83871,
+  "borders": [
+   "CZ",
+   "DE",
+   "HU",
+   "IT",
+   "LI",
+   "SK",
+   "SI",
+   "CH"
+  ],
+  "langs_ref": {
+   "bar": "Austro-Bavarian German"
+  },
+  "flag": "🇦🇹"
+ },
+ {
+  "code": "AZ",
+  "a3": "AZE",
+  "n3": "031",
+  "name": "Azerbaijan",
+  "official": "Republic of Azerbaijan",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Baku",
+  "lat": 40.5,
+  "lng": 47.5,
+  "area": 86600,
+  "borders": [
+   "AM",
+   "GE",
+   "IR",
+   "RU",
+   "TR"
+  ],
+  "langs_ref": {
+   "aze": "Azerbaijani",
+   "rus": "Russian"
+  },
+  "flag": "🇦🇿"
+ },
+ {
+  "code": "BS",
+  "a3": "BHS",
+  "n3": "044",
+  "name": "Bahamas",
+  "official": "Commonwealth of the Bahamas",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Nassau",
+  "lat": 24.25,
+  "lng": -76,
+  "area": 13943,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇧🇸"
+ },
+ {
+  "code": "BH",
+  "a3": "BHR",
+  "n3": "048",
+  "name": "Bahrain",
+  "official": "Kingdom of Bahrain",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Manama",
+  "lat": 26,
+  "lng": 50.55,
+  "area": 765,
+  "borders": [],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇧🇭"
+ },
+ {
+  "code": "BD",
+  "a3": "BGD",
+  "n3": "050",
+  "name": "Bangladesh",
+  "official": "People's Republic of Bangladesh",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Dhaka",
+  "lat": 24,
+  "lng": 90,
+  "area": 147570,
+  "borders": [
+   "MM",
+   "IN"
+  ],
+  "langs_ref": {
+   "ben": "Bengali"
+  },
+  "flag": "🇧🇩"
+ },
+ {
+  "code": "BB",
+  "a3": "BRB",
+  "n3": "052",
+  "name": "Barbados",
+  "official": "Barbados",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Bridgetown",
+  "lat": 13.16666666,
+  "lng": -59.53333333,
+  "area": 430,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇧🇧"
+ },
+ {
+  "code": "BY",
+  "a3": "BLR",
+  "n3": "112",
+  "name": "Belarus",
+  "official": "Republic of Belarus",
+  "region": "eu",
+  "subregion": "Eastern Europe",
+  "capital": "Minsk",
+  "lat": 53,
+  "lng": 28,
+  "area": 207600,
+  "borders": [
+   "LV",
+   "LT",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "langs_ref": {
+   "bel": "Belarusian",
+   "rus": "Russian"
+  },
+  "flag": "🇧🇾"
+ },
+ {
+  "code": "BE",
+  "a3": "BEL",
+  "n3": "056",
+  "name": "Belgium",
+  "official": "Kingdom of Belgium",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Brussels",
+  "lat": 50.83333333,
+  "lng": 4,
+  "area": 30528,
+  "borders": [
+   "FR",
+   "DE",
+   "LU",
+   "NL"
+  ],
+  "langs_ref": {
+   "deu": "German",
+   "fra": "French",
+   "nld": "Dutch"
+  },
+  "flag": "🇧🇪"
+ },
+ {
+  "code": "BZ",
+  "a3": "BLZ",
+  "n3": "084",
+  "name": "Belize",
+  "official": "Belize",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "Belmopan",
+  "lat": 17.25,
+  "lng": -88.75,
+  "area": 22966,
+  "borders": [
+   "GT",
+   "MX"
+  ],
+  "langs_ref": {
+   "bjz": "Belizean Creole",
+   "eng": "English",
+   "spa": "Spanish"
+  },
+  "flag": "🇧🇿"
+ },
+ {
+  "code": "BJ",
+  "a3": "BEN",
+  "n3": "204",
+  "name": "Benin",
+  "official": "Republic of Benin",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Porto-Novo",
+  "lat": 9.5,
+  "lng": 2.25,
+  "area": 112622,
+  "borders": [
+   "BF",
+   "NE",
+   "NG",
+   "TG"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇧🇯"
+ },
+ {
+  "code": "BT",
+  "a3": "BTN",
+  "n3": "064",
+  "name": "Bhutan",
+  "official": "Kingdom of Bhutan",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Thimphu",
+  "lat": 27.5,
+  "lng": 90.5,
+  "area": 38394,
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "langs_ref": {
+   "dzo": "Dzongkha"
+  },
+  "flag": "🇧🇹"
+ },
+ {
+  "code": "BO",
+  "a3": "BOL",
+  "n3": "068",
+  "name": "Bolivia",
+  "official": "Plurinational State of Bolivia",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Sucre",
+  "lat": -17,
+  "lng": -65,
+  "area": 1098581,
+  "borders": [
+   "AR",
+   "BR",
+   "CL",
+   "PY",
+   "PE"
+  ],
+  "langs_ref": {
+   "aym": "Aymara",
+   "grn": "Guaraní",
+   "que": "Quechua",
+   "spa": "Spanish"
+  },
+  "flag": "🇧🇴"
+ },
+ {
+  "code": "BA",
+  "a3": "BIH",
+  "n3": "070",
+  "name": "Bosnia and Herzegovina",
+  "official": "Bosnia and Herzegovina",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Sarajevo",
+  "lat": 44,
+  "lng": 18,
+  "area": 51209,
+  "borders": [
+   "HR",
+   "ME",
+   "RS"
+  ],
+  "langs_ref": {
+   "bos": "Bosnian",
+   "hrv": "Croatian",
+   "srp": "Serbian"
+  },
+  "flag": "🇧🇦"
+ },
+ {
+  "code": "BW",
+  "a3": "BWA",
+  "n3": "072",
+  "name": "Botswana",
+  "official": "Republic of Botswana",
+  "region": "af",
+  "subregion": "Southern Africa",
+  "capital": "Gaborone",
+  "lat": -22,
+  "lng": 24,
+  "area": 582000,
+  "borders": [
+   "NA",
+   "ZA",
+   "ZM",
+   "ZW"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "tsn": "Tswana"
+  },
+  "flag": "🇧🇼"
+ },
+ {
+  "code": "BR",
+  "a3": "BRA",
+  "n3": "076",
+  "name": "Brazil",
+  "official": "Federative Republic of Brazil",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Brasília",
+  "lat": -10,
+  "lng": -55,
+  "area": 8515767,
+  "borders": [
+   "AR",
+   "BO",
+   "CO",
+   "GY",
+   "PY",
+   "PE",
+   "SR",
+   "UY",
+   "VE"
+  ],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇧🇷"
+ },
+ {
+  "code": "BN",
+  "a3": "BRN",
+  "n3": "096",
+  "name": "Brunei",
+  "official": "Nation of Brunei, Abode of Peace",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Bandar Seri Begawan",
+  "lat": 4.5,
+  "lng": 114.66666666,
+  "area": 5765,
+  "borders": [
+   "MY"
+  ],
+  "langs_ref": {
+   "msa": "Malay"
+  },
+  "flag": "🇧🇳"
+ },
+ {
+  "code": "BG",
+  "a3": "BGR",
+  "n3": "100",
+  "name": "Bulgaria",
+  "official": "Republic of Bulgaria",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Sofia",
+  "lat": 43,
+  "lng": 25,
+  "area": 110879,
+  "borders": [
+   "GR",
+   "MK",
+   "RO",
+   "RS",
+   "TR"
+  ],
+  "langs_ref": {
+   "bul": "Bulgarian"
+  },
+  "flag": "🇧🇬"
+ },
+ {
+  "code": "BF",
+  "a3": "BFA",
+  "n3": "854",
+  "name": "Burkina Faso",
+  "official": "Burkina Faso",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Ouagadougou",
+  "lat": 13,
+  "lng": -2,
+  "area": 272967,
+  "borders": [
+   "BJ",
+   "CI",
+   "GH",
+   "ML",
+   "NE",
+   "TG"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇧🇫"
+ },
+ {
+  "code": "BI",
+  "a3": "BDI",
+  "n3": "108",
+  "name": "Burundi",
+  "official": "Republic of Burundi",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Gitega",
+  "lat": -3.5,
+  "lng": 30,
+  "area": 27834,
+  "borders": [
+   "CD",
+   "RW",
+   "TZ"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "run": "Kirundi"
+  },
+  "flag": "🇧🇮"
+ },
+ {
+  "code": "CV",
+  "a3": "CPV",
+  "n3": "132",
+  "name": "Cabo Verde",
+  "official": "Republic of Cabo Verde",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Praia",
+  "lat": 16,
+  "lng": -24,
+  "area": 4033,
+  "borders": [],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇨🇻"
+ },
+ {
+  "code": "KH",
+  "a3": "KHM",
+  "n3": "116",
+  "name": "Cambodia",
+  "official": "Kingdom of Cambodia",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Phnom Penh",
+  "lat": 13,
+  "lng": 105,
+  "area": 181035,
+  "borders": [
+   "LA",
+   "TH",
+   "VN"
+  ],
+  "langs_ref": {
+   "khm": "Khmer"
+  },
+  "flag": "🇰🇭"
+ },
+ {
+  "code": "CM",
+  "a3": "CMR",
+  "n3": "120",
+  "name": "Cameroon",
+  "official": "Republic of Cameroon",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Yaoundé",
+  "lat": 6,
+  "lng": 12,
+  "area": 475442,
+  "borders": [
+   "CF",
+   "TD",
+   "CG",
+   "GQ",
+   "GA",
+   "NG"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "fra": "French"
+  },
+  "flag": "🇨🇲"
+ },
+ {
+  "code": "CA",
+  "a3": "CAN",
+  "n3": "124",
+  "name": "Canada",
+  "official": "Canada",
+  "region": "na",
+  "subregion": "North America",
+  "capital": "Ottawa",
+  "lat": 60,
+  "lng": -95,
+  "area": 9984670,
+  "borders": [
+   "US"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "fra": "French"
+  },
+  "flag": "🇨🇦"
+ },
+ {
+  "code": "CF",
+  "a3": "CAF",
+  "n3": "140",
+  "name": "Central African Republic",
+  "official": "Central African Republic",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Bangui",
+  "lat": 7,
+  "lng": 21,
+  "area": 622984,
+  "borders": [
+   "CM",
+   "TD",
+   "CD",
+   "CG",
+   "SS",
+   "SD"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "sag": "Sango"
+  },
+  "flag": "🇨🇫"
+ },
+ {
+  "code": "TD",
+  "a3": "TCD",
+  "n3": "148",
+  "name": "Chad",
+  "official": "Republic of Chad",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "N'Djamena",
+  "lat": 15,
+  "lng": 19,
+  "area": 1284000,
+  "borders": [
+   "CM",
+   "CF",
+   "LY",
+   "NE",
+   "NG",
+   "SD"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "fra": "French"
+  },
+  "flag": "🇹🇩"
+ },
+ {
+  "code": "CL",
+  "a3": "CHL",
+  "n3": "152",
+  "name": "Chile",
+  "official": "Republic of Chile",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Santiago",
+  "lat": -30,
+  "lng": -71,
+  "area": 756102,
+  "borders": [
+   "AR",
+   "BO",
+   "PE"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇨🇱"
+ },
+ {
+  "code": "CN",
+  "a3": "CHN",
+  "n3": "156",
+  "name": "China",
+  "official": "People's Republic of China",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Beijing",
+  "lat": 35,
+  "lng": 105,
+  "area": 9706961,
+  "borders": [
+   "AF",
+   "BT",
+   "MM",
+   "IN",
+   "KZ",
+   "NP",
+   "KP",
+   "KG",
+   "LA",
+   "MN",
+   "PK",
+   "RU",
+   "TJ",
+   "VN"
+  ],
+  "langs_ref": {
+   "zho": "Chinese"
+  },
+  "flag": "🇨🇳"
+ },
+ {
+  "code": "CO",
+  "a3": "COL",
+  "n3": "170",
+  "name": "Colombia",
+  "official": "Republic of Colombia",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Bogotá",
+  "lat": 4,
+  "lng": -72,
+  "area": 1141748,
+  "borders": [
+   "BR",
+   "EC",
+   "PA",
+   "PE",
+   "VE"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇨🇴"
+ },
+ {
+  "code": "KM",
+  "a3": "COM",
+  "n3": "174",
+  "name": "Comoros",
+  "official": "Union of the Comoros",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Moroni",
+  "lat": -12.16666666,
+  "lng": 44.25,
+  "area": 1862,
+  "borders": [],
+  "langs_ref": {
+   "ara": "Arabic",
+   "fra": "French",
+   "zdj": "Comorian"
+  },
+  "flag": "🇰🇲"
+ },
+ {
+  "code": "CG",
+  "a3": "COG",
+  "n3": "178",
+  "name": "Congo",
+  "official": "Republic of the Congo",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Brazzaville",
+  "lat": -1,
+  "lng": 15,
+  "area": 342000,
+  "borders": [
+   "AO",
+   "CM",
+   "CF",
+   "CD",
+   "GA"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "kon": "Kikongo",
+   "lin": "Lingala"
+  },
+  "flag": "🇨🇬"
+ },
+ {
+  "code": "CR",
+  "a3": "CRI",
+  "n3": "188",
+  "name": "Costa Rica",
+  "official": "Republic of Costa Rica",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "San José",
+  "lat": 10,
+  "lng": -84,
+  "area": 51100,
+  "borders": [
+   "NI",
+   "PA"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇨🇷"
+ },
+ {
+  "code": "HR",
+  "a3": "HRV",
+  "n3": "191",
+  "name": "Croatia",
+  "official": "Republic of Croatia",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Zagreb",
+  "lat": 45.16666666,
+  "lng": 15.5,
+  "area": 56594,
+  "borders": [
+   "BA",
+   "HU",
+   "ME",
+   "RS",
+   "SI"
+  ],
+  "langs_ref": {
+   "hrv": "Croatian"
+  },
+  "flag": "🇭🇷"
+ },
+ {
+  "code": "CU",
+  "a3": "CUB",
+  "n3": "192",
+  "name": "Cuba",
+  "official": "Republic of Cuba",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Havana",
+  "lat": 21.5,
+  "lng": -80,
+  "area": 109884,
+  "borders": [],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇨🇺"
+ },
+ {
+  "code": "CY",
+  "a3": "CYP",
+  "n3": "196",
+  "name": "Cyprus",
+  "official": "Republic of Cyprus",
+  "region": "as",
+  "subregion": "Southern Europe",
+  "capital": "Nicosia",
+  "lat": 35,
+  "lng": 33,
+  "area": 9251,
+  "borders": [],
+  "langs_ref": {
+   "ell": "Greek",
+   "tur": "Turkish"
+  },
+  "flag": "🇨🇾"
+ },
+ {
+  "code": "CZ",
+  "a3": "CZE",
+  "n3": "203",
+  "name": "Czechia",
+  "official": "Czech Republic",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Prague",
+  "lat": 49.75,
+  "lng": 15.5,
+  "area": 78865,
+  "borders": [
+   "AT",
+   "DE",
+   "PL",
+   "SK"
+  ],
+  "langs_ref": {
+   "ces": "Czech",
+   "slk": "Slovak"
+  },
+  "flag": "🇨🇿"
+ },
+ {
+  "code": "CI",
+  "a3": "CIV",
+  "n3": "384",
+  "name": "Côte d'Ivoire",
+  "official": "Republic of Côte d'Ivoire",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Yamoussoukro",
+  "lat": 8,
+  "lng": -5,
+  "area": 322463,
+  "borders": [
+   "BF",
+   "GH",
+   "GN",
+   "LR",
+   "ML"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇨🇮"
+ },
+ {
+  "code": "CD",
+  "a3": "COD",
+  "n3": "180",
+  "name": "DR Congo",
+  "official": "Democratic Republic of the Congo",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Kinshasa",
+  "lat": 0,
+  "lng": 25,
+  "area": 2344858,
+  "borders": [
+   "AO",
+   "BI",
+   "CF",
+   "CG",
+   "RW",
+   "SS",
+   "TZ",
+   "UG",
+   "ZM"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "kon": "Kikongo",
+   "lin": "Lingala",
+   "lua": "Tshiluba",
+   "swa": "Swahili"
+  },
+  "flag": "🇨🇩"
+ },
+ {
+  "code": "DK",
+  "a3": "DNK",
+  "n3": "208",
+  "name": "Denmark",
+  "official": "Kingdom of Denmark",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Copenhagen",
+  "lat": 56,
+  "lng": 10,
+  "area": 43094,
+  "borders": [
+   "DE"
+  ],
+  "langs_ref": {
+   "dan": "Danish"
+  },
+  "flag": "🇩🇰"
+ },
+ {
+  "code": "DJ",
+  "a3": "DJI",
+  "n3": "262",
+  "name": "Djibouti",
+  "official": "Republic of Djibouti",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Djibouti",
+  "lat": 11.5,
+  "lng": 43,
+  "area": 23200,
+  "borders": [
+   "ER",
+   "ET",
+   "SO"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "fra": "French"
+  },
+  "flag": "🇩🇯"
+ },
+ {
+  "code": "DM",
+  "a3": "DMA",
+  "n3": "212",
+  "name": "Dominica",
+  "official": "Commonwealth of Dominica",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Roseau",
+  "lat": 15.41666666,
+  "lng": -61.33333333,
+  "area": 751,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇩🇲"
+ },
+ {
+  "code": "DO",
+  "a3": "DOM",
+  "n3": "214",
+  "name": "Dominican Republic",
+  "official": "Dominican Republic",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Santo Domingo",
+  "lat": 19,
+  "lng": -70.66666666,
+  "area": 48671,
+  "borders": [
+   "HT"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇩🇴"
+ },
+ {
+  "code": "EC",
+  "a3": "ECU",
+  "n3": "218",
+  "name": "Ecuador",
+  "official": "Republic of Ecuador",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Quito",
+  "lat": -2,
+  "lng": -77.5,
+  "area": 276841,
+  "borders": [
+   "CO",
+   "PE"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇪🇨"
+ },
+ {
+  "code": "EG",
+  "a3": "EGY",
+  "n3": "818",
+  "name": "Egypt",
+  "official": "Arab Republic of Egypt",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Cairo",
+  "lat": 27,
+  "lng": 30,
+  "area": 1002450,
+  "borders": [
+   "IL",
+   "LY",
+   "PS",
+   "SD"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇪🇬"
+ },
+ {
+  "code": "SV",
+  "a3": "SLV",
+  "n3": "222",
+  "name": "El Salvador",
+  "official": "Republic of El Salvador",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "San Salvador",
+  "lat": 13.83333333,
+  "lng": -88.91666666,
+  "area": 21041,
+  "borders": [
+   "GT",
+   "HN"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇸🇻"
+ },
+ {
+  "code": "GQ",
+  "a3": "GNQ",
+  "n3": "226",
+  "name": "Equatorial Guinea",
+  "official": "Republic of Equatorial Guinea",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Malabo",
+  "lat": 2,
+  "lng": 10,
+  "area": 28051,
+  "borders": [
+   "CM",
+   "GA"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "por": "Portuguese",
+   "spa": "Spanish"
+  },
+  "flag": "🇬🇶"
+ },
+ {
+  "code": "ER",
+  "a3": "ERI",
+  "n3": "232",
+  "name": "Eritrea",
+  "official": "State of Eritrea",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Asmara",
+  "lat": 15,
+  "lng": 39,
+  "area": 117600,
+  "borders": [
+   "DJ",
+   "ET",
+   "SD"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "eng": "English",
+   "tir": "Tigrinya"
+  },
+  "flag": "🇪🇷"
+ },
+ {
+  "code": "EE",
+  "a3": "EST",
+  "n3": "233",
+  "name": "Estonia",
+  "official": "Republic of Estonia",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Tallinn",
+  "lat": 59,
+  "lng": 26,
+  "area": 45227,
+  "borders": [
+   "LV",
+   "RU"
+  ],
+  "langs_ref": {
+   "est": "Estonian"
+  },
+  "flag": "🇪🇪"
+ },
+ {
+  "code": "SZ",
+  "a3": "SWZ",
+  "n3": "748",
+  "name": "Eswatini",
+  "official": "Kingdom of Eswatini",
+  "region": "af",
+  "subregion": "Southern Africa",
+  "capital": "Lobamba",
+  "lat": -26.5,
+  "lng": 31.5,
+  "area": 17364,
+  "borders": [
+   "MZ",
+   "ZA"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "ssw": "Swazi"
+  },
+  "flag": "🇸🇿"
+ },
+ {
+  "code": "ET",
+  "a3": "ETH",
+  "n3": "231",
+  "name": "Ethiopia",
+  "official": "Federal Democratic Republic of Ethiopia",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Addis Ababa",
+  "lat": 8,
+  "lng": 38,
+  "area": 1104300,
+  "borders": [
+   "DJ",
+   "ER",
+   "KE",
+   "SO",
+   "SS",
+   "SD"
+  ],
+  "langs_ref": {
+   "amh": "Amharic"
+  },
+  "flag": "🇪🇹"
+ },
+ {
+  "code": "FJ",
+  "a3": "FJI",
+  "n3": "242",
+  "name": "Fiji",
+  "official": "Republic of Fiji",
+  "region": "oc",
+  "subregion": "Melanesia",
+  "capital": "Suva",
+  "lat": -18,
+  "lng": 175,
+  "area": 18272,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "fij": "Fijian",
+   "hif": "Fiji Hindi"
+  },
+  "flag": "🇫🇯"
+ },
+ {
+  "code": "FI",
+  "a3": "FIN",
+  "n3": "246",
+  "name": "Finland",
+  "official": "Republic of Finland",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Helsinki",
+  "lat": 64,
+  "lng": 26,
+  "area": 338424,
+  "borders": [
+   "NO",
+   "SE",
+   "RU"
+  ],
+  "langs_ref": {
+   "fin": "Finnish",
+   "swe": "Swedish"
+  },
+  "flag": "🇫🇮"
+ },
+ {
+  "code": "FR",
+  "a3": "FRA",
+  "n3": "250",
+  "name": "France",
+  "official": "French Republic",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Paris",
+  "lat": 46,
+  "lng": 2,
+  "area": 551695,
+  "borders": [
+   "AD",
+   "BE",
+   "DE",
+   "IT",
+   "LU",
+   "MC",
+   "ES",
+   "CH"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇫🇷"
+ },
+ {
+  "code": "GA",
+  "a3": "GAB",
+  "n3": "266",
+  "name": "Gabon",
+  "official": "Gabonese Republic",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Libreville",
+  "lat": -1,
+  "lng": 11.75,
+  "area": 267668,
+  "borders": [
+   "CM",
+   "CG",
+   "GQ"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇬🇦"
+ },
+ {
+  "code": "GM",
+  "a3": "GMB",
+  "n3": "270",
+  "name": "Gambia",
+  "official": "Republic of the Gambia",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Banjul",
+  "lat": 13.46666666,
+  "lng": -16.56666666,
+  "area": 10689,
+  "borders": [
+   "SN"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇬🇲"
+ },
+ {
+  "code": "GE",
+  "a3": "GEO",
+  "n3": "268",
+  "name": "Georgia",
+  "official": "Georgia",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Tbilisi",
+  "lat": 42,
+  "lng": 43.5,
+  "area": 69700,
+  "borders": [
+   "AM",
+   "AZ",
+   "RU",
+   "TR"
+  ],
+  "langs_ref": {
+   "kat": "Georgian"
+  },
+  "flag": "🇬🇪"
+ },
+ {
+  "code": "DE",
+  "a3": "DEU",
+  "n3": "276",
+  "name": "Germany",
+  "official": "Federal Republic of Germany",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Berlin",
+  "lat": 51,
+  "lng": 9,
+  "area": 357114,
+  "borders": [
+   "AT",
+   "BE",
+   "CZ",
+   "DK",
+   "FR",
+   "LU",
+   "NL",
+   "PL",
+   "CH"
+  ],
+  "langs_ref": {
+   "deu": "German"
+  },
+  "flag": "🇩🇪"
+ },
+ {
+  "code": "GH",
+  "a3": "GHA",
+  "n3": "288",
+  "name": "Ghana",
+  "official": "Republic of Ghana",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Accra",
+  "lat": 8,
+  "lng": -2,
+  "area": 238533,
+  "borders": [
+   "BF",
+   "CI",
+   "TG"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇬🇭"
+ },
+ {
+  "code": "GR",
+  "a3": "GRC",
+  "n3": "300",
+  "name": "Greece",
+  "official": "Hellenic Republic",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Athens",
+  "lat": 39,
+  "lng": 22,
+  "area": 131990,
+  "borders": [
+   "AL",
+   "BG",
+   "TR",
+   "MK"
+  ],
+  "langs_ref": {
+   "ell": "Greek"
+  },
+  "flag": "🇬🇷"
+ },
+ {
+  "code": "GD",
+  "a3": "GRD",
+  "n3": "308",
+  "name": "Grenada",
+  "official": "Grenada",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "St. George's",
+  "lat": 12.11666666,
+  "lng": -61.66666666,
+  "area": 344,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇬🇩"
+ },
+ {
+  "code": "GT",
+  "a3": "GTM",
+  "n3": "320",
+  "name": "Guatemala",
+  "official": "Republic of Guatemala",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "Guatemala City",
+  "lat": 15.5,
+  "lng": -90.25,
+  "area": 108889,
+  "borders": [
+   "BZ",
+   "SV",
+   "HN",
+   "MX"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇬🇹"
+ },
+ {
+  "code": "GN",
+  "a3": "GIN",
+  "n3": "324",
+  "name": "Guinea",
+  "official": "Republic of Guinea",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Conakry",
+  "lat": 11,
+  "lng": -10,
+  "area": 245857,
+  "borders": [
+   "CI",
+   "GW",
+   "LR",
+   "ML",
+   "SN",
+   "SL"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇬🇳"
+ },
+ {
+  "code": "GW",
+  "a3": "GNB",
+  "n3": "624",
+  "name": "Guinea-Bissau",
+  "official": "Republic of Guinea-Bissau",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Bissau",
+  "lat": 12,
+  "lng": -15,
+  "area": 36125,
+  "borders": [
+   "GN",
+   "SN"
+  ],
+  "langs_ref": {
+   "por": "Portuguese",
+   "pov": "Upper Guinea Creole"
+  },
+  "flag": "🇬🇼"
+ },
+ {
+  "code": "GY",
+  "a3": "GUY",
+  "n3": "328",
+  "name": "Guyana",
+  "official": "Co-operative Republic of Guyana",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Georgetown",
+  "lat": 5,
+  "lng": -59,
+  "area": 214969,
+  "borders": [
+   "BR",
+   "SR",
+   "VE"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇬🇾"
+ },
+ {
+  "code": "HT",
+  "a3": "HTI",
+  "n3": "332",
+  "name": "Haiti",
+  "official": "Republic of Haiti",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Port-au-Prince",
+  "lat": 19,
+  "lng": -72.41666666,
+  "area": 27750,
+  "borders": [
+   "DO"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "hat": "Haitian Creole"
+  },
+  "flag": "🇭🇹"
+ },
+ {
+  "code": "HN",
+  "a3": "HND",
+  "n3": "340",
+  "name": "Honduras",
+  "official": "Republic of Honduras",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "Tegucigalpa",
+  "lat": 15,
+  "lng": -86.5,
+  "area": 112492,
+  "borders": [
+   "GT",
+   "SV",
+   "NI"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇭🇳"
+ },
+ {
+  "code": "HU",
+  "a3": "HUN",
+  "n3": "348",
+  "name": "Hungary",
+  "official": "Hungary",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Budapest",
+  "lat": 47,
+  "lng": 20,
+  "area": 93028,
+  "borders": [
+   "AT",
+   "HR",
+   "RO",
+   "RS",
+   "SK",
+   "SI",
+   "UA"
+  ],
+  "langs_ref": {
+   "hun": "Hungarian"
+  },
+  "flag": "🇭🇺"
+ },
+ {
+  "code": "IS",
+  "a3": "ISL",
+  "n3": "352",
+  "name": "Iceland",
+  "official": "Iceland",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Reykjavik",
+  "lat": 65,
+  "lng": -18,
+  "area": 103000,
+  "borders": [],
+  "langs_ref": {
+   "isl": "Icelandic"
+  },
+  "flag": "🇮🇸"
+ },
+ {
+  "code": "IN",
+  "a3": "IND",
+  "n3": "356",
+  "name": "India",
+  "official": "Republic of India",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "New Delhi",
+  "lat": 20,
+  "lng": 77,
+  "area": 3287590,
+  "borders": [
+   "BD",
+   "BT",
+   "MM",
+   "CN",
+   "NP",
+   "PK"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "hin": "Hindi",
+   "tam": "Tamil"
+  },
+  "flag": "🇮🇳"
+ },
+ {
+  "code": "ID",
+  "a3": "IDN",
+  "n3": "360",
+  "name": "Indonesia",
+  "official": "Republic of Indonesia",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Jakarta",
+  "lat": -5,
+  "lng": 120,
+  "area": 1904569,
+  "borders": [
+   "TL",
+   "MY",
+   "PG"
+  ],
+  "langs_ref": {
+   "ind": "Indonesian"
+  },
+  "flag": "🇮🇩"
+ },
+ {
+  "code": "IR",
+  "a3": "IRN",
+  "n3": "364",
+  "name": "Iran",
+  "official": "Islamic Republic of Iran",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Tehran",
+  "lat": 32,
+  "lng": 53,
+  "area": 1648195,
+  "borders": [
+   "AF",
+   "AM",
+   "AZ",
+   "IQ",
+   "PK",
+   "TR",
+   "TM"
+  ],
+  "langs_ref": {
+   "fas": "Persian (Farsi)"
+  },
+  "flag": "🇮🇷"
+ },
+ {
+  "code": "IQ",
+  "a3": "IRQ",
+  "n3": "368",
+  "name": "Iraq",
+  "official": "Republic of Iraq",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Baghdad",
+  "lat": 33,
+  "lng": 44,
+  "area": 438317,
+  "borders": [
+   "IR",
+   "JO",
+   "KW",
+   "SA",
+   "SY",
+   "TR"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "arc": "Aramaic",
+   "ckb": "Sorani"
+  },
+  "flag": "🇮🇶"
+ },
+ {
+  "code": "IE",
+  "a3": "IRL",
+  "n3": "372",
+  "name": "Ireland",
+  "official": "Republic of Ireland",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Dublin",
+  "lat": 53,
+  "lng": -8,
+  "area": 70273,
+  "borders": [
+   "GB"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "gle": "Irish"
+  },
+  "flag": "🇮🇪"
+ },
+ {
+  "code": "IL",
+  "a3": "ISR",
+  "n3": "376",
+  "name": "Israel",
+  "official": "State of Israel",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Jerusalem",
+  "lat": 31.47,
+  "lng": 35.13,
+  "area": 20770,
+  "borders": [
+   "EG",
+   "JO",
+   "LB",
+   "PS",
+   "SY"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "heb": "Hebrew"
+  },
+  "flag": "🇮🇱"
+ },
+ {
+  "code": "IT",
+  "a3": "ITA",
+  "n3": "380",
+  "name": "Italy",
+  "official": "Italian Republic",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Rome",
+  "lat": 42.83333333,
+  "lng": 12.83333333,
+  "area": 301336,
+  "borders": [
+   "AT",
+   "FR",
+   "SM",
+   "SI",
+   "CH",
+   "VA"
+  ],
+  "langs_ref": {
+   "ita": "Italian"
+  },
+  "flag": "🇮🇹"
+ },
+ {
+  "code": "JM",
+  "a3": "JAM",
+  "n3": "388",
+  "name": "Jamaica",
+  "official": "Jamaica",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Kingston",
+  "lat": 18.25,
+  "lng": -77.5,
+  "area": 10991,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "jam": "Jamaican Patois"
+  },
+  "flag": "🇯🇲"
+ },
+ {
+  "code": "JP",
+  "a3": "JPN",
+  "n3": "392",
+  "name": "Japan",
+  "official": "Japan",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Tokyo",
+  "lat": 36,
+  "lng": 138,
+  "area": 377930,
+  "borders": [],
+  "langs_ref": {
+   "jpn": "Japanese"
+  },
+  "flag": "🇯🇵"
+ },
+ {
+  "code": "JO",
+  "a3": "JOR",
+  "n3": "400",
+  "name": "Jordan",
+  "official": "Hashemite Kingdom of Jordan",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Amman",
+  "lat": 31,
+  "lng": 36,
+  "area": 89342,
+  "borders": [
+   "IQ",
+   "IL",
+   "PS",
+   "SA",
+   "SY"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇯🇴"
+ },
+ {
+  "code": "KZ",
+  "a3": "KAZ",
+  "n3": "398",
+  "name": "Kazakhstan",
+  "official": "Republic of Kazakhstan",
+  "region": "as",
+  "subregion": "Central Asia",
+  "capital": "Astana",
+  "lat": 48,
+  "lng": 68,
+  "area": 2724900,
+  "borders": [
+   "CN",
+   "KG",
+   "RU",
+   "TM",
+   "UZ"
+  ],
+  "langs_ref": {
+   "kaz": "Kazakh",
+   "rus": "Russian"
+  },
+  "flag": "🇰🇿"
+ },
+ {
+  "code": "KE",
+  "a3": "KEN",
+  "n3": "404",
+  "name": "Kenya",
+  "official": "Republic of Kenya",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Nairobi",
+  "lat": 1,
+  "lng": 38,
+  "area": 580367,
+  "borders": [
+   "ET",
+   "SO",
+   "SS",
+   "TZ",
+   "UG"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "swa": "Swahili"
+  },
+  "flag": "🇰🇪"
+ },
+ {
+  "code": "KI",
+  "a3": "KIR",
+  "n3": "296",
+  "name": "Kiribati",
+  "official": "Independent and Sovereign Republic of Kiribati",
+  "region": "oc",
+  "subregion": "Micronesia",
+  "capital": "South Tarawa",
+  "lat": 1.41666666,
+  "lng": 173,
+  "area": 811,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "gil": "Gilbertese"
+  },
+  "flag": "🇰🇮"
+ },
+ {
+  "code": "XK",
+  "a3": "UNK",
+  "n3": null,
+  "name": "Kosovo",
+  "official": "Republic of Kosovo",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Pristina",
+  "lat": 42.666667,
+  "lng": 21.166667,
+  "area": 10908,
+  "borders": [
+   "AL",
+   "MK",
+   "ME",
+   "RS"
+  ],
+  "langs_ref": {
+   "sqi": "Albanian",
+   "srp": "Serbian"
+  },
+  "flag": "🇽🇰"
+ },
+ {
+  "code": "KW",
+  "a3": "KWT",
+  "n3": "414",
+  "name": "Kuwait",
+  "official": "State of Kuwait",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Kuwait City",
+  "lat": 29.5,
+  "lng": 45.75,
+  "area": 17818,
+  "borders": [
+   "IQ",
+   "SA"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇰🇼"
+ },
+ {
+  "code": "KG",
+  "a3": "KGZ",
+  "n3": "417",
+  "name": "Kyrgyzstan",
+  "official": "Kyrgyz Republic",
+  "region": "as",
+  "subregion": "Central Asia",
+  "capital": "Bishkek",
+  "lat": 41,
+  "lng": 75,
+  "area": 199951,
+  "borders": [
+   "CN",
+   "KZ",
+   "TJ",
+   "UZ"
+  ],
+  "langs_ref": {
+   "kir": "Kyrgyz",
+   "rus": "Russian"
+  },
+  "flag": "🇰🇬"
+ },
+ {
+  "code": "LA",
+  "a3": "LAO",
+  "n3": "418",
+  "name": "Laos",
+  "official": "Lao People's Democratic Republic",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Vientiane",
+  "lat": 18,
+  "lng": 105,
+  "area": 236800,
+  "borders": [
+   "MM",
+   "KH",
+   "CN",
+   "TH",
+   "VN"
+  ],
+  "langs_ref": {
+   "lao": "Lao"
+  },
+  "flag": "🇱🇦"
+ },
+ {
+  "code": "LV",
+  "a3": "LVA",
+  "n3": "428",
+  "name": "Latvia",
+  "official": "Republic of Latvia",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Riga",
+  "lat": 57,
+  "lng": 25,
+  "area": 64559,
+  "borders": [
+   "BY",
+   "EE",
+   "LT",
+   "RU"
+  ],
+  "langs_ref": {
+   "lav": "Latvian"
+  },
+  "flag": "🇱🇻"
+ },
+ {
+  "code": "LB",
+  "a3": "LBN",
+  "n3": "422",
+  "name": "Lebanon",
+  "official": "Lebanese Republic",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Beirut",
+  "lat": 33.83333333,
+  "lng": 35.83333333,
+  "area": 10452,
+  "borders": [
+   "IL",
+   "SY"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "fra": "French"
+  },
+  "flag": "🇱🇧"
+ },
+ {
+  "code": "LS",
+  "a3": "LSO",
+  "n3": "426",
+  "name": "Lesotho",
+  "official": "Kingdom of Lesotho",
+  "region": "af",
+  "subregion": "Southern Africa",
+  "capital": "Maseru",
+  "lat": -29.5,
+  "lng": 28.5,
+  "area": 30355,
+  "borders": [
+   "ZA"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "sot": "Sotho"
+  },
+  "flag": "🇱🇸"
+ },
+ {
+  "code": "LR",
+  "a3": "LBR",
+  "n3": "430",
+  "name": "Liberia",
+  "official": "Republic of Liberia",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Monrovia",
+  "lat": 6.5,
+  "lng": -9.5,
+  "area": 111369,
+  "borders": [
+   "GN",
+   "CI",
+   "SL"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇱🇷"
+ },
+ {
+  "code": "LY",
+  "a3": "LBY",
+  "n3": "434",
+  "name": "Libya",
+  "official": "State of Libya",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Tripoli",
+  "lat": 25,
+  "lng": 17,
+  "area": 1759540,
+  "borders": [
+   "DZ",
+   "TD",
+   "EG",
+   "NE",
+   "SD",
+   "TN"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇱🇾"
+ },
+ {
+  "code": "LI",
+  "a3": "LIE",
+  "n3": "438",
+  "name": "Liechtenstein",
+  "official": "Principality of Liechtenstein",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Vaduz",
+  "lat": 47.26666666,
+  "lng": 9.53333333,
+  "area": 160,
+  "borders": [
+   "AT",
+   "CH"
+  ],
+  "langs_ref": {
+   "deu": "German"
+  },
+  "flag": "🇱🇮"
+ },
+ {
+  "code": "LT",
+  "a3": "LTU",
+  "n3": "440",
+  "name": "Lithuania",
+  "official": "Republic of Lithuania",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Vilnius",
+  "lat": 56,
+  "lng": 24,
+  "area": 65300,
+  "borders": [
+   "BY",
+   "LV",
+   "PL",
+   "RU"
+  ],
+  "langs_ref": {
+   "lit": "Lithuanian"
+  },
+  "flag": "🇱🇹"
+ },
+ {
+  "code": "LU",
+  "a3": "LUX",
+  "n3": "442",
+  "name": "Luxembourg",
+  "official": "Grand Duchy of Luxembourg",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Luxembourg",
+  "lat": 49.75,
+  "lng": 6.16666666,
+  "area": 2586,
+  "borders": [
+   "BE",
+   "FR",
+   "DE"
+  ],
+  "langs_ref": {
+   "deu": "German",
+   "fra": "French",
+   "ltz": "Luxembourgish"
+  },
+  "flag": "🇱🇺"
+ },
+ {
+  "code": "MG",
+  "a3": "MDG",
+  "n3": "450",
+  "name": "Madagascar",
+  "official": "Republic of Madagascar",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Antananarivo",
+  "lat": -20,
+  "lng": 47,
+  "area": 587041,
+  "borders": [],
+  "langs_ref": {
+   "fra": "French",
+   "mlg": "Malagasy"
+  },
+  "flag": "🇲🇬"
+ },
+ {
+  "code": "MW",
+  "a3": "MWI",
+  "n3": "454",
+  "name": "Malawi",
+  "official": "Republic of Malawi",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Lilongwe",
+  "lat": -13.5,
+  "lng": 34,
+  "area": 118484,
+  "borders": [
+   "MZ",
+   "TZ",
+   "ZM"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "nya": "Chewa"
+  },
+  "flag": "🇲🇼"
+ },
+ {
+  "code": "MY",
+  "a3": "MYS",
+  "n3": "458",
+  "name": "Malaysia",
+  "official": "Malaysia",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Kuala Lumpur",
+  "lat": 2.5,
+  "lng": 112.5,
+  "area": 330803,
+  "borders": [
+   "BN",
+   "ID",
+   "TH"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "msa": "Malay"
+  },
+  "flag": "🇲🇾"
+ },
+ {
+  "code": "MV",
+  "a3": "MDV",
+  "n3": "462",
+  "name": "Maldives",
+  "official": "Republic of the Maldives",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Malé",
+  "lat": 3.25,
+  "lng": 73,
+  "area": 300,
+  "borders": [],
+  "langs_ref": {
+   "div": "Maldivian"
+  },
+  "flag": "🇲🇻"
+ },
+ {
+  "code": "ML",
+  "a3": "MLI",
+  "n3": "466",
+  "name": "Mali",
+  "official": "Republic of Mali",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Bamako",
+  "lat": 17,
+  "lng": -4,
+  "area": 1240192,
+  "borders": [
+   "DZ",
+   "BF",
+   "GN",
+   "CI",
+   "MR",
+   "NE",
+   "SN"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇲🇱"
+ },
+ {
+  "code": "MT",
+  "a3": "MLT",
+  "n3": "470",
+  "name": "Malta",
+  "official": "Republic of Malta",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Valletta",
+  "lat": 35.83333333,
+  "lng": 14.58333333,
+  "area": 316,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "mlt": "Maltese"
+  },
+  "flag": "🇲🇹"
+ },
+ {
+  "code": "MH",
+  "a3": "MHL",
+  "n3": "584",
+  "name": "Marshall Islands",
+  "official": "Republic of the Marshall Islands",
+  "region": "oc",
+  "subregion": "Micronesia",
+  "capital": "Majuro",
+  "lat": 9,
+  "lng": 168,
+  "area": 181,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "mah": "Marshallese"
+  },
+  "flag": "🇲🇭"
+ },
+ {
+  "code": "MR",
+  "a3": "MRT",
+  "n3": "478",
+  "name": "Mauritania",
+  "official": "Islamic Republic of Mauritania",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Nouakchott",
+  "lat": 20,
+  "lng": -12,
+  "area": 1030700,
+  "borders": [
+   "DZ",
+   "ML",
+   "SN"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇲🇷"
+ },
+ {
+  "code": "MU",
+  "a3": "MUS",
+  "n3": "480",
+  "name": "Mauritius",
+  "official": "Republic of Mauritius",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Port Louis",
+  "lat": -20.28333333,
+  "lng": 57.55,
+  "area": 2040,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "fra": "French",
+   "mfe": "Mauritian Creole"
+  },
+  "flag": "🇲🇺"
+ },
+ {
+  "code": "MX",
+  "a3": "MEX",
+  "n3": "484",
+  "name": "Mexico",
+  "official": "United Mexican States",
+  "region": "na",
+  "subregion": "North America",
+  "capital": "Mexico City",
+  "lat": 23,
+  "lng": -102,
+  "area": 1964375,
+  "borders": [
+   "BZ",
+   "GT",
+   "US"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇲🇽"
+ },
+ {
+  "code": "FM",
+  "a3": "FSM",
+  "n3": "583",
+  "name": "Micronesia",
+  "official": "Federated States of Micronesia",
+  "region": "oc",
+  "subregion": "Micronesia",
+  "capital": "Palikir",
+  "lat": 6.91666666,
+  "lng": 158.25,
+  "area": 702,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇫🇲"
+ },
+ {
+  "code": "MD",
+  "a3": "MDA",
+  "n3": "498",
+  "name": "Moldova",
+  "official": "Republic of Moldova",
+  "region": "eu",
+  "subregion": "Eastern Europe",
+  "capital": "Chișinău",
+  "lat": 47,
+  "lng": 29,
+  "area": 33846,
+  "borders": [
+   "RO",
+   "UA"
+  ],
+  "langs_ref": {
+   "ron": "Moldavian"
+  },
+  "flag": "🇲🇩"
+ },
+ {
+  "code": "MC",
+  "a3": "MCO",
+  "n3": "492",
+  "name": "Monaco",
+  "official": "Principality of Monaco",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Monaco",
+  "lat": 43.73333333,
+  "lng": 7.4,
+  "area": 2.02,
+  "borders": [
+   "FR"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇲🇨"
+ },
+ {
+  "code": "MN",
+  "a3": "MNG",
+  "n3": "496",
+  "name": "Mongolia",
+  "official": "Mongolia",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Ulan Bator",
+  "lat": 46,
+  "lng": 105,
+  "area": 1564110,
+  "borders": [
+   "CN",
+   "RU"
+  ],
+  "langs_ref": {
+   "mon": "Mongolian"
+  },
+  "flag": "🇲🇳"
+ },
+ {
+  "code": "ME",
+  "a3": "MNE",
+  "n3": "499",
+  "name": "Montenegro",
+  "official": "Montenegro",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Podgorica",
+  "lat": 42.5,
+  "lng": 19.3,
+  "area": 13812,
+  "borders": [
+   "AL",
+   "BA",
+   "HR",
+   "XK",
+   "RS"
+  ],
+  "langs_ref": {
+   "cnr": "Montenegrin"
+  },
+  "flag": "🇲🇪"
+ },
+ {
+  "code": "MA",
+  "a3": "MAR",
+  "n3": "504",
+  "name": "Morocco",
+  "official": "Kingdom of Morocco",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Rabat",
+  "lat": 32,
+  "lng": -5,
+  "area": 446550,
+  "borders": [
+   "DZ",
+   "ES"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "ber": "Berber"
+  },
+  "flag": "🇲🇦"
+ },
+ {
+  "code": "MZ",
+  "a3": "MOZ",
+  "n3": "508",
+  "name": "Mozambique",
+  "official": "Republic of Mozambique",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Maputo",
+  "lat": -18.25,
+  "lng": 35,
+  "area": 801590,
+  "borders": [
+   "MW",
+   "ZA",
+   "SZ",
+   "TZ",
+   "ZM",
+   "ZW"
+  ],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇲🇿"
+ },
+ {
+  "code": "MM",
+  "a3": "MMR",
+  "n3": "104",
+  "name": "Myanmar",
+  "official": "Republic of the Union of Myanmar",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Naypyidaw",
+  "lat": 22,
+  "lng": 98,
+  "area": 676578,
+  "borders": [
+   "BD",
+   "CN",
+   "IN",
+   "LA",
+   "TH"
+  ],
+  "langs_ref": {
+   "mya": "Burmese"
+  },
+  "flag": "🇲🇲"
+ },
+ {
+  "code": "NA",
+  "a3": "NAM",
+  "n3": "516",
+  "name": "Namibia",
+  "official": "Republic of Namibia",
+  "region": "af",
+  "subregion": "Southern Africa",
+  "capital": "Windhoek",
+  "lat": -22,
+  "lng": 17,
+  "area": 825615,
+  "borders": [
+   "AO",
+   "BW",
+   "ZA",
+   "ZM"
+  ],
+  "langs_ref": {
+   "afr": "Afrikaans",
+   "deu": "German",
+   "eng": "English",
+   "her": "Herero",
+   "hgm": "Khoekhoe",
+   "kwn": "Kwangali",
+   "loz": "Lozi",
+   "ndo": "Ndonga",
+   "tsn": "Tswana"
+  },
+  "flag": "🇳🇦"
+ },
+ {
+  "code": "NR",
+  "a3": "NRU",
+  "n3": "520",
+  "name": "Nauru",
+  "official": "Republic of Nauru",
+  "region": "oc",
+  "subregion": "Micronesia",
+  "capital": "Yaren",
+  "lat": -0.53333333,
+  "lng": 166.91666666,
+  "area": 21,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "nau": "Nauru"
+  },
+  "flag": "🇳🇷"
+ },
+ {
+  "code": "NP",
+  "a3": "NPL",
+  "n3": "524",
+  "name": "Nepal",
+  "official": "Federal Democratic Republic of Nepal",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Kathmandu",
+  "lat": 28,
+  "lng": 84,
+  "area": 147181,
+  "borders": [
+   "CN",
+   "IN"
+  ],
+  "langs_ref": {
+   "nep": "Nepali"
+  },
+  "flag": "🇳🇵"
+ },
+ {
+  "code": "NL",
+  "a3": "NLD",
+  "n3": "528",
+  "name": "Netherlands",
+  "official": "Kingdom of the Netherlands",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Amsterdam",
+  "lat": 52.5,
+  "lng": 5.75,
+  "area": 41850,
+  "borders": [
+   "BE",
+   "DE"
+  ],
+  "langs_ref": {
+   "nld": "Dutch"
+  },
+  "flag": "🇳🇱"
+ },
+ {
+  "code": "NZ",
+  "a3": "NZL",
+  "n3": "554",
+  "name": "New Zealand",
+  "official": "New Zealand",
+  "region": "oc",
+  "subregion": "Australia and New Zealand",
+  "capital": "Wellington",
+  "lat": -41,
+  "lng": 174,
+  "area": 270467,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "mri": "Māori",
+   "nzs": "New Zealand Sign Language"
+  },
+  "flag": "🇳🇿"
+ },
+ {
+  "code": "NI",
+  "a3": "NIC",
+  "n3": "558",
+  "name": "Nicaragua",
+  "official": "Republic of Nicaragua",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "Managua",
+  "lat": 13,
+  "lng": -85,
+  "area": 130373,
+  "borders": [
+   "CR",
+   "HN"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇳🇮"
+ },
+ {
+  "code": "NE",
+  "a3": "NER",
+  "n3": "562",
+  "name": "Niger",
+  "official": "Republic of Niger",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Niamey",
+  "lat": 16,
+  "lng": 8,
+  "area": 1267000,
+  "borders": [
+   "DZ",
+   "BJ",
+   "BF",
+   "TD",
+   "LY",
+   "ML",
+   "NG"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇳🇪"
+ },
+ {
+  "code": "NG",
+  "a3": "NGA",
+  "n3": "566",
+  "name": "Nigeria",
+  "official": "Federal Republic of Nigeria",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Abuja",
+  "lat": 10,
+  "lng": 8,
+  "area": 923768,
+  "borders": [
+   "BJ",
+   "CM",
+   "TD",
+   "NE"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇳🇬"
+ },
+ {
+  "code": "KP",
+  "a3": "PRK",
+  "n3": "408",
+  "name": "North Korea",
+  "official": "Democratic People's Republic of Korea",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Pyongyang",
+  "lat": 40,
+  "lng": 127,
+  "area": 120538,
+  "borders": [
+   "CN",
+   "KR",
+   "RU"
+  ],
+  "langs_ref": {
+   "kor": "Korean"
+  },
+  "flag": "🇰🇵"
+ },
+ {
+  "code": "MK",
+  "a3": "MKD",
+  "n3": "807",
+  "name": "North Macedonia",
+  "official": "Republic of North Macedonia",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Skopje",
+  "lat": 41.83333333,
+  "lng": 22,
+  "area": 25713,
+  "borders": [
+   "AL",
+   "BG",
+   "GR",
+   "XK",
+   "RS"
+  ],
+  "langs_ref": {
+   "mkd": "Macedonian"
+  },
+  "flag": "🇲🇰"
+ },
+ {
+  "code": "NO",
+  "a3": "NOR",
+  "n3": "578",
+  "name": "Norway",
+  "official": "Kingdom of Norway",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Oslo",
+  "lat": 62,
+  "lng": 10,
+  "area": 323802,
+  "borders": [
+   "FI",
+   "SE",
+   "RU"
+  ],
+  "langs_ref": {
+   "nno": "Norwegian Nynorsk",
+   "nob": "Norwegian Bokmål",
+   "smi": "Sami"
+  },
+  "flag": "🇳🇴"
+ },
+ {
+  "code": "OM",
+  "a3": "OMN",
+  "n3": "512",
+  "name": "Oman",
+  "official": "Sultanate of Oman",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Muscat",
+  "lat": 21,
+  "lng": 57,
+  "area": 309500,
+  "borders": [
+   "SA",
+   "AE",
+   "YE"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇴🇲"
+ },
+ {
+  "code": "PK",
+  "a3": "PAK",
+  "n3": "586",
+  "name": "Pakistan",
+  "official": "Islamic Republic of Pakistan",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Islamabad",
+  "lat": 30,
+  "lng": 70,
+  "area": 881912,
+  "borders": [
+   "AF",
+   "CN",
+   "IN",
+   "IR"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "urd": "Urdu"
+  },
+  "flag": "🇵🇰"
+ },
+ {
+  "code": "PW",
+  "a3": "PLW",
+  "n3": "585",
+  "name": "Palau",
+  "official": "Republic of Palau",
+  "region": "oc",
+  "subregion": "Micronesia",
+  "capital": "Ngerulmud",
+  "lat": 7.5,
+  "lng": 134.5,
+  "area": 459,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "pau": "Palauan"
+  },
+  "flag": "🇵🇼"
+ },
+ {
+  "code": "PS",
+  "a3": "PSE",
+  "n3": "275",
+  "name": "Palestine",
+  "official": "State of Palestine",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Ramallah",
+  "lat": 31.9,
+  "lng": 35.2,
+  "area": 6220,
+  "borders": [
+   "IL",
+   "EG",
+   "JO"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇵🇸"
+ },
+ {
+  "code": "PA",
+  "a3": "PAN",
+  "n3": "591",
+  "name": "Panama",
+  "official": "Republic of Panama",
+  "region": "na",
+  "subregion": "Central America",
+  "capital": "Panama City",
+  "lat": 9,
+  "lng": -80,
+  "area": 75417,
+  "borders": [
+   "CO",
+   "CR"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇵🇦"
+ },
+ {
+  "code": "PG",
+  "a3": "PNG",
+  "n3": "598",
+  "name": "Papua New Guinea",
+  "official": "Independent State of Papua New Guinea",
+  "region": "oc",
+  "subregion": "Melanesia",
+  "capital": "Port Moresby",
+  "lat": -6,
+  "lng": 147,
+  "area": 462840,
+  "borders": [
+   "ID"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "hmo": "Hiri Motu",
+   "tpi": "Tok Pisin"
+  },
+  "flag": "🇵🇬"
+ },
+ {
+  "code": "PY",
+  "a3": "PRY",
+  "n3": "600",
+  "name": "Paraguay",
+  "official": "Republic of Paraguay",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Asunción",
+  "lat": -23,
+  "lng": -58,
+  "area": 406752,
+  "borders": [
+   "AR",
+   "BO",
+   "BR"
+  ],
+  "langs_ref": {
+   "grn": "Guaraní",
+   "spa": "Spanish"
+  },
+  "flag": "🇵🇾"
+ },
+ {
+  "code": "PE",
+  "a3": "PER",
+  "n3": "604",
+  "name": "Peru",
+  "official": "Republic of Peru",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Lima",
+  "lat": -10,
+  "lng": -76,
+  "area": 1285216,
+  "borders": [
+   "BO",
+   "BR",
+   "CL",
+   "CO",
+   "EC"
+  ],
+  "langs_ref": {
+   "aym": "Aymara",
+   "que": "Quechua",
+   "spa": "Spanish"
+  },
+  "flag": "🇵🇪"
+ },
+ {
+  "code": "PH",
+  "a3": "PHL",
+  "n3": "608",
+  "name": "Philippines",
+  "official": "Republic of the Philippines",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Manila",
+  "lat": 13,
+  "lng": 122,
+  "area": 342353,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "fil": "Filipino"
+  },
+  "flag": "🇵🇭"
+ },
+ {
+  "code": "PL",
+  "a3": "POL",
+  "n3": "616",
+  "name": "Poland",
+  "official": "Republic of Poland",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Warsaw",
+  "lat": 52,
+  "lng": 20,
+  "area": 312679,
+  "borders": [
+   "BY",
+   "CZ",
+   "DE",
+   "LT",
+   "RU",
+   "SK",
+   "UA"
+  ],
+  "langs_ref": {
+   "pol": "Polish"
+  },
+  "flag": "🇵🇱"
+ },
+ {
+  "code": "PT",
+  "a3": "PRT",
+  "n3": "620",
+  "name": "Portugal",
+  "official": "Portuguese Republic",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Lisbon",
+  "lat": 39.5,
+  "lng": -8,
+  "area": 92090,
+  "borders": [
+   "ES"
+  ],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇵🇹"
+ },
+ {
+  "code": "QA",
+  "a3": "QAT",
+  "n3": "634",
+  "name": "Qatar",
+  "official": "State of Qatar",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Doha",
+  "lat": 25.5,
+  "lng": 51.25,
+  "area": 11586,
+  "borders": [
+   "SA"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇶🇦"
+ },
+ {
+  "code": "RO",
+  "a3": "ROU",
+  "n3": "642",
+  "name": "Romania",
+  "official": "Romania",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Bucharest",
+  "lat": 46,
+  "lng": 25,
+  "area": 238391,
+  "borders": [
+   "BG",
+   "HU",
+   "MD",
+   "RS",
+   "UA"
+  ],
+  "langs_ref": {
+   "ron": "Romanian"
+  },
+  "flag": "🇷🇴"
+ },
+ {
+  "code": "RU",
+  "a3": "RUS",
+  "n3": "643",
+  "name": "Russia",
+  "official": "Russian Federation",
+  "region": "eu",
+  "subregion": "Eastern Europe",
+  "capital": "Moscow",
+  "lat": 60,
+  "lng": 100,
+  "area": 17098242,
+  "borders": [
+   "AZ",
+   "BY",
+   "CN",
+   "EE",
+   "FI",
+   "GE",
+   "KZ",
+   "KP",
+   "LV",
+   "LT",
+   "MN",
+   "NO",
+   "PL",
+   "UA"
+  ],
+  "langs_ref": {
+   "rus": "Russian"
+  },
+  "flag": "🇷🇺"
+ },
+ {
+  "code": "RW",
+  "a3": "RWA",
+  "n3": "646",
+  "name": "Rwanda",
+  "official": "Republic of Rwanda",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Kigali",
+  "lat": -2,
+  "lng": 30,
+  "area": 26338,
+  "borders": [
+   "BI",
+   "CD",
+   "TZ",
+   "UG"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "fra": "French",
+   "kin": "Kinyarwanda"
+  },
+  "flag": "🇷🇼"
+ },
+ {
+  "code": "KN",
+  "a3": "KNA",
+  "n3": "659",
+  "name": "Saint Kitts and Nevis",
+  "official": "Federation of Saint Christopher and Nevis",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Basseterre",
+  "lat": 17.33333333,
+  "lng": -62.75,
+  "area": 261,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇰🇳"
+ },
+ {
+  "code": "LC",
+  "a3": "LCA",
+  "n3": "662",
+  "name": "Saint Lucia",
+  "official": "Saint Lucia",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Castries",
+  "lat": 13.88333333,
+  "lng": -60.96666666,
+  "area": 616,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇱🇨"
+ },
+ {
+  "code": "VC",
+  "a3": "VCT",
+  "n3": "670",
+  "name": "Saint Vincent and the Grenadines",
+  "official": "Saint Vincent and the Grenadines",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Kingstown",
+  "lat": 13.25,
+  "lng": -61.2,
+  "area": 389,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇻🇨"
+ },
+ {
+  "code": "WS",
+  "a3": "WSM",
+  "n3": "882",
+  "name": "Samoa",
+  "official": "Independent State of Samoa",
+  "region": "oc",
+  "subregion": "Polynesia",
+  "capital": "Apia",
+  "lat": -13.58333333,
+  "lng": -172.33333333,
+  "area": 2842,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "smo": "Samoan"
+  },
+  "flag": "🇼🇸"
+ },
+ {
+  "code": "SM",
+  "a3": "SMR",
+  "n3": "674",
+  "name": "San Marino",
+  "official": "Most Serene Republic of San Marino",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "City of San Marino",
+  "lat": 43.76666666,
+  "lng": 12.41666666,
+  "area": 61,
+  "borders": [
+   "IT"
+  ],
+  "langs_ref": {
+   "ita": "Italian"
+  },
+  "flag": "🇸🇲"
+ },
+ {
+  "code": "SA",
+  "a3": "SAU",
+  "n3": "682",
+  "name": "Saudi Arabia",
+  "official": "Kingdom of Saudi Arabia",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Riyadh",
+  "lat": 25,
+  "lng": 45,
+  "area": 2149690,
+  "borders": [
+   "IQ",
+   "JO",
+   "KW",
+   "OM",
+   "QA",
+   "AE",
+   "YE"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇸🇦"
+ },
+ {
+  "code": "SN",
+  "a3": "SEN",
+  "n3": "686",
+  "name": "Senegal",
+  "official": "Republic of Senegal",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Dakar",
+  "lat": 14,
+  "lng": -14,
+  "area": 196722,
+  "borders": [
+   "GM",
+   "GN",
+   "GW",
+   "ML",
+   "MR"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇸🇳"
+ },
+ {
+  "code": "RS",
+  "a3": "SRB",
+  "n3": "688",
+  "name": "Serbia",
+  "official": "Republic of Serbia",
+  "region": "eu",
+  "subregion": "Southeast Europe",
+  "capital": "Belgrade",
+  "lat": 44,
+  "lng": 21,
+  "area": 88361,
+  "borders": [
+   "BA",
+   "BG",
+   "HR",
+   "HU",
+   "XK",
+   "MK",
+   "ME",
+   "RO"
+  ],
+  "langs_ref": {
+   "srp": "Serbian"
+  },
+  "flag": "🇷🇸"
+ },
+ {
+  "code": "SC",
+  "a3": "SYC",
+  "n3": "690",
+  "name": "Seychelles",
+  "official": "Republic of Seychelles",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Victoria",
+  "lat": -4.58333333,
+  "lng": 55.66666666,
+  "area": 452,
+  "borders": [],
+  "langs_ref": {
+   "crs": "Seychellois Creole",
+   "eng": "English",
+   "fra": "French"
+  },
+  "flag": "🇸🇨"
+ },
+ {
+  "code": "SL",
+  "a3": "SLE",
+  "n3": "694",
+  "name": "Sierra Leone",
+  "official": "Republic of Sierra Leone",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Freetown",
+  "lat": 8.5,
+  "lng": -11.5,
+  "area": 71740,
+  "borders": [
+   "GN",
+   "LR"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇸🇱"
+ },
+ {
+  "code": "SG",
+  "a3": "SGP",
+  "n3": "702",
+  "name": "Singapore",
+  "official": "Republic of Singapore",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Singapore",
+  "lat": 1.36666666,
+  "lng": 103.8,
+  "area": 710,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "msa": "Malay",
+   "tam": "Tamil",
+   "zho": "Chinese"
+  },
+  "flag": "🇸🇬"
+ },
+ {
+  "code": "SK",
+  "a3": "SVK",
+  "n3": "703",
+  "name": "Slovakia",
+  "official": "Slovak Republic",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Bratislava",
+  "lat": 48.66666666,
+  "lng": 19.5,
+  "area": 49037,
+  "borders": [
+   "AT",
+   "CZ",
+   "HU",
+   "PL",
+   "UA"
+  ],
+  "langs_ref": {
+   "slk": "Slovak"
+  },
+  "flag": "🇸🇰"
+ },
+ {
+  "code": "SI",
+  "a3": "SVN",
+  "n3": "705",
+  "name": "Slovenia",
+  "official": "Republic of Slovenia",
+  "region": "eu",
+  "subregion": "Central Europe",
+  "capital": "Ljubljana",
+  "lat": 46.11666666,
+  "lng": 14.81666666,
+  "area": 20273,
+  "borders": [
+   "AT",
+   "HR",
+   "IT",
+   "HU"
+  ],
+  "langs_ref": {
+   "slv": "Slovene"
+  },
+  "flag": "🇸🇮"
+ },
+ {
+  "code": "SB",
+  "a3": "SLB",
+  "n3": "090",
+  "name": "Solomon Islands",
+  "official": "Solomon Islands",
+  "region": "oc",
+  "subregion": "Melanesia",
+  "capital": "Honiara",
+  "lat": -8,
+  "lng": 159,
+  "area": 28896,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇸🇧"
+ },
+ {
+  "code": "SO",
+  "a3": "SOM",
+  "n3": "706",
+  "name": "Somalia",
+  "official": "Federal Republic of Somalia",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Mogadishu",
+  "lat": 10,
+  "lng": 49,
+  "area": 637657,
+  "borders": [
+   "DJ",
+   "ET",
+   "KE"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "som": "Somali"
+  },
+  "flag": "🇸🇴"
+ },
+ {
+  "code": "ZA",
+  "a3": "ZAF",
+  "n3": "710",
+  "name": "South Africa",
+  "official": "Republic of South Africa",
+  "region": "af",
+  "subregion": "Southern Africa",
+  "capital": "Pretoria",
+  "lat": -29,
+  "lng": 24,
+  "area": 1221037,
+  "borders": [
+   "BW",
+   "LS",
+   "MZ",
+   "NA",
+   "SZ",
+   "ZW"
+  ],
+  "langs_ref": {
+   "afr": "Afrikaans",
+   "eng": "English",
+   "nbl": "Southern Ndebele",
+   "nso": "Northern Sotho",
+   "sot": "Southern Sotho",
+   "ssw": "Swazi",
+   "tsn": "Tswana",
+   "tso": "Tsonga",
+   "ven": "Venda",
+   "xho": "Xhosa",
+   "zul": "Zulu"
+  },
+  "flag": "🇿🇦"
+ },
+ {
+  "code": "KR",
+  "a3": "KOR",
+  "n3": "410",
+  "name": "South Korea",
+  "official": "Republic of Korea",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Seoul",
+  "lat": 37,
+  "lng": 127.5,
+  "area": 100210,
+  "borders": [
+   "KP"
+  ],
+  "langs_ref": {
+   "kor": "Korean"
+  },
+  "flag": "🇰🇷"
+ },
+ {
+  "code": "SS",
+  "a3": "SSD",
+  "n3": "728",
+  "name": "South Sudan",
+  "official": "Republic of South Sudan",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "Juba",
+  "lat": 7,
+  "lng": 30,
+  "area": 619745,
+  "borders": [
+   "CF",
+   "CD",
+   "ET",
+   "KE",
+   "SD",
+   "UG"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇸🇸"
+ },
+ {
+  "code": "ES",
+  "a3": "ESP",
+  "n3": "724",
+  "name": "Spain",
+  "official": "Kingdom of Spain",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Madrid",
+  "lat": 40,
+  "lng": -4,
+  "area": 505992,
+  "borders": [
+   "AD",
+   "FR",
+   "PT",
+   "MA"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇪🇸"
+ },
+ {
+  "code": "LK",
+  "a3": "LKA",
+  "n3": "144",
+  "name": "Sri Lanka",
+  "official": "Democratic Socialist Republic of Sri Lanka",
+  "region": "as",
+  "subregion": "Southern Asia",
+  "capital": "Colombo",
+  "lat": 7,
+  "lng": 81,
+  "area": 65610,
+  "borders": [
+   "IN"
+  ],
+  "langs_ref": {
+   "sin": "Sinhala",
+   "tam": "Tamil"
+  },
+  "flag": "🇱🇰"
+ },
+ {
+  "code": "SD",
+  "a3": "SDN",
+  "n3": "729",
+  "name": "Sudan",
+  "official": "Republic of the Sudan",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Khartoum",
+  "lat": 15,
+  "lng": 30,
+  "area": 1886068,
+  "borders": [
+   "CF",
+   "TD",
+   "EG",
+   "ER",
+   "ET",
+   "LY",
+   "SS"
+  ],
+  "langs_ref": {
+   "ara": "Arabic",
+   "eng": "English"
+  },
+  "flag": "🇸🇩"
+ },
+ {
+  "code": "SR",
+  "a3": "SUR",
+  "n3": "740",
+  "name": "Suriname",
+  "official": "Republic of Suriname",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Paramaribo",
+  "lat": 4,
+  "lng": -56,
+  "area": 163820,
+  "borders": [
+   "BR",
+   "GY"
+  ],
+  "langs_ref": {
+   "nld": "Dutch"
+  },
+  "flag": "🇸🇷"
+ },
+ {
+  "code": "SE",
+  "a3": "SWE",
+  "n3": "752",
+  "name": "Sweden",
+  "official": "Kingdom of Sweden",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "Stockholm",
+  "lat": 62,
+  "lng": 15,
+  "area": 450295,
+  "borders": [
+   "FI",
+   "NO"
+  ],
+  "langs_ref": {
+   "swe": "Swedish"
+  },
+  "flag": "🇸🇪"
+ },
+ {
+  "code": "CH",
+  "a3": "CHE",
+  "n3": "756",
+  "name": "Switzerland",
+  "official": "Swiss Confederation",
+  "region": "eu",
+  "subregion": "Western Europe",
+  "capital": "Bern",
+  "lat": 47,
+  "lng": 8,
+  "area": 41284,
+  "borders": [
+   "AT",
+   "FR",
+   "IT",
+   "LI",
+   "DE"
+  ],
+  "langs_ref": {
+   "fra": "French",
+   "gsw": "Swiss German",
+   "ita": "Italian",
+   "roh": "Romansh"
+  },
+  "flag": "🇨🇭"
+ },
+ {
+  "code": "SY",
+  "a3": "SYR",
+  "n3": "760",
+  "name": "Syria",
+  "official": "Syrian Arab Republic",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Damascus",
+  "lat": 35,
+  "lng": 38,
+  "area": 185180,
+  "borders": [
+   "IQ",
+   "IL",
+   "JO",
+   "LB",
+   "TR"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇸🇾"
+ },
+ {
+  "code": "ST",
+  "a3": "STP",
+  "n3": "678",
+  "name": "São Tomé and Príncipe",
+  "official": "Democratic Republic of São Tomé and Príncipe",
+  "region": "af",
+  "subregion": "Middle Africa",
+  "capital": "São Tomé",
+  "lat": 1,
+  "lng": 7,
+  "area": 964,
+  "borders": [],
+  "langs_ref": {
+   "por": "Portuguese"
+  },
+  "flag": "🇸🇹"
+ },
+ {
+  "code": "TW",
+  "a3": "TWN",
+  "n3": "158",
+  "name": "Taiwan",
+  "official": "Republic of China (Taiwan)",
+  "region": "as",
+  "subregion": "Eastern Asia",
+  "capital": "Taipei",
+  "lat": 23.5,
+  "lng": 121,
+  "area": 36193,
+  "borders": [],
+  "langs_ref": {
+   "zho": "Chinese"
+  },
+  "flag": "🇹🇼"
+ },
+ {
+  "code": "TJ",
+  "a3": "TJK",
+  "n3": "762",
+  "name": "Tajikistan",
+  "official": "Republic of Tajikistan",
+  "region": "as",
+  "subregion": "Central Asia",
+  "capital": "Dushanbe",
+  "lat": 39,
+  "lng": 71,
+  "area": 143100,
+  "borders": [
+   "AF",
+   "CN",
+   "KG",
+   "UZ"
+  ],
+  "langs_ref": {
+   "rus": "Russian",
+   "tgk": "Tajik"
+  },
+  "flag": "🇹🇯"
+ },
+ {
+  "code": "TZ",
+  "a3": "TZA",
+  "n3": "834",
+  "name": "Tanzania",
+  "official": "United Republic of Tanzania",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Dodoma",
+  "lat": -6,
+  "lng": 35,
+  "area": 945087,
+  "borders": [
+   "BI",
+   "CD",
+   "KE",
+   "MW",
+   "MZ",
+   "RW",
+   "UG",
+   "ZM"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "swa": "Swahili"
+  },
+  "flag": "🇹🇿"
+ },
+ {
+  "code": "TH",
+  "a3": "THA",
+  "n3": "764",
+  "name": "Thailand",
+  "official": "Kingdom of Thailand",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Bangkok",
+  "lat": 15,
+  "lng": 100,
+  "area": 513120,
+  "borders": [
+   "MM",
+   "KH",
+   "LA",
+   "MY"
+  ],
+  "langs_ref": {
+   "tha": "Thai"
+  },
+  "flag": "🇹🇭"
+ },
+ {
+  "code": "TL",
+  "a3": "TLS",
+  "n3": "626",
+  "name": "Timor-Leste",
+  "official": "Democratic Republic of Timor-Leste",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Dili",
+  "lat": -8.83333333,
+  "lng": 125.91666666,
+  "area": 14874,
+  "borders": [
+   "ID"
+  ],
+  "langs_ref": {
+   "por": "Portuguese",
+   "tet": "Tetum"
+  },
+  "flag": "🇹🇱"
+ },
+ {
+  "code": "TG",
+  "a3": "TGO",
+  "n3": "768",
+  "name": "Togo",
+  "official": "Togolese Republic",
+  "region": "af",
+  "subregion": "Western Africa",
+  "capital": "Lomé",
+  "lat": 8,
+  "lng": 1.16666666,
+  "area": 56785,
+  "borders": [
+   "BJ",
+   "BF",
+   "GH"
+  ],
+  "langs_ref": {
+   "fra": "French"
+  },
+  "flag": "🇹🇬"
+ },
+ {
+  "code": "TO",
+  "a3": "TON",
+  "n3": "776",
+  "name": "Tonga",
+  "official": "Kingdom of Tonga",
+  "region": "oc",
+  "subregion": "Polynesia",
+  "capital": "Nuku'alofa",
+  "lat": -20,
+  "lng": -175,
+  "area": 747,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "ton": "Tongan"
+  },
+  "flag": "🇹🇴"
+ },
+ {
+  "code": "TT",
+  "a3": "TTO",
+  "n3": "780",
+  "name": "Trinidad and Tobago",
+  "official": "Republic of Trinidad and Tobago",
+  "region": "na",
+  "subregion": "Caribbean",
+  "capital": "Port of Spain",
+  "lat": 11,
+  "lng": -61,
+  "area": 5130,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇹🇹"
+ },
+ {
+  "code": "TN",
+  "a3": "TUN",
+  "n3": "788",
+  "name": "Tunisia",
+  "official": "Tunisian Republic",
+  "region": "af",
+  "subregion": "Northern Africa",
+  "capital": "Tunis",
+  "lat": 34,
+  "lng": 9,
+  "area": 163610,
+  "borders": [
+   "DZ",
+   "LY"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇹🇳"
+ },
+ {
+  "code": "TM",
+  "a3": "TKM",
+  "n3": "795",
+  "name": "Turkmenistan",
+  "official": "Turkmenistan",
+  "region": "as",
+  "subregion": "Central Asia",
+  "capital": "Ashgabat",
+  "lat": 40,
+  "lng": 60,
+  "area": 488100,
+  "borders": [
+   "AF",
+   "IR",
+   "KZ",
+   "UZ"
+  ],
+  "langs_ref": {
+   "rus": "Russian",
+   "tuk": "Turkmen"
+  },
+  "flag": "🇹🇲"
+ },
+ {
+  "code": "TV",
+  "a3": "TUV",
+  "n3": "798",
+  "name": "Tuvalu",
+  "official": "Tuvalu",
+  "region": "oc",
+  "subregion": "Polynesia",
+  "capital": "Funafuti",
+  "lat": -8,
+  "lng": 178,
+  "area": 26,
+  "borders": [],
+  "langs_ref": {
+   "eng": "English",
+   "tvl": "Tuvaluan"
+  },
+  "flag": "🇹🇻"
+ },
+ {
+  "code": "TR",
+  "a3": "TUR",
+  "n3": "792",
+  "name": "Türkiye",
+  "official": "Republic of Türkiye",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Ankara",
+  "lat": 39,
+  "lng": 35,
+  "area": 783562,
+  "borders": [
+   "AM",
+   "AZ",
+   "BG",
+   "GE",
+   "GR",
+   "IR",
+   "IQ",
+   "SY"
+  ],
+  "langs_ref": {
+   "tur": "Turkish"
+  },
+  "flag": "🇹🇷"
+ },
+ {
+  "code": "UG",
+  "a3": "UGA",
+  "n3": "800",
+  "name": "Uganda",
+  "official": "Republic of Uganda",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Kampala",
+  "lat": 1,
+  "lng": 32,
+  "area": 241550,
+  "borders": [
+   "CD",
+   "KE",
+   "RW",
+   "SS",
+   "TZ"
+  ],
+  "langs_ref": {
+   "eng": "English",
+   "swa": "Swahili"
+  },
+  "flag": "🇺🇬"
+ },
+ {
+  "code": "UA",
+  "a3": "UKR",
+  "n3": "804",
+  "name": "Ukraine",
+  "official": "Ukraine",
+  "region": "eu",
+  "subregion": "Eastern Europe",
+  "capital": "Kyiv",
+  "lat": 49,
+  "lng": 32,
+  "area": 603500,
+  "borders": [
+   "BY",
+   "HU",
+   "MD",
+   "PL",
+   "RO",
+   "RU",
+   "SK"
+  ],
+  "langs_ref": {
+   "ukr": "Ukrainian"
+  },
+  "flag": "🇺🇦"
+ },
+ {
+  "code": "AE",
+  "a3": "ARE",
+  "n3": "784",
+  "name": "United Arab Emirates",
+  "official": "United Arab Emirates",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Abu Dhabi",
+  "lat": 24,
+  "lng": 54,
+  "area": 83600,
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇦🇪"
+ },
+ {
+  "code": "GB",
+  "a3": "GBR",
+  "n3": "826",
+  "name": "United Kingdom",
+  "official": "United Kingdom of Great Britain and Northern Ireland",
+  "region": "eu",
+  "subregion": "Northern Europe",
+  "capital": "London",
+  "lat": 54,
+  "lng": -2,
+  "area": 242900,
+  "borders": [
+   "IE"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇬🇧"
+ },
+ {
+  "code": "US",
+  "a3": "USA",
+  "n3": "840",
+  "name": "United States",
+  "official": "United States of America",
+  "region": "na",
+  "subregion": "North America",
+  "capital": "Washington D.C.",
+  "lat": 38,
+  "lng": -97,
+  "area": 9372610,
+  "borders": [
+   "CA",
+   "MX"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇺🇸"
+ },
+ {
+  "code": "UY",
+  "a3": "URY",
+  "n3": "858",
+  "name": "Uruguay",
+  "official": "Oriental Republic of Uruguay",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Montevideo",
+  "lat": -33,
+  "lng": -56,
+  "area": 181034,
+  "borders": [
+   "AR",
+   "BR"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇺🇾"
+ },
+ {
+  "code": "UZ",
+  "a3": "UZB",
+  "n3": "860",
+  "name": "Uzbekistan",
+  "official": "Republic of Uzbekistan",
+  "region": "as",
+  "subregion": "Central Asia",
+  "capital": "Tashkent",
+  "lat": 41,
+  "lng": 64,
+  "area": 447400,
+  "borders": [
+   "AF",
+   "KZ",
+   "KG",
+   "TJ",
+   "TM"
+  ],
+  "langs_ref": {
+   "rus": "Russian",
+   "uzb": "Uzbek"
+  },
+  "flag": "🇺🇿"
+ },
+ {
+  "code": "VU",
+  "a3": "VUT",
+  "n3": "548",
+  "name": "Vanuatu",
+  "official": "Republic of Vanuatu",
+  "region": "oc",
+  "subregion": "Melanesia",
+  "capital": "Port Vila",
+  "lat": -16,
+  "lng": 167,
+  "area": 12189,
+  "borders": [],
+  "langs_ref": {
+   "bis": "Bislama",
+   "eng": "English",
+   "fra": "French"
+  },
+  "flag": "🇻🇺"
+ },
+ {
+  "code": "VA",
+  "a3": "VAT",
+  "n3": "336",
+  "name": "Vatican City",
+  "official": "Vatican City State",
+  "region": "eu",
+  "subregion": "Southern Europe",
+  "capital": "Vatican City",
+  "lat": 41.9,
+  "lng": 12.45,
+  "area": 0.44,
+  "borders": [
+   "IT"
+  ],
+  "langs_ref": {
+   "ita": "Italian",
+   "lat": "Latin"
+  },
+  "flag": "🇻🇦"
+ },
+ {
+  "code": "VE",
+  "a3": "VEN",
+  "n3": "862",
+  "name": "Venezuela",
+  "official": "Bolivarian Republic of Venezuela",
+  "region": "sa",
+  "subregion": "South America",
+  "capital": "Caracas",
+  "lat": 8,
+  "lng": -66,
+  "area": 916445,
+  "borders": [
+   "BR",
+   "CO",
+   "GY"
+  ],
+  "langs_ref": {
+   "spa": "Spanish"
+  },
+  "flag": "🇻🇪"
+ },
+ {
+  "code": "VN",
+  "a3": "VNM",
+  "n3": "704",
+  "name": "Vietnam",
+  "official": "Socialist Republic of Vietnam",
+  "region": "as",
+  "subregion": "South-Eastern Asia",
+  "capital": "Hanoi",
+  "lat": 16.16666666,
+  "lng": 107.83333333,
+  "area": 331212,
+  "borders": [
+   "KH",
+   "CN",
+   "LA"
+  ],
+  "langs_ref": {
+   "vie": "Vietnamese"
+  },
+  "flag": "🇻🇳"
+ },
+ {
+  "code": "YE",
+  "a3": "YEM",
+  "n3": "887",
+  "name": "Yemen",
+  "official": "Republic of Yemen",
+  "region": "as",
+  "subregion": "Western Asia",
+  "capital": "Sana'a",
+  "lat": 15,
+  "lng": 48,
+  "area": 527968,
+  "borders": [
+   "OM",
+   "SA"
+  ],
+  "langs_ref": {
+   "ara": "Arabic"
+  },
+  "flag": "🇾🇪"
+ },
+ {
+  "code": "ZM",
+  "a3": "ZMB",
+  "n3": "894",
+  "name": "Zambia",
+  "official": "Republic of Zambia",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Lusaka",
+  "lat": -15,
+  "lng": 30,
+  "area": 752612,
+  "borders": [
+   "AO",
+   "BW",
+   "CD",
+   "MW",
+   "MZ",
+   "NA",
+   "TZ",
+   "ZW"
+  ],
+  "langs_ref": {
+   "eng": "English"
+  },
+  "flag": "🇿🇲"
+ },
+ {
+  "code": "ZW",
+  "a3": "ZWE",
+  "n3": "716",
+  "name": "Zimbabwe",
+  "official": "Republic of Zimbabwe",
+  "region": "af",
+  "subregion": "Eastern Africa",
+  "capital": "Harare",
+  "lat": -20,
+  "lng": 30,
+  "area": 390757,
+  "borders": [
+   "BW",
+   "MZ",
+   "ZA",
+   "ZM"
+  ],
+  "langs_ref": {
+   "bwg": "Chibarwe",
+   "eng": "English",
+   "kck": "Kalanga",
+   "khi": "Khoisan",
+   "ndc": "Ndau",
+   "nde": "Northern Ndebele",
+   "nya": "Chewa",
+   "sna": "Shona",
+   "sot": "Sotho",
+   "toi": "Tonga",
+   "tsn": "Tswana",
+   "tso": "Tsonga",
+   "ven": "Venda",
+   "xho": "Xhosa",
+   "zib": "Zimbabwean Sign Language"
+  },
+  "flag": "🇿🇼"
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "id": "mg",
+ "name": "Malagasy",
+ "endonym": "Malagasy",
+ "endonym_roman": null,
+ "bcp47": "mg-MG",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austronesian",
+ "speakers": "about 28 million",
+ "confidence": "medium",
+ "note": "Came across the ocean from Borneo. Final vowels are barely breathed, and o is said oo.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Manao ahoana",
+   "r": null,
+   "p": "mah-now OW-nah",
+   "n": "Casual: Salama."
+  },
+  "how_are_you": {
+   "t": "Inona no vaovao?",
+   "r": null,
+   "p": "ee-NOO-nah noo vow-VOW",
+   "n": "'What's new?' Answer: Tsy misy, nothing."
+  },
+  "goodbye": {
+   "t": "Veloma",
+   "r": null,
+   "p": "veh-LOOM",
+   "n": null
+  },
+  "please": {
+   "t": "Azafady",
+   "r": null,
+   "p": "ah-zah-FAHD",
+   "n": "Also 'excuse me'."
+  },
+  "thank_you": {
+   "t": "Misaotra",
+   "r": null,
+   "p": "mee-SOW-trah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Azafady",
+   "r": null,
+   "p": "ah-zah-FAHD",
+   "n": null
+  },
+  "sorry": {
+   "t": "Miala tsiny",
+   "r": null,
+   "p": "mee-AH-lah TSEEN",
+   "n": null
+  },
+  "how_much": {
+   "t": "Ohatrinona?",
+   "r": null,
+   "p": "oh-ah-TREE-noo-nah",
+   "n": null
+  },
+  "yes": {
+   "t": "Eny",
+   "r": null,
+   "p": "EH-nee",
+   "n": null
+  },
+  "no": {
+   "t": "Tsia",
+   "r": null,
+   "p": "TSEE-ah",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Tsy azoko",
+   "r": null,
+   "p": "tsee AH-zoo-koo",
+   "n": null
+  }
+ }
+}

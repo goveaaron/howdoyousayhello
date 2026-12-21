@@ -1,0 +1,293 @@
+# South-East and East Asia. Written by the main agent, not independently reviewed.
+=th|Thai|ภาษาไทย|Phasa Thai|th-TH|Thai|ltr|Kra-Dai|about 70 million|high|End sentences with khrap (men) or kha (women) to be polite. Tones change meaning, so copy the melody.
+h|สวัสดี|Sawatdi|sah-waht-DEE|Men add ครับ (khrap), women ค่ะ (kha).
+gm|อรุณสวัสดิ์|Arun sawat|ah-ROON sah-WAHT|Formal. Most people say sawatdi all day.
+hay|สบายดีไหม|Sabai di mai?|sah-BAI dee MAI
+mn|ผมชื่อ ...|Phom chue ...|pom CHUH ...|Women say ฉันชื่อ (chan chue).
+ntm|ยินดีที่ได้รู้จัก|Yindi thi dai ruchak|yin-DEE tee dai ROO-jahk
+bye|ลาก่อน|La kon|lah GAWN|Sawatdi also works as goodbye.
+pls|กรุณา|Karuna|kah-roo-NAH|Formal. In speech, khrap or kha at the end does the job.
+ty|ขอบคุณ|Khop khun|kawp KOON
+yw|ไม่เป็นไร|Mai pen rai|MAI pen RAI|Also 'never mind'. A phrase to live by here.
+exc|ขอโทษ|Kho thot|kaw TOHT
+sry|ขอโทษ|Kho thot|kaw TOHT
+like|เอาอันนี้|Ao an ni|ow ahn NEE
+cof|ขอกาแฟหนึ่งแก้ว|Kho kafae nueng kaeo|kaw gah-FAE nung GAEW
+bill|เช็คบิล|Chek bin|CHEK bin
+much|เท่าไหร่|Thao rai?|TOW rai
+del|อร่อย|Aroi!|ah-ROY
+chr|ชนแก้ว|Chon kaeo!|chon GAEW
+yes|ใช่|Chai|CHAI
+no|ไม่|Mai|MAI
+eng|พูดภาษาอังกฤษได้ไหม|Phut phasa angkrit dai mai?|poot pah-SAH ahng-GRIT dai MAI
+und|ไม่เข้าใจ|Mai khao chai|MAI kow JAI
+wc|ห้องน้ำอยู่ที่ไหน|Hong nam yu thi nai?|hawng NAHM yoo tee NAI
+help|ช่วยด้วย|Chuai duai!|CHOO-ay doo-ay
+
+=lo|Lao|ພາສາລາວ|Phasa Lao|lo-LA|Lao|ltr|Kra-Dai|about 30 million|medium|Close enough to Thai that the two are often mutually understood. Bo pen nyang, no worries, sums up the mood.
+h|ສະບາຍດີ|Sabaidi|sah-bai-DEE
+hay|ສະບາຍດີບໍ່|Sabaidi bo?|sah-bai-DEE baw
+mn|ຂ້ອຍຊື່ ...|Khoi sue ...|koy SUH ...
+bye|ລາກ່ອນ|La kon|lah GAWN
+pls|ກະລຸນາ|Kaluna|kah-loo-NAH
+ty|ຂອບໃຈ|Khop chai|kawp JAI
+yw|ບໍ່ເປັນຫຍັງ|Bo pen nyang|baw pen NYAHNG|Also 'no problem'.
+exc|ຂໍໂທດ|Kho thot|kaw TOHT
+sry|ຂໍໂທດ|Kho thot|kaw TOHT
+much|ເທົ່າໃດ|Thao dai?|tow DAI
+del|ແຊບ|Saep!|SAEP
+yes|ແມ່ນ|Maen|MAEN
+no|ບໍ່|Bo|BAW
+und|ບໍ່ເຂົ້າໃຈ|Bo khao chai|baw kow JAI
+wc|ຫ້ອງນ້ຳຢູ່ໃສ|Hong nam yu sai?|hawng NAHM yoo SAI
+help|ຊ່ວຍແດ່|Suay dae!|SOO-ay dae
+
+=km|Khmer|ភាសាខ្មែរ|Pheasa Khmer|km-KH|Khmer|ltr|Austroasiatic|about 18 million|medium|No tones, unlike its neighbours, but the longest alphabet in the world. Men say bat for yes, women chas.
+h|សួស្តី|Suostei|soo-uh-s-DAY|Casual. The respectful hello is ជម្រាបសួរ (chumreap suor), palms together.
+gm|អរុណសួស្តី|Arun suostei|ah-ROON soo-uh-s-DAY
+hay|សុខសប្បាយទេ?|Sok sabbay te?|sok sah-BAI tay
+mn|ខ្ញុំឈ្មោះ ...|Khnhom chhmuoh ...|k-NYOM chmoo-uh ...
+bye|លាហើយ|Lea haey|lee-uh HAI|Respectful: ជម្រាបលា (chumreap lea).
+pls|សូម|Soum|SOHM
+ty|អរគុណ|Arkoun|aw-KOON
+yw|មិនអីទេ|Min ei te|min EYE tay
+exc|សុំទោស|Som tos|sohm TOH
+sry|សុំទោស|Som tos|sohm TOH
+much|ថ្លៃប៉ុន្មាន?|Thlai ponman?|t-LAI pon-MAHN
+del|ឆ្ងាញ់|Chhnganh!|ch-NGAHN
+chr|ជល់មួយ|Chol muoy!|chol MOOY
+yes|បាទ|Bat|BAHT|Men say bat, women say ចាស (chas).
+no|ទេ|Te|TAY
+und|ខ្ញុំមិនយល់ទេ|Khnhom min yol te|k-NYOM min YOL tay
+wc|បន្ទប់ទឹកនៅឯណា?|Bantob tuek nov ae na?|bon-TOP tuk nuhv ai NAH
+help|ជួយផង|Chuoy phang!|JOO-ay pawng
+
+=my|Burmese|မြန်မာစာ|Myanma sa|my-MM|Burmese|ltr|Sino-Tibetan|about 43 million|medium|Men and women use different words for 'I'. The round script, like Sinhala, was shaped by palm leaves.
+h|မင်္ဂလာပါ|Mingalaba|min-gah-LAH-bah
+hay|နေကောင်းလား|Nay kaung la?|nay KOWN lah
+mn|ကျွန်တော့်နာမည် ... ပါ|Kyanaw nanme ... ba|chuh-NAW nahn-MEH ... bah|Women say ကျွန်မ (kyama) for 'my'.
+ntm|တွေ့ရတာ ဝမ်းသာပါတယ်|Twe ya da wun tha ba de|tweh yah dah WOON thah bah deh
+bye|သွားတော့မယ်|Thwa daw me|thwah DAW meh|'I'm off now.'
+ty|ကျေးဇူးတင်ပါတယ်|Kyezu tin ba de|jay-ZOO tin bah deh
+yw|ရပါတယ်|Ya ba de|yah bah deh
+sry|တောင်းပန်ပါတယ်|Taung ban ba de|town BAHN bah deh
+much|ဒါ ဘယ်လောက်လဲ|Da be lauk le?|dah beh LOWK leh
+yes|ဟုတ်ကဲ့|Hoke ke|HOKE keh
+no|မဟုတ်ဘူး|Ma hoke bu|mah HOKE boo
+und|နားမလည်ဘူး|Na ma le bu|nah mah LEH boo
+wc|အိမ်သာ ဘယ်မှာလဲ|Eintha be hma le?|ayn-THAH beh mah leh
+help|ကူညီပါ|Ku nyi ba!|koo NYEE bah
+
+=vi|Vietnamese|Tiếng Việt||vi-VN|Latin|ltr|Austroasiatic|about 86 million|high|Six tones, written as marks on the vowels. You address people by their age relative to yours.
+h|Xin chào|sin CHOW
+gm|Chào buổi sáng|chow boo-oy SAHNG
+hay|Bạn khỏe không?|bahn KWEH khohng
+mn|Tôi tên là ...|toy ten lah ...
+ntm|Rất vui được gặp bạn|zut voo-ee duh-uk GAHP bahn
+bye|Tạm biệt|tahm BYET
+pls|Làm ơn|lahm UHN
+ty|Cảm ơn|kahm UHN
+yw|Không có gì|khohng kaw ZEE
+exc|Xin lỗi|sin LOY
+sry|Xin lỗi|sin LOY
+like|Cho tôi cái này|chaw toy kai NAI
+cof|Cho tôi một cà phê|chaw toy moht kah FEH
+bill|Tính tiền|ting TYEN
+much|Bao nhiêu tiền?|bow nyew TYEN
+del|Ngon quá!|ngawn KWAH
+chr|Một, hai, ba, dô!|moht hai bah YOH|'One, two, three, in!' Shouted together.
+yes|Vâng|VUHNG|In the south: Dạ.
+no|Không|KHOHNG
+eng|Bạn có nói tiếng Anh không?|bahn kaw noy tyeng AHN khohng
+und|Tôi không hiểu|toy khohng HYEW
+wc|Nhà vệ sinh ở đâu?|nyah veh SING uh DOW
+help|Cứu tôi với!|kuu toy VUH-ee
+
+=ms|Malay|Bahasa Melayu||ms-MY|Latin|ltr|Austronesian|about 80 million, with Indonesian over 290 million|high|No tones, no tenses, no genders: one of the easiest languages to start speaking.
+h|Helo|HEH-loh|By time of day: Selamat pagi, petang, malam. Muslims greet with Assalamualaikum.
+gm|Selamat pagi|suh-LAH-maht PAH-gee
+hay|Apa khabar?|AH-pah KAH-bar|The answer: Khabar baik.
+mn|Nama saya ...|NAH-mah SAH-yah ...
+ntm|Selamat berkenalan|suh-LAH-maht ber-kuh-NAH-lahn
+bye|Selamat tinggal|suh-LAH-maht TING-gahl|Said by the one leaving. The one staying says Selamat jalan.
+pls|Tolong|TOH-long
+ty|Terima kasih|tuh-REE-mah KAH-seh
+yw|Sama-sama|SAH-mah SAH-mah
+exc|Maafkan saya|mah-AHF-kahn SAH-yah
+sry|Maaf|mah-AHF
+like|Saya nak yang ini|SAH-yah nahk yahng EE-nee
+cof|Kopi satu|KOH-pee SAH-too
+bill|Minta bil|MIN-tah BIL
+much|Berapa harganya?|buh-RAH-pah har-GAH-nyah
+del|Sedap!|suh-DAHP
+yes|Ya|YAH
+no|Tidak|TEE-dah
+eng|Boleh cakap bahasa Inggeris?|BOH-leh CHAH-kahp bah-HAH-sah ING-guh-ris
+und|Saya tak faham|SAH-yah tahk FAH-hahm
+wc|Tandas di mana?|TAHN-dahs dee MAH-nah
+help|Tolong!|TOH-long
+
+=id|Indonesian|Bahasa Indonesia||id-ID|Latin|ltr|Austronesian|about 200 million|high|The shared language of 17,000 islands and hundreds of local tongues. C is always ch.
+h|Halo|HAH-loh|By time of day: Selamat pagi, siang, sore, malam.
+gm|Selamat pagi|suh-LAH-maht PAH-gee
+hay|Apa kabar?|AH-pah KAH-bar|The answer: Baik.
+mn|Nama saya ...|NAH-mah SAH-yah ...
+ntm|Senang bertemu dengan Anda|suh-NAHNG ber-tuh-MOO duh-NGAHN AHN-dah
+bye|Sampai jumpa|SAHM-pai JOOM-pah
+pls|Tolong|TOH-long
+ty|Terima kasih|tuh-REE-mah KAH-see
+yw|Sama-sama|SAH-mah SAH-mah
+exc|Permisi|per-MEE-see
+sry|Maaf|mah-AHF
+like|Saya mau yang ini|SAH-yah mow yahng EE-nee
+cof|Kopi satu|KOH-pee SAH-too
+bill|Minta bon|MIN-tah BON
+much|Berapa harganya?|buh-RAH-pah har-GAH-nyah
+del|Enak!|EH-nahk
+chr|Bersulang!|ber-SOO-lahng
+yes|Ya|YAH
+no|Tidak|TEE-dahk
+eng|Bisa bicara bahasa Inggris?|BEE-sah bee-CHAH-rah bah-HAH-sah ING-gris
+und|Saya tidak mengerti|SAH-yah TEE-dahk muh-NGER-tee
+wc|Toilet di mana?|TOY-let dee MAH-nah
+help|Tolong!|TOH-long
+
+=tl|Filipino (Tagalog)|Filipino||fil-PH|Latin|ltr|Austronesian|about 80 million|high|Add po to almost anything to make it respectful. English is mixed in constantly, and that is normal.
+h|Kumusta|koo-moos-TAH|From Spanish ¿cómo está? Hello and how are you in one.
+gm|Magandang umaga|mah-gahn-DAHNG oo-MAH-gah
+hay|Kumusta ka?|koo-moos-TAH kah
+mn|Ako si ...|ah-KOH see ...
+ntm|Ikinagagalak kitang makilala|ee-kee-nah-gah-GAH-lahk kee-TAHNG mah-kee-LAH-lah
+bye|Paalam|pah-AH-lahm|Day to day people just say Bye or Sige.
+pls|Pakiusap|pah-kee-OO-sahp
+ty|Salamat|sah-LAH-maht|With respect: Salamat po.
+yw|Walang anuman|wah-LAHNG ah-noo-MAHN
+exc|Paumanhin po|pah-oo-MAHN-hin poh
+sry|Pasensya na|pah-SEN-shah nah
+like|Gusto ko ito|goos-TOH koh ee-TOH
+cof|Isang kape nga po|ee-SAHNG kah-PEH ngah poh
+bill|Bill out po|BIL owt poh|What everyone actually says.
+much|Magkano ito?|mahg-KAH-noh ee-TOH
+del|Masarap!|mah-sah-RAHP
+chr|Tagay!|tah-GAI
+yes|Oo|OH-oh|Respectful: Opo.
+no|Hindi|hin-DEE
+eng|Marunong ka bang mag-Ingles?|mah-ROO-nong kah bahng mahg-ing-GLES
+und|Hindi ko maintindihan|hin-DEE koh mah-in-tin-dee-HAHN
+wc|Nasaan ang banyo?|nah-sah-AHN ahng BAH-nyoh|People say CR, short for comfort room.
+help|Saklolo!|sahk-LOH-loh
+
+=tet|Tetum (Timor-Leste)|Tetun||tet-TL|Latin|ltr|Austronesian|about 900,000|medium|Full of Portuguese loanwords. The apostrophe is a little catch in the throat.
+h|Olá|oh-LAH|By time of day: Bondia, Botarde, Bonoite.
+gm|Bondia|bon-DEE-ah
+hay|Di'ak ka lae?|DEE-ahk kah LAH-eh|'Good or not?' Answer: Di'ak.
+mn|Ha'u-nia naran ...|HOW-nee-ah NAH-rahn ...
+bye|Adeus|ah-DEH-oos
+pls|Favór ida|fah-VOR EE-dah
+ty|Obrigadu|oh-bree-GAH-doo|Women say obrigada.
+exc|Kolisensa|koh-lee-SEN-sah
+sry|Deskulpa|des-KOOL-pah
+much|Ida ne'e hira?|EE-dah neh-eh HEE-rah
+yes|Sin|SEEN
+no|Lae|LAH-eh
+und|Ha'u la komprende|how lah kom-PREN-deh
+
+=zh|Mandarin Chinese|中文|Zhōngwén|zh-CN|Chinese (simplified)|ltr|Sino-Tibetan|about 1.1 billion|high|Four tones, shown by the marks in the romanization. Getting them roughly right matters more than perfect sounds.
+h|你好|Nǐ hǎo|nee HOW
+gm|早上好|Zǎoshang hǎo|DZOW-shahng how|Or just 早 (zǎo).
+hay|你好吗？|Nǐ hǎo ma?|nee HOW mah
+mn|我叫 ...|Wǒ jiào ...|waw JYOW ...
+ntm|很高兴认识你|Hěn gāoxìng rènshi nǐ|hun gow-SHING RUN-shir nee
+bye|再见|Zàijiàn|dzai-JYEN
+pls|请|Qǐng|CHING
+ty|谢谢|Xièxie|SHYEH-shyeh
+yw|不客气|Bú kèqi|boo KUH-chee
+exc|不好意思|Bù hǎoyìsi|boo how-EE-suh
+sry|对不起|Duìbuqǐ|dway-boo-CHEE
+like|我要这个|Wǒ yào zhège|waw yow JUH-guh
+cof|一杯咖啡，谢谢|Yì bēi kāfēi, xièxie|ee BAY kah-FAY SHYEH-shyeh
+bill|买单|Mǎidān|my-DAHN
+much|多少钱？|Duōshao qián?|DWAW-show chyen
+del|好吃！|Hǎochī!|how-CHIR
+chr|干杯！|Gānbēi!|gahn-BAY|'Dry the cup.' You may be expected to.
+yes|是|Shì|SHIR|Often you repeat the verb instead of saying yes.
+no|不是|Bú shì|boo SHIR
+eng|你会说英语吗？|Nǐ huì shuō Yīngyǔ ma?|nee hway SHWAW ing-YEW mah
+und|我听不懂|Wǒ tīng bu dǒng|waw TING boo dong
+wc|洗手间在哪里？|Xǐshǒujiān zài nǎlǐ?|shee-show-JYEN dzai NAH-lee
+help|救命！|Jiùmìng!|jyoh-MING
+
+=zht|Mandarin (Taiwan)|中文|Zhōngwén|zh-TW|Chinese (traditional)|ltr|Sino-Tibetan|about 23 million in Taiwan|high|The same Mandarin, written in traditional characters and spoken a little more softly.
+h|你好|Nǐ hǎo|nee HOW
+gm|早安|Zǎo ān|dzow AHN
+hay|你好嗎？|Nǐ hǎo ma?|nee HOW mah
+mn|我叫 ...|Wǒ jiào ...|waw JYOW ...
+ntm|很高興認識你|Hěn gāoxìng rènshi nǐ|hun gow-SHING RUN-shir nee
+bye|再見|Zàijiàn|dzai-JYEN|Everyone also says 掰掰 (bāibāi).
+pls|請|Qǐng|CHING
+ty|謝謝|Xièxie|SHYEH-shyeh
+yw|不客氣|Bú kèqi|boo KUH-chee|Also 不會 (bú huì).
+exc|不好意思|Bù hǎoyìsi|boo how-EE-suh|Used constantly: excuse me, sorry, and thanks for the trouble.
+sry|對不起|Duìbuqǐ|dway-boo-CHEE
+like|我要這個|Wǒ yào zhège|waw yow JUH-guh
+cof|一杯咖啡，謝謝|Yì bēi kāfēi, xièxie|ee BAY kah-FAY SHYEH-shyeh
+bill|買單|Mǎidān|my-DAHN
+much|多少錢？|Duōshao qián?|DWAW-show chyen
+del|好吃！|Hǎochī!|how-CHIR
+chr|乾杯！|Gānbēi!|gahn-BAY
+yes|是|Shì|SHIR
+no|不是|Bú shì|boo SHIR
+eng|你會說英文嗎？|Nǐ huì shuō Yīngwén ma?|nee hway SHWAW ing-WUN mah
+und|我聽不懂|Wǒ tīng bu dǒng|waw TING boo dong
+wc|洗手間在哪裡？|Xǐshǒujiān zài nǎlǐ?|shee-show-JYEN dzai NAH-lee
+help|救命！|Jiùmìng!|jyoh-MING
+
+=ja|Japanese|日本語|Nihongo|ja-JP|Kanji and kana|ltr|Japonic|about 125 million|high|Politeness is built into the grammar. Sumimasen before almost any request and you are fine.
+h|こんにちは|Konnichiwa|kohn-NEE-chee-wah|Daytime hello. Morning: ohayō gozaimasu. Evening: konbanwa.
+gm|おはようございます|Ohayō gozaimasu|oh-hah-YOH goh-zai-mahss
+hay|お元気ですか|O-genki desu ka|oh-GEN-kee dess kah
+mn|... です|... desu|... dess|Just your name, then desu.
+ntm|はじめまして|Hajimemashite|hah-jee-meh-MAHSH-teh
+bye|さようなら|Sayōnara|sah-YOH-nah-rah|Quite final. Day to day: じゃあね (jā ne).
+pls|お願いします|Onegai shimasu|oh-neh-GAI shee-mahss
+ty|ありがとうございます|Arigatō gozaimasu|ah-ree-GAH-toh goh-zai-mahss
+yw|どういたしまして|Dō itashimashite|DOH ee-tah-shee-MAHSH-teh
+exc|すみません|Sumimasen|soo-mee-mah-SEN|Excuse me, sorry and thank you, all in one.
+sry|ごめんなさい|Gomen nasai|goh-MEN nah-sai
+like|これをください|Kore o kudasai|koh-reh oh koo-dah-SAI
+cof|コーヒーをひとつお願いします|Kōhī o hitotsu onegai shimasu|KOH-hee oh hee-TOH-tsoo oh-neh-GAI shee-mahss
+bill|お会計お願いします|O-kaikei onegai shimasu|oh-KAI-kay oh-neh-GAI shee-mahss
+much|いくらですか|Ikura desu ka|EE-koo-rah dess kah
+del|おいしい|Oishii!|oy-SHEE
+chr|乾杯|Kanpai!|kahn-PAI
+yes|はい|Hai|HAI
+no|いいえ|Iie|EE-eh
+eng|英語を話せますか|Eigo o hanasemasu ka|AY-goh oh hah-nah-seh-MAHSS kah
+und|わかりません|Wakarimasen|wah-kah-ree-mah-SEN
+wc|トイレはどこですか|Toire wa doko desu ka|TOY-reh wah DOH-koh dess kah
+help|助けて|Tasukete!|tahss-KEH-teh
+
+=ko|Korean|한국어|Hangugeo|ko-KR|Hangul|ltr|Koreanic|about 80 million|high|Hangul was designed to be learned in a morning. Endings change with how much respect you owe the listener.
+h|안녕하세요|Annyeonghaseyo|ahn-nyawng-hah-SEH-yoh|With a small bow.
+gm|좋은 아침이에요|Joeun achimieyo|JOH-uhn ah-CHEEM-ee-eh-yoh|Rare. Annyeonghaseyo works all day.
+hay|잘 지내세요?|Jal jinaeseyo?|jahl jee-NAE-seh-yoh
+mn|제 이름은 ... 입니다|Je ireumeun ... imnida|jeh ee-ROOM-uhn ... im-nee-dah
+ntm|만나서 반갑습니다|Mannaseo bangapseumnida|mahn-nah-saw bahn-GAHP-soom-nee-dah
+bye|안녕히 계세요|Annyeonghi gyeseyo|ahn-nyawng-hee GYEH-seh-yoh|Said as you leave. To someone leaving: 안녕히 가세요 (annyeonghi gaseyo).
+pls|주세요|Juseyo|joo-SEH-yoh|'Please give me.' It goes after the thing you want.
+ty|감사합니다|Gamsahamnida|gahm-sah-HAHM-nee-dah
+yw|아니에요|Anieyo|ah-NEE-eh-yoh
+exc|저기요|Jeogiyo|JAW-gee-yoh|How you call a waiter.
+sry|죄송합니다|Joesonghamnida|chway-song-HAHM-nee-dah
+like|이거 주세요|Igeo juseyo|ee-GAW joo-seh-yoh
+cof|커피 한 잔 주세요|Keopi han jan juseyo|KAW-pee hahn jahn joo-seh-yoh
+bill|계산해 주세요|Gyesanhae juseyo|gyeh-SAHN-hae joo-seh-yoh
+much|얼마예요?|Eolmayeyo?|awl-MAH-yeh-yoh
+del|맛있어요|Masisseoyo!|mah-SHEE-ssaw-yoh
+chr|건배|Geonbae!|gawn-BAE
+yes|네|Ne|NEH
+no|아니요|Aniyo|ah-NEE-yoh
+eng|영어 하세요?|Yeongeo haseyo?|yawng-AW hah-seh-yoh
+und|모르겠어요|Moreugesseoyo|moh-roo-GESS-aw-yoh
+wc|화장실이 어디예요?|Hwajangsiri eodiyeyo?|hwah-jahng-SHEEL-ee aw-DEE-yeh-yoh
+help|도와주세요|Dowajuseyo!|doh-wah-JOO-seh-yoh

@@ -1,0 +1,181 @@
+[
+  {
+    "code": "AR",
+    "langs": ["es"],
+    "voice": "es-AR",
+    "hello": null,
+    "local": [
+      {"t": "¿Cómo andás?", "r": null, "p": "KOH-moh ahn-DAHS", "means": "How's it going? The everyday question after hola, in the local vos form.", "lang": "es"},
+      {"t": "Che", "r": null, "p": "CHEH", "means": "Hey, mate. Gets a friend's attention or opens a sentence: che, ¿todo bien?", "lang": "es"},
+      {"t": "Buen día", "r": null, "p": "bwen DEE-ah", "means": "Good morning. Argentines usually say it in the singular rather than buenos días.", "lang": "es"}
+    ],
+    "gesture": "cheek_kiss",
+    "tip": "One kiss, right cheek to right cheek, for hello and goodbye, between men too. At a gathering you greet each person in turn. Formal meetings start with a handshake.",
+    "tz": "America/Argentina/Buenos_Aires",
+    "reviewed": true
+  },
+  {
+    "code": "BO",
+    "langs": ["es", "qu", "ay"],
+    "voice": "es-BO",
+    "hello": null,
+    "local": [
+      {"t": "Imaynalla", "r": null, "p": "ee-my-NAH-lyah", "means": "How are you? in Bolivian Quechua, the hello around Cochabamba and Sucre.", "lang": "qu"},
+      {"t": "Waliki", "r": null, "p": "wah-LEE-kee", "means": "Aymara for fine, all good. The answer when asked how you are, all over La Paz.", "lang": "ay"},
+      {"t": "Caserita", "r": null, "p": "kah-seh-REE-tah", "means": "What market sellers and regular customers call each other. Caserito for a man.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with each person when you arrive and again when you leave. Say buen día or buenas tardes before you ask for anything, even in a shop.",
+    "tz": "America/La_Paz",
+    "reviewed": true
+  },
+  {
+    "code": "BR",
+    "langs": ["pt"],
+    "voice": "pt-BR",
+    "hello": {"t": "Oi", "r": null, "p": "OY", "n": "The everyday hello all over Brazil. Olá is understood but sounds formal.", "lang": "pt"},
+    "local": [
+      {"t": "E aí?", "r": null, "p": "ee ah-EE", "means": "What's up? The casual hello between friends, often followed by beleza?", "lang": "pt"},
+      {"t": "Beleza", "r": null, "p": "beh-LEH-zah", "means": "All good. Works as a question, an answer and a casual OK.", "lang": "pt"},
+      {"t": "Valeu", "r": null, "p": "vah-LEH-oo", "means": "Casual thanks, also said as a goodbye between friends.", "lang": "pt"}
+    ],
+    "gesture": "cheek_kiss",
+    "tip": "One cheek kiss in São Paulo, two in Rio, between women and between a man and a woman. Men shake hands, often with a pat on the shoulder.",
+    "tz": "America/Sao_Paulo",
+    "reviewed": true
+  },
+  {
+    "code": "CL",
+    "langs": ["es"],
+    "voice": "es-CL",
+    "hello": null,
+    "local": [
+      {"t": "¿Cómo estái?", "r": null, "p": "KOH-moh ehs-TIE", "means": "How are you? in casual Chilean. For friends and people your own age.", "lang": "es"},
+      {"t": "Wena", "r": null, "p": "WEH-nah", "means": "Slang hi among young friends, from buena. Too casual for elders or shops.", "lang": "es"},
+      {"t": "Sí, po", "r": null, "p": "SEE poh", "means": "Yes, with the Chilean po (from pues) on the end. Also no, po and ya, po.", "lang": "es"}
+    ],
+    "gesture": "cheek_kiss",
+    "tip": "One kiss on the right cheek between women and between a man and a woman, even at a first social meeting. Men shake hands with men.",
+    "tz": "America/Santiago",
+    "reviewed": true
+  },
+  {
+    "code": "CO",
+    "langs": ["es"],
+    "voice": "es-CO",
+    "hello": null,
+    "local": [
+      {"t": "¿Qué más?", "r": null, "p": "keh MAHS", "means": "How's it going? Said right after hola. It does not mean 'what else?' here.", "lang": "es"},
+      {"t": "Quiubo", "r": null, "p": "KYOO-boh", "means": "Casual hi between friends, short for ¿qué hubo?", "lang": "es"},
+      {"t": "Con gusto", "r": null, "p": "kohn GOOS-toh", "means": "You're welcome. Colombians say this far more than de nada.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands and ask ¿cómo está? before getting to the point; skipping the small talk comes across as rude. Friends add one kiss on the right cheek, but not man to man.",
+    "tz": "America/Bogota",
+    "reviewed": true
+  },
+  {
+    "code": "EC",
+    "langs": ["es"],
+    "voice": "es-EC",
+    "hello": null,
+    "local": [
+      {"t": "¿Qué fue?", "r": null, "p": "keh FWEH", "means": "What's up? The casual hello between friends.", "lang": "es"},
+      {"t": "Ñaño", "r": null, "p": "NYAH-nyoh", "means": "Brother, and by extension a close friend. From Kichwa. Ñaña for a woman.", "lang": "es"},
+      {"t": "Dios le pague", "r": null, "p": "dyohs leh PAH-geh", "means": "A warm thank you in the highlands. Literally: may God repay you.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands and open with buenos días, buenas tardes or buenas noches rather than a bare hola. Friends add one kiss on the right cheek, but not man to man.",
+    "tz": "America/Guayaquil",
+    "reviewed": true
+  },
+  {
+    "code": "GY",
+    "langs": ["en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Good night", "r": null, "p": "good NITE", "means": "An evening hello as well as a goodbye. Say it when you walk in after dark.", "lang": "en"},
+      {"t": "Wha' happenin'?", "r": null, "p": "wah HAP-nin", "means": "What's up? The casual Creolese hello between friends.", "lang": "en"},
+      {"t": "Me deh", "r": null, "p": "mee DEH", "means": "I'm alright, getting by. The easy Creolese answer to how are you.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say good morning, good afternoon or good night when you step into a shop or minibus. Elders are Aunty or Uncle, not just a first name.",
+    "tz": "America/Guyana",
+    "reviewed": true
+  },
+  {
+    "code": "PY",
+    "langs": ["es", "gn"],
+    "voice": "es-PY",
+    "hello": {"t": "Mba'éichapa", "r": null, "p": "mbah-AY-shah-pah", "n": "Guaraní for hello, how are you? Nearly everyone understands it. Hola works too.", "lang": "gn"},
+    "local": [
+      {"t": "Iporã", "r": null, "p": "ee-poh-RAH", "means": "Fine, good. The answer to mba'éichapa. The last vowel is nasal.", "lang": "gn"},
+      {"t": "Tranquilopa", "r": null, "p": "trahn-kee-loh-PAH", "means": "All good, no stress. Spanish tranquilo with a Guaraní ending.", "lang": "es"},
+      {"t": "Che ra'a", "r": null, "p": "sheh rah-AH", "means": "Mate, my friend. Informal, tacked onto a hello between friends, mostly men.", "lang": "gn"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands at a first meeting. With people you know it is two kisses, one on each cheek; men shake hands or hug. Greet everyone in the room one by one.",
+    "tz": "America/Asuncion",
+    "reviewed": true
+  },
+  {
+    "code": "PE",
+    "langs": ["es", "qu"],
+    "voice": "es-PE",
+    "hello": null,
+    "local": [
+      {"t": "Habla, causa", "r": null, "p": "AH-blah KOW-sah", "means": "What's up, mate? Lima street slang between friends. Not for elders.", "lang": "es"},
+      {"t": "Mamáy", "r": null, "p": "mah-MY", "means": "Respectful Quechua for an older woman, literally my mother. Taytáy for a man.", "lang": "qu"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands at a first meeting. Once introduced, it is one kiss on the right cheek between women and between a man and a woman; men keep to a handshake.",
+    "tz": "America/Lima",
+    "reviewed": true
+  },
+  {
+    "code": "SR",
+    "langs": ["nl", "srn"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Fa waka?", "r": null, "p": "fah WAH-kah", "means": "How's it going? The Sranan street hello everyone knows. Answer: mi de (I'm fine).", "lang": "srn"},
+      {"t": "No span", "r": null, "p": "noh SPAHN", "means": "No stress, take it easy. Close to a national motto.", "lang": "srn"},
+      {"t": "Brasa", "r": null, "p": "BRAH-sah", "means": "A hug. Friends greet with one and sign off messages with the word.", "lang": "srn"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands and greet in Dutch at a first meeting; Sranan is for when things are relaxed. Friends and family greet with a brasa, a warm hug.",
+    "tz": "America/Paramaribo",
+    "reviewed": true
+  },
+  {
+    "code": "UY",
+    "langs": ["es"],
+    "voice": "es-UY",
+    "hello": null,
+    "local": [
+      {"t": "¿Todo bien?", "r": null, "p": "TOH-doh BYEN", "means": "All good? The usual hello between friends. The answer is the same: todo bien.", "lang": "es"},
+      {"t": "Bo", "r": null, "p": "BOH", "means": "Hey, mate. Uruguay's answer to the Argentine che: bo, ¿todo bien?", "lang": "es"},
+      {"t": "Ta", "r": null, "p": "TAH", "means": "OK, fine, got it. Short for está bien and heard in every conversation.", "lang": "es"}
+    ],
+    "gesture": "cheek_kiss",
+    "tip": "One kiss on the right cheek for hello and goodbye, between men as well. Keep to a handshake in formal or business settings.",
+    "tz": "America/Montevideo",
+    "reviewed": true
+  },
+  {
+    "code": "VE",
+    "langs": ["es"],
+    "voice": "es-VE",
+    "hello": null,
+    "local": [
+      {"t": "Épale", "r": null, "p": "EH-pah-leh", "means": "Hey! A warm, casual hello between friends, often with chamo or pana.", "lang": "es"},
+      {"t": "Chamo", "r": null, "p": "CHAH-moh", "means": "Mate, kid. How friends address each other. Chama for a woman.", "lang": "es"},
+      {"t": "Chévere", "r": null, "p": "CHEH-veh-reh", "means": "Great, cool. The stock answer when someone asks how things are.", "lang": "es"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands at a first meeting. Once you know someone it is one kiss on the right cheek between women and between a man and a woman; men shake hands or hug.",
+    "tz": "America/Caracas",
+    "reviewed": true
+  }
+]

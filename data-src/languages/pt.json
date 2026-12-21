@@ -1,0 +1,155 @@
+{
+ "id": "pt",
+ "name": "Portuguese",
+ "endonym": "Português",
+ "endonym_roman": null,
+ "bcp47": "pt-PT",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Romance",
+ "speakers": "about 260 million",
+ "confidence": "high",
+ "note": "Men say obrigado, women obrigada. These are the European forms, also used across Africa.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Olá",
+   "r": null,
+   "p": "oh-LAH",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Bom dia",
+   "r": null,
+   "p": "bohn DEE-ah",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Como está?",
+   "r": null,
+   "p": "KOH-moo shtah",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Chamo-me ...",
+   "r": null,
+   "p": "SHAH-moo-meh ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Muito prazer",
+   "r": null,
+   "p": "MWEEN-too prah-ZEHR",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Adeus",
+   "r": null,
+   "p": "ah-DEH-oosh",
+   "n": "Everyday: Tchau."
+  },
+  "please": {
+   "t": "Por favor",
+   "r": null,
+   "p": "poor fah-VOR",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Obrigado",
+   "r": null,
+   "p": "oh-bree-GAH-doo",
+   "n": "Women say obrigada."
+  },
+  "youre_welcome": {
+   "t": "De nada",
+   "r": null,
+   "p": "deh NAH-dah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Com licença",
+   "r": null,
+   "p": "kohn lee-SEN-sah",
+   "n": null
+  },
+  "sorry": {
+   "t": "Desculpe",
+   "r": null,
+   "p": "desh-KOOL-peh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Queria isto, por favor",
+   "r": null,
+   "p": "keh-REE-ah EESH-too poor fah-VOR",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Um café, por favor",
+   "r": null,
+   "p": "oon kah-FEH poor fah-VOR",
+   "n": null
+  },
+  "the_bill": {
+   "t": "A conta, por favor",
+   "r": null,
+   "p": "ah KOHN-tah poor fah-VOR",
+   "n": null
+  },
+  "how_much": {
+   "t": "Quanto custa?",
+   "r": null,
+   "p": "KWAHN-too KOOSH-tah",
+   "n": null
+  },
+  "delicious": {
+   "t": "Delicioso!",
+   "r": null,
+   "p": "deh-lee-see-OH-zoo",
+   "n": null
+  },
+  "cheers": {
+   "t": "Saúde!",
+   "r": null,
+   "p": "sah-OO-deh",
+   "n": null
+  },
+  "yes": {
+   "t": "Sim",
+   "r": null,
+   "p": "SEENG",
+   "n": null
+  },
+  "no": {
+   "t": "Não",
+   "r": null,
+   "p": "NOWNG",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Fala inglês?",
+   "r": null,
+   "p": "FAH-lah een-GLEHSH",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Não percebo",
+   "r": null,
+   "p": "nowng per-SEH-boo",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Onde é a casa de banho?",
+   "r": null,
+   "p": "OHN-deh eh ah KAH-zah deh BAH-nyoo",
+   "n": null
+  },
+  "help": {
+   "t": "Socorro!",
+   "r": null,
+   "p": "soo-KOH-hoo",
+   "n": null
+  }
+ }
+}

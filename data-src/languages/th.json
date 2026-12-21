@@ -1,0 +1,155 @@
+{
+ "id": "th",
+ "name": "Thai",
+ "endonym": "ภาษาไทย",
+ "endonym_roman": "Phasa Thai",
+ "bcp47": "th-TH",
+ "script": "Thai",
+ "dir": "ltr",
+ "family": "Kra-Dai",
+ "speakers": "about 70 million",
+ "confidence": "high",
+ "note": "End sentences with khrap (men) or kha (women) to be polite. Tones change meaning, so copy the melody.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "สวัสดี",
+   "r": "Sawatdi",
+   "p": "sah-waht-DEE",
+   "n": "Men add ครับ (khrap), women ค่ะ (kha)."
+  },
+  "good_morning": {
+   "t": "อรุณสวัสดิ์",
+   "r": "Arun sawat",
+   "p": "ah-ROON sah-WAHT",
+   "n": "Formal. Most people say sawatdi all day."
+  },
+  "how_are_you": {
+   "t": "สบายดีไหม",
+   "r": "Sabai di mai?",
+   "p": "sah-BAI dee MAI",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "ผมชื่อ ...",
+   "r": "Phom chue ...",
+   "p": "pom CHUH ...",
+   "n": "Women say ฉันชื่อ (chan chue)."
+  },
+  "nice_to_meet_you": {
+   "t": "ยินดีที่ได้รู้จัก",
+   "r": "Yindi thi dai ruchak",
+   "p": "yin-DEE tee dai ROO-jahk",
+   "n": null
+  },
+  "goodbye": {
+   "t": "ลาก่อน",
+   "r": "La kon",
+   "p": "lah GAWN",
+   "n": "Sawatdi also works as goodbye."
+  },
+  "please": {
+   "t": "กรุณา",
+   "r": "Karuna",
+   "p": "kah-roo-NAH",
+   "n": "Formal. In speech, khrap or kha at the end does the job."
+  },
+  "thank_you": {
+   "t": "ขอบคุณ",
+   "r": "Khop khun",
+   "p": "kawp KOON",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "ไม่เป็นไร",
+   "r": "Mai pen rai",
+   "p": "MAI pen RAI",
+   "n": "Also 'never mind'. A phrase to live by here."
+  },
+  "excuse_me": {
+   "t": "ขอโทษ",
+   "r": "Kho thot",
+   "p": "kaw TOHT",
+   "n": null
+  },
+  "sorry": {
+   "t": "ขอโทษ",
+   "r": "Kho thot",
+   "p": "kaw TOHT",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "เอาอันนี้",
+   "r": "Ao an ni",
+   "p": "ow ahn NEE",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "ขอกาแฟหนึ่งแก้ว",
+   "r": "Kho kafae nueng kaeo",
+   "p": "kaw gah-FAE nung GAEW",
+   "n": null
+  },
+  "the_bill": {
+   "t": "เช็คบิล",
+   "r": "Chek bin",
+   "p": "CHEK bin",
+   "n": null
+  },
+  "how_much": {
+   "t": "เท่าไหร่",
+   "r": "Thao rai?",
+   "p": "TOW rai",
+   "n": null
+  },
+  "delicious": {
+   "t": "อร่อย",
+   "r": "Aroi!",
+   "p": "ah-ROY",
+   "n": null
+  },
+  "cheers": {
+   "t": "ชนแก้ว",
+   "r": "Chon kaeo!",
+   "p": "chon GAEW",
+   "n": null
+  },
+  "yes": {
+   "t": "ใช่",
+   "r": "Chai",
+   "p": "CHAI",
+   "n": null
+  },
+  "no": {
+   "t": "ไม่",
+   "r": "Mai",
+   "p": "MAI",
+   "n": null
+  },
+  "speak_english": {
+   "t": "พูดภาษาอังกฤษได้ไหม",
+   "r": "Phut phasa angkrit dai mai?",
+   "p": "poot pah-SAH ahng-GRIT dai MAI",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "ไม่เข้าใจ",
+   "r": "Mai khao chai",
+   "p": "MAI kow JAI",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "ห้องน้ำอยู่ที่ไหน",
+   "r": "Hong nam yu thi nai?",
+   "p": "hawng NAHM yoo tee NAI",
+   "n": null
+  },
+  "help": {
+   "t": "ช่วยด้วย",
+   "r": "Chuai duai!",
+   "p": "CHOO-ay doo-ay",
+   "n": null
+  }
+ }
+}

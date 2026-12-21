@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Band · How do you say hello?</title>
+<meta name="description" content="A shortwave radio for hellos. Turn the dial across the world until a greeting surfaces from the static. Or just say a country.">
+<meta name="theme-color" content="#15110e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315110e'/%3E%3Crect x='4' y='9' width='24' height='9' rx='2' fill='%23ff9f1c' opacity='.9'/%3E%3Cpath d='M19 7v13' stroke='%23ff4b3e' stroke-width='2'/%3E%3Ccircle cx='23' cy='24' r='3' fill='%23f3e9d2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="radio">
+  <header class="top">
+    <a class="brand" href="../../" title="All ten concepts">howdoyousayhello.com</a>
+    <span class="model">World Band · 197 stations</span>
+    <div class="finder" id="finder"></div>
+  </header>
+
+  <section class="screen" aria-live="polite">
+    <div class="station">
+      <p class="meta"><span id="sFlag" aria-hidden="true"></span><b id="sName"></b><span id="sFreq"></span><span id="sTime"></span></p>
+      <p class="en" id="sEn"></p>
+      <button class="word" id="sWord" type="button" title="Hear it again"></button>
+      <p class="rp"><b id="sR"></b><span id="sP"></span></p>
+      <p class="tip" id="sTip"></p>
+      <div class="langs" id="sLangs"></div>
+    </div>
+    <div class="receiver">
+      <div class="meter" aria-hidden="true"><i></i></div>
+      <p class="meter-label"><span>Signal</span><span id="lockLamp">Tuning</span></p>
+      <div class="dock" id="dock"></div>
+    </div>
+  </section>
+
+  <section class="band" id="bandWrap">
+    <canvas id="band" role="slider" tabindex="0" aria-label="Tuning dial. Drag across the world, or use the arrow keys, to move from station to station." aria-valuemin="1" aria-valuemax="197"></canvas>
+  </section>
+
+  <section class="controls">
+    <div class="presets" id="presets"></div>
+    <div class="seek">
+      <button type="button" id="seekBack" aria-label="Previous station">◂</button>
+      <button type="button" id="scan">Scan</button>
+      <button type="button" id="seekFwd" aria-label="Next station">▸</button>
+    </div>
+    <div class="knob" id="knob" role="presentation" title="Turn to tune"><i></i></div>
+  </section>
+</main>
+<aside class="drawer" id="drawer" hidden aria-label="All phrases">
+  <button class="drawer-x" id="drawerX" type="button">Close</button>
+  <article class="sheet" id="sheet"></article>
+</aside>
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<script src="../../shared/guide.js"></script>
+<script src="../../shared/vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+{
+ "id": "ms",
+ "name": "Malay",
+ "endonym": "Bahasa Melayu",
+ "endonym_roman": null,
+ "bcp47": "ms-MY",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austronesian",
+ "speakers": "about 80 million, with Indonesian over 290 million",
+ "confidence": "high",
+ "note": "No tones, no tenses, no genders: one of the easiest languages to start speaking.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Helo",
+   "r": null,
+   "p": "HEH-loh",
+   "n": "By time of day: Selamat pagi, petang, malam. Muslims greet with Assalamualaikum."
+  },
+  "good_morning": {
+   "t": "Selamat pagi",
+   "r": null,
+   "p": "suh-LAH-maht PAH-gee",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Apa khabar?",
+   "r": null,
+   "p": "AH-pah KAH-bar",
+   "n": "The answer: Khabar baik."
+  },
+  "my_name_is": {
+   "t": "Nama saya ...",
+   "r": null,
+   "p": "NAH-mah SAH-yah ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Selamat berkenalan",
+   "r": null,
+   "p": "suh-LAH-maht ber-kuh-NAH-lahn",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Selamat tinggal",
+   "r": null,
+   "p": "suh-LAH-maht TING-gahl",
+   "n": "Said by the one leaving. The one staying says Selamat jalan."
+  },
+  "please": {
+   "t": "Tolong",
+   "r": null,
+   "p": "TOH-long",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Terima kasih",
+   "r": null,
+   "p": "tuh-REE-mah KAH-seh",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Sama-sama",
+   "r": null,
+   "p": "SAH-mah SAH-mah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Maafkan saya",
+   "r": null,
+   "p": "mah-AHF-kahn SAH-yah",
+   "n": null
+  },
+  "sorry": {
+   "t": "Maaf",
+   "r": null,
+   "p": "mah-AHF",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Saya nak yang ini",
+   "r": null,
+   "p": "SAH-yah nahk yahng EE-nee",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Kopi satu",
+   "r": null,
+   "p": "KOH-pee SAH-too",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Minta bil",
+   "r": null,
+   "p": "MIN-tah BIL",
+   "n": null
+  },
+  "how_much": {
+   "t": "Berapa harganya?",
+   "r": null,
+   "p": "buh-RAH-pah har-GAH-nyah",
+   "n": null
+  },
+  "delicious": {
+   "t": "Sedap!",
+   "r": null,
+   "p": "suh-DAHP",
+   "n": null
+  },
+  "yes": {
+   "t": "Ya",
+   "r": null,
+   "p": "YAH",
+   "n": null
+  },
+  "no": {
+   "t": "Tidak",
+   "r": null,
+   "p": "TEE-dah",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Boleh cakap bahasa Inggeris?",
+   "r": null,
+   "p": "BOH-leh CHAH-kahp bah-HAH-sah ING-guh-ris",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Saya tak faham",
+   "r": null,
+   "p": "SAH-yah tahk FAH-hahm",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Tandas di mana?",
+   "r": null,
+   "p": "TAHN-dahs dee MAH-nah",
+   "n": null
+  },
+  "help": {
+   "t": "Tolong!",
+   "r": null,
+   "p": "TOH-long",
+   "n": null
+  }
+ }
+}

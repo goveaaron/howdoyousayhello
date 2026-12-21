@@ -1,0 +1,59 @@
+{
+ "id": "srn",
+ "name": "Sranan Tongo (Suriname)",
+ "endonym": "Sranantongo",
+ "endonym_roman": null,
+ "bcp47": "srn-SR",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "English-based creole",
+ "speakers": "about 500,000, most as a second language",
+ "confidence": "medium",
+ "note": "Dutch is official, Sranan is what the whole country shares on the street.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Fa waka?",
+   "r": null,
+   "p": "fah WAH-kah",
+   "n": "'How's it going?' Answer: A e go. Also Odi."
+  },
+  "how_are_you": {
+   "t": "Fa yu tan?",
+   "r": null,
+   "p": "fah yoo TAHN",
+   "n": "Answer: Mi de bun."
+  },
+  "my_name_is": {
+   "t": "Mi nen na ...",
+   "r": null,
+   "p": "mee NEN nah ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Mi e go",
+   "r": null,
+   "p": "mee eh GOH",
+   "n": "'I'm off.' Also Adyosi."
+  },
+  "thank_you": {
+   "t": "Grantangi",
+   "r": null,
+   "p": "grahn-TAHN-gee",
+   "n": null
+  },
+  "yes": {
+   "t": "Ai",
+   "r": null,
+   "p": "EYE",
+   "n": null
+  },
+  "no": {
+   "t": "Nono",
+   "r": null,
+   "p": "NOH-noh",
+   "n": null
+  }
+ }
+}

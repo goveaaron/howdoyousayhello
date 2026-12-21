@@ -1,0 +1,199 @@
+[
+  {
+    "code": "AU",
+    "langs": ["en"],
+    "voice": "en-AU",
+    "hello": {"t": "G'day", "r": null, "p": "guh-DAY", "n": "Casual hello at any hour, often with 'mate'. In the cities 'Hi' is just as common.", "lang": "en"},
+    "local": [
+      {"t": "How ya going?", "r": null, "p": "how yuh GOH-in", "means": "How are you? A greeting more than a question. Answer: Good, thanks.", "lang": "en"},
+      {"t": "No worries", "r": null, "p": "noh WUH-reez", "means": "You're welcome, no problem, it's fine. You will hear it all day.", "lang": "en"},
+      {"t": "Ta", "r": null, "p": "TAH", "means": "Quick, casual thanks, at the cafe or when someone holds a door.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "First names straight away, even with the boss. A firm handshake, eye contact and 'How ya going?' covers it. Skip titles and formality.",
+    "tz": "Australia/Sydney",
+    "reviewed": true
+  },
+  {
+    "code": "FJ",
+    "langs": ["fj", "en", "hi"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Bula vinaka", "r": null, "p": "BOO-lah vee-NAH-kah", "means": "A warmer, fuller hello. Ni sa bula vinaka is the most respectful form.", "lang": "fj"},
+      {"t": "Vinaka vakalevu", "r": null, "p": "vee-NAH-kah vah-kah-LEH-voo", "means": "Thank you very much.", "lang": "fj"},
+      {"t": "Sega na leqa", "r": null, "p": "SENG-ah nah LENG-gah", "means": "No worries, no problem. Fiji's easygoing answer to almost anything.", "lang": "fj"}
+    ],
+    "gesture": "handshake",
+    "tip": "Bula works with everyone, all day. Handshakes are warm and can linger while you chat. In a village, take off your hat and sunglasses first.",
+    "tz": "Pacific/Fiji",
+    "reviewed": true
+  },
+  {
+    "code": "KI",
+    "langs": ["gil", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Ko na mauri", "r": null, "p": "koh nah MAO-ree", "means": "Fuller hello to one person, 'may you be well'. Kam na mauri for a group.", "lang": "gil"},
+      {"t": "Tekeraoi", "r": null, "p": "teh-keh-RAH-oy", "means": "Good luck, all the best. Often added to a goodbye.", "lang": "gil"}
+    ],
+    "gesture": "handshake",
+    "tip": "Ti is said like 's', so Kiribati sounds like KIRR-ee-bass. Raised eyebrows mean yes. A handshake or a friendly nod is the usual greeting.",
+    "tz": "Pacific/Tarawa",
+    "reviewed": true
+  },
+  {
+    "code": "MH",
+    "langs": ["mh", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Iakwe aolep", "r": null, "p": "YAH-kway AH-oh-lep", "means": "Hello, everyone. Say it when you walk into a room or greet a group.", "lang": "mh"},
+      {"t": "Kommol tata", "r": null, "p": "KOM-mol TAH-tah", "means": "Thank you very much.", "lang": "mh"}
+    ],
+    "gesture": "handshake",
+    "tip": "Iakwe (YAH-kway) means hello, goodbye and love in one word. Say it to people you pass, shake hands gently, and read raised eyebrows as yes.",
+    "tz": "Pacific/Majuro",
+    "reviewed": true
+  },
+  {
+    "code": "FM",
+    "langs": ["en", "chk"],
+    "voice": "en-US",
+    "hello": null,
+    "local": [],
+    "gesture": "handshake",
+    "tip": "Each state has its own hello: Kaselehlie in Pohnpei, Ran annim in Chuuk, Mogethin in Yap, Len wo in Kosrae. English is what all four share.",
+    "tz": "Pacific/Pohnpei",
+    "reviewed": true
+  },
+  {
+    "code": "NR",
+    "langs": ["na", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [],
+    "gesture": "handshake",
+    "tip": "Open with Ekamawir omo, then carry on in English, which nearly everyone speaks. A handshake and a smile is the normal first greeting.",
+    "tz": "Pacific/Nauru",
+    "reviewed": true
+  },
+  {
+    "code": "NZ",
+    "langs": ["en", "mi"],
+    "voice": "en-NZ",
+    "hello": {"t": "Kia ora", "r": null, "p": "kee-ah OR-ah", "n": "Māori hello that everyone uses, from shops to the TV news. Also means thanks.", "lang": "mi"},
+    "local": [
+      {"t": "Tēnā koe", "r": null, "p": "TEH-nah KOH-eh", "means": "Formal Māori hello to one person. Tēnā koutou for three or more.", "lang": "mi"},
+      {"t": "Sweet as", "r": null, "p": "SWEET az", "means": "Great, no problem, all good. The Kiwi answer to almost anything.", "lang": "en"},
+      {"t": "Chur", "r": null, "p": "CHUR", "means": "Slang for thanks or cheers, mostly among younger Kiwis.", "lang": "en"}
+    ],
+    "gesture": "handshake",
+    "tip": "A handshake and first names are the norm. At a marae or formal Māori welcome you may be offered a hongi: press noses and foreheads together lightly.",
+    "tz": "Pacific/Auckland",
+    "reviewed": true
+  },
+  {
+    "code": "PW",
+    "langs": ["pau", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Ke kmal mesulang", "r": null, "p": "keh k-MAHL meh-soo-LAHNG", "means": "Thank you very much. Plain Sulang is the quick everyday thanks.", "lang": "pau"}
+    ],
+    "gesture": "handshake",
+    "tip": "Alii works at any time of day, with a handshake for new faces. Greet the oldest person first. Raised eyebrows mean yes.",
+    "tz": "Pacific/Palau",
+    "reviewed": true
+  },
+  {
+    "code": "PG",
+    "langs": ["tpi", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Apinun", "r": null, "p": "ah-pee-NOON", "means": "Good afternoon. Greetings here follow the time of day.", "lang": "tpi"},
+      {"t": "Wantok", "r": null, "p": "WAHN-tok", "means": "Literally 'one talk': someone from your language group, or just a friend.", "lang": "tpi"},
+      {"t": "Tenkyu tru", "r": null, "p": "TENK-yoo TROO", "means": "Thank you very much.", "lang": "tpi"}
+    ],
+    "gesture": "handshake",
+    "tip": "Handshakes are soft and tend to linger, and friends of the same sex often hold hands while they talk. Greet by time of day: moning, apinun, gutnait.",
+    "tz": "Pacific/Port_Moresby",
+    "reviewed": true
+  },
+  {
+    "code": "WS",
+    "langs": ["sm", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Mālō", "r": null, "p": "MAH-loh", "means": "Casual hi between friends, answered with Mālō lava. Also means well done.", "lang": "sm"},
+      {"t": "Talofa lava", "r": null, "p": "tah-LOH-fah LAH-vah", "means": "A warmer, more polite hello, good for elders and formal moments.", "lang": "sm"},
+      {"t": "Tōfā soifua", "r": null, "p": "toh-FAH soy-FOO-ah", "means": "Formal goodbye that wishes the other person good health.", "lang": "sm"}
+    ],
+    "gesture": "handshake",
+    "tip": "Smile, shake hands lightly and say Talofa. In a fale, sit down before you speak: talking while standing over seated people is rude.",
+    "tz": "Pacific/Apia",
+    "reviewed": true
+  },
+  {
+    "code": "SB",
+    "langs": ["pis", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Mi olraet nomoa", "r": null, "p": "mee ol-RITE noh-MOH-ah", "means": "I'm fine. The usual answer to Hao nao? (How are you?)", "lang": "pis"},
+      {"t": "Tagio tumas", "r": null, "p": "TANG-gee-oh too-MAHS", "means": "Thank you very much.", "lang": "pis"},
+      {"t": "No wariwari", "r": null, "p": "noh WAH-ree-WAH-ree", "means": "No worries, don't stress. Said often and meant.", "lang": "pis"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands lightly, smile and say Halo. Don't hold eye contact for long: a steady stare reads as pushy, and looking away is good manners.",
+    "tz": "Pacific/Guadalcanal",
+    "reviewed": true
+  },
+  {
+    "code": "TO",
+    "langs": ["to", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Sai pē", "r": null, "p": "sigh PEH", "means": "Just fine. The usual answer to Fēfē hake? (How are you?)", "lang": "to"},
+      {"t": "ʻOfa atu", "r": null, "p": "OH-fah AH-too", "means": "Love to you. A warm sign-off between friends and in messages.", "lang": "to"},
+      {"t": "Mālō ʻaupito", "r": null, "p": "MAH-loh ow-PEE-toh", "means": "Thank you very much.", "lang": "to"}
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands gently and say Mālō e lelei. Raised eyebrows mean yes. With elders and nobles, a soft gaze is more polite than a steady stare.",
+    "tz": "Pacific/Tongatapu",
+    "reviewed": true
+  },
+  {
+    "code": "TV",
+    "langs": ["tvl", "en"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "Malosi", "r": null, "p": "mah-LOH-see", "means": "Fine, literally 'strong'. A common answer to Ea koe? (How are you?)", "lang": "tvl"},
+      {"t": "Fakafetai lasi", "r": null, "p": "fah-kah-feh-TIE LAH-see", "means": "Thank you very much.", "lang": "tvl"}
+    ],
+    "gesture": "handshake",
+    "tip": "Say Talofa and shake hands when you meet someone. Relatives and close friends may still greet with a sogi: cheek pressed to cheek and a soft sniff.",
+    "tz": "Pacific/Funafuti",
+    "reviewed": true
+  },
+  {
+    "code": "VU",
+    "langs": ["bi", "en", "fr"],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {"t": "I stret nomo", "r": null, "p": "ee STRET NOH-moh", "means": "It's all fine, no problem. Also a relaxed answer to Olsem wanem?", "lang": "bi"},
+      {"t": "Ale, tata", "r": null, "p": "ah-LEH tah-TAH", "means": "OK, bye. Ale comes from the French allez and wraps up most chats.", "lang": "bi"},
+      {"t": "Tangkyu tumas", "r": null, "p": "TANK-yoo too-MAHS", "means": "Thank you very much.", "lang": "bi"}
+    ],
+    "gesture": "handshake",
+    "tip": "Greet everyone you pass, strangers included, with Halo or Gud moning and a smile. Handshakes are soft, not a firm squeeze.",
+    "tz": "Pacific/Efate",
+    "reviewed": true
+  }
+]

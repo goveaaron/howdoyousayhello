@@ -1,0 +1,95 @@
+{
+ "id": "yo",
+ "name": "Yoruba",
+ "endonym": "Yorùbá",
+ "endonym_roman": null,
+ "bcp47": "yo-NG",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Volta-Niger",
+ "speakers": "about 45 million",
+ "confidence": "medium",
+ "note": "Three tones, marked on the vowels. Ẹ at the start of a greeting shows respect; kneeling or bowing to elders is tradition.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Ẹ n lẹ",
+   "r": null,
+   "p": "eh n LEH",
+   "n": "General and polite. More often by time of day: Ẹ káàárọ̀, Ẹ káàsán, Ẹ kúùrọ̀lẹ́."
+  },
+  "good_morning": {
+   "t": "Ẹ káàárọ̀",
+   "r": null,
+   "p": "eh KAH-ah-raw",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Báwo ni?",
+   "r": null,
+   "p": "BAH-woh nee",
+   "n": "Answer: Dáadáa ni."
+  },
+  "my_name_is": {
+   "t": "Orúkọ mi ni ...",
+   "r": null,
+   "p": "oh-ROO-kaw mee nee ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Ó dàbọ̀",
+   "r": null,
+   "p": "oh DAH-baw",
+   "n": null
+  },
+  "please": {
+   "t": "Ẹ jọ̀ọ́",
+   "r": null,
+   "p": "eh JAW",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Ẹ ṣé",
+   "r": null,
+   "p": "eh SHEH",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Ẹ má bínú",
+   "r": null,
+   "p": "eh mah BEE-noo",
+   "n": "Literally 'don't be angry'."
+  },
+  "sorry": {
+   "t": "Ẹ pẹ̀lẹ́",
+   "r": null,
+   "p": "eh KPEH-leh",
+   "n": null
+  },
+  "how_much": {
+   "t": "Èló ni?",
+   "r": null,
+   "p": "eh-LOH nee",
+   "n": null
+  },
+  "yes": {
+   "t": "Bẹ́ẹ̀ ni",
+   "r": null,
+   "p": "BEH-eh nee",
+   "n": null
+  },
+  "no": {
+   "t": "Rárá",
+   "r": null,
+   "p": "RAH-rah",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Kò yé mi",
+   "r": null,
+   "p": "koh YEH mee",
+   "n": null
+  }
+ }
+}

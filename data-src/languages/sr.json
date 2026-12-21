@@ -1,0 +1,155 @@
+{
+ "id": "sr",
+ "name": "Serbian",
+ "endonym": "Српски",
+ "endonym_roman": "Srpski",
+ "bcp47": "sr-RS",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Indo-European, Slavic",
+ "speakers": "about 9 million",
+ "confidence": "high",
+ "note": "Written in both Cyrillic and Latin letters, one for one, so the romanization here is how Serbs write it too.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Добар дан",
+   "r": "Dobar dan",
+   "p": "DOH-bar DAHN",
+   "n": "Polite daytime hello. Casual: Ћао (ćao) or Здраво (zdravo)."
+  },
+  "good_morning": {
+   "t": "Добро јутро",
+   "r": "Dobro jutro",
+   "p": "DOH-broh YOO-troh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Како сте?",
+   "r": "Kako ste?",
+   "p": "KAH-koh steh",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Зовем се ...",
+   "r": "Zovem se ...",
+   "p": "ZOH-vem seh ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Драго ми је",
+   "r": "Drago mi je",
+   "p": "DRAH-goh mee yeh",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Довиђења",
+   "r": "Doviđenja",
+   "p": "doh-vee-JEH-nyah",
+   "n": null
+  },
+  "please": {
+   "t": "Молим",
+   "r": "Molim",
+   "p": "MOH-leem",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Хвала",
+   "r": "Hvala",
+   "p": "HVAH-lah",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Нема на чему",
+   "r": "Nema na čemu",
+   "p": "NEH-mah nah CHEH-moo",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Извините",
+   "r": "Izvinite",
+   "p": "eez-VEE-nee-teh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Жао ми је",
+   "r": "Žao mi je",
+   "p": "ZHOW mee yeh",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Хтео бих ово, молим",
+   "r": "Hteo bih ovo, molim",
+   "p": "HTEH-oh bee OH-voh MOH-leem",
+   "n": "Women say htela bih."
+  },
+  "one_coffee": {
+   "t": "Једну кафу, молим",
+   "r": "Jednu kafu, molim",
+   "p": "YED-noo KAH-foo MOH-leem",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Рачун, молим",
+   "r": "Račun, molim",
+   "p": "RAH-choon MOH-leem",
+   "n": null
+  },
+  "how_much": {
+   "t": "Колико кошта?",
+   "r": "Koliko košta?",
+   "p": "KOH-lee-koh KOSH-tah",
+   "n": null
+  },
+  "delicious": {
+   "t": "Укусно!",
+   "r": "Ukusno!",
+   "p": "OO-koos-noh",
+   "n": null
+  },
+  "cheers": {
+   "t": "Живели!",
+   "r": "Živeli!",
+   "p": "ZHEE-veh-lee",
+   "n": null
+  },
+  "yes": {
+   "t": "Да",
+   "r": "Da",
+   "p": "DAH",
+   "n": null
+  },
+  "no": {
+   "t": "Не",
+   "r": "Ne",
+   "p": "NEH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Говорите ли енглески?",
+   "r": "Govorite li engleski?",
+   "p": "goh-VOH-ree-teh lee EN-gles-kee",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Не разумем",
+   "r": "Ne razumem",
+   "p": "neh rah-ZOO-mem",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Где је тоалет?",
+   "r": "Gde je toalet?",
+   "p": "gdeh yeh toh-AH-let",
+   "n": null
+  },
+  "help": {
+   "t": "Упомоћ!",
+   "r": "Upomoć!",
+   "p": "OO-poh-mohch",
+   "n": null
+  }
+ }
+}

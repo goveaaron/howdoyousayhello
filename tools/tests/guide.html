@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>guide test</title><link rel="icon" href="data:,">
+<script src="../../shared/data/hello-data.js"></script><script src="../../shared/hello.js"></script><script src="../../shared/guide.js"></script>
+<div id="dock"></div><div id="sheet"></div>
+<script>
+const log = [];
+const guide = Hello.guide({ tourGap: 50 });
+guide.on('country', (c, i) => log.push('country ' + c.code + ' ' + i.lang + ' ' + i.via));
+guide.on('phrase', (p, on) => { if (on) log.push('say ' + p.id + ' ' + p.t); });
+guide.on('caption', (t, k) => log.push('cap[' + k + '] ' + t));
+guide.on('tour', (on, i, n) => log.push('tour ' + on + ' ' + i + '/' + n));
+Hello.dock(document.getElementById('dock'), guide);
+Hello.sheet(document.getElementById('sheet'), guide);
+guide.start('JP');
+window.mic = guide.mic; window.guide = guide; window.LOG = log;
+window.run = async (texts, gap) => { for (const t of texts) { mic.simulate(t); await new Promise(r => setTimeout(r, gap || 150)); } return log.splice(0).join('\n'); };
+</script>

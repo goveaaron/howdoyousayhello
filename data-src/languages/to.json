@@ -1,0 +1,71 @@
+{
+ "id": "to",
+ "name": "Tongan",
+ "endonym": "Lea faka-Tonga",
+ "endonym_roman": null,
+ "bcp47": "to-TO",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austronesian, Polynesian",
+ "speakers": "about 190,000",
+ "confidence": "medium",
+ "note": "The apostrophe is a catch in the throat, and it counts as a letter.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Mālō e lelei",
+   "r": null,
+   "p": "mah-LOH eh leh-LAY",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Fēfē hake?",
+   "r": null,
+   "p": "feh-FEH HAH-keh",
+   "n": "Answer: Sai pē, mālō."
+  },
+  "my_name_is": {
+   "t": "Ko hoku hingoa ko ...",
+   "r": null,
+   "p": "koh HOH-koo hee-NGOH-ah koh ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "'Alu ā",
+   "r": null,
+   "p": "AH-loo ah",
+   "n": "To someone leaving. The one leaving says Nofo ā."
+  },
+  "please": {
+   "t": "Kātaki",
+   "r": null,
+   "p": "KAH-tah-kee",
+   "n": "Also 'excuse me'."
+  },
+  "thank_you": {
+   "t": "Mālō",
+   "r": null,
+   "p": "mah-LOH",
+   "n": "Stronger: Mālō 'aupito."
+  },
+  "excuse_me": {
+   "t": "Tulou",
+   "r": null,
+   "p": "too-LOH",
+   "n": "Said as you pass in front of someone."
+  },
+  "yes": {
+   "t": "'Io",
+   "r": null,
+   "p": "EE-oh",
+   "n": null
+  },
+  "no": {
+   "t": "'Ikai",
+   "r": null,
+   "p": "ee-KAI",
+   "n": null
+  }
+ }
+}

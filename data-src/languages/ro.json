@@ -1,0 +1,155 @@
+{
+ "id": "ro",
+ "name": "Romanian",
+ "endonym": "Română",
+ "endonym_roman": null,
+ "bcp47": "ro-RO",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Indo-European, Romance",
+ "speakers": "about 25 million",
+ "confidence": "high",
+ "note": "A Romance language surrounded by Slavic ones. Speakers of Italian or Spanish will recognise a lot.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Bună ziua",
+   "r": null,
+   "p": "BOO-nuh ZEE-wah",
+   "n": "Polite daytime hello. Casual: Salut or Bună."
+  },
+  "good_morning": {
+   "t": "Bună dimineața",
+   "r": null,
+   "p": "BOO-nuh dee-mee-NYAH-tsah",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Ce mai faceți?",
+   "r": null,
+   "p": "cheh my FAH-chets",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Mă numesc ...",
+   "r": null,
+   "p": "muh noo-MESK ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Încântat",
+   "r": null,
+   "p": "un-kun-TAHT",
+   "n": "Women say încântată."
+  },
+  "goodbye": {
+   "t": "La revedere",
+   "r": null,
+   "p": "lah reh-veh-DEH-reh",
+   "n": null
+  },
+  "please": {
+   "t": "Vă rog",
+   "r": null,
+   "p": "vuh ROHG",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Mulțumesc",
+   "r": null,
+   "p": "mool-tsoo-MESK",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Cu plăcere",
+   "r": null,
+   "p": "koo pluh-CHEH-reh",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Scuzați-mă",
+   "r": null,
+   "p": "skoo-ZAHTS-muh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Îmi pare rău",
+   "r": null,
+   "p": "um PAH-reh RUH-oo",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Aș dori asta, vă rog",
+   "r": null,
+   "p": "ahsh doh-REE AHS-tah vuh ROHG",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "O cafea, vă rog",
+   "r": null,
+   "p": "oh kah-FYAH vuh ROHG",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Nota, vă rog",
+   "r": null,
+   "p": "NOH-tah vuh ROHG",
+   "n": null
+  },
+  "how_much": {
+   "t": "Cât costă?",
+   "r": null,
+   "p": "kut KOS-tuh",
+   "n": null
+  },
+  "delicious": {
+   "t": "Delicios!",
+   "r": null,
+   "p": "deh-lee-CHOHS",
+   "n": null
+  },
+  "cheers": {
+   "t": "Noroc!",
+   "r": null,
+   "p": "noh-ROHK",
+   "n": null
+  },
+  "yes": {
+   "t": "Da",
+   "r": null,
+   "p": "DAH",
+   "n": null
+  },
+  "no": {
+   "t": "Nu",
+   "r": null,
+   "p": "NOO",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Vorbiți engleză?",
+   "r": null,
+   "p": "vor-BEETS en-GLEH-zuh",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Nu înțeleg",
+   "r": null,
+   "p": "noo un-tseh-LEG",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Unde este toaleta?",
+   "r": null,
+   "p": "OON-deh YES-teh twah-LEH-tah",
+   "n": null
+  },
+  "help": {
+   "t": "Ajutor!",
+   "r": null,
+   "p": "ah-zhoo-TOR",
+   "n": null
+  }
+ }
+}

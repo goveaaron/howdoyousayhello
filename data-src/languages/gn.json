@@ -1,0 +1,59 @@
+{
+ "id": "gn",
+ "name": "Guarani (Paraguay)",
+ "endonym": "Avañe'ẽ",
+ "endonym_roman": null,
+ "bcp47": "gn-PY",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Tupian",
+ "speakers": "about 6.5 million",
+ "confidence": "medium",
+ "note": "Spoken by most Paraguayans, usually mixed with Spanish. The apostrophe is a catch in the throat, and ch is said sh.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Mba'éichapa",
+   "r": null,
+   "p": "mbah-eh-ee-SHAH-pah",
+   "n": "'How are you?' is the hello. Answer: Iporã."
+  },
+  "how_are_you": {
+   "t": "Mba'éichapa reiko?",
+   "r": null,
+   "p": "mbah-eh-ee-SHAH-pah ray-KOH",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Che réra ...",
+   "r": null,
+   "p": "sheh REH-rah ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Jajoecha peve",
+   "r": null,
+   "p": "jah-joh-eh-SHAH peh-VEH",
+   "n": "'Until we see each other.'"
+  },
+  "thank_you": {
+   "t": "Aguyje",
+   "r": null,
+   "p": "ah-gwee-JEH",
+   "n": null
+  },
+  "yes": {
+   "t": "Heẽ",
+   "r": null,
+   "p": "heh-EH",
+   "n": null
+  },
+  "no": {
+   "t": "Nahániri",
+   "r": null,
+   "p": "nah-HAH-nee-ree",
+   "n": null
+  }
+ }
+}

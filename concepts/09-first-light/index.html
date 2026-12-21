@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>First Light · How do you say hello?</title>
+<meta name="description" content="The sun is always rising somewhere. See where it is morning right now and learn how to say good morning there. Or just say a country.">
+<meta name="theme-color" content="#14173d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314173d'/%3E%3Cpath d='M0 21h32v11H0z' fill='%23f7ebd3'/%3E%3Ccircle cx='16' cy='21' r='7' fill='%23ffb26b'/%3E%3Cpath d='M0 21h32v11H0z' fill='%231b1f4b' opacity='.55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app" id="app">
+  <canvas id="map" role="img" aria-label="The world right now, split by the real edge of night. Tap a country, or drag sideways to move time."></canvas>
+  <header class="top">
+    <a class="brand" href="../../" title="All ten concepts">howdoyousayhello.com</a>
+    <div class="clock" id="clock"><span id="clockText">Now</span><button id="nowBtn" type="button" hidden>Back to now</button></div>
+    <div class="finder" id="finder"></div>
+  </header>
+
+  <section class="card" id="card" aria-live="polite">
+    <p class="kicker" id="kicker"></p>
+    <h1 class="place"><span id="flag" aria-hidden="true"></span> <span id="name"></span></h1>
+    <div class="langs" id="langs"></div>
+    <button class="word" id="word" type="button" title="Hear it again"></button>
+    <p class="rp"><b id="r"></b><span id="p"></span></p>
+    <button class="also" id="also" type="button"></button>
+    <p class="tip" id="tip"></p>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <aside class="rise" aria-label="Next sunrises">
+    <h2>Waking up next</h2>
+    <ol id="rise"></ol>
+  </aside>
+  <footer class="dock" id="dock"></footer>
+</main>
+<aside class="drawer" id="drawer" hidden aria-label="All phrases">
+  <button class="drawer-x" id="drawerX" type="button">Close</button>
+  <article class="sheet" id="sheet"></article>
+</aside>
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<script src="../../shared/guide.js"></script>
+<script src="../../shared/vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

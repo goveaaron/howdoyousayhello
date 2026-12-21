@@ -1,0 +1,89 @@
+{
+ "id": "tn",
+ "name": "Setswana",
+ "endonym": "Setswana",
+ "endonym_roman": null,
+ "bcp47": "tn-BW",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 8 million",
+ "confidence": "medium",
+ "note": "G is a soft throaty kh. Add rra for a man or mma for a woman to any greeting.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Dumela",
+   "r": null,
+   "p": "doo-MEH-lah",
+   "n": "Add rra to a man, mma to a woman: Dumela rra, Dumela mma."
+  },
+  "how_are_you": {
+   "t": "O tsogile jang?",
+   "r": null,
+   "p": "oh tsoh-KHEE-leh JAHNG",
+   "n": "'How did you rise?' Answer: Ke tsogile sentle."
+  },
+  "my_name_is": {
+   "t": "Leina la me ke ...",
+   "r": null,
+   "p": "leh-EE-nah lah meh keh ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Sala sentle",
+   "r": null,
+   "p": "SAH-lah SEN-tleh",
+   "n": "Said by the one leaving. To someone leaving: Tsamaya sentle."
+  },
+  "please": {
+   "t": "Tsweetswee",
+   "r": null,
+   "p": "tsweh-TSWEH",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Ke a leboga",
+   "r": null,
+   "p": "keh ah leh-BOH-khah",
+   "n": null
+  },
+  "sorry": {
+   "t": "Intshwarele",
+   "r": null,
+   "p": "in-tshwah-REH-leh",
+   "n": null
+  },
+  "how_much": {
+   "t": "Ke bokae?",
+   "r": null,
+   "p": "keh boh-KAI",
+   "n": null
+  },
+  "cheers": {
+   "t": "Pula!",
+   "r": null,
+   "p": "POO-lah",
+   "n": "'Rain!' The national blessing, and the toast."
+  },
+  "yes": {
+   "t": "Ee",
+   "r": null,
+   "p": "EH",
+   "n": null
+  },
+  "no": {
+   "t": "Nnyaa",
+   "r": null,
+   "p": "n-NYAH",
+   "n": null
+  },
+  "help": {
+   "t": "Thusa!",
+   "r": null,
+   "p": "TOO-sah",
+   "n": null
+  }
+ }
+}

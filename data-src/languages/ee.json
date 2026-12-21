@@ -1,0 +1,41 @@
+{
+ "id": "ee",
+ "name": "Ewe",
+ "endonym": "Eʋegbe",
+ "endonym_roman": null,
+ "bcp47": "ee-GH",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Gbe",
+ "speakers": "about 7 million",
+ "confidence": "medium",
+ "note": "Spoken across southern Togo and south-east Ghana. A visitor is always greeted with Woezɔ.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Ŋdi",
+   "r": null,
+   "p": "ng-DEE",
+   "n": "Morning hello. A visitor is always greeted with Woezɔ, welcome."
+  },
+  "goodbye": {
+   "t": "Hede nyuie",
+   "r": null,
+   "p": "heh-deh NYOO-ee-eh",
+   "n": "'Go well.'"
+  },
+  "thank_you": {
+   "t": "Akpe",
+   "r": null,
+   "p": "ahk-PEH",
+   "n": null
+  },
+  "no": {
+   "t": "Ao",
+   "r": null,
+   "p": "AH-oh",
+   "n": null
+  }
+ }
+}

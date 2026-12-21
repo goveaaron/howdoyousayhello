@@ -1,0 +1,155 @@
+{
+ "id": "zh",
+ "name": "Mandarin Chinese",
+ "endonym": "中文",
+ "endonym_roman": "Zhōngwén",
+ "bcp47": "zh-CN",
+ "script": "Chinese (simplified)",
+ "dir": "ltr",
+ "family": "Sino-Tibetan",
+ "speakers": "about 1.1 billion",
+ "confidence": "high",
+ "note": "Four tones, shown by the marks in the romanization. Getting them roughly right matters more than perfect sounds.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "你好",
+   "r": "Nǐ hǎo",
+   "p": "nee HOW",
+   "n": null
+  },
+  "good_morning": {
+   "t": "早上好",
+   "r": "Zǎoshang hǎo",
+   "p": "DZOW-shahng how",
+   "n": "Or just 早 (zǎo)."
+  },
+  "how_are_you": {
+   "t": "你好吗？",
+   "r": "Nǐ hǎo ma?",
+   "p": "nee HOW mah",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "我叫 ...",
+   "r": "Wǒ jiào ...",
+   "p": "waw JYOW ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "很高兴认识你",
+   "r": "Hěn gāoxìng rènshi nǐ",
+   "p": "hun gow-SHING RUN-shir nee",
+   "n": null
+  },
+  "goodbye": {
+   "t": "再见",
+   "r": "Zàijiàn",
+   "p": "dzai-JYEN",
+   "n": null
+  },
+  "please": {
+   "t": "请",
+   "r": "Qǐng",
+   "p": "CHING",
+   "n": null
+  },
+  "thank_you": {
+   "t": "谢谢",
+   "r": "Xièxie",
+   "p": "SHYEH-shyeh",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "不客气",
+   "r": "Bú kèqi",
+   "p": "boo KUH-chee",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "不好意思",
+   "r": "Bù hǎoyìsi",
+   "p": "boo how-EE-suh",
+   "n": null
+  },
+  "sorry": {
+   "t": "对不起",
+   "r": "Duìbuqǐ",
+   "p": "dway-boo-CHEE",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "我要这个",
+   "r": "Wǒ yào zhège",
+   "p": "waw yow JUH-guh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "一杯咖啡，谢谢",
+   "r": "Yì bēi kāfēi, xièxie",
+   "p": "ee BAY kah-FAY SHYEH-shyeh",
+   "n": null
+  },
+  "the_bill": {
+   "t": "买单",
+   "r": "Mǎidān",
+   "p": "my-DAHN",
+   "n": null
+  },
+  "how_much": {
+   "t": "多少钱？",
+   "r": "Duōshao qián?",
+   "p": "DWAW-show chyen",
+   "n": null
+  },
+  "delicious": {
+   "t": "好吃！",
+   "r": "Hǎochī!",
+   "p": "how-CHIR",
+   "n": null
+  },
+  "cheers": {
+   "t": "干杯！",
+   "r": "Gānbēi!",
+   "p": "gahn-BAY",
+   "n": "'Dry the cup.' You may be expected to."
+  },
+  "yes": {
+   "t": "是",
+   "r": "Shì",
+   "p": "SHIR",
+   "n": "Often you repeat the verb instead of saying yes."
+  },
+  "no": {
+   "t": "不是",
+   "r": "Bú shì",
+   "p": "boo SHIR",
+   "n": null
+  },
+  "speak_english": {
+   "t": "你会说英语吗？",
+   "r": "Nǐ huì shuō Yīngyǔ ma?",
+   "p": "nee hway SHWAW ing-YEW mah",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "我听不懂",
+   "r": "Wǒ tīng bu dǒng",
+   "p": "waw TING boo dong",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "洗手间在哪里？",
+   "r": "Xǐshǒujiān zài nǎlǐ?",
+   "p": "shee-show-JYEN dzai NAH-lee",
+   "n": null
+  },
+  "help": {
+   "t": "救命！",
+   "r": "Jiùmìng!",
+   "p": "jyoh-MING",
+   "n": null
+  }
+ }
+}

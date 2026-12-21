@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Line · How do you say hello?</title>
+<meta name="description" content="A short play in every country. A stranger says hello, and the next line is yours: say it out loud. Three tiny scenes teach you to meet someone, order a coffee and find your way.">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e7'/%3E%3Cpath d='M6 10h14M6 16h20M6 22h9' stroke='%231c1a17' stroke-width='2.2' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='22' r='3.4' fill='%23c8372d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../" title="All ten concepts">howdoyousayhello.com</a>
+  <div class="finder" id="finder"></div>
+</header>
+<main class="page" id="page">
+  <p class="running">A play in three scenes, set in</p>
+  <h1 class="where"><span id="flag" aria-hidden="true"></span> <span id="country"></span><button class="stop-globe" id="dot" type="button" title="Change country" aria-label="Open the globe to change country"><canvas id="mini" width="72" height="72"></canvas></button></h1>
+  <div class="langs" id="langs"></div>
+  <nav class="scenes" id="scenes" aria-label="Scenes"></nav>
+  <div class="controls">
+    <button id="play" type="button" class="primary">▶ Play the scene</button>
+    <button id="mine" type="button">Say my line</button>
+    <button id="slower" type="button">Slower</button>
+    <button id="nextScene" type="button">Next scene →</button>
+  </div>
+  <section class="scene" id="scene" aria-live="polite"></section>
+  <section class="notes" id="notes"></section>
+</main>
+<footer class="dock" id="dock"></footer>
+<div class="globe-modal" id="modal" hidden>
+  <div class="globe-box">
+    <p class="globe-title">Where is the play set? <button id="modalX" type="button">close</button></p>
+    <canvas id="globe"></canvas>
+    <p class="globe-name" id="globeName">Drag to turn. Tap a country.</p>
+  </div>
+</div>
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<script src="../../shared/guide.js"></script>
+<script src="../../shared/vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

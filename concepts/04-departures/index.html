@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Departures · How do you say hello?</title>
+<meta name="description" content="A split-flap departure board of hellos. Every destination flips into view with how to say hello there. Call out a country and the board answers.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0b'/%3E%3Crect x='5' y='7' width='22' height='8.5' rx='1.5' fill='%23242424'/%3E%3Crect x='5' y='16.5' width='22' height='8.5' rx='1.5' fill='%231c1c1c'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23ffb000'%3EHI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <div class="title"><span class="lamp" aria-hidden="true"></span><h1>Departures</h1><a class="brand" href="../../" title="All ten concepts">howdoyousayhello.com</a></div>
+    <div class="finder" id="finder"></div>
+    <div class="clock" id="clock" aria-hidden="true"></div>
+  </header>
+
+  <section class="hero" aria-live="polite">
+    <div class="hero-main">
+      <p class="label"><span id="heroLabel">Now boarding</span><span class="flag" id="heroFlag" aria-hidden="true"></span><span class="langs" id="langs"></span></p>
+      <div class="flaps big" id="dest" aria-hidden="true"></div>
+      <h2 class="sr" id="destSr"></h2>
+      <button class="wide" id="native" type="button" title="Hear it"><span></span></button>
+      <div class="flaps big amber" id="hello" aria-hidden="true"></div>
+      <p class="say" id="say"></p>
+    </div>
+    <div class="hero-side">
+      <canvas id="map" role="img" aria-label="Route map. Every lamp is a country."></canvas>
+      <p class="tip" id="tip"></p>
+    </div>
+  </section>
+
+  <section class="lower">
+    <div class="panel book">
+      <header><h3>Phrasebook</h3><div class="acts" id="acts"></div></header>
+      <div class="rows" id="book"></div>
+    </div>
+    <div class="panel next">
+      <header><h3>Next departures</h3><span class="cols"><i>Time there</i><i>Hello</i><i>km</i></span></header>
+      <div class="rows" id="next"></div>
+    </div>
+  </section>
+
+  <footer class="dock" id="dock"></footer>
+</div>
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<script src="../../shared/guide.js"></script>
+<script src="../../shared/vendor/d3.v7.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

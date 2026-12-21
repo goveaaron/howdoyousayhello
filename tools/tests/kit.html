@@ -1,0 +1,83 @@
+<!doctype html><meta charset="utf-8"><title>kit test</title>
+<link rel="icon" href="data:,">
+<script src="../../shared/data/hello-data.js"></script>
+<script src="../../shared/hello.js"></script>
+<pre id="out"></pre>
+<script>
+const cases = [
+  ['Japan', 'country', 'JP', null],
+  ['how do you say thank you in Japan', 'country', 'JP', 'thank_you'],
+  ['How do you say hello in Brazil?', 'country', 'BR', 'hello'],
+  ['how do I order a coffee in Italy', 'country', 'IT', 'one_coffee'],
+  ['what is goodbye in South Korea', 'country', 'KR', 'goodbye'],
+  ['take me to the United States', 'country', 'US', null],
+  ['go to New Zealand please', 'country', 'NZ', null],
+  ['Tokyo', 'country', 'JP', null],
+  ['what about the UK', 'country', 'GB', null],
+  ['Ivory Coast', 'country', 'CI', null],
+  ["Côte d'Ivoire", 'country', 'CI', null],
+  ['Democratic Republic of the Congo', 'country', 'CD', null],
+  ['Congo', 'country', 'CG', null],
+  ['Guinea-Bissau', 'country', 'GW', null],
+  ['Papua New Guinea', 'country', 'PG', null],
+  ['Niger', 'country', 'NE', null],
+  ['Nigeria', 'country', 'NG', null],
+  ['how do you say cheers in the Czech Republic', 'country', 'CZ', 'cheers'],
+  ['where is the toilet in Thailand', 'country', 'TH', 'where_toilet'],
+  ['how much is it in Morocco', 'country', 'MA', 'how_much'],
+  ['how are you in Kenya', 'country', 'KE', 'how_are_you'],
+  ['thank you', 'phrase', null, 'thank_you'],
+  ['how do you say goodbye', 'phrase', null, 'goodbye'],
+  ['the bill please', 'phrase', null, 'the_bill'],
+  ['one coffee please', 'phrase', null, 'one_coffee'],
+  ['please', 'phrase', null, 'please'],
+  ['how do I say please', 'phrase', null, 'please'],
+  ['how do you say help', 'phrase', null, 'help'],
+  ['help', 'help', null, null],
+  ["I don't understand", 'phrase', null, 'dont_understand'],
+  ['do you speak English', 'phrase', null, 'speak_english'],
+  ['nice to meet you', 'phrase', null, 'nice_to_meet_you'],
+  ['how are you', 'phrase', null, 'how_are_you'],
+  ['how much', 'phrase', null, 'how_much'],
+  ['hello', 'phrase', null, 'hello'],
+  ['yes', 'phrase', null, 'yes'],
+  ['next', 'next', null, null],
+  ['again', 'repeat', null, null],
+  ['say it again', 'repeat', null, null],
+  ['slower', 'slower', null, null],
+  ['surprise me', 'random', null, null],
+  ['somewhere else', 'random', null, null],
+  ['stop', 'stop', null, null],
+  ['go back', 'back', null, null],
+  ['teach me everything', 'tour', null, null],
+  ['my turn', 'practice', null, null],
+  ['more', 'more', null, null],
+  ['ordering', 'group', null, null],
+  ['somewhere in Africa', 'region', null, null],
+  ['Europe', 'region', null, null],
+  ['blah blah whatever', 'unknown', null, null],
+  ['Jappan', 'country', 'JP', null],
+  ['Brasil', 'country', 'BR', null],
+  ['and in Mexico', 'country', 'MX', null],
+  ['Georgia', 'country', 'GE', null],
+  ['Turkey', 'country', 'TR', null],
+  ['Dominican Republic', 'country', 'DO', null],
+  ['Dominica', 'country', 'DM', null],
+  ['South Sudan', 'country', 'SS', null],
+  ['in Spanish', 'language', 'ES', null],
+  ['how do you say thank you in Swahili', 'language', 'TZ', 'thank_you'],
+  ['Mandarin', 'language', 'CN', null],
+  ['how do you say hello in French in Canada', 'country', 'CA', 'hello'],
+];
+let fails = 0; const lines = [];
+cases.forEach(([text, type, country, phraseId]) => {
+  const r = Hello.voice.parse(text);
+  const ok = r.type === type && (country === null || type === 'region' || r.country === country) && (r.phraseId || null) === phraseId;
+  if (!ok) { fails++; lines.push('FAIL ' + JSON.stringify(text) + ' -> ' + JSON.stringify({type: r.type, country: r.country, phraseId: r.phraseId, lang: r.lang})); }
+});
+window.RESULT = {cases: cases.length, fails, lines,
+  hello: Hello.hello('JP'), n: Hello.countries.length, phrasesJP: Hello.phrases('JP').length,
+  search: Hello.search('uni').map(x => x.country.name), time: Hello.localTime('JP').text, sun: Hello.sun(),
+  near: Hello.nearest(48.8, 2.3).name, fromSlug: (Hello.country('south-korea') || {}).code, voice: Hello.voice.supported};
+document.getElementById('out').textContent = JSON.stringify(window.RESULT, null, 1);
+</script>

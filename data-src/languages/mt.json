@@ -1,0 +1,143 @@
+{
+ "id": "mt",
+ "name": "Maltese",
+ "endonym": "Malti",
+ "endonym_roman": null,
+ "bcp47": "mt-MT",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Afro-Asiatic, Semitic",
+ "speakers": "about 520,000",
+ "confidence": "medium",
+ "note": "The only Semitic language written in Latin letters: Arabic roots, Italian and English vocabulary.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Bonġu",
+   "r": null,
+   "p": "BON-joo",
+   "n": "Good morning doubles as the daytime hello. Casual: Ħelow."
+  },
+  "good_morning": {
+   "t": "Bonġu",
+   "r": null,
+   "p": "BON-joo",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Kif inti?",
+   "r": null,
+   "p": "keef IN-tee",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Jisimni ...",
+   "r": null,
+   "p": "yi-SIM-nee ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Għandi pjaċir",
+   "r": null,
+   "p": "AHN-dee pyah-CHEER",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Saħħa",
+   "r": null,
+   "p": "SAH-hah",
+   "n": "Also means health, and cheers."
+  },
+  "please": {
+   "t": "Jekk jogħġbok",
+   "r": null,
+   "p": "yek YOH-jbok",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Grazzi",
+   "r": null,
+   "p": "GRAHT-see",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "M'hemmx mn'hiex",
+   "r": null,
+   "p": "memsh MNEESH",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Skużani",
+   "r": null,
+   "p": "skoo-ZAH-nee",
+   "n": null
+  },
+  "sorry": {
+   "t": "Jiddispjaċini",
+   "r": null,
+   "p": "yid-dis-pyah-CHEE-nee",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Kafè, jekk jogħġbok",
+   "r": null,
+   "p": "kah-FEH yek YOH-jbok",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Il-kont, jekk jogħġbok",
+   "r": null,
+   "p": "il KONT yek YOH-jbok",
+   "n": null
+  },
+  "how_much": {
+   "t": "Kemm jiswa?",
+   "r": null,
+   "p": "kem YIS-wah",
+   "n": null
+  },
+  "cheers": {
+   "t": "Saħħa!",
+   "r": null,
+   "p": "SAH-hah",
+   "n": null
+  },
+  "yes": {
+   "t": "Iva",
+   "r": null,
+   "p": "EE-vah",
+   "n": null
+  },
+  "no": {
+   "t": "Le",
+   "r": null,
+   "p": "LEH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Titkellem bl-Ingliż?",
+   "r": null,
+   "p": "tit-KEL-lem blin-GLEEZ",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Ma nifhimx",
+   "r": null,
+   "p": "mah nif-IMSH",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Fejn hu t-tojlit?",
+   "r": null,
+   "p": "fayn oo it-TOY-lit",
+   "n": null
+  },
+  "help": {
+   "t": "Ajjut!",
+   "r": null,
+   "p": "ay-YOOT",
+   "n": null
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "vi",
+ "name": "Vietnamese",
+ "endonym": "Tiếng Việt",
+ "endonym_roman": null,
+ "bcp47": "vi-VN",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Austroasiatic",
+ "speakers": "about 86 million",
+ "confidence": "high",
+ "note": "Six tones, written as marks on the vowels. You address people by their age relative to yours.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Xin chào",
+   "r": null,
+   "p": "sin CHOW",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Chào buổi sáng",
+   "r": null,
+   "p": "chow boo-oy SAHNG",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Bạn khỏe không?",
+   "r": null,
+   "p": "bahn KWEH khohng",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Tôi tên là ...",
+   "r": null,
+   "p": "toy ten lah ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Rất vui được gặp bạn",
+   "r": null,
+   "p": "zut voo-ee duh-uk GAHP bahn",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Tạm biệt",
+   "r": null,
+   "p": "tahm BYET",
+   "n": null
+  },
+  "please": {
+   "t": "Làm ơn",
+   "r": null,
+   "p": "lahm UHN",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Cảm ơn",
+   "r": null,
+   "p": "kahm UHN",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Không có gì",
+   "r": null,
+   "p": "khohng kaw ZEE",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Xin lỗi",
+   "r": null,
+   "p": "sin LOY",
+   "n": null
+  },
+  "sorry": {
+   "t": "Xin lỗi",
+   "r": null,
+   "p": "sin LOY",
+   "n": null
+  },
+  "id_like_this": {
+   "t": "Cho tôi cái này",
+   "r": null,
+   "p": "chaw toy kai NAI",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Cho tôi một cà phê",
+   "r": null,
+   "p": "chaw toy moht kah FEH",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Tính tiền",
+   "r": null,
+   "p": "ting TYEN",
+   "n": null
+  },
+  "how_much": {
+   "t": "Bao nhiêu tiền?",
+   "r": null,
+   "p": "bow nyew TYEN",
+   "n": null
+  },
+  "delicious": {
+   "t": "Ngon quá!",
+   "r": null,
+   "p": "ngawn KWAH",
+   "n": null
+  },
+  "cheers": {
+   "t": "Một, hai, ba, dô!",
+   "r": null,
+   "p": "moht hai bah YOH",
+   "n": "'One, two, three, in!' Shouted together."
+  },
+  "yes": {
+   "t": "Vâng",
+   "r": null,
+   "p": "VUHNG",
+   "n": "In the south: Dạ."
+  },
+  "no": {
+   "t": "Không",
+   "r": null,
+   "p": "KHOHNG",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Bạn có nói tiếng Anh không?",
+   "r": null,
+   "p": "bahn kaw noy tyeng AHN khohng",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Tôi không hiểu",
+   "r": null,
+   "p": "toy khohng HYEW",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Nhà vệ sinh ở đâu?",
+   "r": null,
+   "p": "nyah veh SING uh DOW",
+   "n": null
+  },
+  "help": {
+   "t": "Cứu tôi với!",
+   "r": null,
+   "p": "kuu toy VUH-ee",
+   "n": null
+  }
+ }
+}

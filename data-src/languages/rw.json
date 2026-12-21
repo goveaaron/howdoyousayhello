@@ -1,0 +1,89 @@
+{
+ "id": "rw",
+ "name": "Kinyarwanda",
+ "endonym": "Ikinyarwanda",
+ "endonym_roman": null,
+ "bcp47": "rw-RW",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 15 million",
+ "confidence": "medium",
+ "note": "One language for the whole country. Greetings depend on how long it is since you last met.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Muraho",
+   "r": null,
+   "p": "moo-RAH-hoh",
+   "n": "For someone you have not seen in a while. In the morning: Mwaramutse."
+  },
+  "good_morning": {
+   "t": "Mwaramutse",
+   "r": null,
+   "p": "mwah-rah-MOOT-seh",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Amakuru?",
+   "r": null,
+   "p": "ah-mah-KOO-roo",
+   "n": "'News?' Answer: Ni meza."
+  },
+  "my_name_is": {
+   "t": "Nitwa ...",
+   "r": null,
+   "p": "NEET-wah ...",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Murabeho",
+   "r": null,
+   "p": "moo-rah-BEH-hoh",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Murakoze",
+   "r": null,
+   "p": "moo-rah-KOH-zeh",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Nta kibazo",
+   "r": null,
+   "p": "n-tah kee-BAH-zoh",
+   "n": "'No problem.'"
+  },
+  "sorry": {
+   "t": "Mbabarira",
+   "r": null,
+   "p": "m-bah-bah-REE-rah",
+   "n": null
+  },
+  "how_much": {
+   "t": "Ni angahe?",
+   "r": null,
+   "p": "nee ahn-GAH-heh",
+   "n": null
+  },
+  "yes": {
+   "t": "Yego",
+   "r": null,
+   "p": "YEH-goh",
+   "n": null
+  },
+  "no": {
+   "t": "Oya",
+   "r": null,
+   "p": "OH-yah",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Simbyumva",
+   "r": null,
+   "p": "seem-BYOOM-vah",
+   "n": null
+  }
+ }
+}

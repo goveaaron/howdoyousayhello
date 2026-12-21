@@ -1,0 +1,29 @@
+{
+ "id": "fan",
+ "name": "Fang (Equatorial Guinea, Gabon)",
+ "endonym": "Fang",
+ "endonym_roman": null,
+ "bcp47": "fan-GQ",
+ "script": "Latin",
+ "dir": "ltr",
+ "family": "Niger-Congo, Bantu",
+ "speakers": "about 1 million",
+ "confidence": "low",
+ "note": "The largest home language in Equatorial Guinea and northern Gabon.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Mbolo",
+   "r": null,
+   "p": "m-BOH-loh",
+   "n": "To several people: Mbolani."
+  },
+  "thank_you": {
+   "t": "Akiba",
+   "r": null,
+   "p": "ah-KEE-bah",
+   "n": null
+  }
+ }
+}

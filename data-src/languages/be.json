@@ -1,0 +1,149 @@
+{
+ "id": "be",
+ "name": "Belarusian",
+ "endonym": "Беларуская",
+ "endonym_roman": "Bielaruskaja",
+ "bcp47": "be-BY",
+ "script": "Cyrillic",
+ "dir": "ltr",
+ "family": "Indo-European, Slavic",
+ "speakers": "about 5 million",
+ "confidence": "medium",
+ "note": "Russian is what you mostly hear in the cities, which makes a few words of Belarusian land all the better.",
+ "reviewed": false,
+ "source": "main-agent",
+ "phrases": {
+  "hello": {
+   "t": "Добры дзень",
+   "r": "Dobry dzien",
+   "p": "DOH-brih DZYEN",
+   "n": null
+  },
+  "good_morning": {
+   "t": "Добрай раніцы",
+   "r": "Dobraj ranicy",
+   "p": "DOH-bry RAH-nee-tsih",
+   "n": null
+  },
+  "how_are_you": {
+   "t": "Як справы?",
+   "r": "Jak spravy?",
+   "p": "yahk SPRAH-vih",
+   "n": null
+  },
+  "my_name_is": {
+   "t": "Мяне завуць ...",
+   "r": "Miane zavuc ...",
+   "p": "myah-NEH zah-VOOTS ...",
+   "n": null
+  },
+  "nice_to_meet_you": {
+   "t": "Вельмі прыемна",
+   "r": "Vielmi pryjemna",
+   "p": "VYEL-mee prih-YEM-nah",
+   "n": null
+  },
+  "goodbye": {
+   "t": "Да пабачэння",
+   "r": "Da pabachennia",
+   "p": "dah pah-bah-CHEN-nyah",
+   "n": null
+  },
+  "please": {
+   "t": "Калі ласка",
+   "r": "Kali laska",
+   "p": "kah-LEE LAHS-kah",
+   "n": null
+  },
+  "thank_you": {
+   "t": "Дзякуй",
+   "r": "Dziakuj",
+   "p": "DZYAH-kooy",
+   "n": null
+  },
+  "youre_welcome": {
+   "t": "Калі ласка",
+   "r": "Kali laska",
+   "p": "kah-LEE LAHS-kah",
+   "n": null
+  },
+  "excuse_me": {
+   "t": "Прабачце",
+   "r": "Prabachcie",
+   "p": "prah-BAHCH-tseh",
+   "n": null
+  },
+  "sorry": {
+   "t": "Выбачайце",
+   "r": "Vybachajcie",
+   "p": "vih-bah-CHAI-tseh",
+   "n": null
+  },
+  "one_coffee": {
+   "t": "Адну каву, калі ласка",
+   "r": "Adnu kavu, kali laska",
+   "p": "ahd-NOO KAH-voo kah-LEE LAHS-kah",
+   "n": null
+  },
+  "the_bill": {
+   "t": "Рахунак, калі ласка",
+   "r": "Rachunak, kali laska",
+   "p": "rah-KHOO-nahk kah-LEE LAHS-kah",
+   "n": null
+  },
+  "how_much": {
+   "t": "Колькі каштуе?",
+   "r": "Kolki kashtuje?",
+   "p": "KOL-kee kahsh-TOO-yeh",
+   "n": null
+  },
+  "delicious": {
+   "t": "Вельмі смачна!",
+   "r": "Vielmi smachna!",
+   "p": "VYEL-mee SMAHCH-nah",
+   "n": null
+  },
+  "cheers": {
+   "t": "Будзьма!",
+   "r": "Budzma!",
+   "p": "BOODZ-mah",
+   "n": null
+  },
+  "yes": {
+   "t": "Так",
+   "r": "Tak",
+   "p": "TAHK",
+   "n": null
+  },
+  "no": {
+   "t": "Не",
+   "r": "Nie",
+   "p": "NYEH",
+   "n": null
+  },
+  "speak_english": {
+   "t": "Вы размаўляеце па-англійску?",
+   "r": "Vy razmauliajecie pa-anhlijsku?",
+   "p": "vih rahz-mow-LYAH-yeh-tseh pah ahn-HLEEY-skoo",
+   "n": null
+  },
+  "dont_understand": {
+   "t": "Я не разумею",
+   "r": "Ja nie razumieju",
+   "p": "yah nyeh rah-zoo-MYEH-yoo",
+   "n": null
+  },
+  "where_toilet": {
+   "t": "Дзе туалет?",
+   "r": "Dzie tualiet?",
+   "p": "dzyeh too-ah-LYET",
+   "n": null
+  },
+  "help": {
+   "t": "Дапамажыце!",
+   "r": "Dapamazhycie!",
+   "p": "dah-pah-mah-ZHIH-tseh",
+   "n": null
+  }
+ }
+}
