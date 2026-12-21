@@ -648,15 +648,27 @@
     navigator.mediaDevices.getUserMedia({ audio: true }).then((stream) => {
       const ctx = new (window.AudioContext || window.webkitAudioContext)(), an = ctx.createAnalyser(), buf = new Uint8Array(512);
       an.fftSize = 512; ctx.createMediaStreamSource(stream).connect(an);
-      let smooth = 0;
+      let smooth = 0, heardMs = 0, quietMs = 0, lastT = performance.now();
       (function loop() {
         if (!me.on) { stream.getTracks().forEach((tr) => tr.stop()); ctx.close(); root.style.setProperty('--lvl', 0); return; }
+        const now = performance.now(), dt = Math.min(80, Math.max(0, now - lastT));
+        lastT = now;
         an.getByteTimeDomainData(buf);
         let sum = 0;
         for (let i = 0; i < buf.length; i++) { const v = (buf[i] - 128) / 128; sum += v * v; }
         const lvl = phase === 'listening' ? Math.min(1, Math.sqrt(sum / buf.length) * 4.5) : 0;
         smooth += (lvl - smooth) * (lvl > smooth ? 0.5 : 0.12);
         root.style.setProperty('--lvl', smooth.toFixed(3));
+        // Catch short syllables in lenient languages (e.g. Kiribati "Eng") when Chrome sees sound but emits no final transcript
+        if (phase === 'listening' && ear.mode === 'phrase' && ear.lenient && ear.done && (now - ear.listenAt > 300)) {
+          if (lvl > 0.22) { heardMs += dt; quietMs = 0; }
+          else if (heardMs >= 120 && lvl < 0.08) {
+            quietMs += dt;
+            if (quietMs >= 550) { heardMs = 0; quietMs = 0; ear.finish({ ok: true, heard: ear.lastHeard || '', score: 0 }); }
+          }
+        } else {
+          heardMs = 0; quietMs = 0;
+        }
         requestAnimationFrame(loop);
       })();
     }).catch(() => { if (meterOn === me) meterOn = null; });
@@ -673,7 +685,7 @@
 
   // One listener at a time: stopped completely while the site speaks so it can never hear its own voice.
   const ear = {
-    rec: null, done: null, mode: '', ph: null, strict: false, lenient: false, spoke: false, got: false, onLive: null,
+    rec: null, done: null, mode: '', ph: null, strict: false, lenient: false, spoke: false, got: false, onLive: null, speechEndT: 0, lastHeard: '', listenAt: 0,
     phrase: function (ph, lenient, onLive) {
       return new Promise((res) => {
         this.cancel();
@@ -691,9 +703,11 @@
       });
     },
     open: function (tag) {
-      this.spoke = false; this.got = false;
+      this.spoke = false; this.got = false; this.lastHeard = '';
       const live = () => {
         if (!this.done) return;
+        this.listenAt = performance.now();
+        this.lastHeard = '';
         setPhase('listening');
         if (this.mode === 'phrase') caption(t('turn'));
         if (this.onLive) { const fn = this.onLive; this.onLive = null; fn(); }
@@ -703,8 +717,16 @@
       this.rec = r;
       r.lang = tag; r.continuous = true; r.interimResults = true; r.maxAlternatives = 5;
       r.onstart = () => { live(); meter(); };
-      r.onspeechstart = () => { this.spoke = true; root.classList.add('is-sound'); };
-      r.onspeechend = () => root.classList.remove('is-sound');
+      r.onspeechstart = () => { clearTimeout(this.speechEndT); this.speechEndT = 0; this.spoke = true; root.classList.add('is-sound'); };
+      r.onspeechend = () => {
+        root.classList.remove('is-sound');
+        if (this.mode === 'phrase' && this.lenient && this.spoke && this.done) {
+          clearTimeout(this.speechEndT);
+          this.speechEndT = setTimeout(() => {
+            if (this.done && this.mode === 'phrase' && this.lenient) this.finish({ ok: true, heard: this.lastHeard, score: 0 });
+          }, 650);
+        }
+      };
       r.onresult = (e) => {
         for (let i = e.resultIndex; i < e.results.length && this.done; i++) {
           const res = e.results[i], alts = [];
@@ -730,6 +752,7 @@
       alts = alts.filter(Boolean);
       if (!alts.length || !this.done) return;
       this.got = true;
+      clearTimeout(this.speechEndT); this.speechEndT = 0;
       if (this.mode === 'command') {
         caption('“' + alts[0] + '”');
         if (!final) return;
@@ -738,14 +761,21 @@
       }
       let best = { heard: alts[0], score: 0 };
       alts.forEach((a) => { const s = match(a, this.ph); if (s > best.score) best = { heard: a, score: s }; });
+      this.lastHeard = best.heard;
       caption('“' + best.heard + '”');
       fill(rowEls[cur], clamp(best.score, 0.06, 0.94), 110);        // your voice fills the word in
       if (best.score >= PASS_EARLY || (final && (best.score >= PASS || this.lenient))) this.finish({ ok: true, heard: best.heard, score: best.score, exact: best.score >= PASS });
       else if (final) this.finish({ ok: false, heard: best.heard, score: best.score });
+      else if (this.lenient) {
+        this.speechEndT = setTimeout(() => {
+          if (this.done && this.mode === 'phrase' && this.lenient) this.finish({ ok: true, heard: this.lastHeard, score: 0 });
+        }, 900);
+      }
     },
     finish: function (r) { const d = this.done; this.done = null; this.onLive = null; this.kill(); if (d) d(r); },
     cancel: function () { const d = this.done; this.done = null; this.onLive = null; this.kill(); if (d) d({ cancel: true }); },
     kill: function () {
+      clearTimeout(this.speechEndT); this.speechEndT = 0;
       const r = this.rec;
       this.rec = null; root.classList.remove('is-sound');
       if (r) { r.onstart = r.onresult = r.onerror = r.onend = r.onspeechstart = r.onspeechend = null; try { r.abort(); } catch (e) { /* already stopped */ } }
