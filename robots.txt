@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /gallery.html
+Disallow: /concepts/
+Disallow: /design/
+Disallow: /tools/
+Disallow: /data-src/
+
+Sitemap: https://howdoyousayhello.com/sitemap.xml

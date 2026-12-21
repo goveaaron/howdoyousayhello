@@ -172,14 +172,19 @@
   }
 
   /* ---------------------------------------------------------------- sound */
-  let ac = null, celebrations = 0;
+  let ac = null, audioPrimed = false, celebrations = 0;
   function unlockAudio() {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
       if (ac.state === 'suspended') ac.resume().catch(() => {});
+      if (!audioPrimed && ac.state === 'running') {
+        audioPrimed = true;
+        const b = ac.createBuffer(1, 1, 22050), s = ac.createBufferSource();
+        s.buffer = b; s.connect(ac.destination); s.start(0);
+      }
     } catch (e) { /* audio not available */ }
   }
-  ['pointerdown', 'keydown', 'touchstart', 'click'].forEach((ev) => window.addEventListener(ev, unlockAudio, { capture: true, passive: true }));
+  ['pointerdown', 'keydown', 'touchstart', 'click', 'wheel'].forEach((ev) => window.addEventListener(ev, unlockAudio, { capture: true, passive: true }));
   function audio() {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
@@ -226,14 +231,18 @@
     if (now - lastTick < 28) return;
     lastTick = now;
     const a = audio();
-    if (a && a.state === 'running') clickSound(a);
+    if (!a) return;
+    if (a.state === 'running') clickSound(a);
+    else if (a.state === 'suspended') a.resume().then(() => { if (a.state === 'running' && performance.now() - now < 120) clickSound(a); }).catch(() => {});
   }
   function softTick() {
     const now = performance.now();
     if (now - lastSoftTick < 35) return;
     lastSoftTick = now;
     const a = audio();
-    if (a && a.state === 'running') softClickSound(a);
+    if (!a) return;
+    if (a.state === 'running') softClickSound(a);
+    else if (a.state === 'suspended') a.resume().then(() => { if (a.state === 'running' && performance.now() - now < 120) softClickSound(a); }).catch(() => {});
   }
   // A small bell: a note with its octave and a little shimmer on top, struck and left to ring.
   function bing(a, f, delay) {
@@ -876,7 +885,7 @@
     azEl.querySelectorAll('button').forEach((b) => { if (b.dataset.l === ch) b.classList.add('is-on'); });
     lang = c.langs[0];
     render();
-    document.title = label[c.code] + ' · Say It Back';
+    document.title = label[c.code] + ' · How Do You Say Hello?';
     dirty = true;
   }
   function commit() {                         // remember where we are, and carry the lesson on if it is running
