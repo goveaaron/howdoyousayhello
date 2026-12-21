@@ -410,7 +410,7 @@
 
   const synth = window.speechSynthesis || null;
   const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Organ|Pipe Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Kathy|Ralph|Princess|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
-  const VOICE_ALIASES = { no: ['nb', 'no', 'nn'], nb: ['nb', 'no'], tl: ['fil', 'tl'], fil: ['fil', 'tl'], he: ['he', 'iw'], zh: ['zh', 'cmn'], prs: ['fa'], cnr: ['sr', 'hr', 'bs'], bs: ['bs', 'hr'], hr: ['hr', 'bs'], ms: ['ms', 'id'], id: ['id', 'ms'] };
+  const VOICE_ALIASES = { no: ['nb', 'no', 'nn'], nb: ['nb', 'no'], tl: ['fil', 'tl'], fil: ['fil', 'tl'], he: ['he', 'iw'], zh: ['zh', 'cmn'], prs: ['fa'], fa: ['fa', 'prs'], cnr: ['sr', 'hr', 'bs'], bs: ['bs', 'hr'], hr: ['hr', 'bs'], ms: ['ms', 'id'], id: ['id', 'ms'] };
   let voiceCache = {};
   let speakToken = 0;
   let current = null; // keeps the utterance alive until it ends
@@ -501,7 +501,7 @@
     if (v) return { text: x.t.replace(/\s*\.\.\.\s*/g, ' ').trim(), voice: v, approx: false };
     if (opts.approx !== false) {
       const en = pickVoice('en-US');
-      const read = (x.p || x.r || '').toLowerCase().replace(/\s*\.\.\.\s*/g, ', ');
+      const read = (x.p || x.r || '').toLowerCase().replace(/\s*\.\.\.\s*/g, '; ').replace(/\b(ahst|ast)\b/g, 'ost');
       if (en && read) return { text: read, voice: en, approx: true };
     }
     return null;

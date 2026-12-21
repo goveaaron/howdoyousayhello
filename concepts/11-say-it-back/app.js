@@ -772,7 +772,8 @@
     for (;;) {
       ear.cancel(); ear.kill();                                          // never listen while the site is speaking
       setPhase('saying');
-      caption(misses ? t('more') + ' ' + t('listen') : t('listen'));
+      const isApprox = H.voiceFor(ph).approx;
+      caption((misses ? t('more') + ' ' + t('listen') : t('listen')) + (isApprox ? ' (' + t('approx') + ')' : ''));
       const rate = slow || misses ? 0.68 : 0.9;
       const stopSweep = sweepSpeech(el, ph, rate);
       const said = await H.speak(ph, { rate: rate });
