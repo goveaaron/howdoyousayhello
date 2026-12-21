@@ -134,7 +134,7 @@
     const L = H.language(id), en = short(L.name);
     if (!tongues) return en;
     try {
-      const tag = { zh: 'zh-Hans', zht: 'zh-Hant', ptb: 'pt-BR' }[id] || L.bcp47.split('-')[0], n = tongues.of(tag);
+      const tag = { zh: 'zh-Hans', zht: 'zh-Hant', yue: 'yue', ptb: 'pt-BR' }[id] || L.bcp47.split('-')[0], n = tongues.of(tag);
       if (n && n.toLowerCase() !== tag.toLowerCase()) return n;
     } catch (e) { /* fall through */ }
     return en;
@@ -177,14 +177,15 @@
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
       if (ac.state === 'suspended') ac.resume().catch(() => {});
-      if (!audioPrimed && ac.state === 'running') {
+      if (!audioPrimed) {
         audioPrimed = true;
         const b = ac.createBuffer(1, 1, 22050), s = ac.createBufferSource();
         s.buffer = b; s.connect(ac.destination); s.start(0);
       }
     } catch (e) { /* audio not available */ }
+    if (H && H.unlockSpeech) H.unlockSpeech();
   }
-  ['pointerdown', 'keydown', 'touchstart', 'click', 'wheel'].forEach((ev) => window.addEventListener(ev, unlockAudio, { capture: true, passive: true }));
+  ['pointerdown', 'touchend', 'touchstart', 'keydown', 'click', 'wheel'].forEach((ev) => window.addEventListener(ev, unlockAudio, { capture: true, passive: true }));
   function audio() {
     try {
       ac = ac || new (window.AudioContext || window.webkitAudioContext)();
@@ -1106,7 +1107,7 @@
   /* ---------------------------------------------------------------- the language picker */
   const pickEl = $('picker'), pickList = $('pickList'), pickSearch = $('pickSearch');
   // the most spoken first, then the rest by name
-  const TOP = ['en', 'zh', 'hi', 'es', 'fr', 'ar', 'ptb', 'pt', 'ru', 'ja', 'de', 'id', 'tr', 'ko', 'vi', 'it', 'th', 'pl', 'uk', 'nl', 'sv', 'zht'];
+  const TOP = ['en', 'zh', 'hi', 'es', 'fr', 'ar', 'ptb', 'pt', 'ru', 'ja', 'de', 'id', 'tr', 'ko', 'vi', 'it', 'th', 'pl', 'uk', 'nl', 'sv', 'zht', 'yue'];
   const choices = Object.keys(H.languages).filter(canFrom).sort((a, b) => {
     const ra = TOP.indexOf(a) < 0 ? 999 : TOP.indexOf(a), rb = TOP.indexOf(b) < 0 ? 999 : TOP.indexOf(b);
     return ra - rb || H.language(a).name.localeCompare(H.language(b).name);

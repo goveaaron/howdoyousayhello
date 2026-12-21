@@ -8,6 +8,7 @@
   "DM",
   "FM",
   "GD",
+  "HK",
   "KI",
   "KM",
   "KN",
@@ -31,6 +32,7 @@
   "WS"
  ],
  "no_polygon_50m": [
+  "HK",
   "TV"
  ]
 }

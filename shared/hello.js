@@ -410,9 +410,10 @@
 
   const synth = window.speechSynthesis || null;
   const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Organ|Pipe Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Kathy|Ralph|Princess|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
-  const VOICE_ALIASES = { no: ['nb', 'no', 'nn'], nb: ['nb', 'no'], tl: ['fil', 'tl'], fil: ['fil', 'tl'], he: ['he', 'iw'], zh: ['zh', 'cmn'], prs: ['fa'], fa: ['fa', 'prs'], cnr: ['sr', 'hr', 'bs'], bs: ['bs', 'hr'], hr: ['hr', 'bs'], ms: ['ms', 'id'], id: ['id', 'ms'] };
+  const VOICE_ALIASES = { no: ['nb', 'no', 'nn'], nb: ['nb', 'no'], tl: ['fil', 'tl'], fil: ['fil', 'tl'], he: ['he', 'iw'], zh: ['zh', 'cmn'], yue: ['yue'], prs: ['fa'], fa: ['fa', 'prs'], cnr: ['sr', 'hr', 'bs'], bs: ['bs', 'hr'], hr: ['hr', 'bs'], ms: ['ms', 'id'], id: ['id', 'ms'] };
   let voiceCache = {};
   let speakToken = 0;
+  let speechUnlocked = false;
   let current = null; // keeps the utterance alive until it ends
 
   function voices() { try { return synth ? synth.getVoices() : []; } catch (e) { return []; } }
@@ -439,7 +440,10 @@
       const vl = String(v.lang || '').replace('_', '-').toLowerCase();
       const vp = vl.split('-')[0];
       let s = 0;
-      if (vl === want) s = 100;
+      if (want === 'zh-hk' || want === 'yue-hk' || want === 'yue') {
+        // Never let a Mandarin voice impersonate Cantonese
+        if (vl === 'zh-hk' || vp === 'yue') s = 100;
+      } else if (vl === want) s = 100;
       else if (vp === prim) s = 80;
       else { const i = alts.indexOf(vp); if (i >= 0) s = 60 - i; }
       if (!s) return;
@@ -472,11 +476,26 @@
     return { exact: false, approx: canApprox, name: null };
   };
 
-  function utter(text, voice, rate, token) {
+  Hello.unlockSpeech = function () {
+    if (!synth || speechUnlocked) return;
+    speechUnlocked = true;
+    try {
+      if (synth.paused) synth.resume();
+      if (!synth.speaking && !synth.pending) {
+        const u = new SpeechSynthesisUtterance(' ');
+        u.volume = 0; u.rate = 10;
+        synth.speak(u);
+      }
+    } catch (e) { /* ignore unlock failure */ }
+  };
+
+  function utter(text, voice, rate, token, langTag) {
     return new Promise((done) => {
-      if (!synth || !voice || !text || token !== speakToken) return done(false);
+      if (!synth || (!voice && !langTag) || !text || token !== speakToken) return done(false);
       const u = new SpeechSynthesisUtterance(text);
-      u.voice = voice; u.lang = voice.lang; u.rate = rate; u.pitch = 1;
+      if (voice) { u.voice = voice; u.lang = voice.lang; }
+      else if (langTag) { u.lang = langTag; }
+      u.rate = rate; u.pitch = 1;
       let finished = false;
       const end = (ok) => { if (finished) return; finished = true; clearTimeout(guard); if (current === u) current = null; done(ok && token === speakToken); };
       const guard = setTimeout(() => end(true), 5000 + text.length * 260);
@@ -486,31 +505,41 @@
         if (token === speakToken && !finished) emit('boundary', { charIndex: e.charIndex || 0, charLength: e.charLength || 0, text: text });
       };
       current = u;
-      try { synth.speak(u); } catch (e) { end(false); }
+      try {
+        if (synth.paused) synth.resume();
+        synth.speak(u);
+      } catch (e) { end(false); }
     });
   }
 
   function speakable(x, opts) {
-    // -> {text, voice, approx} or null
+    // -> {text, voice, lang, approx} or null
     if (typeof x === 'string') {
-      const v = pickVoice(opts.tag || opts.narrator || 'en-US');
-      return v ? { text: x, voice: v, approx: false } : null;
+      const want = opts.tag || opts.narrator || 'en-US';
+      const v = pickVoice(want);
+      if (v) return { text: x, voice: v, lang: v.lang, approx: false };
+      return voices().length === 0 ? { text: x, voice: null, lang: want, approx: false } : null;
     }
     if (!x || !x.t) return null;
-    const v = pickVoice(opts.tag || tagOf(x));
-    if (v) return { text: x.t.replace(/\s*\.\.\.\s*/g, ' ').trim(), voice: v, approx: false };
+    const want = opts.tag || tagOf(x);
+    const v = pickVoice(want);
+    if (v) return { text: x.t.replace(/\s*\.\.\.\s*/g, ' ').trim(), voice: v, lang: v.lang, approx: false };
+    // Mobile browsers often return [] from getVoices() on first tap: let the OS choose via u.lang
+    if (voices().length === 0 && want) {
+      return { text: x.t.replace(/\s*\.\.\.\s*/g, ' ').trim(), voice: null, lang: want, approx: false };
+    }
     if (opts.approx !== false) {
       const en = pickVoice('en-US');
       const read = (x.p || x.r || '').toLowerCase().replace(/\s*\.\.\.\s*/g, '; ').replace(/\b(ahst|ast)\b/g, 'ost');
-      if (en && read) return { text: read, voice: en, approx: true };
+      if (en && read) return { text: read, voice: en, lang: en.lang, approx: true };
     }
     return null;
   }
 
-  // Stop all sound now.
+  // Stop all sound now. Only cancel when active so iOS WebKit's speech queue does not wedge.
   Hello.stop = function () {
     speakToken++;
-    if (synth) { try { synth.cancel(); } catch (e) { /* nothing to stop */ } }
+    if (synth && (synth.speaking || synth.pending)) { try { synth.cancel(); } catch (e) { /* nothing to stop */ } }
   };
 
   /* Say one thing. x is a phrase object from Hello.phrases()/Hello.hello(), or plain English text.
@@ -528,14 +557,29 @@
   Hello.narrate = function (parts, opts) {
     opts = opts || {};
     if (!synth) return Promise.resolve({ ok: false, approx: false });
+    const wasBusy = !!(synth.speaking || synth.pending);
     Hello.stop();
     const token = speakToken;
     const queue = (Array.isArray(parts) ? parts : [parts]).filter(Boolean);
     let approx = false, said = 0;
     hold();
     emit('speakstart', { parts: queue });
-    const startDelay = new Promise((r) => setTimeout(r, 60)); // Chrome drops speech queued right after cancel()
-    return startDelay.then(() => Hello.voicesReady).then(async () => {
+    // Fast synchronous path when idle: preserves iOS Safari/Chrome user activation on the very first tap
+    if (!wasBusy && queue.length === 1 && !(queue[0] && typeof queue[0] === 'object' && queue[0].pause)) {
+      const s = speakable(queue[0], opts);
+      if (s) {
+        approx = s.approx;
+        const rate = typeof queue[0] === 'string' ? (opts.narratorRate || 1) : (opts.rate || 0.88);
+        emit('saying', { part: queue[0], approx: s.approx });
+        return utter(s.text, s.voice, rate, token, s.lang).then((ok) => ({ ok: ok && token === speakToken, approx: approx })).catch(() => ({ ok: false, approx: approx })).then((res) => {
+          release();
+          emit('speakend', res);
+          return res;
+        });
+      }
+    }
+    const startDelay = wasBusy ? new Promise((r) => setTimeout(r, 60)) : Promise.resolve(); // Chrome drops speech queued right after cancel()
+    return startDelay.then(() => (voices().length ? voices() : Hello.voicesReady)).then(async () => {
       for (const part of queue) {
         if (token !== speakToken) break;
         if (part && typeof part === 'object' && part.pause) { await new Promise((r) => setTimeout(r, part.pause)); continue; }
@@ -544,7 +588,7 @@
         approx = approx || s.approx;
         const rate = typeof part === 'string' ? (opts.narratorRate || 1) : (opts.rate || 0.88);
         emit('saying', { part: part, approx: s.approx });
-        const ok = await utter(s.text, s.voice, rate, token);
+        const ok = await utter(s.text, s.voice, rate, token, s.lang);
         if (ok) said++;
       }
       return { ok: said > 0 && token === speakToken, approx: approx };

@@ -1,1210 +1,1214 @@
 [
- {
-  "code": "MT",
-  "langs": [
-   "mt",
-   "en"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Mela",
-    "r": null,
-    "p": "MEH-lah",
-    "means": "The all-purpose filler: so, well, of course, right then.",
-    "lang": "mt"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Everyone switches between Maltese and English mid-sentence, so either works. Handshake for strangers, two cheek kisses once you are friends.",
-  "tz": "Europe/Malta",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "MD",
-  "langs": [
-   "ro",
-   "ru"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Noroc",
-    "r": null,
-    "p": "noh-ROHK",
-    "means": "'Luck.' A casual hi and the toast.",
-    "lang": "ro"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands on meeting, men especially. As a guest you will be offered house wine, and the first glass is hard to refuse.",
-  "tz": "Europe/Chisinau",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "MC",
-  "langs": [
-   "fr"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [],
-  "gesture": "handshake",
-  "tip": "French manners apply: say Bonjour first, always. Shake hands with strangers; cheek kisses are for people you know.",
-  "tz": "Europe/Monaco",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ME",
-  "langs": [
-   "cnr"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Ćao",
-    "r": null,
-    "p": "CHOW",
-    "means": "Casual hi and bye.",
-    "lang": "cnr"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "A firm handshake and eye contact. Friends kiss three times on alternating cheeks. Expect to be offered coffee or rakija.",
-  "tz": "Europe/Podgorica",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "NL",
-  "langs": [
-   "nl"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "Hoi",
-   "r": null,
-   "p": "HOY",
-   "n": "Casual hi, used with almost everyone. Hallo is a notch more neutral.",
-   "lang": "nl"
+  {
+    "code": "MT",
+    "langs": [
+      "mt",
+      "en"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Mela",
+        "r": null,
+        "p": "MEH-lah",
+        "means": "The all-purpose filler: so, well, of course, right then.",
+        "lang": "mt"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Everyone switches between Maltese and English mid-sentence, so either works. Handshake for strangers, two cheek kisses once you are friends.",
+    "tz": "Europe/Malta",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "Doei",
-    "r": null,
-    "p": "DOO-ee",
-    "means": "The cheerful everyday bye.",
-    "lang": "nl"
-   },
-   {
-    "t": "Gezellig",
-    "r": null,
-    "p": "khuh-ZEL-ikh",
-    "means": "Cosy, good company, a nice time. The highest praise for an evening.",
-    "lang": "nl"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands and say your name. Friends kiss three times on alternating cheeks. Being direct is polite here.",
-  "tz": "Europe/Amsterdam",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "MK",
-  "langs": [
-   "mk",
-   "sq"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Што има?",
-    "r": "Što ima?",
-    "p": "shtoh EE-mah",
-    "means": "What's up? Casual, between friends.",
-    "lang": "mk"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake with eye contact. Friends kiss on the cheek. In the west of the country you will hear Albanian as often as Macedonian.",
-  "tz": "Europe/Skopje",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "NO",
-  "langs": [
-   "no"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Takk for sist",
-    "r": null,
-    "p": "tahk for SIST",
-    "means": "'Thanks for last time.' Said when you meet someone again.",
-    "lang": "no"
-   },
-   {
-    "t": "Ha det",
-    "r": null,
-    "p": "HAH deh",
-    "means": "The everyday bye.",
-    "lang": "no"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "A brief, firm handshake and first names for everyone, the boss included. Small talk with strangers is rare, so quiet is not coldness.",
-  "tz": "Europe/Oslo",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "PL",
-  "langs": [
-   "pl"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Cześć",
-    "r": null,
-    "p": "CHESHCH",
-    "means": "Hi and bye among friends.",
-    "lang": "pl"
-   },
-   {
-    "t": "Na zdrowie",
-    "r": null,
-    "p": "nah ZDROH-vyeh",
-    "means": "Cheers, and bless you after a sneeze.",
-    "lang": "pl"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands with everyone on arriving and leaving. Use Pan or Pani with strangers until invited to first names.",
-  "tz": "Europe/Warsaw",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "PT",
-  "langs": [
-   "pt"
-  ],
-  "voice": "pt-PT",
-  "hello": null,
-  "local": [
-   {
-    "t": "Tudo bem?",
-    "r": null,
-    "p": "TOO-doo BENG",
-    "means": "All good? The casual follow-up to any hello.",
-    "lang": "pt"
-   },
-   {
-    "t": "Boa tarde",
-    "r": null,
-    "p": "BOH-ah TARD",
-    "means": "Good afternoon, the hello from lunch until dark.",
-    "lang": "pt"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake for strangers, two cheek kisses between friends. Greet by time of day: Bom dia, Boa tarde, Boa noite.",
-  "tz": "Europe/Lisbon",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "RO",
-  "langs": [
-   "ro"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Salut",
-    "r": null,
-    "p": "sah-LOOT",
-    "means": "Casual hi.",
-    "lang": "ro"
-   },
-   {
-    "t": "Servus",
-    "r": null,
-    "p": "SEHR-voos",
-    "means": "Hi and bye in Transylvania.",
-    "lang": "ro"
-   },
-   {
-    "t": "Noroc",
-    "r": null,
-    "p": "noh-ROHK",
-    "means": "'Luck.' The toast.",
-    "lang": "ro"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands firmly. Older men may still greet a woman with Sărut mâna, 'I kiss your hand'.",
-  "tz": "Europe/Bucharest",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "RU",
-  "langs": [
-   "ru"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Привет",
-    "r": "Privet",
-    "p": "pree-VYET",
-    "means": "Hi, for friends and people your age.",
-    "lang": "ru"
-   },
-   {
-    "t": "Пока",
-    "r": "Poka",
-    "p": "pah-KAH",
-    "means": "Bye, casual.",
-    "lang": "ru"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Firm handshake, but never across a doorway: step in first. Smiling at strangers is unusual; warmth comes once you know each other.",
-  "tz": "Europe/Moscow",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SM",
-  "langs": [
-   "it"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "Buongiorno",
-   "r": null,
-   "p": "bwon-JOR-noh",
-   "n": "The right hello for strangers until mid-afternoon. Ciao is for friends.",
-   "lang": "it"
+  {
+    "code": "MD",
+    "langs": [
+      "ro",
+      "ru"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Noroc",
+        "r": null,
+        "p": "noh-ROHK",
+        "means": "'Luck.' A casual hi and the toast.",
+        "lang": "ro"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands on meeting, men especially. As a guest you will be offered house wine, and the first glass is hard to refuse.",
+    "tz": "Europe/Chisinau",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [],
-  "gesture": "handshake",
-  "tip": "Italian manners: Buongiorno to strangers until afternoon, then Buonasera. Handshake first, two cheek kisses with friends.",
-  "tz": "Europe/San_Marino",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "RS",
-  "langs": [
-   "sr"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Ћао",
-    "r": "Ćao",
-    "p": "CHOW",
-    "means": "Casual hi and bye.",
-    "lang": "sr"
-   },
-   {
-    "t": "Где си?",
-    "r": "Gde si?",
-    "p": "gdeh see",
-    "means": "'Where are you?' It really means hey, what's up.",
-    "lang": "sr"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake with eye contact. Friends kiss three times on alternating cheeks. Both alphabets are in use, so signs may be in either.",
-  "tz": "Europe/Belgrade",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SL",
-  "langs": [
-   "kri",
-   "en"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Aw di bɔdi?",
-    "r": null,
-    "p": "ow dee BAW-dee",
-    "means": "'How's the body?' The everyday how are you.",
-    "lang": "kri"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Greet before anything else and ask after the person. A handshake often ends with a touch to your own chest.",
-  "tz": "Africa/Freetown",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SK",
-  "langs": [
-   "sk"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Ahoj",
-    "r": null,
-    "p": "AH-hoy",
-    "means": "Hi and bye with friends.",
-    "lang": "sk"
-   },
-   {
-    "t": "Na zdravie",
-    "r": null,
-    "p": "nah ZDRAH-vyeh",
-    "means": "Cheers.",
-    "lang": "sk"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands with everyone, look them in the eye, and say Dobrý deň to strangers. Shoes come off at the door in homes.",
-  "tz": "Europe/Bratislava",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SI",
-  "langs": [
-   "sl"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Dober dan",
-    "r": null,
-    "p": "DOH-ber DAHN",
-    "means": "The polite hello for strangers and shops.",
-    "lang": "sl"
-   },
-   {
-    "t": "Na zdravje",
-    "r": null,
-    "p": "nah ZDRAHV-yeh",
-    "means": "Cheers.",
-    "lang": "sl"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake and eye contact. Say Dober dan when you pass hikers on a trail or walk into a small shop.",
-  "tz": "Europe/Ljubljana",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SO",
-  "langs": [
-   "so",
-   "ar"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Iska warran?",
-    "r": null,
-    "p": "IS-kah WAR-rahn",
-    "means": "'Tell me your news.' The everyday how are you.",
-    "lang": "so"
-   },
-   {
-    "t": "Nabad",
-    "r": null,
-    "p": "NAH-bahd",
-    "means": "'Peace.' A short hello, and the answer to most greetings.",
-    "lang": "so"
-   }
-  ],
-  "gesture": "hand_on_heart",
-  "tip": "Men shake hands with men, women with women. Across genders, put your hand on your chest instead. Always ask for someone's news.",
-  "tz": "Africa/Mogadishu",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ZA",
-  "langs": [
-   "en",
-   "zu",
-   "af"
-  ],
-  "voice": "en-ZA",
-  "hello": {
-   "t": "Howzit",
-   "r": null,
-   "p": "HOW-zit",
-   "n": "The all-purpose South African hello. Just say Howzit back.",
-   "lang": "en"
+  {
+    "code": "MC",
+    "langs": [
+      "fr"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [],
+    "gesture": "handshake",
+    "tip": "French manners apply: say Bonjour first, always. Shake hands with strangers; cheek kisses are for people you know.",
+    "tz": "Europe/Monaco",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "Sawubona",
-    "r": null,
-    "p": "sah-woo-BOH-nah",
-    "means": "'I see you.' The Zulu hello.",
-    "lang": "zu"
-   },
-   {
-    "t": "Lekker",
-    "r": null,
-    "p": "LEK-er",
-    "means": "Nice, good, tasty. Afrikaans, used by everyone.",
-    "lang": "af"
-   },
-   {
-    "t": "Sharp sharp",
-    "r": null,
-    "p": "SHAHP shahp",
-    "means": "All good, okay, bye.",
-    "lang": "en"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Eleven official languages, so hellos mix freely. The handshake often has three parts: shake, grip thumbs, shake again.",
-  "tz": "Africa/Johannesburg",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SS",
-  "langs": [
-   "en",
-   "ar"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [],
-  "gesture": "handshake",
-  "tip": "Handshakes are long and warm, sometimes after a touch to the shoulder. Ask about family and health before any business.",
-  "tz": "Africa/Juba",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ES",
-  "langs": [
-   "es",
-   "ca"
-  ],
-  "voice": "es-ES",
-  "hello": null,
-  "local": [
-   {
-    "t": "Buenas",
-    "r": null,
-    "p": "BWEH-nahs",
-    "means": "Short all-day hello for shops and bars.",
-    "lang": "es"
-   },
-   {
-    "t": "¿Qué tal?",
-    "r": null,
-    "p": "keh TAHL",
-    "means": "How's things? Hello and how are you in one.",
-    "lang": "es"
-   },
-   {
-    "t": "Vale",
-    "r": null,
-    "p": "BAH-leh",
-    "means": "Okay. You will hear it constantly.",
-    "lang": "es"
-   }
-  ],
-  "gesture": "cheek_kiss",
-  "tip": "Two kisses, right cheek first, between women and between a man and a woman. Men shake hands or hug. Dinner is at nine or later.",
-  "tz": "Europe/Madrid",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SD",
-  "langs": [
-   "ar"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "السلام عليكم",
-   "r": "As-salāmu alaykum",
-   "p": "ahs-sah-LAH-moo ah-LAY-koom",
-   "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
-   "lang": "ar"
+  {
+    "code": "ME",
+    "langs": [
+      "cnr"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Ćao",
+        "r": null,
+        "p": "CHOW",
+        "means": "Casual hi and bye.",
+        "lang": "cnr"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "A firm handshake and eye contact. Friends kiss three times on alternating cheeks. Expect to be offered coffee or rakija.",
+    "tz": "Europe/Podgorica",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "تمام",
-    "r": "Tamām",
-    "p": "tah-MAHM",
-    "means": "Fine, all good. The stock answer to how are you.",
-    "lang": "ar"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Greetings are long: a handshake, a pat on the shoulder, and several rounds of asking after health and family.",
-  "tz": "Africa/Khartoum",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "SE",
-  "langs": [
-   "sv"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Tjena",
-    "r": null,
-    "p": "SHEH-nah",
-    "means": "Casual hey.",
-    "lang": "sv"
-   },
-   {
-    "t": "Fika",
-    "r": null,
-    "p": "FEE-kah",
-    "means": "Coffee, something sweet and a proper break. An institution.",
-    "lang": "sv"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "A quick handshake and first names for everyone. Take your shoes off indoors, and say tack often.",
-  "tz": "Europe/Stockholm",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "CH",
-  "langs": [
-   "de",
-   "fr",
-   "it"
-  ],
-  "voice": "de-CH",
-  "hello": {
-   "t": "Grüezi",
-   "r": null,
-   "p": "GROO-eh-tsee",
-   "n": "The Swiss German hello to strangers. In Bern: Grüessech.",
-   "lang": "de"
+  {
+    "code": "NL",
+    "langs": [
+      "nl"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "Hoi",
+      "r": null,
+      "p": "HOY",
+      "n": "Casual hi, used with almost everyone. Hallo is a notch more neutral.",
+      "lang": "nl"
+    },
+    "local": [
+      {
+        "t": "Doei",
+        "r": null,
+        "p": "DOO-ee",
+        "means": "The cheerful everyday bye.",
+        "lang": "nl"
+      },
+      {
+        "t": "Gezellig",
+        "r": null,
+        "p": "khuh-ZEL-ikh",
+        "means": "Cosy, good company, a nice time. The highest praise for an evening.",
+        "lang": "nl"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands and say your name. Friends kiss three times on alternating cheeks. Being direct is polite here.",
+    "tz": "Europe/Amsterdam",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "Merci vilmal",
-    "r": null,
-    "p": "MAIR-see FEEL-mahl",
-    "means": "Thanks a lot, Swiss German style.",
-    "lang": "de"
-   },
-   {
-    "t": "Salut",
-    "r": null,
-    "p": "sah-LEW",
-    "means": "Hi and bye in the French-speaking part.",
-    "lang": "fr"
-   },
-   {
-    "t": "Ciao",
-    "r": null,
-    "p": "CHOW",
-    "means": "Hi and bye in Ticino, and often elsewhere too.",
-    "lang": "it"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Four languages, so the hello changes by region. Shake hands and say names; friends do three cheek kisses. Be on time.",
-  "tz": "Europe/Zurich",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ST",
-  "langs": [
-   "pt"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Leve-leve",
-    "r": null,
-    "p": "LEH-veh LEH-veh",
-    "means": "'Easy, easy.' The island answer to how are you, and a way of life.",
-    "lang": "pt"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Unhurried is the rule. Shake hands, ask how someone is, and wait for the full answer.",
-  "tz": "Africa/Sao_Tome",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TW",
-  "langs": [
-   "zht"
-  ],
-  "voice": "zh-TW",
-  "hello": null,
-  "local": [
-   {
-    "t": "哩賀",
-    "r": "Lí-hó",
-    "p": "lee HOH",
-    "means": "Hello in Taiwanese Hokkien.",
-    "lang": "zht"
-   }
-  ],
-  "gesture": "nod",
-  "tip": "A nod and a smile, or a light handshake. Hand things over with both hands. 'Have you eaten?' is a friendly hello.",
-  "tz": "Asia/Taipei",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TJ",
-  "langs": [
-   "tg",
-   "ru"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [],
-  "gesture": "hand_on_heart",
-  "tip": "Men shake hands with the right hand, left hand on the heart. With women, a hand on the heart and a nod unless she offers hers.",
-  "tz": "Asia/Dushanbe",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TZ",
-  "langs": [
-   "sw",
-   "en"
-  ],
-  "voice": "sw-TZ",
-  "hello": null,
-  "local": [
-   {
-    "t": "Mambo",
-    "r": null,
-    "p": "MAHM-boh",
-    "means": "Casual hi among the young. Answer: Poa, cool.",
-    "lang": "sw"
-   },
-   {
-    "t": "Shikamoo",
-    "r": null,
-    "p": "shee-kah-MOH",
-    "means": "Respectful hello to an elder. The reply is Marahaba.",
-    "lang": "sw"
-   },
-   {
-    "t": "Karibu",
-    "r": null,
-    "p": "kah-REE-boo",
-    "means": "Welcome. You will hear it everywhere.",
-    "lang": "sw"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Greetings are long and they matter. Handshakes linger. To anyone older say Shikamoo, and they answer Marahaba.",
-  "tz": "Africa/Dar_es_Salaam",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TH",
-  "langs": [
-   "th"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "หวัดดี",
-    "r": "Watdi",
-    "p": "waht-DEE",
-    "means": "Short, casual hello among friends.",
-    "lang": "th"
-   },
-   {
-    "t": "กินข้าวหรือยัง",
-    "r": "Kin khao rue yang?",
-    "p": "gin KOW ruh yahng",
-    "means": "'Have you eaten yet?' A caring hello.",
-    "lang": "th"
-   }
-  ],
-  "gesture": "wai",
-  "tip": "Press your palms together at chest height and dip your head: the wai. The younger person goes first. Never touch anyone's head.",
-  "tz": "Asia/Bangkok",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TL",
-  "langs": [
-   "tet",
-   "pt"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "Bondia",
-   "r": null,
-   "p": "bon-DEE-ah",
-   "n": "Good morning. From midday Botarde, after dark Bonoite.",
-   "lang": "tet"
+  {
+    "code": "MK",
+    "langs": [
+      "mk",
+      "sq"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Што има?",
+        "r": "Što ima?",
+        "p": "shtoh EE-mah",
+        "means": "What's up? Casual, between friends.",
+        "lang": "mk"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake with eye contact. Friends kiss on the cheek. In the west of the country you will hear Albanian as often as Macedonian.",
+    "tz": "Europe/Skopje",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [],
-  "gesture": "handshake",
-  "tip": "A soft handshake, then often a hand to the chest. Greet by time of day: Bondia, Botarde, Bonoite.",
-  "tz": "Asia/Dili",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TG",
-  "langs": [
-   "fr",
-   "ee"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Woezɔ",
-    "r": null,
-    "p": "way-ZOH",
-    "means": "'Welcome' in Ewe. The answer is Yoo.",
-    "lang": "ee"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands with everyone present; friends finish with a finger snap. Ask after health and family before anything else.",
-  "tz": "Africa/Lome",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TN",
-  "langs": [
-   "ar",
-   "fr"
-  ],
-  "voice": "ar-TN",
-  "hello": {
-   "t": "عسلامة",
-   "r": "Aslāma",
-   "p": "ahs-LEH-mah",
-   "n": "The Tunisian hello.",
-   "lang": "ar"
+  {
+    "code": "NO",
+    "langs": [
+      "no"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Takk for sist",
+        "r": null,
+        "p": "tahk for SIST",
+        "means": "'Thanks for last time.' Said when you meet someone again.",
+        "lang": "no"
+      },
+      {
+        "t": "Ha det",
+        "r": null,
+        "p": "HAH deh",
+        "means": "The everyday bye.",
+        "lang": "no"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "A brief, firm handshake and first names for everyone, the boss included. Small talk with strangers is rare, so quiet is not coldness.",
+    "tz": "Europe/Oslo",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "يعيشك",
-    "r": "Yaishek",
-    "p": "yah-EESH-ek",
-    "means": "'May He give you life.' Tunisian for thank you and please.",
-    "lang": "ar"
-   },
-   {
-    "t": "بسلامة",
-    "r": "Bislāma",
-    "p": "bis-LEH-mah",
-    "means": "Goodbye, 'in safety'.",
-    "lang": "ar"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake, then a hand to the heart. Friends kiss on both cheeks. Tunisian Arabic is mixed with French, so Bonjour works too.",
-  "tz": "Africa/Tunis",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TM",
-  "langs": [
-   "tk",
-   "ru"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [],
-  "gesture": "handshake",
-  "tip": "Men shake hands, sometimes with both hands. Wait for a woman to offer hers. Elders are greeted first.",
-  "tz": "Asia/Ashgabat",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "TR",
-  "langs": [
-   "tr"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Selam",
-    "r": null,
-    "p": "seh-LAHM",
-    "means": "Casual hi.",
-    "lang": "tr"
-   },
-   {
-    "t": "Kolay gelsin",
-    "r": null,
-    "p": "koh-LAI gel-SEEN",
-    "means": "'May it come easy.' Said to anyone at work, as hello or goodbye.",
-    "lang": "tr"
-   },
-   {
-    "t": "Afiyet olsun",
-    "r": null,
-    "p": "ah-fee-YET ol-SOON",
-    "means": "Enjoy your meal. Said before, during and after.",
-    "lang": "tr"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshake for strangers, a kiss on each cheek for friends. Tea is offered almost everywhere, and accepting it is the polite thing.",
-  "tz": "Europe/Istanbul",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "UG",
-  "langs": [
-   "en",
-   "lg",
-   "sw"
-  ],
-  "voice": "en-UG",
-  "hello": null,
-  "local": [
-   {
-    "t": "Oli otya?",
-    "r": null,
-    "p": "oh-lee OH-tyah",
-    "means": "How are you? The Luganda hello. Answer: Gyendi.",
-    "lang": "lg"
-   },
-   {
-    "t": "Weebale",
-    "r": null,
-    "p": "weh-BAH-leh",
-    "means": "Thank you in Luganda.",
-    "lang": "lg"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Handshakes are long, and people may keep hold of your hand as you talk. Always greet and ask how someone is before a request.",
-  "tz": "Africa/Kampala",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "UA",
-  "langs": [
-   "uk"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Привіт",
-    "r": "Pryvit",
-    "p": "prih-VEET",
-    "means": "Hi, for friends.",
-    "lang": "uk"
-   },
-   {
-    "t": "Слава Україні",
-    "r": "Slava Ukraini",
-    "p": "SLAH-vah oo-krah-YEE-nee",
-    "means": "'Glory to Ukraine.' A greeting and salute. The reply: Heroiam slava.",
-    "lang": "uk"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Firm handshake, never across a doorway. Bring an odd number of flowers if invited home: even numbers are for funerals.",
-  "tz": "Europe/Kyiv",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "AE",
-  "langs": [
-   "ar",
-   "en"
-  ],
-  "voice": "ar-AE",
-  "hello": {
-   "t": "السلام عليكم",
-   "r": "As-salāmu alaykum",
-   "p": "ahs-sah-LAH-moo ah-LAY-koom",
-   "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
-   "lang": "ar"
+  {
+    "code": "PL",
+    "langs": [
+      "pl"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Cześć",
+        "r": null,
+        "p": "CHESHCH",
+        "means": "Hi and bye among friends.",
+        "lang": "pl"
+      },
+      {
+        "t": "Na zdrowie",
+        "r": null,
+        "p": "nah ZDROH-vyeh",
+        "means": "Cheers, and bless you after a sneeze.",
+        "lang": "pl"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone on arriving and leaving. Use Pan or Pani with strangers until invited to first names.",
+    "tz": "Europe/Warsaw",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "هلا",
-    "r": "Hala",
-    "p": "HAH-lah",
-    "means": "Casual hi all over the Gulf.",
-    "lang": "ar"
-   },
-   {
-    "t": "شحالك؟",
-    "r": "Shahālak?",
-    "p": "shah-HAH-lahk",
-    "means": "How are you? Emirati style. To a woman: shahālich.",
-    "lang": "ar"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Men shake hands gently and for a long time. Wait for a woman to offer her hand first; otherwise put yours on your heart.",
-  "tz": "Asia/Dubai",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "GB",
-  "langs": [
-   "en"
-  ],
-  "voice": "en-GB",
-  "hello": null,
-  "local": [
-   {
-    "t": "Alright?",
-    "r": null,
-    "p": "awl-RYT",
-    "means": "Hello. No real answer expected.",
-    "lang": "en"
-   },
-   {
-    "t": "Cheers",
-    "r": null,
-    "p": "CHEERZ",
-    "means": "Thanks, bye, and the toast.",
-    "lang": "en"
-   },
-   {
-    "t": "Ta",
-    "r": null,
-    "p": "TAH",
-    "means": "Thanks, casual.",
-    "lang": "en"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "A light handshake when you first meet, then usually nothing. 'Alright?' is a hello, not a question: say 'Alright' back.",
-  "tz": "Europe/London",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "UZ",
-  "langs": [
-   "uz",
-   "ru"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Yaxshimisiz?",
-    "r": null,
-    "p": "yahkh-shee-MEE-siz",
-    "means": "'Are you well?' It follows every hello.",
-    "lang": "uz"
-   }
-  ],
-  "gesture": "hand_on_heart",
-  "tip": "Men shake hands with the right hand, left hand over the heart. With women, a hand on the heart and a small bow.",
-  "tz": "Asia/Tashkent",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "VA",
-  "langs": [
-   "it",
-   "la"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "Buongiorno",
-   "r": null,
-   "p": "bwon-JOR-noh",
-   "n": "The right hello for strangers until mid-afternoon.",
-   "lang": "it"
+  {
+    "code": "PT",
+    "langs": [
+      "pt"
+    ],
+    "voice": "pt-PT",
+    "hello": null,
+    "local": [
+      {
+        "t": "Tudo bem?",
+        "r": null,
+        "p": "TOO-doo BENG",
+        "means": "All good? The casual follow-up to any hello.",
+        "lang": "pt"
+      },
+      {
+        "t": "Boa tarde",
+        "r": null,
+        "p": "BOH-ah TARD",
+        "means": "Good afternoon, the hello from lunch until dark.",
+        "lang": "pt"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake for strangers, two cheek kisses between friends. Greet by time of day: Bom dia, Boa tarde, Boa noite.",
+    "tz": "Europe/Lisbon",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "Pax vobiscum",
-    "r": null,
-    "p": "pahks voh-BEES-koom",
-    "means": "'Peace be with you' in Latin.",
-    "lang": "la"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Italian is the working language, Latin the official one. Handshake, and Buongiorno until afternoon, then Buonasera.",
-  "tz": "Europe/Vatican",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "VN",
-  "langs": [
-   "vi"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Chào anh",
-    "r": null,
-    "p": "chow AHN",
-    "means": "Hello to a man a bit older than you. To a woman: Chào chị.",
-    "lang": "vi"
-   },
-   {
-    "t": "Ăn cơm chưa?",
-    "r": null,
-    "p": "ahn kuhm CHOO-ah",
-    "means": "'Have you eaten yet?' A warm everyday hello.",
-    "lang": "vi"
-   }
-  ],
-  "gesture": "nod",
-  "tip": "A slight bow or nod, a handshake between men. Greet the oldest person first. People are addressed by age: anh, chị, em, cô, chú.",
-  "tz": "Asia/Ho_Chi_Minh",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "YE",
-  "langs": [
-   "ar"
-  ],
-  "voice": null,
-  "hello": {
-   "t": "السلام عليكم",
-   "r": "As-salāmu alaykum",
-   "p": "ahs-sah-LAH-moo ah-LAY-koom",
-   "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
-   "lang": "ar"
+  {
+    "code": "RO",
+    "langs": [
+      "ro"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Salut",
+        "r": null,
+        "p": "sah-LOOT",
+        "means": "Casual hi.",
+        "lang": "ro"
+      },
+      {
+        "t": "Servus",
+        "r": null,
+        "p": "SEHR-voos",
+        "means": "Hi and bye in Transylvania.",
+        "lang": "ro"
+      },
+      {
+        "t": "Noroc",
+        "r": null,
+        "p": "noh-ROHK",
+        "means": "'Luck.' The toast.",
+        "lang": "ro"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands firmly. Older men may still greet a woman with Sărut mâna, 'I kiss your hand'.",
+    "tz": "Europe/Bucharest",
+    "reviewed": false,
+    "source": "main-agent"
   },
-  "local": [
-   {
-    "t": "كيف حالك؟",
-    "r": "Kayf hālak?",
-    "p": "kayf HAH-lahk",
-    "means": "How are you? To a woman: kayf hālik.",
-    "lang": "ar"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Men shake hands and may touch cheeks. Do not offer your hand to a woman unless she does first. Use the right hand for everything.",
-  "tz": "Asia/Aden",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ZM",
-  "langs": [
-   "en",
-   "bem",
-   "ny"
-  ],
-  "voice": "en-ZM",
-  "hello": null,
-  "local": [
-   {
-    "t": "Muli shani?",
-    "r": null,
-    "p": "MOO-lee SHAH-nee",
-    "means": "How are you? Bemba, the hello of Lusaka and the Copperbelt.",
-    "lang": "bem"
-   },
-   {
-    "t": "Muli bwanji?",
-    "r": null,
-    "p": "MOO-lee BWAHN-jee",
-    "means": "How are you? Nyanja, heard across the capital and the east.",
-    "lang": "ny"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands while supporting your right elbow with your left hand, a sign of respect. Ask 'How are you?' and wait for the answer.",
-  "tz": "Africa/Lusaka",
-  "reviewed": false,
-  "source": "main-agent"
- },
- {
-  "code": "ZW",
-  "langs": [
-   "sn",
-   "nd",
-   "en"
-  ],
-  "voice": null,
-  "hello": null,
-  "local": [
-   {
-    "t": "Makadii?",
-    "r": null,
-    "p": "mah-kah-DEE",
-    "means": "How are you? The respectful Shona follow-up.",
-    "lang": "sn"
-   },
-   {
-    "t": "Salibonani",
-    "r": null,
-    "p": "sah-lee-boh-NAH-nee",
-    "means": "Hello in Ndebele, the language of Bulawayo and the south-west.",
-    "lang": "nd"
-   }
-  ],
-  "gesture": "handshake",
-  "tip": "Shake hands, then a soft clap as thanks or respect: women with cupped hands, men with flat palms. Always ask how someone is.",
-  "tz": "Africa/Harare",
-  "reviewed": false,
-  "source": "main-agent"
- }
+  {
+    "code": "RU",
+    "langs": [
+      "ru"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Привет",
+        "r": "Privet",
+        "p": "pree-VYET",
+        "means": "Hi, for friends and people your age.",
+        "lang": "ru"
+      },
+      {
+        "t": "Пока",
+        "r": "Poka",
+        "p": "pah-KAH",
+        "means": "Bye, casual.",
+        "lang": "ru"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Firm handshake, but never across a doorway: step in first. Smiling at strangers is unusual; warmth comes once you know each other.",
+    "tz": "Europe/Moscow",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SM",
+    "langs": [
+      "it"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "Buongiorno",
+      "r": null,
+      "p": "bwon-JOR-noh",
+      "n": "The right hello for strangers until mid-afternoon. Ciao is for friends.",
+      "lang": "it"
+    },
+    "local": [],
+    "gesture": "handshake",
+    "tip": "Italian manners: Buongiorno to strangers until afternoon, then Buonasera. Handshake first, two cheek kisses with friends.",
+    "tz": "Europe/San_Marino",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "RS",
+    "langs": [
+      "sr"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Ћао",
+        "r": "Ćao",
+        "p": "CHOW",
+        "means": "Casual hi and bye.",
+        "lang": "sr"
+      },
+      {
+        "t": "Где си?",
+        "r": "Gde si?",
+        "p": "gdeh see",
+        "means": "'Where are you?' It really means hey, what's up.",
+        "lang": "sr"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake with eye contact. Friends kiss three times on alternating cheeks. Both alphabets are in use, so signs may be in either.",
+    "tz": "Europe/Belgrade",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SL",
+    "langs": [
+      "kri",
+      "en"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Aw di bɔdi?",
+        "r": null,
+        "p": "ow dee BAW-dee",
+        "means": "'How's the body?' The everyday how are you.",
+        "lang": "kri"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Greet before anything else and ask after the person. A handshake often ends with a touch to your own chest.",
+    "tz": "Africa/Freetown",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SK",
+    "langs": [
+      "sk"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Ahoj",
+        "r": null,
+        "p": "AH-hoy",
+        "means": "Hi and bye with friends.",
+        "lang": "sk"
+      },
+      {
+        "t": "Na zdravie",
+        "r": null,
+        "p": "nah ZDRAH-vyeh",
+        "means": "Cheers.",
+        "lang": "sk"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone, look them in the eye, and say Dobrý deň to strangers. Shoes come off at the door in homes.",
+    "tz": "Europe/Bratislava",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SI",
+    "langs": [
+      "sl"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Dober dan",
+        "r": null,
+        "p": "DOH-ber DAHN",
+        "means": "The polite hello for strangers and shops.",
+        "lang": "sl"
+      },
+      {
+        "t": "Na zdravje",
+        "r": null,
+        "p": "nah ZDRAHV-yeh",
+        "means": "Cheers.",
+        "lang": "sl"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake and eye contact. Say Dober dan when you pass hikers on a trail or walk into a small shop.",
+    "tz": "Europe/Ljubljana",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SO",
+    "langs": [
+      "so",
+      "ar"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Iska warran?",
+        "r": null,
+        "p": "IS-kah WAR-rahn",
+        "means": "'Tell me your news.' The everyday how are you.",
+        "lang": "so"
+      },
+      {
+        "t": "Nabad",
+        "r": null,
+        "p": "NAH-bahd",
+        "means": "'Peace.' A short hello, and the answer to most greetings.",
+        "lang": "so"
+      }
+    ],
+    "gesture": "hand_on_heart",
+    "tip": "Men shake hands with men, women with women. Across genders, put your hand on your chest instead. Always ask for someone's news.",
+    "tz": "Africa/Mogadishu",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "ZA",
+    "langs": [
+      "en",
+      "zu",
+      "af"
+    ],
+    "voice": "en-ZA",
+    "hello": {
+      "t": "Howzit",
+      "r": null,
+      "p": "HOW-zit",
+      "n": "The all-purpose South African hello. Just say Howzit back.",
+      "lang": "en"
+    },
+    "local": [
+      {
+        "t": "Sawubona",
+        "r": null,
+        "p": "sah-woo-BOH-nah",
+        "means": "'I see you.' The Zulu hello.",
+        "lang": "zu"
+      },
+      {
+        "t": "Lekker",
+        "r": null,
+        "p": "LEK-er",
+        "means": "Nice, good, tasty. Afrikaans, used by everyone.",
+        "lang": "af"
+      },
+      {
+        "t": "Sharp sharp",
+        "r": null,
+        "p": "SHAHP shahp",
+        "means": "All good, okay, bye.",
+        "lang": "en"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Eleven official languages, so hellos mix freely. The handshake often has three parts: shake, grip thumbs, shake again.",
+    "tz": "Africa/Johannesburg",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SS",
+    "langs": [
+      "en",
+      "ar"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [],
+    "gesture": "handshake",
+    "tip": "Handshakes are long and warm, sometimes after a touch to the shoulder. Ask about family and health before any business.",
+    "tz": "Africa/Juba",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "ES",
+    "langs": [
+      "es",
+      "ca",
+      "eu"
+    ],
+    "voice": "es-ES",
+    "hello": null,
+    "local": [
+      {
+        "t": "Buenas",
+        "r": null,
+        "p": "BWEH-nahs",
+        "means": "Short all-day hello for shops and bars.",
+        "lang": "es"
+      },
+      {
+        "t": "¿Qué tal?",
+        "r": null,
+        "p": "keh TAHL",
+        "means": "How's things? Hello and how are you in one.",
+        "lang": "es"
+      },
+      {
+        "t": "Vale",
+        "r": null,
+        "p": "BAH-leh",
+        "means": "Okay. You will hear it constantly.",
+        "lang": "es"
+      }
+    ],
+    "gesture": "cheek_kiss",
+    "tip": "Two kisses, right cheek first, between women and between a man and a woman. Men shake hands or hug. Dinner is at nine or later.",
+    "tz": "Europe/Madrid",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SD",
+    "langs": [
+      "ar"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "As-salāmu alaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
+      "lang": "ar"
+    },
+    "local": [
+      {
+        "t": "تمام",
+        "r": "Tamām",
+        "p": "tah-MAHM",
+        "means": "Fine, all good. The stock answer to how are you.",
+        "lang": "ar"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings are long: a handshake, a pat on the shoulder, and several rounds of asking after health and family.",
+    "tz": "Africa/Khartoum",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "SE",
+    "langs": [
+      "sv"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Tjena",
+        "r": null,
+        "p": "SHEH-nah",
+        "means": "Casual hey.",
+        "lang": "sv"
+      },
+      {
+        "t": "Fika",
+        "r": null,
+        "p": "FEE-kah",
+        "means": "Coffee, something sweet and a proper break. An institution.",
+        "lang": "sv"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "A quick handshake and first names for everyone. Take your shoes off indoors, and say tack often.",
+    "tz": "Europe/Stockholm",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "CH",
+    "langs": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "voice": "de-CH",
+    "hello": {
+      "t": "Grüezi",
+      "r": null,
+      "p": "GROO-eh-tsee",
+      "n": "The Swiss German hello to strangers. In Bern: Grüessech.",
+      "lang": "de"
+    },
+    "local": [
+      {
+        "t": "Merci vilmal",
+        "r": null,
+        "p": "MAIR-see FEEL-mahl",
+        "means": "Thanks a lot, Swiss German style.",
+        "lang": "de"
+      },
+      {
+        "t": "Salut",
+        "r": null,
+        "p": "sah-LEW",
+        "means": "Hi and bye in the French-speaking part.",
+        "lang": "fr"
+      },
+      {
+        "t": "Ciao",
+        "r": null,
+        "p": "CHOW",
+        "means": "Hi and bye in Ticino, and often elsewhere too.",
+        "lang": "it"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Four languages, so the hello changes by region. Shake hands and say names; friends do three cheek kisses. Be on time.",
+    "tz": "Europe/Zurich",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "ST",
+    "langs": [
+      "pt"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Leve-leve",
+        "r": null,
+        "p": "LEH-veh LEH-veh",
+        "means": "'Easy, easy.' The island answer to how are you, and a way of life.",
+        "lang": "pt"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Unhurried is the rule. Shake hands, ask how someone is, and wait for the full answer.",
+    "tz": "Africa/Sao_Tome",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TW",
+    "langs": [
+      "zht"
+    ],
+    "voice": "zh-TW",
+    "hello": null,
+    "local": [
+      {
+        "t": "哩賀",
+        "r": "Lí-hó",
+        "p": "lee HOH",
+        "means": "Hello in Taiwanese Hokkien.",
+        "lang": "zht"
+      }
+    ],
+    "gesture": "nod",
+    "tip": "A nod and a smile, or a light handshake. Hand things over with both hands. 'Have you eaten?' is a friendly hello.",
+    "tz": "Asia/Taipei",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TJ",
+    "langs": [
+      "tg",
+      "ru"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [],
+    "gesture": "hand_on_heart",
+    "tip": "Men shake hands with the right hand, left hand on the heart. With women, a hand on the heart and a nod unless she offers hers.",
+    "tz": "Asia/Dushanbe",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TZ",
+    "langs": [
+      "sw",
+      "en"
+    ],
+    "voice": "sw-TZ",
+    "hello": null,
+    "local": [
+      {
+        "t": "Mambo",
+        "r": null,
+        "p": "MAHM-boh",
+        "means": "Casual hi among the young. Answer: Poa, cool.",
+        "lang": "sw"
+      },
+      {
+        "t": "Shikamoo",
+        "r": null,
+        "p": "shee-kah-MOH",
+        "means": "Respectful hello to an elder. The reply is Marahaba.",
+        "lang": "sw"
+      },
+      {
+        "t": "Karibu",
+        "r": null,
+        "p": "kah-REE-boo",
+        "means": "Welcome. You will hear it everywhere.",
+        "lang": "sw"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Greetings are long and they matter. Handshakes linger. To anyone older say Shikamoo, and they answer Marahaba.",
+    "tz": "Africa/Dar_es_Salaam",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TH",
+    "langs": [
+      "th"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "หวัดดี",
+        "r": "Watdi",
+        "p": "waht-DEE",
+        "means": "Short, casual hello among friends.",
+        "lang": "th"
+      },
+      {
+        "t": "กินข้าวหรือยัง",
+        "r": "Kin khao rue yang?",
+        "p": "gin KOW ruh yahng",
+        "means": "'Have you eaten yet?' A caring hello.",
+        "lang": "th"
+      }
+    ],
+    "gesture": "wai",
+    "tip": "Press your palms together at chest height and dip your head: the wai. The younger person goes first. Never touch anyone's head.",
+    "tz": "Asia/Bangkok",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TL",
+    "langs": [
+      "tet",
+      "pt"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "Bondia",
+      "r": null,
+      "p": "bon-DEE-ah",
+      "n": "Good morning. From midday Botarde, after dark Bonoite.",
+      "lang": "tet"
+    },
+    "local": [],
+    "gesture": "handshake",
+    "tip": "A soft handshake, then often a hand to the chest. Greet by time of day: Bondia, Botarde, Bonoite.",
+    "tz": "Asia/Dili",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TG",
+    "langs": [
+      "fr",
+      "ee"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Woezɔ",
+        "r": null,
+        "p": "way-ZOH",
+        "means": "'Welcome' in Ewe. The answer is Yoo.",
+        "lang": "ee"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands with everyone present; friends finish with a finger snap. Ask after health and family before anything else.",
+    "tz": "Africa/Lome",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TN",
+    "langs": [
+      "ar",
+      "fr"
+    ],
+    "voice": "ar-TN",
+    "hello": {
+      "t": "عسلامة",
+      "r": "Aslāma",
+      "p": "ahs-LEH-mah",
+      "n": "The Tunisian hello.",
+      "lang": "ar"
+    },
+    "local": [
+      {
+        "t": "يعيشك",
+        "r": "Yaishek",
+        "p": "yah-EESH-ek",
+        "means": "'May He give you life.' Tunisian for thank you and please.",
+        "lang": "ar"
+      },
+      {
+        "t": "بسلامة",
+        "r": "Bislāma",
+        "p": "bis-LEH-mah",
+        "means": "Goodbye, 'in safety'.",
+        "lang": "ar"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake, then a hand to the heart. Friends kiss on both cheeks. Tunisian Arabic is mixed with French, so Bonjour works too.",
+    "tz": "Africa/Tunis",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TM",
+    "langs": [
+      "tk",
+      "ru"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [],
+    "gesture": "handshake",
+    "tip": "Men shake hands, sometimes with both hands. Wait for a woman to offer hers. Elders are greeted first.",
+    "tz": "Asia/Ashgabat",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "TR",
+    "langs": [
+      "tr",
+      "ku"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Selam",
+        "r": null,
+        "p": "seh-LAHM",
+        "means": "Casual hi.",
+        "lang": "tr"
+      },
+      {
+        "t": "Kolay gelsin",
+        "r": null,
+        "p": "koh-LAI gel-SEEN",
+        "means": "'May it come easy.' Said to anyone at work, as hello or goodbye.",
+        "lang": "tr"
+      },
+      {
+        "t": "Afiyet olsun",
+        "r": null,
+        "p": "ah-fee-YET ol-SOON",
+        "means": "Enjoy your meal. Said before, during and after.",
+        "lang": "tr"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshake for strangers, a kiss on each cheek for friends. Tea is offered almost everywhere, and accepting it is the polite thing.",
+    "tz": "Europe/Istanbul",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "UG",
+    "langs": [
+      "en",
+      "lg",
+      "sw"
+    ],
+    "voice": "en-UG",
+    "hello": null,
+    "local": [
+      {
+        "t": "Oli otya?",
+        "r": null,
+        "p": "oh-lee OH-tyah",
+        "means": "How are you? The Luganda hello. Answer: Gyendi.",
+        "lang": "lg"
+      },
+      {
+        "t": "Weebale",
+        "r": null,
+        "p": "weh-BAH-leh",
+        "means": "Thank you in Luganda.",
+        "lang": "lg"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Handshakes are long, and people may keep hold of your hand as you talk. Always greet and ask how someone is before a request.",
+    "tz": "Africa/Kampala",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "UA",
+    "langs": [
+      "uk"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Привіт",
+        "r": "Pryvit",
+        "p": "prih-VEET",
+        "means": "Hi, for friends.",
+        "lang": "uk"
+      },
+      {
+        "t": "Слава Україні",
+        "r": "Slava Ukraini",
+        "p": "SLAH-vah oo-krah-YEE-nee",
+        "means": "'Glory to Ukraine.' A greeting and salute. The reply: Heroiam slava.",
+        "lang": "uk"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Firm handshake, never across a doorway. Bring an odd number of flowers if invited home: even numbers are for funerals.",
+    "tz": "Europe/Kyiv",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "AE",
+    "langs": [
+      "ar",
+      "en"
+    ],
+    "voice": "ar-AE",
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "As-salāmu alaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
+      "lang": "ar"
+    },
+    "local": [
+      {
+        "t": "هلا",
+        "r": "Hala",
+        "p": "HAH-lah",
+        "means": "Casual hi all over the Gulf.",
+        "lang": "ar"
+      },
+      {
+        "t": "شحالك؟",
+        "r": "Shahālak?",
+        "p": "shah-HAH-lahk",
+        "means": "How are you? Emirati style. To a woman: shahālich.",
+        "lang": "ar"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands gently and for a long time. Wait for a woman to offer her hand first; otherwise put yours on your heart.",
+    "tz": "Asia/Dubai",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "GB",
+    "langs": [
+      "en",
+      "cy",
+      "gd"
+    ],
+    "voice": "en-GB",
+    "hello": null,
+    "local": [
+      {
+        "t": "Alright?",
+        "r": null,
+        "p": "awl-RYT",
+        "means": "Hello. No real answer expected.",
+        "lang": "en"
+      },
+      {
+        "t": "Cheers",
+        "r": null,
+        "p": "CHEERZ",
+        "means": "Thanks, bye, and the toast.",
+        "lang": "en"
+      },
+      {
+        "t": "Ta",
+        "r": null,
+        "p": "TAH",
+        "means": "Thanks, casual.",
+        "lang": "en"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "A light handshake when you first meet, then usually nothing. 'Alright?' is a hello, not a question: say 'Alright' back.",
+    "tz": "Europe/London",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "UZ",
+    "langs": [
+      "uz",
+      "ru"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Yaxshimisiz?",
+        "r": null,
+        "p": "yahkh-shee-MEE-siz",
+        "means": "'Are you well?' It follows every hello.",
+        "lang": "uz"
+      }
+    ],
+    "gesture": "hand_on_heart",
+    "tip": "Men shake hands with the right hand, left hand over the heart. With women, a hand on the heart and a small bow.",
+    "tz": "Asia/Tashkent",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "VA",
+    "langs": [
+      "it",
+      "la"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "Buongiorno",
+      "r": null,
+      "p": "bwon-JOR-noh",
+      "n": "The right hello for strangers until mid-afternoon.",
+      "lang": "it"
+    },
+    "local": [
+      {
+        "t": "Pax vobiscum",
+        "r": null,
+        "p": "pahks voh-BEES-koom",
+        "means": "'Peace be with you' in Latin.",
+        "lang": "la"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Italian is the working language, Latin the official one. Handshake, and Buongiorno until afternoon, then Buonasera.",
+    "tz": "Europe/Vatican",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "VN",
+    "langs": [
+      "vi"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Chào anh",
+        "r": null,
+        "p": "chow AHN",
+        "means": "Hello to a man a bit older than you. To a woman: Chào chị.",
+        "lang": "vi"
+      },
+      {
+        "t": "Ăn cơm chưa?",
+        "r": null,
+        "p": "ahn kuhm CHOO-ah",
+        "means": "'Have you eaten yet?' A warm everyday hello.",
+        "lang": "vi"
+      }
+    ],
+    "gesture": "nod",
+    "tip": "A slight bow or nod, a handshake between men. Greet the oldest person first. People are addressed by age: anh, chị, em, cô, chú.",
+    "tz": "Asia/Ho_Chi_Minh",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "YE",
+    "langs": [
+      "ar"
+    ],
+    "voice": null,
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "As-salāmu alaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "'Peace be upon you.' Reply: wa alaykum as-salām.",
+      "lang": "ar"
+    },
+    "local": [
+      {
+        "t": "كيف حالك؟",
+        "r": "Kayf hālak?",
+        "p": "kayf HAH-lahk",
+        "means": "How are you? To a woman: kayf hālik.",
+        "lang": "ar"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Men shake hands and may touch cheeks. Do not offer your hand to a woman unless she does first. Use the right hand for everything.",
+    "tz": "Asia/Aden",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "ZM",
+    "langs": [
+      "en",
+      "bem",
+      "ny"
+    ],
+    "voice": "en-ZM",
+    "hello": null,
+    "local": [
+      {
+        "t": "Muli shani?",
+        "r": null,
+        "p": "MOO-lee SHAH-nee",
+        "means": "How are you? Bemba, the hello of Lusaka and the Copperbelt.",
+        "lang": "bem"
+      },
+      {
+        "t": "Muli bwanji?",
+        "r": null,
+        "p": "MOO-lee BWAHN-jee",
+        "means": "How are you? Nyanja, heard across the capital and the east.",
+        "lang": "ny"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands while supporting your right elbow with your left hand, a sign of respect. Ask 'How are you?' and wait for the answer.",
+    "tz": "Africa/Lusaka",
+    "reviewed": false,
+    "source": "main-agent"
+  },
+  {
+    "code": "ZW",
+    "langs": [
+      "sn",
+      "nd",
+      "en"
+    ],
+    "voice": null,
+    "hello": null,
+    "local": [
+      {
+        "t": "Makadii?",
+        "r": null,
+        "p": "mah-kah-DEE",
+        "means": "How are you? The respectful Shona follow-up.",
+        "lang": "sn"
+      },
+      {
+        "t": "Salibonani",
+        "r": null,
+        "p": "sah-lee-boh-NAH-nee",
+        "means": "Hello in Ndebele, the language of Bulawayo and the south-west.",
+        "lang": "nd"
+      }
+    ],
+    "gesture": "handshake",
+    "tip": "Shake hands, then a soft clap as thanks or respect: women with cupped hands, men with flat palms. Always ask how someone is.",
+    "tz": "Africa/Harare",
+    "reviewed": false,
+    "source": "main-agent"
+  }
 ]

@@ -1,13 +1,33 @@
 [
   {
     "code": "AL",
-    "langs": ["sq"],
+    "langs": [
+      "sq"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Mirëdita", "r": null, "p": "mee-ruh-DEE-tah", "means": "Good day. The polite everyday hello for shops, cafes and strangers.", "lang": "sq"},
-      {"t": "Ç'kemi?", "r": null, "p": "CHKEH-mee", "means": "Casual 'what's up?' between friends and people your own age.", "lang": "sq"},
-      {"t": "Të lumshin duart", "r": null, "p": "tuh LOOM-sheen DOO-art", "means": "'Bless your hands'. Say it to whoever cooked your meal.", "lang": "sq"}
+      {
+        "t": "Mirëdita",
+        "r": null,
+        "p": "mee-ruh-DEE-tah",
+        "means": "Good day. The polite everyday hello for shops, cafes and strangers.",
+        "lang": "sq"
+      },
+      {
+        "t": "Ç'kemi?",
+        "r": null,
+        "p": "CHKEH-mee",
+        "means": "Casual 'what's up?' between friends and people your own age.",
+        "lang": "sq"
+      },
+      {
+        "t": "Të lumshin duart",
+        "r": null,
+        "p": "tuh LOOM-sheen DOO-art",
+        "means": "'Bless your hands'. Say it to whoever cooked your meal.",
+        "lang": "sq"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands and ask after the family; friends kiss on both cheeks. Older Albanians may shake the head for yes and nod for no, so listen for po and jo.",
@@ -16,12 +36,28 @@
   },
   {
     "code": "AD",
-    "langs": ["ca", "es", "fr"],
+    "langs": [
+      "ca",
+      "es",
+      "fr"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Bona tarda", "r": null, "p": "BOH-nah TAR-dah", "means": "Good afternoon. Takes over from bon dia after lunch.", "lang": "ca"},
-      {"t": "Merci", "r": null, "p": "MEHR-see", "means": "Casual thanks, heard alongside gràcies. Stress the first syllable.", "lang": "ca"}
+      {
+        "t": "Bona tarda",
+        "r": null,
+        "p": "BOH-nah TAR-dah",
+        "means": "Good afternoon. Takes over from bon dia after lunch.",
+        "lang": "ca"
+      },
+      {
+        "t": "Merci",
+        "r": null,
+        "p": "MEHR-see",
+        "means": "Casual thanks, heard alongside gràcies. Stress the first syllable.",
+        "lang": "ca"
+      }
     ],
     "gesture": "handshake",
     "tip": "Open with Bon dia in Catalan, even if you switch to Spanish or French after. Shake hands with strangers; friends trade two light cheek kisses.",
@@ -30,13 +66,39 @@
   },
   {
     "code": "AT",
-    "langs": ["de"],
+    "langs": [
+      "de"
+    ],
     "voice": "de-AT",
-    "hello": {"t": "Servus", "r": null, "p": "SEHR-voos", "n": "Casual hello and goodbye all over Austria.", "lang": "de"},
+    "hello": {
+      "t": "Servus",
+      "r": null,
+      "p": "SEHR-voos",
+      "n": "Casual hello and goodbye all over Austria.",
+      "lang": "de"
+    },
     "local": [
-      {"t": "Grüß Gott", "r": null, "p": "groos GOT", "means": "The polite hello in shops and with strangers.", "lang": "de"},
-      {"t": "Griaß di", "r": null, "p": "GREE-ahs dee", "means": "Dialect hello to one person you would call du. Friendly and very Austrian.", "lang": "de"},
-      {"t": "Baba", "r": null, "p": "bah-BAH", "means": "Casual, affectionate goodbye, most of all in Vienna.", "lang": "de"}
+      {
+        "t": "Grüß Gott",
+        "r": null,
+        "p": "groos GOT",
+        "means": "The polite hello in shops and with strangers.",
+        "lang": "de"
+      },
+      {
+        "t": "Griaß di",
+        "r": null,
+        "p": "GREE-ahs dee",
+        "means": "Dialect hello to one person you would call du. Friendly and very Austrian.",
+        "lang": "de"
+      },
+      {
+        "t": "Baba",
+        "r": null,
+        "p": "bah-BAH",
+        "means": "Casual, affectionate goodbye, most of all in Vienna.",
+        "lang": "de"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands firmly and look people in the eye. Say Grüß Gott when you walk into a small shop, and use titles like Herr Doktor if someone has one.",
@@ -45,13 +107,34 @@
   },
   {
     "code": "BY",
-    "langs": ["ru", "be"],
+    "langs": [
+      "ru",
+      "be"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Вітаю", "r": "Vitayu", "p": "vee-TAH-yoo", "means": "Hello in Belarusian, literally 'I greet you'. Warm and a little formal.", "lang": "be"},
-      {"t": "Шчыра дзякую", "r": "Shchyra dzyakuyu", "p": "SHCHIH-rah DZYAH-koo-yoo", "means": "A heartfelt thank you in Belarusian, stronger than a plain dzyakuy.", "lang": "be"},
-      {"t": "Смачна есці", "r": "Smachna yestsi", "p": "SMAHCH-nah YES-tsee", "means": "Enjoy your meal, in Belarusian. Said as people sit down to eat.", "lang": "be"}
+      {
+        "t": "Вітаю",
+        "r": "Vitayu",
+        "p": "vee-TAH-yoo",
+        "means": "Hello in Belarusian, literally 'I greet you'. Warm and a little formal.",
+        "lang": "be"
+      },
+      {
+        "t": "Шчыра дзякую",
+        "r": "Shchyra dzyakuyu",
+        "p": "SHCHIH-rah DZYAH-koo-yoo",
+        "means": "A heartfelt thank you in Belarusian, stronger than a plain dzyakuy.",
+        "lang": "be"
+      },
+      {
+        "t": "Смачна есці",
+        "r": "Smachna yestsi",
+        "p": "SMAHCH-nah YES-tsee",
+        "means": "Enjoy your meal, in Belarusian. Said as people sit down to eat.",
+        "lang": "be"
+      }
     ],
     "gesture": "handshake",
     "tip": "Men shake hands every time they meet, but never across a doorway: that is bad luck. With a woman, wait for her to offer her hand first.",
@@ -60,13 +143,35 @@
   },
   {
     "code": "BE",
-    "langs": ["nl", "fr", "de"],
+    "langs": [
+      "nl",
+      "fr",
+      "de"
+    ],
     "voice": "nl-BE",
     "hello": null,
     "local": [
-      {"t": "Goeiendag", "r": null, "p": "khoo-yun-DAKH", "means": "Good day, the Flemish way. Works on anyone until evening.", "lang": "nl"},
-      {"t": "Salut", "r": null, "p": "sah-LEW", "means": "Casual hi and bye in French-speaking Belgium. Flemings borrow it for goodbye.", "lang": "fr"},
-      {"t": "Schol", "r": null, "p": "SKHOL", "means": "Cheers in Flanders, heard more there than the Dutch proost. Santé works all over Belgium.", "lang": "nl"}
+      {
+        "t": "Goeiendag",
+        "r": null,
+        "p": "khoo-yun-DAKH",
+        "means": "Good day, the Flemish way. Works on anyone until evening.",
+        "lang": "nl"
+      },
+      {
+        "t": "Salut",
+        "r": null,
+        "p": "sah-LEW",
+        "means": "Casual hi and bye in French-speaking Belgium. Flemings borrow it for goodbye.",
+        "lang": "fr"
+      },
+      {
+        "t": "Schol",
+        "r": null,
+        "p": "SKHOL",
+        "means": "Cheers in Flanders, heard more there than the Dutch proost. Santé works all over Belgium.",
+        "lang": "nl"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands with strangers. Friends give one cheek kiss, not two like in France. Use Dutch in Flanders and French in Wallonia; Brussels is both.",
@@ -75,13 +180,35 @@
   },
   {
     "code": "BA",
-    "langs": ["bs", "sr", "hr"],
+    "langs": [
+      "bs",
+      "sr",
+      "hr"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Merhaba", "r": null, "p": "MEHR-hah-bah", "means": "Hello from Ottoman times. Still heard among Bosniaks, mostly older people in Sarajevo.", "lang": "bs"},
-      {"t": "Đe si?", "r": null, "p": "JEH see", "means": "Literally 'where are you?'. Sarajevo's 'hey, how's it going?' between friends.", "lang": "bs"},
-      {"t": "Bujrum", "r": null, "p": "BOOY-room", "means": "'Come in, help yourself.' What a host or shopkeeper says to welcome you.", "lang": "bs"}
+      {
+        "t": "Merhaba",
+        "r": null,
+        "p": "MEHR-hah-bah",
+        "means": "Hello from Ottoman times. Still heard among Bosniaks, mostly older people in Sarajevo.",
+        "lang": "bs"
+      },
+      {
+        "t": "Đe si?",
+        "r": null,
+        "p": "JEH see",
+        "means": "Literally 'where are you?'. Sarajevo's 'hey, how's it going?' between friends.",
+        "lang": "bs"
+      },
+      {
+        "t": "Bujrum",
+        "r": null,
+        "p": "BOOY-room",
+        "means": "'Come in, help yourself.' What a host or shopkeeper says to welcome you.",
+        "lang": "bs"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands firmly with eye contact. Dobar dan is neutral and works with everyone; Selam or Bog signal religion, so let your host go first.",
@@ -90,13 +217,33 @@
   },
   {
     "code": "BG",
-    "langs": ["bg"],
+    "langs": [
+      "bg"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Здрасти", "r": "Zdrasti", "p": "ZDRAHS-tee", "means": "Casual hi, what most people really say day to day.", "lang": "bg"},
-      {"t": "Мерси", "r": "Mersi", "p": "mehr-SEE", "means": "Everyday thanks, borrowed from French and much easier than blagodarya.", "lang": "bg"},
-      {"t": "Чао", "r": "Chao", "p": "CHOW", "means": "Casual bye among friends, borrowed from Italian.", "lang": "bg"}
+      {
+        "t": "Здрасти",
+        "r": "Zdrasti",
+        "p": "ZDRAHS-tee",
+        "means": "Casual hi, what most people really say day to day.",
+        "lang": "bg"
+      },
+      {
+        "t": "Мерси",
+        "r": "Mersi",
+        "p": "mehr-SEE",
+        "means": "Everyday thanks, borrowed from French and much easier than blagodarya.",
+        "lang": "bg"
+      },
+      {
+        "t": "Чао",
+        "r": "Chao",
+        "p": "CHOW",
+        "means": "Casual bye among friends, borrowed from Italian.",
+        "lang": "bg"
+      }
     ],
     "gesture": "handshake",
     "tip": "Bulgarians shake the head for yes and nod for no, so listen for da and ne. A firm handshake and eye contact are right for a first meeting.",
@@ -105,13 +252,33 @@
   },
   {
     "code": "HR",
-    "langs": ["hr"],
+    "langs": [
+      "hr"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Bog", "r": null, "p": "BOHG", "means": "Casual hi and bye on the coast. Same word as Zagreb's Bok, just said with a g.", "lang": "hr"},
-      {"t": "Kaj ima?", "r": null, "p": "kai EE-mah", "means": "'What's up?' in Zagreb, where 'what' is kaj. Elsewhere it is Što ima? or Šta ima?", "lang": "hr"},
-      {"t": "Adio", "r": null, "p": "AH-dee-oh", "means": "Goodbye on the Dalmatian coast and islands, a leftover from Venetian days.", "lang": "hr"}
+      {
+        "t": "Bog",
+        "r": null,
+        "p": "BOHG",
+        "means": "Casual hi and bye on the coast. Same word as Zagreb's Bok, just said with a g.",
+        "lang": "hr"
+      },
+      {
+        "t": "Kaj ima?",
+        "r": null,
+        "p": "kai EE-mah",
+        "means": "'What's up?' in Zagreb, where 'what' is kaj. Elsewhere it is Što ima? or Šta ima?",
+        "lang": "hr"
+      },
+      {
+        "t": "Adio",
+        "r": null,
+        "p": "AH-dee-oh",
+        "means": "Goodbye on the Dalmatian coast and islands, a leftover from Venetian days.",
+        "lang": "hr"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Dobar dan to strangers and when you walk into a shop; keep Bok for people you know. Firm handshake with eye contact, two cheek kisses between friends.",
@@ -120,13 +287,33 @@
   },
   {
     "code": "CZ",
-    "langs": ["cs"],
+    "langs": [
+      "cs"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Čau", "r": null, "p": "CHOW", "means": "Casual hi and bye among friends, from the Italian ciao.", "lang": "cs"},
-      {"t": "Nazdar", "r": null, "p": "NAHZ-dar", "means": "Hearty, slightly old-school hello between friends. Often cut to Zdar.", "lang": "cs"},
-      {"t": "Díky", "r": null, "p": "DYEE-kee", "means": "Casual thanks, lighter than the formal děkuji.", "lang": "cs"}
+      {
+        "t": "Čau",
+        "r": null,
+        "p": "CHOW",
+        "means": "Casual hi and bye among friends, from the Italian ciao.",
+        "lang": "cs"
+      },
+      {
+        "t": "Nazdar",
+        "r": null,
+        "p": "NAHZ-dar",
+        "means": "Hearty, slightly old-school hello between friends. Often cut to Zdar.",
+        "lang": "cs"
+      },
+      {
+        "t": "Díky",
+        "r": null,
+        "p": "DYEE-kee",
+        "means": "Casual thanks, lighter than the formal děkuji.",
+        "lang": "cs"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Dobrý den when you enter a shop, lift or waiting room, and Na shledanou as you leave. Ahoj is for friends. Hold eye contact when you clink glasses.",
@@ -135,13 +322,34 @@
   },
   {
     "code": "DK",
-    "langs": ["da"],
+    "langs": [
+      "da",
+      "kl"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Davs", "r": null, "p": "DOWS", "means": "Jovial, folksy hello, clipped from goddag. Rhymes with house.", "lang": "da"},
-      {"t": "Mojn", "r": null, "p": "MOYN", "means": "Hello and goodbye in South Jutland, near the German border.", "lang": "da"},
-      {"t": "Tak for mad", "r": null, "p": "tak for MATH", "means": "'Thanks for the food'. Say it to your host after a meal. The d is soft, like th.", "lang": "da"}
+      {
+        "t": "Davs",
+        "r": null,
+        "p": "DOWS",
+        "means": "Jovial, folksy hello, clipped from goddag. Rhymes with house.",
+        "lang": "da"
+      },
+      {
+        "t": "Mojn",
+        "r": null,
+        "p": "MOYN",
+        "means": "Hello and goodbye in South Jutland, near the German border.",
+        "lang": "da"
+      },
+      {
+        "t": "Tak for mad",
+        "r": null,
+        "p": "tak for MATH",
+        "means": "'Thanks for the food'. Say it to your host after a meal. The d is soft, like th.",
+        "lang": "da"
+      }
     ],
     "gesture": "handshake",
     "tip": "A quick, firm handshake and first names for everyone, even the boss. No cheek kisses. When you toast, hold eye contact as you say skål.",
@@ -150,13 +358,33 @@
   },
   {
     "code": "EE",
-    "langs": ["et"],
+    "langs": [
+      "et"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Tervist", "r": null, "p": "TEHR-vist", "means": "Hello, literally 'health'. A touch heartier than Tere.", "lang": "et"},
-      {"t": "Tšau", "r": null, "p": "CHOW", "means": "Casual hi and bye among friends, from the Italian ciao.", "lang": "et"},
-      {"t": "Head isu", "r": null, "p": "HEH-ahd EE-soo", "means": "Enjoy your meal. Said to anyone who is eating or about to.", "lang": "et"}
+      {
+        "t": "Tervist",
+        "r": null,
+        "p": "TEHR-vist",
+        "means": "Hello, literally 'health'. A touch heartier than Tere.",
+        "lang": "et"
+      },
+      {
+        "t": "Tšau",
+        "r": null,
+        "p": "CHOW",
+        "means": "Casual hi and bye among friends, from the Italian ciao.",
+        "lang": "et"
+      },
+      {
+        "t": "Head isu",
+        "r": null,
+        "p": "HEH-ahd EE-soo",
+        "means": "Enjoy your meal. Said to anyone who is eating or about to.",
+        "lang": "et"
+      }
     ],
     "gesture": "handshake",
     "tip": "A short, firm handshake with eye contact and a plain Tere. No hugs or cheek kisses with strangers, and a pause in conversation is normal, not rude.",
@@ -165,13 +393,34 @@
   },
   {
     "code": "FI",
-    "langs": ["fi", "sv"],
+    "langs": [
+      "fi",
+      "sv"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Moi", "r": null, "p": "MOY", "means": "The casual hi you hear everywhere. Said twice, moi moi, it means bye.", "lang": "fi"},
-      {"t": "Terve", "r": null, "p": "TEHR-veh", "means": "Friendly hello, literally 'healthy'. Fine with anyone, any time of day.", "lang": "fi"},
-      {"t": "Moro", "r": null, "p": "MOH-roh", "means": "Hi in Tampere, the city's trademark greeting. Understood all over Finland.", "lang": "fi"}
+      {
+        "t": "Moi",
+        "r": null,
+        "p": "MOY",
+        "means": "The casual hi you hear everywhere. Said twice, moi moi, it means bye.",
+        "lang": "fi"
+      },
+      {
+        "t": "Terve",
+        "r": null,
+        "p": "TEHR-veh",
+        "means": "Friendly hello, literally 'healthy'. Fine with anyone, any time of day.",
+        "lang": "fi"
+      },
+      {
+        "t": "Moro",
+        "r": null,
+        "p": "MOH-roh",
+        "means": "Hi in Tampere, the city's trademark greeting. Understood all over Finland.",
+        "lang": "fi"
+      }
     ],
     "gesture": "handshake",
     "tip": "A short, firm handshake with eye contact, then straight to first names. Skip the hugs and cheek kisses, and don't rush to fill a pause in conversation.",

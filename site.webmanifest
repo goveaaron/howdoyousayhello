@@ -1,7 +1,7 @@
 {
   "name": "How Do You Say Hello?",
   "short_name": "Say Hello",
-  "description": "Learn how to say hello, thank you, order coffee, and speak the basics in all 197 countries.",
+  "description": "Learn how to say hello, thank you, order coffee, and speak the basics in 198 countries and territories.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f35800",
