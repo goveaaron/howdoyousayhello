@@ -1,89 +1,89 @@
 {
- "id": "ak",
- "name": "Twi (Akan)",
- "endonym": "Twi",
- "endonym_roman": null,
- "bcp47": "ak-GH",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Kwa",
- "speakers": "about 20 million",
- "confidence": "medium",
- "note": "Greetings follow the clock, and each has its own reply. Akwaaba, welcome, is the word you will hear first.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Maakye",
-   "r": null,
-   "p": "mah-CHEH",
-   "n": "Morning. Afternoon: Maaha. Evening: Maadwo. A visitor is met with Akwaaba."
-  },
-  "good_morning": {
-   "t": "Maakye",
-   "r": null,
-   "p": "mah-CHEH",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Wo ho te sɛn?",
-   "r": null,
-   "p": "woh hoh teh SEN",
-   "n": "Answer: Me ho yɛ."
-  },
-  "my_name_is": {
-   "t": "Me din de ...",
-   "r": null,
-   "p": "meh DIN deh ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Nante yie",
-   "r": null,
-   "p": "NAHN-teh yee-eh",
-   "n": "'Walk well', to someone leaving."
-  },
-  "please": {
-   "t": "Mepa wo kyɛw",
-   "r": null,
-   "p": "meh-PAH woh CHEW",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Medaase",
-   "r": null,
-   "p": "meh-DAH-seh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Kafra",
-   "r": null,
-   "p": "KAH-frah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ɛyɛ sɛn?",
-   "r": null,
-   "p": "eh-yeh SEN",
-   "n": null
-  },
-  "delicious": {
-   "t": "Ɛyɛ dɛ!",
-   "r": null,
-   "p": "eh-yeh DEH",
-   "n": null
-  },
-  "yes": {
-   "t": "Aane",
-   "r": null,
-   "p": "AH-neh",
-   "n": null
-  },
-  "no": {
-   "t": "Daabi",
-   "r": null,
-   "p": "DAH-bee",
-   "n": null
+  "id": "ak",
+  "name": "Twi (Akan)",
+  "endonym": "Twi",
+  "endonym_roman": null,
+  "bcp47": "ak-GH",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Kwa",
+  "speakers": "about 20 million",
+  "confidence": "medium",
+  "note": "Greetings follow the clock, and each has its own reply. Akwaaba, welcome, is the word you will hear first.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Maakye",
+      "r": null,
+      "p": "mah-CHEH",
+      "n": "Morning. Afternoon: Maaha. Evening: Maadwo. A visitor is met with Akwaaba."
+    },
+    "good_morning": {
+      "t": "Maakye",
+      "r": null,
+      "p": "mah-CHEH",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Wo ho te sɛn?",
+      "r": null,
+      "p": "woh hoh teh SEN",
+      "n": "Answer: Me ho yɛ."
+    },
+    "my_name_is": {
+      "t": "Me din de ...",
+      "r": null,
+      "p": "meh DIN deh ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Nante yie",
+      "r": null,
+      "p": "nahn-teh YEE-eh",
+      "n": "'Walk well', to someone leaving."
+    },
+    "please": {
+      "t": "Mepa wo kyɛw",
+      "r": null,
+      "p": "meh-PAH woh CHEH-oo",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Medaase",
+      "r": null,
+      "p": "meh-DAH-seh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Kafra",
+      "r": null,
+      "p": "KAH-frah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ɛyɛ sɛn?",
+      "r": null,
+      "p": "eh-yeh SEN",
+      "n": null
+    },
+    "delicious": {
+      "t": "Ɛyɛ dɛ!",
+      "r": null,
+      "p": "eh-yeh DEH",
+      "n": null
+    },
+    "yes": {
+      "t": "Aane",
+      "r": null,
+      "p": "AH-neh",
+      "n": null
+    },
+    "no": {
+      "t": "Daabi",
+      "r": null,
+      "p": "DAH-bee",
+      "n": null
+    }
   }
- }
 }

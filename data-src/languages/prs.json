@@ -1,119 +1,119 @@
 {
- "id": "prs",
- "name": "Dari (Afghan Persian)",
- "endonym": "دری",
- "endonym_roman": "Dari",
- "bcp47": "fa-AF",
- "script": "Arabic (Persian)",
- "dir": "rtl",
- "family": "Indo-European, Iranian",
- "speakers": "about 35 million",
- "confidence": "medium",
- "note": "The Persian of Afghanistan, and the language people from different regions share.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "سلام",
-   "r": "Salām",
-   "p": "sah-LAHM",
-   "n": null
-  },
-  "good_morning": {
-   "t": "صبح بخیر",
-   "r": "Sobh bakhayr",
-   "p": "SOHB bah-KHAIR",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "چطور هستید؟",
-   "r": "Chetor hasted?",
-   "p": "cheh-TOR hahs-TEHD",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "نام من ... است",
-   "r": "Nām-e man ... ast",
-   "p": "NAH-meh mahn ... ahst",
-   "n": null
-  },
-  "goodbye": {
-   "t": "خدا حافظ",
-   "r": "Khodā hāfez",
-   "p": "khoh-DAH hah-FEZ",
-   "n": "'May God protect you.'"
-  },
-  "please": {
-   "t": "لطفاً",
-   "r": "Lotfan",
-   "p": "loht-FAHN",
-   "n": null
-  },
-  "thank_you": {
-   "t": "تشکر",
-   "r": "Tashakor",
-   "p": "tah-shah-KOR",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "ببخشید",
-   "r": "Bebakhshed",
-   "p": "beh-bahkh-SHEHD",
-   "n": null
-  },
-  "sorry": {
-   "t": "ببخشید",
-   "r": "Bebakhshed",
-   "p": "beh-bahkh-SHEHD",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "یک قهوه لطفاً",
-   "r": "Yak qahwa lotfan",
-   "p": "yak kah-WAH loht-FAHN",
-   "n": null
-  },
-  "how_much": {
-   "t": "قیمتش چند است؟",
-   "r": "Qimatesh chand ast?",
-   "p": "kee-mah-TESH chahnd ahst",
-   "n": null
-  },
-  "delicious": {
-   "t": "خوشمزه است!",
-   "r": "Khoshmaza ast!",
-   "p": "khosh-mah-ZAH ahst",
-   "n": null
-  },
-  "yes": {
-   "t": "بلی",
-   "r": "Bale",
-   "p": "bah-LEH",
-   "n": null
-  },
-  "no": {
-   "t": "نه",
-   "r": "Na",
-   "p": "NAH",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "نمی‌فهمم",
-   "r": "Namefahmam",
-   "p": "nah-meh-FAH-mahm",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "تشناب کجاست؟",
-   "r": "Tashnāb kojāst?",
-   "p": "tash-NAHB koh-JAHST",
-   "n": null
-  },
-  "help": {
-   "t": "کمک!",
-   "r": "Komak!",
-   "p": "koh-MAK",
-   "n": null
+  "id": "prs",
+  "name": "Dari (Afghan Persian)",
+  "endonym": "دری",
+  "endonym_roman": "Dari",
+  "bcp47": "fa-AF",
+  "script": "Arabic (Persian)",
+  "dir": "rtl",
+  "family": "Indo-European, Iranian",
+  "speakers": "about 35 million",
+  "confidence": "medium",
+  "note": "The Persian of Afghanistan, and the language people from different regions share.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "سلام",
+      "r": "Salām",
+      "p": "sah-LAHM",
+      "n": null
+    },
+    "good_morning": {
+      "t": "صبح بخیر",
+      "r": "Sobh bakhayr",
+      "p": "SOHB bah-KHAIR",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "چطور هستید؟",
+      "r": "Chetor hasted?",
+      "p": "cheh-TOR hahs-TAYD",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "نام من ... است",
+      "r": "Nām-e man ... ast",
+      "p": "NAH-meh mahn ... ost",
+      "n": null
+    },
+    "goodbye": {
+      "t": "خدا حافظ",
+      "r": "Khodā hāfez",
+      "p": "khoh-DAH hah-FEZ",
+      "n": "'May God protect you.'"
+    },
+    "please": {
+      "t": "لطفاً",
+      "r": "Lotfan",
+      "p": "loht-FAHN",
+      "n": null
+    },
+    "thank_you": {
+      "t": "تشکر",
+      "r": "Tashakor",
+      "p": "tah-shah-KOR",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "ببخشید",
+      "r": "Bebakhshed",
+      "p": "beh-bahkh-SHAYD",
+      "n": null
+    },
+    "sorry": {
+      "t": "ببخشید",
+      "r": "Bebakhshed",
+      "p": "beh-bahkh-SHAYD",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "یک قهوه لطفاً",
+      "r": "Yak qahwa lotfan",
+      "p": "yak kah-WAH loht-FAHN",
+      "n": null
+    },
+    "how_much": {
+      "t": "قیمتش چند است؟",
+      "r": "Qimatesh chand ast?",
+      "p": "kee-mah-TESH chahnd ost",
+      "n": null
+    },
+    "delicious": {
+      "t": "خوشمزه است!",
+      "r": "Khoshmaza ast!",
+      "p": "khosh-mah-ZAH ost",
+      "n": null
+    },
+    "yes": {
+      "t": "بلی",
+      "r": "Bale",
+      "p": "bah-LEH",
+      "n": null
+    },
+    "no": {
+      "t": "نه",
+      "r": "Na",
+      "p": "NAH",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "نمی‌فهمم",
+      "r": "Namefahmam",
+      "p": "nah-meh-FAH-mahm",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "تشناب کجاست؟",
+      "r": "Tashnāb kojāst?",
+      "p": "tash-NAHB koh-JAHST",
+      "n": null
+    },
+    "help": {
+      "t": "کمک!",
+      "r": "Komak!",
+      "p": "koh-MAK",
+      "n": null
+    }
   }
- }
 }

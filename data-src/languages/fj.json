@@ -1,71 +1,71 @@
 {
- "id": "fj",
- "name": "Fijian",
- "endonym": "Vosa Vakaviti",
- "endonym_roman": null,
- "bcp47": "fj-FJ",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Oceanic",
- "speakers": "about 650,000",
- "confidence": "medium",
- "note": "Spelling surprises: b is mb, d is nd, c is th, g is ng and q is ngg. So Bula starts with a hum.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Bula",
-   "r": null,
-   "p": "MBOO-lah",
-   "n": "'Life.' Fuller: Bula vinaka."
-  },
-  "good_morning": {
-   "t": "Yadra",
-   "r": null,
-   "p": "YAHN-drah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Vakacava tiko?",
-   "r": null,
-   "p": "vah-kah-THAH-vah TEE-koh",
-   "n": "Answer: Bulabula vinaka."
-  },
-  "goodbye": {
-   "t": "Moce",
-   "r": null,
-   "p": "MOH-theh",
-   "n": "Also 'good night'."
-  },
-  "please": {
-   "t": "Kerekere",
-   "r": null,
-   "p": "keh-reh-KEH-reh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Vinaka",
-   "r": null,
-   "p": "vee-NAH-kah",
-   "n": "Stronger: Vinaka vakalevu."
-  },
-  "excuse_me": {
-   "t": "Tulou",
-   "r": null,
-   "p": "too-LOH",
-   "n": null
-  },
-  "yes": {
-   "t": "Io",
-   "r": null,
-   "p": "EE-oh",
-   "n": null
-  },
-  "no": {
-   "t": "Sega",
-   "r": null,
-   "p": "SENG-ah",
-   "n": null
+  "id": "fj",
+  "name": "Fijian",
+  "endonym": "Vosa Vakaviti",
+  "endonym_roman": null,
+  "bcp47": "fj-FJ",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Oceanic",
+  "speakers": "about 650,000",
+  "confidence": "medium",
+  "note": "Spelling surprises: b is mb, d is nd, c is th (like 'this'), g is ng and q is ngg. So Bula starts with a hum.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Bula",
+      "r": null,
+      "p": "MBOO-lah",
+      "n": "'Life.' Fuller: Bula vinaka."
+    },
+    "good_morning": {
+      "t": "Yadra",
+      "r": null,
+      "p": "YAHN-drah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Vakacava tiko?",
+      "r": null,
+      "p": "vah-kah-THAH-vah TEE-koh",
+      "n": "The 'th' is voiced, like in 'this'. Answer: Bulabula vinaka."
+    },
+    "goodbye": {
+      "t": "Moce",
+      "r": null,
+      "p": "MOH-theh",
+      "n": "Also 'good night'."
+    },
+    "please": {
+      "t": "Kerekere",
+      "r": null,
+      "p": "keh-reh-KEH-reh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Vinaka",
+      "r": null,
+      "p": "vee-NAH-kah",
+      "n": "Stronger: Vinaka vakalevu."
+    },
+    "excuse_me": {
+      "t": "Tulou",
+      "r": null,
+      "p": "too-LOW",
+      "n": null
+    },
+    "yes": {
+      "t": "Io",
+      "r": null,
+      "p": "EE-oh",
+      "n": null
+    },
+    "no": {
+      "t": "Sega",
+      "r": null,
+      "p": "SENG-ah",
+      "n": null
+    }
   }
- }
 }

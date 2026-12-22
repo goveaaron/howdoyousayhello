@@ -1,155 +1,155 @@
 {
- "id": "ja",
- "name": "Japanese",
- "endonym": "日本語",
- "endonym_roman": "Nihongo",
- "bcp47": "ja-JP",
- "script": "Kanji and kana",
- "dir": "ltr",
- "family": "Japonic",
- "speakers": "about 125 million",
- "confidence": "high",
- "note": "Politeness is built into the grammar. Sumimasen before almost any request and you are fine.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "こんにちは",
-   "r": "Konnichiwa",
-   "p": "kohn-NEE-chee-wah",
-   "n": "Daytime hello. Morning: ohayō gozaimasu. Evening: konbanwa."
-  },
-  "good_morning": {
-   "t": "おはようございます",
-   "r": "Ohayō gozaimasu",
-   "p": "oh-hah-YOH goh-zai-mahss",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "お元気ですか",
-   "r": "O-genki desu ka",
-   "p": "oh-GEN-kee dess kah",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "... です",
-   "r": "... desu",
-   "p": "... dess",
-   "n": "Just your name, then desu."
-  },
-  "nice_to_meet_you": {
-   "t": "はじめまして",
-   "r": "Hajimemashite",
-   "p": "hah-jee-meh-MAHSH-teh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "さようなら",
-   "r": "Sayōnara",
-   "p": "sah-YOH-nah-rah",
-   "n": "Quite final. Day to day: じゃあね (jā ne)."
-  },
-  "please": {
-   "t": "お願いします",
-   "r": "Onegai shimasu",
-   "p": "oh-neh-GAI shee-mahss",
-   "n": null
-  },
-  "thank_you": {
-   "t": "ありがとうございます",
-   "r": "Arigatō gozaimasu",
-   "p": "ah-ree-GAH-toh goh-zai-mahss",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "どういたしまして",
-   "r": "Dō itashimashite",
-   "p": "DOH ee-tah-shee-MAHSH-teh",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "すみません",
-   "r": "Sumimasen",
-   "p": "soo-mee-mah-SEN",
-   "n": "Excuse me, sorry and thank you, all in one."
-  },
-  "sorry": {
-   "t": "ごめんなさい",
-   "r": "Gomen nasai",
-   "p": "goh-MEN nah-sai",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "これをください",
-   "r": "Kore o kudasai",
-   "p": "koh-reh oh koo-dah-SAI",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "コーヒーをひとつお願いします",
-   "r": "Kōhī o hitotsu onegai shimasu",
-   "p": "KOH-hee oh hee-TOH-tsoo oh-neh-GAI shee-mahss",
-   "n": null
-  },
-  "the_bill": {
-   "t": "お会計お願いします",
-   "r": "O-kaikei onegai shimasu",
-   "p": "oh-KAI-kay oh-neh-GAI shee-mahss",
-   "n": null
-  },
-  "how_much": {
-   "t": "いくらですか",
-   "r": "Ikura desu ka",
-   "p": "EE-koo-rah dess kah",
-   "n": null
-  },
-  "delicious": {
-   "t": "おいしい",
-   "r": "Oishii!",
-   "p": "oy-SHEE",
-   "n": null
-  },
-  "cheers": {
-   "t": "乾杯",
-   "r": "Kanpai!",
-   "p": "kahn-PAI",
-   "n": null
-  },
-  "yes": {
-   "t": "はい",
-   "r": "Hai",
-   "p": "HAI",
-   "n": null
-  },
-  "no": {
-   "t": "いいえ",
-   "r": "Iie",
-   "p": "EE-eh",
-   "n": null
-  },
-  "speak_english": {
-   "t": "英語を話せますか",
-   "r": "Eigo o hanasemasu ka",
-   "p": "AY-goh oh hah-nah-seh-MAHSS kah",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "わかりません",
-   "r": "Wakarimasen",
-   "p": "wah-kah-ree-mah-SEN",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "トイレはどこですか",
-   "r": "Toire wa doko desu ka",
-   "p": "TOY-reh wah DOH-koh dess kah",
-   "n": null
-  },
-  "help": {
-   "t": "助けて",
-   "r": "Tasukete!",
-   "p": "tahss-KEH-teh",
-   "n": null
+  "id": "ja",
+  "name": "Japanese",
+  "endonym": "日本語",
+  "endonym_roman": "Nihongo",
+  "bcp47": "ja-JP",
+  "script": "Kanji and kana",
+  "dir": "ltr",
+  "family": "Japonic",
+  "speakers": "about 125 million",
+  "confidence": "high",
+  "note": "Politeness is built into the grammar. Sumimasen before almost any request and you are fine.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "こんにちは",
+      "r": "Konnichiwa",
+      "p": "kohn-NEE-chee-wah",
+      "n": "Daytime hello. Morning: ohayō gozaimasu. Evening: konbanwa."
+    },
+    "good_morning": {
+      "t": "おはようございます",
+      "r": "Ohayō gozaimasu",
+      "p": "oh-hah-YOH goh-zai-mahss",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "お元気ですか",
+      "r": "O-genki desu ka",
+      "p": "oh-GEN-kee dess kah",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "... です",
+      "r": "... desu",
+      "p": "... dess",
+      "n": "Just your name, then desu."
+    },
+    "nice_to_meet_you": {
+      "t": "はじめまして",
+      "r": "Hajimemashite",
+      "p": "hah-jee-meh-MAHSH-teh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "さようなら",
+      "r": "Sayōnara",
+      "p": "sah-YOH-nah-rah",
+      "n": "Quite final. Day to day: じゃあね (jā ne)."
+    },
+    "please": {
+      "t": "お願いします",
+      "r": "Onegai shimasu",
+      "p": "oh-neh-GAI shee-mahss",
+      "n": null
+    },
+    "thank_you": {
+      "t": "ありがとうございます",
+      "r": "Arigatō gozaimasu",
+      "p": "ah-ree-GAH-toh goh-zai-mahss",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "どういたしまして",
+      "r": "Dō itashimashite",
+      "p": "DOH ee-tah-shee-MAHSH-teh",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "すみません",
+      "r": "Sumimasen",
+      "p": "soo-mee-mah-SEN",
+      "n": "Excuse me, sorry and thank you, all in one."
+    },
+    "sorry": {
+      "t": "ごめんなさい",
+      "r": "Gomen nasai",
+      "p": "goh-MEN nah-sai",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "これをください",
+      "r": "Kore o kudasai",
+      "p": "koh-reh oh koo-dah-SAI",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "コーヒーをひとつお願いします",
+      "r": "Kōhī o hitotsu onegai shimasu",
+      "p": "KOH-hee oh hee-TOH-tsoo oh-neh-GAI shee-mahss",
+      "n": null
+    },
+    "the_bill": {
+      "t": "お会計お願いします",
+      "r": "O-kaikei onegai shimasu",
+      "p": "oh-KAI-kay oh-neh-GAI shee-mahss",
+      "n": null
+    },
+    "how_much": {
+      "t": "いくらですか",
+      "r": "Ikura desu ka",
+      "p": "EE-koo-rah dess kah",
+      "n": null
+    },
+    "delicious": {
+      "t": "おいしい",
+      "r": "Oishii!",
+      "p": "oy-SHEE",
+      "n": null
+    },
+    "cheers": {
+      "t": "乾杯",
+      "r": "Kanpai!",
+      "p": "kahn-PAI",
+      "n": null
+    },
+    "yes": {
+      "t": "はい",
+      "r": "Hai",
+      "p": "HAI",
+      "n": null
+    },
+    "no": {
+      "t": "いいえ",
+      "r": "Iie",
+      "p": "EE-eh",
+      "n": null
+    },
+    "speak_english": {
+      "t": "英語を話せますか",
+      "r": "Eigo o hanasemasu ka",
+      "p": "AY-goh oh hah-nah-seh-MAHSS kah",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "わかりません",
+      "r": "Wakarimasen",
+      "p": "wah-kah-ree-mah-SEN",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "トイレはどこですか",
+      "r": "Toire wa doko desu ka",
+      "p": "TOY-reh wah DOH-koh dess kah",
+      "n": null
+    },
+    "help": {
+      "t": "助けて",
+      "r": "Tasukete!",
+      "p": "tahss-KEH-teh",
+      "n": null
+    }
   }
- }
 }

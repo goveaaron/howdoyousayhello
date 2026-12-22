@@ -1,101 +1,101 @@
 {
- "id": "sn",
- "name": "Shona",
- "endonym": "chiShona",
- "endonym_roman": null,
- "bcp47": "sn-ZW",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 15 million",
- "confidence": "medium",
- "note": "Greetings change with the time of day, and a soft hand clap goes with thank you.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Mhoro",
-   "r": null,
-   "p": "MOH-roh",
-   "n": "To several people or an elder: Mhoroi."
-  },
-  "good_morning": {
-   "t": "Mangwanani",
-   "r": null,
-   "p": "mahn-gwah-NAH-nee",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Makadii?",
-   "r": null,
-   "p": "mah-kah-DEE",
-   "n": "Answer: Ndiripo, I am here."
-  },
-  "my_name_is": {
-   "t": "Zita rangu ndi ...",
-   "r": null,
-   "p": "ZEE-tah RAHN-goo n-dee ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Chisarai",
-   "r": null,
-   "p": "chee-sah-RAI",
-   "n": "Said by the one leaving. Reply: Fambai zvakanaka."
-  },
-  "please": {
-   "t": "Ndapota",
-   "r": null,
-   "p": "n-dah-POH-tah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Ndatenda",
-   "r": null,
-   "p": "n-dah-TEN-dah",
-   "n": "Also Maita basa."
-  },
-  "excuse_me": {
-   "t": "Pamusoroi",
-   "r": null,
-   "p": "pah-moo-soh-ROY",
-   "n": null
-  },
-  "sorry": {
-   "t": "Ndine urombo",
-   "r": null,
-   "p": "n-DEE-neh oo-ROHM-boh",
-   "n": null
-  },
-  "how_much": {
-   "t": "Imarii?",
-   "r": null,
-   "p": "ee-mah-REE",
-   "n": null
-  },
-  "delicious": {
-   "t": "Zvinonaka!",
-   "r": null,
-   "p": "zvee-noh-NAH-kah",
-   "n": null
-  },
-  "yes": {
-   "t": "Hongu",
-   "r": null,
-   "p": "HOHN-goo",
-   "n": null
-  },
-  "no": {
-   "t": "Kwete",
-   "r": null,
-   "p": "KWEH-teh",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Handinzwisisi",
-   "r": null,
-   "p": "hahn-dee-nzwee-SEE-see",
-   "n": null
+  "id": "sn",
+  "name": "Shona",
+  "endonym": "chiShona",
+  "endonym_roman": null,
+  "bcp47": "sn-ZW",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 15 million",
+  "confidence": "medium",
+  "note": "Greetings change with the time of day, and a soft hand clap goes with thank you.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Mhoro",
+      "r": null,
+      "p": "MOH-roh",
+      "n": "To several people or an elder: Mhoroi."
+    },
+    "good_morning": {
+      "t": "Mangwanani",
+      "r": null,
+      "p": "mahn-gwah-NAH-nee",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Makadii?",
+      "r": null,
+      "p": "mah-kah-DEE",
+      "n": "Answer: Ndiripo, I am here."
+    },
+    "my_name_is": {
+      "t": "Zita rangu ndi ...",
+      "r": null,
+      "p": "ZEE-tah RAHN-goo n-dee ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Chisarai",
+      "r": null,
+      "p": "chee-sah-RAI",
+      "n": "Said by the one leaving. Reply: Fambai zvakanaka."
+    },
+    "please": {
+      "t": "Ndapota",
+      "r": null,
+      "p": "n-dah-POH-tah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Ndatenda",
+      "r": null,
+      "p": "n-dah-TEN-dah",
+      "n": "Also Maita basa."
+    },
+    "excuse_me": {
+      "t": "Pamusoroi",
+      "r": null,
+      "p": "pah-moo-soh-ROY",
+      "n": null
+    },
+    "sorry": {
+      "t": "Ndine urombo",
+      "r": null,
+      "p": "n-DEE-neh oo-ROHM-boh",
+      "n": null
+    },
+    "how_much": {
+      "t": "Imarii?",
+      "r": null,
+      "p": "ee-mah-REE",
+      "n": null
+    },
+    "delicious": {
+      "t": "Zvinonaka!",
+      "r": null,
+      "p": "zvee-noh-NAH-kah",
+      "n": null
+    },
+    "yes": {
+      "t": "Hongu",
+      "r": null,
+      "p": "HOHN-goo",
+      "n": null
+    },
+    "no": {
+      "t": "Kwete",
+      "r": null,
+      "p": "KWEH-teh",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Handinzwisisi",
+      "r": null,
+      "p": "hahn-dee-nzwee-SEE-see",
+      "n": null
+    }
   }
- }
 }

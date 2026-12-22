@@ -1,53 +1,53 @@
 {
- "id": "tvl",
- "name": "Tuvaluan",
- "endonym": "Te Gana Tuvalu",
- "endonym_roman": null,
- "bcp47": "tvl-TV",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Polynesian",
- "speakers": "about 13,000",
- "confidence": "medium",
- "note": "A small Polynesian language close to Samoan. G is said ng.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Tālofa",
-   "r": null,
-   "p": "tah-LOH-fah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Fakafetai",
-   "r": null,
-   "p": "fah-kah-feh-TAI",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tōfā",
-   "r": null,
-   "p": "toh-FAH",
-   "n": null
-  },
-  "please": {
-   "t": "Fakamolemole",
-   "r": null,
-   "p": "fah-kah-moh-leh-MOH-leh",
-   "n": null
-  },
-  "yes": {
-   "t": "Ao",
-   "r": null,
-   "p": "AH-oh",
-   "n": null
-  },
-  "no": {
-   "t": "Ikai",
-   "r": null,
-   "p": "ee-KAI",
-   "n": null
+  "id": "tvl",
+  "name": "Tuvaluan",
+  "endonym": "Te Gana Tuvalu",
+  "endonym_roman": null,
+  "bcp47": "tvl-TV",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Polynesian",
+  "speakers": "about 13,000",
+  "confidence": "medium",
+  "note": "A small Polynesian language close to Samoan. G is said ng.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Tālofa",
+      "r": null,
+      "p": "tah-LOH-fah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Fakafetai",
+      "r": null,
+      "p": "fah-kah-feh-TAI",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tōfā",
+      "r": null,
+      "p": "toh-FAH",
+      "n": null
+    },
+    "please": {
+      "t": "Fakamolemole",
+      "r": null,
+      "p": "fah-kah-moh-leh-MOH-leh",
+      "n": null
+    },
+    "yes": {
+      "t": "Ao",
+      "r": null,
+      "p": "AH-oh",
+      "n": null
+    },
+    "no": {
+      "t": "Ikai",
+      "r": null,
+      "p": "ee-KAI",
+      "n": null
+    }
   }
- }
 }

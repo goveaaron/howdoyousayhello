@@ -1,149 +1,149 @@
 {
- "id": "sq",
- "name": "Albanian",
- "endonym": "Shqip",
- "endonym_roman": null,
- "bcp47": "sq-AL",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, its own branch",
- "speakers": "about 7.5 million",
- "confidence": "medium",
- "note": "Ë is a soft uh, q is close to ch, and xh is a j. A branch of its own, related to nothing nearby.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Përshëndetje",
-   "r": null,
-   "p": "per-shen-DET-yeh",
-   "n": "Casual: Tungjatjeta, or just Tung."
-  },
-  "good_morning": {
-   "t": "Mirëmëngjes",
-   "r": null,
-   "p": "meer-muhn-JESS",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Si jeni?",
-   "r": null,
-   "p": "see YEH-nee",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Unë quhem ...",
-   "r": null,
-   "p": "oon CHOO-hem ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Gëzohem që u njohëm",
-   "r": null,
-   "p": "guh-ZOH-hem chuh oo NYOH-hem",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Mirupafshim",
-   "r": null,
-   "p": "mee-roo-PAHF-sheem",
-   "n": null
-  },
-  "please": {
-   "t": "Ju lutem",
-   "r": null,
-   "p": "yoo LOO-tem",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Faleminderit",
-   "r": null,
-   "p": "fah-leh-meen-DEH-reet",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "S'ka përse",
-   "r": null,
-   "p": "skah per-SEH",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Më falni",
-   "r": null,
-   "p": "muh FAHL-nee",
-   "n": null
-  },
-  "sorry": {
-   "t": "Më vjen keq",
-   "r": null,
-   "p": "muh vyen KECH",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Një kafe, ju lutem",
-   "r": null,
-   "p": "nyuh KAH-feh yoo LOO-tem",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Llogarinë, ju lutem",
-   "r": null,
-   "p": "lloh-gah-REEN yoo LOO-tem",
-   "n": null
-  },
-  "how_much": {
-   "t": "Sa kushton?",
-   "r": null,
-   "p": "sah koosh-TOHN",
-   "n": null
-  },
-  "delicious": {
-   "t": "Shumë e shijshme!",
-   "r": null,
-   "p": "shoom eh SHEEY-shmeh",
-   "n": null
-  },
-  "cheers": {
-   "t": "Gëzuar!",
-   "r": null,
-   "p": "guh-ZOO-ar",
-   "n": null
-  },
-  "yes": {
-   "t": "Po",
-   "r": null,
-   "p": "POH",
-   "n": null
-  },
-  "no": {
-   "t": "Jo",
-   "r": null,
-   "p": "YOH",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Flisni anglisht?",
-   "r": null,
-   "p": "FLEES-nee ahn-GLEESHT",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Nuk kuptoj",
-   "r": null,
-   "p": "nook koop-TOY",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Ku është tualeti?",
-   "r": null,
-   "p": "koo UHSHT too-ah-LEH-tee",
-   "n": null
-  },
-  "help": {
-   "t": "Ndihmë!",
-   "r": null,
-   "p": "NDEE-muh",
-   "n": null
+  "id": "sq",
+  "name": "Albanian",
+  "endonym": "Shqip",
+  "endonym_roman": null,
+  "bcp47": "sq-AL",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, its own branch",
+  "speakers": "about 7.5 million",
+  "confidence": "medium",
+  "note": "Ë is a soft uh, q is close to ch, and xh is a j. A branch of its own, related to nothing nearby.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Përshëndetje",
+      "r": null,
+      "p": "puhr-shuhn-DET-yeh",
+      "n": "Casual: Tungjatjeta, or just Tung."
+    },
+    "good_morning": {
+      "t": "Mirëmëngjes",
+      "r": null,
+      "p": "meer-muhn-JESS",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Si jeni?",
+      "r": null,
+      "p": "see YEH-nee",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Unë quhem ...",
+      "r": null,
+      "p": "oon CHOO-hem ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Gëzohem që u njohëm",
+      "r": null,
+      "p": "guh-ZOH-hem chuh oo NYOH-huhm",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Mirupafshim",
+      "r": null,
+      "p": "mee-roo-PAHF-sheem",
+      "n": null
+    },
+    "please": {
+      "t": "Ju lutem",
+      "r": null,
+      "p": "yoo LOO-tem",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Faleminderit",
+      "r": null,
+      "p": "fah-leh-meen-DEH-reet",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "S'ka përse",
+      "r": null,
+      "p": "skah puhr-SEH",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Më falni",
+      "r": null,
+      "p": "muh FAHL-nee",
+      "n": null
+    },
+    "sorry": {
+      "t": "Më vjen keq",
+      "r": null,
+      "p": "muh vyen KECH",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Një kafe, ju lutem",
+      "r": null,
+      "p": "nyuh KAH-feh yoo LOO-tem",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Llogarinë, ju lutem",
+      "r": null,
+      "p": "loh-gah-REEN yoo LOO-tem",
+      "n": null
+    },
+    "how_much": {
+      "t": "Sa kushton?",
+      "r": null,
+      "p": "sah koosh-TOHN",
+      "n": null
+    },
+    "delicious": {
+      "t": "Shumë e shijshme!",
+      "r": null,
+      "p": "shoom eh SHEE-shmeh",
+      "n": null
+    },
+    "cheers": {
+      "t": "Gëzuar!",
+      "r": null,
+      "p": "guh-ZOO-ahr",
+      "n": null
+    },
+    "yes": {
+      "t": "Po",
+      "r": null,
+      "p": "POH",
+      "n": null
+    },
+    "no": {
+      "t": "Jo",
+      "r": null,
+      "p": "YOH",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Flisni anglisht?",
+      "r": null,
+      "p": "FLEES-nee ahn-GLEESHT",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Nuk kuptoj",
+      "r": null,
+      "p": "nook koop-TOY",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Ku është tualeti?",
+      "r": null,
+      "p": "koo UHSHT too-ah-LEH-tee",
+      "n": null
+    },
+    "help": {
+      "t": "Ndihmë!",
+      "r": null,
+      "p": "NDEE-muh",
+      "n": null
+    }
   }
- }
 }

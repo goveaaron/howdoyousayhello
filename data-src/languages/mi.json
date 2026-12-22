@@ -1,95 +1,95 @@
 {
- "id": "mi",
- "name": "Maori",
- "endonym": "Te Reo Māori",
- "endonym_roman": null,
- "bcp47": "mi-NZ",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Polynesian",
- "speakers": "about 190,000 speakers",
- "confidence": "medium",
- "note": "A line over a vowel means hold it longer. Wh is said f, and ng is the sound in singer.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Kia ora",
-   "r": null,
-   "p": "kee-ah OR-ah",
-   "n": "Hello, thanks and cheers in one. Formal, to one person: Tēnā koe."
-  },
-  "good_morning": {
-   "t": "Mōrena",
-   "r": null,
-   "p": "MAW-reh-nah",
-   "n": "Also Ata mārie."
-  },
-  "how_are_you": {
-   "t": "Kei te pēhea koe?",
-   "r": null,
-   "p": "kay teh PEH-heh-ah kweh",
-   "n": "Answer: Kei te pai."
-  },
-  "my_name_is": {
-   "t": "Ko ... tōku ingoa",
-   "r": null,
-   "p": "koh ... TAW-koo ING-aw-ah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Ka kite anō",
-   "r": null,
-   "p": "kah KEE-teh ah-NAW",
-   "n": "'See you again.' To someone leaving: Haere rā."
-  },
-  "please": {
-   "t": "Koa",
-   "r": null,
-   "p": "KOH-ah",
-   "n": "Goes after the request."
-  },
-  "thank_you": {
-   "t": "Kia ora",
-   "r": null,
-   "p": "kee-ah OR-ah",
-   "n": "Also Ngā mihi."
-  },
-  "excuse_me": {
-   "t": "Aroha mai",
-   "r": null,
-   "p": "ah-ROH-hah my",
-   "n": "Also 'sorry'."
-  },
-  "sorry": {
-   "t": "Aroha mai",
-   "r": null,
-   "p": "ah-ROH-hah my",
-   "n": null
-  },
-  "delicious": {
-   "t": "Reka!",
-   "r": null,
-   "p": "REH-kah",
-   "n": null
-  },
-  "yes": {
-   "t": "Āe",
-   "r": null,
-   "p": "EYE",
-   "n": null
-  },
-  "no": {
-   "t": "Kāo",
-   "r": null,
-   "p": "KAH-aw",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Kei hea te wharepaku?",
-   "r": null,
-   "p": "kay HEH-ah teh FAH-reh-pah-koo",
-   "n": null
+  "id": "mi",
+  "name": "Maori",
+  "endonym": "Te Reo Māori",
+  "endonym_roman": null,
+  "bcp47": "mi-NZ",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Polynesian",
+  "speakers": "about 190,000 speakers",
+  "confidence": "medium",
+  "note": "A line over a vowel means hold it longer. Wh is said f, and ng is the sound in singer.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Kia ora",
+      "r": null,
+      "p": "kee-ah OR-ah",
+      "n": "Hello, thanks and cheers in one. Formal, to one person: Tēnā koe."
+    },
+    "good_morning": {
+      "t": "Mōrena",
+      "r": null,
+      "p": "MAW-reh-nah",
+      "n": "Also Ata mārie."
+    },
+    "how_are_you": {
+      "t": "Kei te pēhea koe?",
+      "r": null,
+      "p": "kay teh PEH-heh-ah koh-eh",
+      "n": "Answer: Kei te pai."
+    },
+    "my_name_is": {
+      "t": "Ko ... tōku ingoa",
+      "r": null,
+      "p": "koh ... TAW-koo ING-oh-ah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Ka kite anō",
+      "r": null,
+      "p": "kah KEE-teh ah-NAW",
+      "n": "'See you again.' To someone leaving: Haere rā."
+    },
+    "please": {
+      "t": "Koa",
+      "r": null,
+      "p": "KOH-ah",
+      "n": "Goes after the request."
+    },
+    "thank_you": {
+      "t": "Kia ora",
+      "r": null,
+      "p": "kee-ah OR-ah",
+      "n": "Also Ngā mihi."
+    },
+    "excuse_me": {
+      "t": "Aroha mai",
+      "r": null,
+      "p": "ah-ROH-hah my",
+      "n": "Also 'sorry'."
+    },
+    "sorry": {
+      "t": "Aroha mai",
+      "r": null,
+      "p": "ah-ROH-hah my",
+      "n": null
+    },
+    "delicious": {
+      "t": "Reka!",
+      "r": null,
+      "p": "REH-kah",
+      "n": null
+    },
+    "yes": {
+      "t": "Āe",
+      "r": null,
+      "p": "EYE",
+      "n": null
+    },
+    "no": {
+      "t": "Kāo",
+      "r": null,
+      "p": "KAH-oh",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Kei hea te wharepaku?",
+      "r": null,
+      "p": "kay HEH-ah teh FAH-reh-pah-koo",
+      "n": null
+    }
   }
- }
 }

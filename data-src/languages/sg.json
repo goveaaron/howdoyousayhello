@@ -1,53 +1,53 @@
 {
- "id": "sg",
- "name": "Sango (Central African Republic)",
- "endonym": "Sängö",
- "endonym_roman": null,
- "bcp47": "sg-CF",
- "script": "Latin",
- "dir": "ltr",
- "family": "Ngbandi-based creole",
- "speakers": "about 5 million",
- "confidence": "medium",
- "note": "The shared national language of the Central African Republic, alongside French.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Bara ala",
-   "r": null,
-   "p": "BAH-rah AH-lah",
-   "n": "To one person you know: Bara mo. Many just say Balao."
-  },
-  "how_are_you": {
-   "t": "Tonga na nyen?",
-   "r": null,
-   "p": "TOHN-gah nah NYEN",
-   "n": "Answer: Nzoni, good."
-  },
-  "goodbye": {
-   "t": "Gue nzoni",
-   "r": null,
-   "p": "gweh n-ZOH-nee",
-   "n": "'Go well.'"
-  },
-  "thank_you": {
-   "t": "Singila",
-   "r": null,
-   "p": "seen-GEE-lah",
-   "n": null
-  },
-  "yes": {
-   "t": "Iin",
-   "r": null,
-   "p": "EEN",
-   "n": null
-  },
-  "no": {
-   "t": "En-en",
-   "r": null,
-   "p": "EN-en",
-   "n": null
+  "id": "sg",
+  "name": "Sango (Central African Republic)",
+  "endonym": "Sängö",
+  "endonym_roman": null,
+  "bcp47": "sg-CF",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Ngbandi-based creole",
+  "speakers": "about 5 million",
+  "confidence": "medium",
+  "note": "The shared national language of the Central African Republic, alongside French.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Bara ala",
+      "r": null,
+      "p": "BAH-rah AH-lah",
+      "n": "To one person you know: Bara mo. Many just say Balao."
+    },
+    "how_are_you": {
+      "t": "Tonga na nyen?",
+      "r": null,
+      "p": "TOHN-gah nah NYEN",
+      "n": "Answer: Nzoni, good."
+    },
+    "goodbye": {
+      "t": "Gue nzoni",
+      "r": null,
+      "p": "gweh n-ZOH-nee",
+      "n": "'Go well.'"
+    },
+    "thank_you": {
+      "t": "Singila",
+      "r": null,
+      "p": "seen-GEE-lah",
+      "n": null
+    },
+    "yes": {
+      "t": "Iin",
+      "r": null,
+      "p": "EEN",
+      "n": null
+    },
+    "no": {
+      "t": "En-en",
+      "r": null,
+      "p": "EN-en",
+      "n": null
+    }
   }
- }
 }

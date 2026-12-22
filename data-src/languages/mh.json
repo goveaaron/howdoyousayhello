@@ -1,47 +1,47 @@
 {
- "id": "mh",
- "name": "Marshallese",
- "endonym": "Kajin M̧ajeļ",
- "endonym_roman": null,
- "bcp47": "mh-MH",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Micronesian",
- "speakers": "about 55,000",
- "confidence": "medium",
- "note": "One word, Iọkwe, means hello, goodbye and love.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Iọkwe",
-   "r": null,
-   "p": "YAHK-way",
-   "n": "Hello, goodbye and love. Usually written Yokwe."
-  },
-  "thank_you": {
-   "t": "Koṃṃool",
-   "r": null,
-   "p": "kom-MOOL",
-   "n": "Stronger: Koṃṃool tata."
-  },
-  "goodbye": {
-   "t": "Bar lo eok",
-   "r": null,
-   "p": "bar loh YOK",
-   "n": "'See you again.'"
-  },
-  "yes": {
-   "t": "Aet",
-   "r": null,
-   "p": "eye-ET",
-   "n": null
-  },
-  "no": {
-   "t": "Jaab",
-   "r": null,
-   "p": "JAHB",
-   "n": null
+  "id": "mh",
+  "name": "Marshallese",
+  "endonym": "Kajin M̧ajeļ",
+  "endonym_roman": null,
+  "bcp47": "mh-MH",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Micronesian",
+  "speakers": "about 55,000",
+  "confidence": "medium",
+  "note": "One word, Iọkwe, means hello, goodbye and love.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Iọkwe",
+      "r": null,
+      "p": "YAHK-way",
+      "n": "Hello, goodbye and love. Usually written Yokwe."
+    },
+    "thank_you": {
+      "t": "Koṃṃool",
+      "r": null,
+      "p": "kom-MOHL",
+      "n": "Stronger: Koṃṃool tata."
+    },
+    "goodbye": {
+      "t": "Bar lo eok",
+      "r": null,
+      "p": "bar loh YOK",
+      "n": "'See you again.'"
+    },
+    "yes": {
+      "t": "Aet",
+      "r": null,
+      "p": "eye-ET",
+      "n": null
+    },
+    "no": {
+      "t": "Jaab",
+      "r": null,
+      "p": "JAHB",
+      "n": null
+    }
   }
- }
 }

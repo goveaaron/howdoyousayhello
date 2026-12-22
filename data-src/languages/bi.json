@@ -1,107 +1,107 @@
 {
- "id": "bi",
- "name": "Bislama (Vanuatu)",
- "endonym": "Bislama",
- "endonym_roman": null,
- "bcp47": "bi-VU",
- "script": "Latin",
- "dir": "ltr",
- "family": "English-based creole",
- "speakers": "about 250,000",
- "confidence": "medium",
- "note": "An English-based pidgin shared across Vanuatu's 80 islands. 'Blong' (belong) does a lot of work.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Halo",
-   "r": null,
-   "p": "hah-LOH",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Gud moning",
-   "r": null,
-   "p": "good MOH-ning",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Olsem wanem?",
-   "r": null,
-   "p": "OL-sem WAH-nem",
-   "n": "Answer: I gud nomo."
-  },
-  "my_name_is": {
-   "t": "Nem blong mi ...",
-   "r": null,
-   "p": "nem blong mee ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tata",
-   "r": null,
-   "p": "tah-TAH",
-   "n": "Also Lukim yu."
-  },
-  "please": {
-   "t": "Plis",
-   "r": null,
-   "p": "PLEES",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Tangkyu tumas",
-   "r": null,
-   "p": "TANK-yoo too-MAHS",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Skiusmi",
-   "r": null,
-   "p": "SKYOOS-mee",
-   "n": null
-  },
-  "sorry": {
-   "t": "Sore",
-   "r": null,
-   "p": "SOH-reh",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Mi wantem hemia",
-   "r": null,
-   "p": "mee WAHN-tem HEM-yah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Hamas long hemia?",
-   "r": null,
-   "p": "hah-MAHS long HEM-yah",
-   "n": null
-  },
-  "delicious": {
-   "t": "I gud tumas!",
-   "r": null,
-   "p": "ee GOOD too-MAHS",
-   "n": null
-  },
-  "yes": {
-   "t": "Yes",
-   "r": null,
-   "p": "YES",
-   "n": null
-  },
-  "no": {
-   "t": "No",
-   "r": null,
-   "p": "NOH",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Mi no save",
-   "r": null,
-   "p": "mee noh SAH-veh",
-   "n": null
+  "id": "bi",
+  "name": "Bislama (Vanuatu)",
+  "endonym": "Bislama",
+  "endonym_roman": null,
+  "bcp47": "bi-VU",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "English-based creole",
+  "speakers": "about 250,000",
+  "confidence": "medium",
+  "note": "An English-based pidgin shared across Vanuatu's 80 islands. 'Blong' (belong) does a lot of work.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Halo",
+      "r": null,
+      "p": "hah-LOH",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Gud moning",
+      "r": null,
+      "p": "good MOH-ning",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Olsem wanem?",
+      "r": null,
+      "p": "OL-sem WAH-nem",
+      "n": "Answer: I gud nomo."
+    },
+    "my_name_is": {
+      "t": "Nem blong mi ...",
+      "r": null,
+      "p": "NEM blong mee ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tata",
+      "r": null,
+      "p": "tah-TAH",
+      "n": "Also Lukim yu."
+    },
+    "please": {
+      "t": "Plis",
+      "r": null,
+      "p": "PLEES",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Tangkyu tumas",
+      "r": null,
+      "p": "TANK-yoo too-MAHS",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Skiusmi",
+      "r": null,
+      "p": "SKYOOS-mee",
+      "n": null
+    },
+    "sorry": {
+      "t": "Sore",
+      "r": null,
+      "p": "SOH-reh",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Mi wantem hemia",
+      "r": null,
+      "p": "mee WAHN-tem HEM-yah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Hamas long hemia?",
+      "r": null,
+      "p": "hah-MAHS long HEM-yah",
+      "n": null
+    },
+    "delicious": {
+      "t": "I gud tumas!",
+      "r": null,
+      "p": "ee GOOD too-MAHS",
+      "n": null
+    },
+    "yes": {
+      "t": "Yes",
+      "r": null,
+      "p": "YES",
+      "n": null
+    },
+    "no": {
+      "t": "No",
+      "r": null,
+      "p": "NOH",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Mi no save",
+      "r": null,
+      "p": "mee noh SAH-veh",
+      "n": null
+    }
   }
- }
 }

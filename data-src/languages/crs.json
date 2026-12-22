@@ -1,71 +1,71 @@
 {
- "id": "crs",
- "name": "Seychellois Creole",
- "endonym": "Kreol Seselwa",
- "endonym_roman": null,
- "bcp47": "crs-SC",
- "script": "Latin",
- "dir": "ltr",
- "family": "French-based creole",
- "speakers": "about 100,000",
- "confidence": "medium",
- "note": "French vocabulary, spelled the way it sounds. One of three official languages, and the one everyone speaks.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Bonzour",
-   "r": null,
-   "p": "bon-ZOOR",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Bonzour",
-   "r": null,
-   "p": "bon-ZOOR",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Konman sava?",
-   "r": null,
-   "p": "kon-MAHN sah-VAH",
-   "n": "Answer: Mon byen, mersi."
-  },
-  "my_name_is": {
-   "t": "Mon apel ...",
-   "r": null,
-   "p": "mon ah-PEL ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Orevwar",
-   "r": null,
-   "p": "oh-reh-VWAR",
-   "n": null
-  },
-  "please": {
-   "t": "Silvouple",
-   "r": null,
-   "p": "seel-voo-PLEH",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Mersi",
-   "r": null,
-   "p": "mair-SEE",
-   "n": null
-  },
-  "yes": {
-   "t": "Wi",
-   "r": null,
-   "p": "WEE",
-   "n": null
-  },
-  "no": {
-   "t": "Non",
-   "r": null,
-   "p": "NOHN",
-   "n": null
+  "id": "crs",
+  "name": "Seychellois Creole",
+  "endonym": "Kreol Seselwa",
+  "endonym_roman": null,
+  "bcp47": "crs-SC",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "French-based creole",
+  "speakers": "about 100,000",
+  "confidence": "medium",
+  "note": "French vocabulary, spelled the way it sounds. One of three official languages, and the one everyone speaks.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Bonzour",
+      "r": null,
+      "p": "bohn-ZOOR",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Bonzour",
+      "r": null,
+      "p": "bohn-ZOOR",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Konman sava?",
+      "r": null,
+      "p": "kohn-MAHN sah-VAH",
+      "n": "Answer: Mon byen, mersi."
+    },
+    "my_name_is": {
+      "t": "Mon apel ...",
+      "r": null,
+      "p": "mohn ah-PEL ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Orevwar",
+      "r": null,
+      "p": "oh-reh-VWAR",
+      "n": null
+    },
+    "please": {
+      "t": "Silvouple",
+      "r": null,
+      "p": "seel-voo-PLEH",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Mersi",
+      "r": null,
+      "p": "mair-SEE",
+      "n": null
+    },
+    "yes": {
+      "t": "Wi",
+      "r": null,
+      "p": "WEE",
+      "n": null
+    },
+    "no": {
+      "t": "Non",
+      "r": null,
+      "p": "NOHN",
+      "n": null
+    }
   }
- }
 }

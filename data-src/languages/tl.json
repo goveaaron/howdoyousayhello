@@ -1,155 +1,155 @@
 {
- "id": "tl",
- "name": "Filipino (Tagalog)",
- "endonym": "Filipino",
- "endonym_roman": null,
- "bcp47": "fil-PH",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian",
- "speakers": "about 80 million",
- "confidence": "high",
- "note": "Add po to almost anything to make it respectful. English is mixed in constantly, and that is normal.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Kumusta",
-   "r": null,
-   "p": "koo-moos-TAH",
-   "n": "From Spanish ¿cómo está? Hello and how are you in one."
-  },
-  "good_morning": {
-   "t": "Magandang umaga",
-   "r": null,
-   "p": "mah-gahn-DAHNG oo-MAH-gah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Kumusta ka?",
-   "r": null,
-   "p": "koo-moos-TAH kah",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Ako si ...",
-   "r": null,
-   "p": "ah-KOH see ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Ikinagagalak kitang makilala",
-   "r": null,
-   "p": "ee-kee-nah-gah-GAH-lahk kee-TAHNG mah-kee-LAH-lah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Paalam",
-   "r": null,
-   "p": "pah-AH-lahm",
-   "n": "Day to day people just say Bye or Sige."
-  },
-  "please": {
-   "t": "Pakiusap",
-   "r": null,
-   "p": "pah-kee-OO-sahp",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Salamat",
-   "r": null,
-   "p": "sah-LAH-maht",
-   "n": "With respect: Salamat po."
-  },
-  "youre_welcome": {
-   "t": "Walang anuman",
-   "r": null,
-   "p": "wah-LAHNG ah-noo-MAHN",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Paumanhin po",
-   "r": null,
-   "p": "pah-oo-MAHN-hin poh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Pasensya na",
-   "r": null,
-   "p": "pah-SEN-shah nah",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Gusto ko ito",
-   "r": null,
-   "p": "goos-TOH koh ee-TOH",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Isang kape nga po",
-   "r": null,
-   "p": "ee-SAHNG kah-PEH ngah poh",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Bill out po",
-   "r": null,
-   "p": "BIL owt poh",
-   "n": "What everyone actually says."
-  },
-  "how_much": {
-   "t": "Magkano ito?",
-   "r": null,
-   "p": "mahg-KAH-noh ee-TOH",
-   "n": null
-  },
-  "delicious": {
-   "t": "Masarap!",
-   "r": null,
-   "p": "mah-sah-RAHP",
-   "n": null
-  },
-  "cheers": {
-   "t": "Tagay!",
-   "r": null,
-   "p": "tah-GAI",
-   "n": null
-  },
-  "yes": {
-   "t": "Oo",
-   "r": null,
-   "p": "OH-oh",
-   "n": "Respectful: Opo."
-  },
-  "no": {
-   "t": "Hindi",
-   "r": null,
-   "p": "hin-DEE",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Marunong ka bang mag-Ingles?",
-   "r": null,
-   "p": "mah-ROO-nong kah bahng mahg-ing-GLES",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Hindi ko maintindihan",
-   "r": null,
-   "p": "hin-DEE koh mah-in-tin-dee-HAHN",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Nasaan ang banyo?",
-   "r": null,
-   "p": "nah-sah-AHN ahng BAH-nyoh",
-   "n": "People say CR, short for comfort room."
-  },
-  "help": {
-   "t": "Saklolo!",
-   "r": null,
-   "p": "sahk-LOH-loh",
-   "n": null
+  "id": "tl",
+  "name": "Filipino (Tagalog)",
+  "endonym": "Filipino",
+  "endonym_roman": null,
+  "bcp47": "fil-PH",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian",
+  "speakers": "about 80 million",
+  "confidence": "high",
+  "note": "Add po to almost anything to make it respectful. English is mixed in constantly, and that is normal.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Kumusta",
+      "r": null,
+      "p": "koo-moos-TAH",
+      "n": "From Spanish ¿cómo está? Hello and how are you in one."
+    },
+    "good_morning": {
+      "t": "Magandang umaga",
+      "r": null,
+      "p": "mah-gahn-DAHNG oo-MAH-gah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Kumusta ka?",
+      "r": null,
+      "p": "koo-moos-TAH kah",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Ako si ...",
+      "r": null,
+      "p": "ah-KOH see ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Ikinagagalak kitang makilala",
+      "r": null,
+      "p": "ee-kee-nah-gah-gah-LAHK kee-TAHNG mah-kee-LAH-lah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Paalam",
+      "r": null,
+      "p": "pah-AH-lahm",
+      "n": "Day to day people just say Bye or Sige."
+    },
+    "please": {
+      "t": "Pakiusap",
+      "r": null,
+      "p": "pah-kee-OO-sahp",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Salamat",
+      "r": null,
+      "p": "sah-LAH-maht",
+      "n": "With respect: Salamat po."
+    },
+    "youre_welcome": {
+      "t": "Walang anuman",
+      "r": null,
+      "p": "wah-LAHNG ah-noo-MAHN",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Paumanhin po",
+      "r": null,
+      "p": "pah-oo-mahn-HIN poh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Pasensya na",
+      "r": null,
+      "p": "pah-SEN-shah nah",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Gusto ko ito",
+      "r": null,
+      "p": "goos-TOH koh ee-TOH",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Isang kape nga po",
+      "r": null,
+      "p": "ee-SAHNG kah-PEH ngah poh",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Bill out po",
+      "r": null,
+      "p": "BIL owt poh",
+      "n": "What everyone actually says."
+    },
+    "how_much": {
+      "t": "Magkano ito?",
+      "r": null,
+      "p": "mahg-KAH-noh ee-TOH",
+      "n": null
+    },
+    "delicious": {
+      "t": "Masarap!",
+      "r": null,
+      "p": "mah-sah-RAHP",
+      "n": null
+    },
+    "cheers": {
+      "t": "Tagay!",
+      "r": null,
+      "p": "TAH-gai",
+      "n": null
+    },
+    "yes": {
+      "t": "Oo",
+      "r": null,
+      "p": "OH-oh",
+      "n": "Respectful: Opo."
+    },
+    "no": {
+      "t": "Hindi",
+      "r": null,
+      "p": "hin-DEE",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Marunong ka bang mag-Ingles?",
+      "r": null,
+      "p": "mah-ROO-nong kah bahng mahg-ing-GLES",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Hindi ko maintindihan",
+      "r": null,
+      "p": "hin-DEE koh mah-in-tin-dee-HAHN",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Nasaan ang banyo?",
+      "r": null,
+      "p": "nah-sah-AHN ahng BAH-nyoh",
+      "n": "People say CR, short for comfort room."
+    },
+    "help": {
+      "t": "Saklolo!",
+      "r": null,
+      "p": "sahk-LOH-loh",
+      "n": null
+    }
   }
- }
 }

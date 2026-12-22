@@ -10,29 +10,145 @@
   "speakers": "about 80 million",
   "note": "Courtesy is a ritual here (taarof): an offer is often declined once before it is accepted. In speech, 'ast' shortens to -e.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "سلام", "r": "Salām", "p": "sa-LAAM", "n": "Literally 'peace'. Works at any time of day."},
-    "good_morning": {"t": "صبح بخیر", "r": "Sobh bekheyr", "p": "sohb beh-KHAYR", "n": null},
-    "how_are_you": {"t": "حال شما چطور است؟", "r": "Hāl-e shomā chetor ast?", "p": "HAA-leh sho-MAA che-TOR ast", "n": "In everyday speech: hāl-e shomā chetore?"},
-    "my_name_is": {"t": "اسم من ... است", "r": "Esm-e man ... ast", "p": "ESS-meh man ... ast", "n": null},
-    "nice_to_meet_you": {"t": "خوشوقتم", "r": "Khoshvaghtam", "p": "khosh-VAGH-tam", "n": "Literally 'I am pleased'."},
-    "goodbye": {"t": "خداحافظ", "r": "Khodāhāfez", "p": "kho-daa-haa-FEZ", "n": "Literally 'God keep you'."},
-    "please": {"t": "لطفاً", "r": "Lotfan", "p": "lot-FAN", "n": null},
-    "thank_you": {"t": "ممنون", "r": "Mamnun", "p": "mam-NOON", "n": "Also: moteshakkeram (more formal) or mersi (casual, from French)."},
-    "youre_welcome": {"t": "خواهش می‌کنم", "r": "Khāhesh mikonam", "p": "khaa-HESH MEE-ko-nam", "n": "Literally 'I beg you', a polite 'not at all'."},
-    "excuse_me": {"t": "ببخشید", "r": "Bebakhshid", "p": "BE-bakh-sheed", "n": "The 'kh' is a throaty sound, like the ch in 'Bach'."},
-    "sorry": {"t": "ببخشید", "r": "Bebakhshid", "p": "BE-bakh-sheed", "n": "Same word as 'excuse me'. For real regret: mota'assefam (متأسفم)."},
-    "id_like_this": {"t": "این را می‌خواهم، لطفاً", "r": "In rā mikhāham, lotfan", "p": "een raa MEE-khaa-ham, lot-FAN", "n": "In everyday speech: ino mikhām, lotfan."},
-    "one_coffee": {"t": "یک قهوه، لطفاً", "r": "Yek ghahve, lotfan", "p": "yek gah-VEH, lot-FAN", "n": null},
-    "the_bill": {"t": "صورت‌حساب، لطفاً", "r": "Surat-hesāb, lotfan", "p": "soo-rat-heh-SAAB, lot-FAN", "n": null},
-    "how_much": {"t": "این چند است؟", "r": "In chand ast?", "p": "een chand ast", "n": "In everyday speech: in chande?"},
-    "delicious": {"t": "خوشمزه!", "r": "Khoshmaze!", "p": "khosh-ma-ZEH", "n": null},
-    "cheers": {"t": "به سلامتی!", "r": "Be salāmati!", "p": "beh sa-laa-ma-TEE", "n": "'To health'. Alcohol is banned in Iran, so this is for private company or abroad."},
-    "yes": {"t": "بله", "r": "Bale", "p": "BA-leh", "n": "Polite yes. Casual: āre."},
-    "no": {"t": "نه", "r": "Na", "p": "na", "n": "More formal: nakheyr."},
-    "speak_english": {"t": "شما انگلیسی صحبت می‌کنید؟", "r": "Shomā engelisi sohbat mikonid?", "p": "sho-MAA en-ge-lee-SEE soh-BAT MEE-ko-need", "n": null},
-    "dont_understand": {"t": "نمی‌فهمم", "r": "Nemifahmam", "p": "NE-mee-fah-mam", "n": null},
-    "where_toilet": {"t": "دستشویی کجاست؟", "r": "Dastshuyi kojāst?", "p": "dast-shoo-YEE ko-JAAST", "n": null},
-    "help": {"t": "کمک!", "r": "Komak!", "p": "ko-MAK", "n": null}
+    "hello": {
+      "t": "سلام",
+      "r": "Salām",
+      "p": "sah-LAHM",
+      "n": "Literally 'peace'. Works at any time of day."
+    },
+    "good_morning": {
+      "t": "صبح بخیر",
+      "r": "Sobh bekheyr",
+      "p": "sohb beh-KHAYR",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "حال شما چطور است؟",
+      "r": "Hāl-e shomā chetor ast?",
+      "p": "HAH-leh shoh-MAH cheh-TOHR ost",
+      "n": "In everyday speech: hāl-e shomā chetore?"
+    },
+    "my_name_is": {
+      "t": "اسم من ... است",
+      "r": "Esm-e man ... ast",
+      "p": "ESS-meh man ... ost",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "خوشوقتم",
+      "r": "Khoshvaghtam",
+      "p": "khosh-VAKH-tam",
+      "n": "Literally 'I am pleased'."
+    },
+    "goodbye": {
+      "t": "خداحافظ",
+      "r": "Khodāhāfez",
+      "p": "khoh-dah-hah-FEZ",
+      "n": "Literally 'God keep you'."
+    },
+    "please": {
+      "t": "لطفاً",
+      "r": "Lotfan",
+      "p": "lot-FAN",
+      "n": null
+    },
+    "thank_you": {
+      "t": "ممنون",
+      "r": "Mamnun",
+      "p": "mam-NOON",
+      "n": "Also: moteshakkeram (more formal) or mersi (casual, from French)."
+    },
+    "youre_welcome": {
+      "t": "خواهش می‌کنم",
+      "r": "Khāhesh mikonam",
+      "p": "khah-HESH MEE-koh-nam",
+      "n": "Literally 'I beg you', a polite 'not at all'."
+    },
+    "excuse_me": {
+      "t": "ببخشید",
+      "r": "Bebakhshid",
+      "p": "beh-BAKH-sheed",
+      "n": "The 'kh' is a throaty sound, like the ch in 'Bach'."
+    },
+    "sorry": {
+      "t": "ببخشید",
+      "r": "Bebakhshid",
+      "p": "beh-BAKH-sheed",
+      "n": "Same word as 'excuse me'. For real regret: mota'assefam (متأسفم)."
+    },
+    "id_like_this": {
+      "t": "این را می‌خواهم، لطفاً",
+      "r": "In rā mikhāham, lotfan",
+      "p": "een rah MEE-khah-ham, lot-FAN",
+      "n": "In everyday speech: ino mikhām, lotfan."
+    },
+    "one_coffee": {
+      "t": "یک قهوه، لطفاً",
+      "r": "Yek ghahve, lotfan",
+      "p": "yek gah-VEH, lot-FAN",
+      "n": null
+    },
+    "the_bill": {
+      "t": "صورت‌حساب، لطفاً",
+      "r": "Surat-hesāb, lotfan",
+      "p": "soo-raht-heh-SAHB, lot-FAN",
+      "n": null
+    },
+    "how_much": {
+      "t": "این چند است؟",
+      "r": "In chand ast?",
+      "p": "een CHAND ost",
+      "n": "In everyday speech: in chande?"
+    },
+    "delicious": {
+      "t": "خوشمزه!",
+      "r": "Khoshmaze!",
+      "p": "khosh-mah-ZEH",
+      "n": null
+    },
+    "cheers": {
+      "t": "به سلامتی!",
+      "r": "Be salāmati!",
+      "p": "beh sah-lah-mah-TEE",
+      "n": "'To health'. Alcohol is banned in Iran, so this is for private company or abroad."
+    },
+    "yes": {
+      "t": "بله",
+      "r": "Bale",
+      "p": "BAH-leh",
+      "n": "Polite yes. Casual: āre."
+    },
+    "no": {
+      "t": "نه",
+      "r": "Na",
+      "p": "NAH",
+      "n": "More formal: nakheyr."
+    },
+    "speak_english": {
+      "t": "شما انگلیسی صحبت می‌کنید؟",
+      "r": "Shomā engelisi sohbat mikonid?",
+      "p": "shoh-MAH en-geh-lee-SEE soh-BAHT MEE-koh-need",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "نمی‌فهمم",
+      "r": "Nemifahmam",
+      "p": "NEH-mee-fah-mam",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "دستشویی کجاست؟",
+      "r": "Dastshuyi kojāst?",
+      "p": "dahst-shoo-YEE koh-JAHST",
+      "n": null
+    },
+    "help": {
+      "t": "کمک!",
+      "r": "Komak!",
+      "p": "koh-MAK",
+      "n": null
+    }
   }
 }

@@ -9,31 +9,101 @@
   "speakers": "about 57 thousand in Greenland",
   "confidence": "medium",
   "note": "Official language of Greenland, known for building whole sentences into one long word.",
-  "reviewed": false,
+  "reviewed": true,
   "source": "main-agent",
   "phrases": {
-    "hello": { "t": "Aluu", "p": "ah-LOO" },
-    "good_morning": { "t": "Iterluarit", "p": "ee-tehr-loo-AH-reet" },
-    "how_are_you": { "t": "Qanoq ippit?", "p": "KAH-nok EEP-peet" },
-    "my_name_is": { "t": "...-mik ateqarpunga", "p": "...-mik ah-teh-kar-POON-gah" },
-    "nice_to_meet_you": { "t": "Naapinnerput nuannerpoq", "p": "nah-pee-NEHR-poot noo-ah-NEHR-pok" },
-    "goodbye": { "t": "Baaj", "p": "BYE" },
-    "please": { "t": "Takuuk", "p": "tah-KOOK" },
-    "thank_you": { "t": "Qujanaq", "p": "koo-YAH-nahk" },
-    "youre_welcome": { "t": "Illillu", "p": "eel-LEEL-loo" },
-    "excuse_me": { "t": "Utoqqatserpunga", "p": "oo-toh-kaht-SEHR-poon-gah" },
-    "sorry": { "t": "Utoqqatserpunga", "p": "oo-toh-kaht-SEHR-poon-gah" },
-    "id_like_this": { "t": "Una piumavara", "p": "OO-nah pee-oo-MAH-vah-rah" },
-    "one_coffee": { "t": "Ataaseq kaffi, qujanaq", "p": "ah-TAH-sek KAHF-fee, koo-YAH-nahk" },
-    "the_bill": { "t": "Akiligassaq, qujanaq", "p": "ah-kee-lee-GAHS-sahk, koo-YAH-nahk" },
-    "how_much": { "t": "Qanoq akeqarpa?", "p": "KAH-nok ah-keh-KAHR-pah" },
-    "delicious": { "t": "Mamaqaaq!", "p": "mah-MAH-kahk" },
-    "cheers": { "t": "Kassuutit!", "p": "kahs-SOO-teet" },
-    "yes": { "t": "Aap", "p": "AHP" },
-    "no": { "t": "Naamik", "p": "NAH-mik" },
-    "speak_english": { "t": "Tuluttut oqarsinnaavit?", "p": "too-LOOT-toot oh-kahr-seen-NAH-veet" },
-    "dont_understand": { "t": "Paasinngilara", "p": "pah-seen-NEE-lah-rah" },
-    "where_toilet": { "t": "Anartarfik sumiippa?", "p": "ah-nahr-TAHR-fik soo-MEEP-pah" },
-    "help": { "t": "Ikiunnga!", "p": "ee-kee-OON-gah" }
+    "hello": {
+      "t": "Aluu",
+      "p": "ah-LOO"
+    },
+    "good_morning": {
+      "t": "Iterluarit",
+      "p": "ee-tehr-loo-AH-reet"
+    },
+    "how_are_you": {
+      "t": "Qanoq ippit?",
+      "p": "KAH-nok EEP-peet"
+    },
+    "my_name_is": {
+      "t": "...-mik ateqarpunga",
+      "p": "...-meek ah-teh-kahr-POON-gah"
+    },
+    "nice_to_meet_you": {
+      "t": "Naapinnerput nuannerpoq",
+      "p": "nah-pee-NEHR-poot noo-ah-NEHR-pok"
+    },
+    "goodbye": {
+      "t": "Baaj",
+      "p": "BYE"
+    },
+    "please": {
+      "t": "Ajunngippat",
+      "p": "ah-yoong-NEEP-paht",
+      "n": "Literally 'if it's okay'; Greenlandic often adds qujanaq ('thanks') to the end of a request instead."
+    },
+    "thank_you": {
+      "t": "Qujanaq",
+      "p": "koo-YAH-nahk"
+    },
+    "youre_welcome": {
+      "t": "Illillu",
+      "p": "eel-LEEL-loo"
+    },
+    "excuse_me": {
+      "t": "Utoqqatserpunga",
+      "p": "oo-toh-kaht-SEHR-poon-gah"
+    },
+    "sorry": {
+      "t": "Utoqqatserpunga",
+      "p": "oo-toh-kaht-SEHR-poon-gah"
+    },
+    "id_like_this": {
+      "t": "Una piumavara",
+      "p": "OO-nah pee-oo-MAH-vah-rah"
+    },
+    "one_coffee": {
+      "t": "Ataaseq kaffi, qujanaq",
+      "p": "ah-TAH-sek KAHF-fee, koo-YAH-nahk"
+    },
+    "the_bill": {
+      "t": "Akiligassaq, qujanaq",
+      "p": "ah-kee-lee-GAHS-sahk, koo-YAH-nahk"
+    },
+    "how_much": {
+      "t": "Qanoq akeqarpa?",
+      "p": "KAH-nok ah-keh-KAHR-pah"
+    },
+    "delicious": {
+      "t": "Mamaqaaq!",
+      "p": "mah-MAH-kahk"
+    },
+    "cheers": {
+      "t": "Kassuutit!",
+      "p": "kahs-SOO-teet"
+    },
+    "yes": {
+      "t": "Aap",
+      "p": "AHP"
+    },
+    "no": {
+      "t": "Naamik",
+      "p": "NAH-mik"
+    },
+    "speak_english": {
+      "t": "Tuluttut oqarsinnaavit?",
+      "p": "too-LOOT-toot oh-kahr-seen-NAH-veet"
+    },
+    "dont_understand": {
+      "t": "Paasinngilara",
+      "p": "pah-seen-NEE-lah-rah"
+    },
+    "where_toilet": {
+      "t": "Anartarfik sumiippa?",
+      "p": "ah-nahr-TAHR-fik soo-MEEP-pah"
+    },
+    "help": {
+      "t": "Ikiunnga!",
+      "p": "ee-kee-OONG-ah"
+    }
   }
 }

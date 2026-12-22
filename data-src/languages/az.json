@@ -1,143 +1,143 @@
 {
- "id": "az",
- "name": "Azerbaijani",
- "endonym": "Azərbaycan dili",
- "endonym_roman": null,
- "bcp47": "az-AZ",
- "script": "Latin",
- "dir": "ltr",
- "family": "Turkic",
- "speakers": "about 24 million",
- "confidence": "medium",
- "note": "Close to Turkish. The letter ə is the a in cat, x is a throaty kh, and q is a hard g.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Salam",
-   "r": null,
-   "p": "sah-LAHM",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Sabahınız xeyir",
-   "r": null,
-   "p": "sah-bah-huh-NUHZ kheh-YEER",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Necəsiniz?",
-   "r": null,
-   "p": "neh-JA-see-neez",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Mənim adım ...",
-   "r": null,
-   "p": "ma-NEEM ah-DUHM ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sağ olun",
-   "r": null,
-   "p": "SAHGH oh-loon",
-   "n": "Also the everyday thank you."
-  },
-  "please": {
-   "t": "Zəhmət olmasa",
-   "r": null,
-   "p": "zah-MAT ol-mah-sah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Təşəkkür edirəm",
-   "r": null,
-   "p": "ta-shak-KEWR eh-dee-ram",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Dəyməz",
-   "r": null,
-   "p": "day-MAZ",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Bağışlayın",
-   "r": null,
-   "p": "bah-ghush-LAH-yuhn",
-   "n": null
-  },
-  "sorry": {
-   "t": "Üzr istəyirəm",
-   "r": null,
-   "p": "EWZR ees-ta-yee-ram",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Bir qəhvə, zəhmət olmasa",
-   "r": null,
-   "p": "beer gah-VA zah-MAT ol-mah-sah",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Hesabı, zəhmət olmasa",
-   "r": null,
-   "p": "heh-sah-BUH zah-MAT ol-mah-sah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Neçəyədir?",
-   "r": null,
-   "p": "neh-CHA-ya-deer",
-   "n": null
-  },
-  "delicious": {
-   "t": "Çox dadlıdır!",
-   "r": null,
-   "p": "chokh dahd-luh-DUHR",
-   "n": null
-  },
-  "cheers": {
-   "t": "Sağlığınıza!",
-   "r": null,
-   "p": "sahgh-luh-ghuh-nuh-ZAH",
-   "n": null
-  },
-  "yes": {
-   "t": "Bəli",
-   "r": null,
-   "p": "BA-lee",
-   "n": null
-  },
-  "no": {
-   "t": "Xeyr",
-   "r": null,
-   "p": "KHAYR",
-   "n": null
-  },
-  "speak_english": {
-   "t": "İngiliscə danışırsınız?",
-   "r": null,
-   "p": "een-gee-LEES-ja dah-nuh-SHUHR-suh-nuhz",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Başa düşmürəm",
-   "r": null,
-   "p": "bah-SHAH dewsh-MEW-ram",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Tualet haradadır?",
-   "r": null,
-   "p": "too-ah-LET HAH-rah-dah-duhr",
-   "n": null
-  },
-  "help": {
-   "t": "Kömək edin!",
-   "r": null,
-   "p": "kur-MAK eh-deen",
-   "n": null
+  "id": "az",
+  "name": "Azerbaijani",
+  "endonym": "Azərbaycan dili",
+  "endonym_roman": null,
+  "bcp47": "az-AZ",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Turkic",
+  "speakers": "about 24 million",
+  "confidence": "medium",
+  "note": "Close to Turkish. The letter ə is the a in cat, x is a throaty kh, and q is a hard g.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Salam",
+      "r": null,
+      "p": "sah-LAHM",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Sabahınız xeyir",
+      "r": null,
+      "p": "sah-bah-huh-NUHZ kheh-YEER",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Necəsiniz?",
+      "r": null,
+      "p": "neh-JEH-see-neez",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Mənim adım ...",
+      "r": null,
+      "p": "meh-NEEM ah-DUHM ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sağ olun",
+      "r": null,
+      "p": "SAHGH oh-loon",
+      "n": "Also the everyday thank you."
+    },
+    "please": {
+      "t": "Zəhmət olmasa",
+      "r": null,
+      "p": "zeh-MET OL-mah-sah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Təşəkkür edirəm",
+      "r": null,
+      "p": "teh-shek-KOOR eh-DEE-ram",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Dəyməz",
+      "r": null,
+      "p": "day-MAZ",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Bağışlayın",
+      "r": null,
+      "p": "bah-ghuhsh-LAH-yuhn",
+      "n": null
+    },
+    "sorry": {
+      "t": "Üzr istəyirəm",
+      "r": null,
+      "p": "OOZR ees-teh-YEE-ram",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Bir qəhvə, zəhmət olmasa",
+      "r": null,
+      "p": "beer geh-VEH, zeh-MET OL-mah-sah",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Hesabı, zəhmət olmasa",
+      "r": null,
+      "p": "heh-sah-BUH, zeh-MET OL-mah-sah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Neçəyədir?",
+      "r": null,
+      "p": "neh-cheh-YEH-deer",
+      "n": null
+    },
+    "delicious": {
+      "t": "Çox dadlıdır!",
+      "r": null,
+      "p": "chokh dahd-LUH-duhr",
+      "n": null
+    },
+    "cheers": {
+      "t": "Sağlığınıza!",
+      "r": null,
+      "p": "sahgh-luh-ghuh-nuh-ZAH",
+      "n": null
+    },
+    "yes": {
+      "t": "Bəli",
+      "r": null,
+      "p": "BEH-lee",
+      "n": null
+    },
+    "no": {
+      "t": "Xeyr",
+      "r": null,
+      "p": "KHAYR",
+      "n": null
+    },
+    "speak_english": {
+      "t": "İngiliscə danışırsınız?",
+      "r": null,
+      "p": "een-gee-LEES-jeh dah-nuh-SHUHR-suh-nuhz",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Başa düşmürəm",
+      "r": null,
+      "p": "bah-SHAH DOOSH-moo-ram",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Tualet haradadır?",
+      "r": null,
+      "p": "too-ah-LET HAH-rah-dah-duhr",
+      "n": null
+    },
+    "help": {
+      "t": "Kömək edin!",
+      "r": null,
+      "p": "kuh-MEK eh-DEEN",
+      "n": null
+    }
   }
- }
 }

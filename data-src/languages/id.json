@@ -1,155 +1,155 @@
 {
- "id": "id",
- "name": "Indonesian",
- "endonym": "Bahasa Indonesia",
- "endonym_roman": null,
- "bcp47": "id-ID",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian",
- "speakers": "about 200 million",
- "confidence": "high",
- "note": "The shared language of 17,000 islands and hundreds of local tongues. C is always ch.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Halo",
-   "r": null,
-   "p": "HAH-loh",
-   "n": "By time of day: Selamat pagi, siang, sore, malam."
-  },
-  "good_morning": {
-   "t": "Selamat pagi",
-   "r": null,
-   "p": "suh-LAH-maht PAH-gee",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Apa kabar?",
-   "r": null,
-   "p": "AH-pah KAH-bar",
-   "n": "The answer: Baik."
-  },
-  "my_name_is": {
-   "t": "Nama saya ...",
-   "r": null,
-   "p": "NAH-mah SAH-yah ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Senang bertemu dengan Anda",
-   "r": null,
-   "p": "suh-NAHNG ber-tuh-MOO duh-NGAHN AHN-dah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sampai jumpa",
-   "r": null,
-   "p": "SAHM-pai JOOM-pah",
-   "n": null
-  },
-  "please": {
-   "t": "Tolong",
-   "r": null,
-   "p": "TOH-long",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Terima kasih",
-   "r": null,
-   "p": "tuh-REE-mah KAH-see",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Sama-sama",
-   "r": null,
-   "p": "SAH-mah SAH-mah",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Permisi",
-   "r": null,
-   "p": "per-MEE-see",
-   "n": null
-  },
-  "sorry": {
-   "t": "Maaf",
-   "r": null,
-   "p": "mah-AHF",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Saya mau yang ini",
-   "r": null,
-   "p": "SAH-yah mow yahng EE-nee",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Kopi satu",
-   "r": null,
-   "p": "KOH-pee SAH-too",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Minta bon",
-   "r": null,
-   "p": "MIN-tah BON",
-   "n": null
-  },
-  "how_much": {
-   "t": "Berapa harganya?",
-   "r": null,
-   "p": "buh-RAH-pah har-GAH-nyah",
-   "n": null
-  },
-  "delicious": {
-   "t": "Enak!",
-   "r": null,
-   "p": "EH-nahk",
-   "n": null
-  },
-  "cheers": {
-   "t": "Bersulang!",
-   "r": null,
-   "p": "ber-SOO-lahng",
-   "n": null
-  },
-  "yes": {
-   "t": "Ya",
-   "r": null,
-   "p": "YAH",
-   "n": null
-  },
-  "no": {
-   "t": "Tidak",
-   "r": null,
-   "p": "TEE-dahk",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Bisa bicara bahasa Inggris?",
-   "r": null,
-   "p": "BEE-sah bee-CHAH-rah bah-HAH-sah ING-gris",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Saya tidak mengerti",
-   "r": null,
-   "p": "SAH-yah TEE-dahk muh-NGER-tee",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Toilet di mana?",
-   "r": null,
-   "p": "TOY-let dee MAH-nah",
-   "n": null
-  },
-  "help": {
-   "t": "Tolong!",
-   "r": null,
-   "p": "TOH-long",
-   "n": null
+  "id": "id",
+  "name": "Indonesian",
+  "endonym": "Bahasa Indonesia",
+  "endonym_roman": null,
+  "bcp47": "id-ID",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian",
+  "speakers": "about 200 million",
+  "confidence": "high",
+  "note": "The shared language of 17,000 islands and hundreds of local tongues. C is always ch.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Halo",
+      "r": null,
+      "p": "HAH-loh",
+      "n": "By time of day: Selamat pagi, siang, sore, malam."
+    },
+    "good_morning": {
+      "t": "Selamat pagi",
+      "r": null,
+      "p": "suh-LAH-maht PAH-gee",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Apa kabar?",
+      "r": null,
+      "p": "AH-pah KAH-bar",
+      "n": "The answer: Baik."
+    },
+    "my_name_is": {
+      "t": "Nama saya ...",
+      "r": null,
+      "p": "NAH-mah SAH-yah ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Senang bertemu dengan Anda",
+      "r": null,
+      "p": "suh-NAHNG ber-tuh-MOO duh-NGAHN AHN-dah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sampai jumpa",
+      "r": null,
+      "p": "SAHM-pai JOOM-pah",
+      "n": null
+    },
+    "please": {
+      "t": "Tolong",
+      "r": null,
+      "p": "TOH-long",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Terima kasih",
+      "r": null,
+      "p": "tuh-REE-mah KAH-see",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Sama-sama",
+      "r": null,
+      "p": "SAH-mah SAH-mah",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Permisi",
+      "r": null,
+      "p": "per-MEE-see",
+      "n": null
+    },
+    "sorry": {
+      "t": "Maaf",
+      "r": null,
+      "p": "mah-AHF",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Saya mau yang ini",
+      "r": null,
+      "p": "SAH-yah MAH-oo yahng EE-nee",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Kopi satu",
+      "r": null,
+      "p": "KOH-pee SAH-too",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Minta bon",
+      "r": null,
+      "p": "MEEN-tah BON",
+      "n": null
+    },
+    "how_much": {
+      "t": "Berapa harganya?",
+      "r": null,
+      "p": "buh-RAH-pah har-GAH-nyah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Enak!",
+      "r": null,
+      "p": "EH-nahk",
+      "n": null
+    },
+    "cheers": {
+      "t": "Bersulang!",
+      "r": null,
+      "p": "ber-SOO-lahng",
+      "n": null
+    },
+    "yes": {
+      "t": "Ya",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Tidak",
+      "r": null,
+      "p": "TEE-dahk",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Bisa bicara bahasa Inggris?",
+      "r": null,
+      "p": "BEE-sah bee-CHAH-rah bah-HAH-sah ING-gris",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Saya tidak mengerti",
+      "r": null,
+      "p": "SAH-yah TEE-dahk muh-NGER-tee",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Toilet di mana?",
+      "r": null,
+      "p": "TOY-let dee MAH-nah",
+      "n": null
+    },
+    "help": {
+      "t": "Tolong!",
+      "r": null,
+      "p": "TOH-long",
+      "n": null
+    }
   }
- }
 }

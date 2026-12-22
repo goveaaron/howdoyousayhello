@@ -1,95 +1,95 @@
 {
- "id": "tet",
- "name": "Tetum (Timor-Leste)",
- "endonym": "Tetun",
- "endonym_roman": null,
- "bcp47": "tet-TL",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian",
- "speakers": "about 900,000",
- "confidence": "medium",
- "note": "Full of Portuguese loanwords. The apostrophe is a little catch in the throat.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Olá",
-   "r": null,
-   "p": "oh-LAH",
-   "n": "By time of day: Bondia, Botarde, Bonoite."
-  },
-  "good_morning": {
-   "t": "Bondia",
-   "r": null,
-   "p": "bon-DEE-ah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Di'ak ka lae?",
-   "r": null,
-   "p": "DEE-ahk kah LAH-eh",
-   "n": "'Good or not?' Answer: Di'ak."
-  },
-  "my_name_is": {
-   "t": "Ha'u-nia naran ...",
-   "r": null,
-   "p": "HOW-nee-ah NAH-rahn ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Adeus",
-   "r": null,
-   "p": "ah-DEH-oos",
-   "n": null
-  },
-  "please": {
-   "t": "Favór ida",
-   "r": null,
-   "p": "fah-VOR EE-dah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Obrigadu",
-   "r": null,
-   "p": "oh-bree-GAH-doo",
-   "n": "Women say obrigada."
-  },
-  "excuse_me": {
-   "t": "Kolisensa",
-   "r": null,
-   "p": "koh-lee-SEN-sah",
-   "n": null
-  },
-  "sorry": {
-   "t": "Deskulpa",
-   "r": null,
-   "p": "des-KOOL-pah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ida ne'e hira?",
-   "r": null,
-   "p": "EE-dah neh-eh HEE-rah",
-   "n": null
-  },
-  "yes": {
-   "t": "Sin",
-   "r": null,
-   "p": "SEEN",
-   "n": null
-  },
-  "no": {
-   "t": "Lae",
-   "r": null,
-   "p": "LAH-eh",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ha'u la komprende",
-   "r": null,
-   "p": "how lah kom-PREN-deh",
-   "n": null
+  "id": "tet",
+  "name": "Tetum (Timor-Leste)",
+  "endonym": "Tetun",
+  "endonym_roman": null,
+  "bcp47": "tet-TL",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian",
+  "speakers": "about 900,000",
+  "confidence": "medium",
+  "note": "Full of Portuguese loanwords. The apostrophe is a little catch in the throat.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Olá",
+      "r": null,
+      "p": "oh-LAH",
+      "n": "By time of day: Bondia, Botarde, Bonoite."
+    },
+    "good_morning": {
+      "t": "Bondia",
+      "r": null,
+      "p": "bon-DEE-ah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Di'ak ka lae?",
+      "r": null,
+      "p": "DEE-ahk kah LAH-eh",
+      "n": "'Good or not?' Answer: Di'ak."
+    },
+    "my_name_is": {
+      "t": "Ha'u-nia naran ...",
+      "r": null,
+      "p": "HAH-oo-nee-ah NAH-rahn ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Adeus",
+      "r": null,
+      "p": "ah-DEH-oos",
+      "n": null
+    },
+    "please": {
+      "t": "Favór ida",
+      "r": null,
+      "p": "fah-VOR EE-dah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Obrigadu",
+      "r": null,
+      "p": "oh-bree-GAH-doo",
+      "n": "Women say obrigada."
+    },
+    "excuse_me": {
+      "t": "Kolisensa",
+      "r": null,
+      "p": "koh-lee-SEN-sah",
+      "n": null
+    },
+    "sorry": {
+      "t": "Deskulpa",
+      "r": null,
+      "p": "des-KOOL-pah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ida ne'e hira?",
+      "r": null,
+      "p": "EE-dah neh-eh HEE-rah",
+      "n": null
+    },
+    "yes": {
+      "t": "Sin",
+      "r": null,
+      "p": "SEEN",
+      "n": null
+    },
+    "no": {
+      "t": "Lae",
+      "r": null,
+      "p": "LAH-eh",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ha'u la komprende",
+      "r": null,
+      "p": "HAH-oo lah kom-PREN-deh",
+      "n": null
+    }
   }
- }
 }

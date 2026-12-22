@@ -1,101 +1,101 @@
 {
- "id": "ln",
- "name": "Lingala",
- "endonym": "Lingála",
- "endonym_roman": null,
- "bcp47": "ln-CD",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 45 million, most as a second language",
- "confidence": "medium",
- "note": "The language of Kinshasa, Brazzaville and Congolese music. French words are mixed in freely.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Mbote",
-   "r": null,
-   "p": "m-BOH-teh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Ozali malamu?",
-   "r": null,
-   "p": "oh-ZAH-lee mah-LAH-moo",
-   "n": "Answer: Nazali malamu. Also Sango nini? What news?"
-  },
-  "my_name_is": {
-   "t": "Kombo na ngai ...",
-   "r": null,
-   "p": "KOHM-boh nah ngai ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Kende malamu",
-   "r": null,
-   "p": "KEN-deh mah-LAH-moo",
-   "n": "'Go well', to someone leaving. The one leaving says Tikala malamu."
-  },
-  "please": {
-   "t": "Palado",
-   "r": null,
-   "p": "pah-LAH-doh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Matondo",
-   "r": null,
-   "p": "mah-TOHN-doh",
-   "n": "Also Melesi, from French merci."
-  },
-  "excuse_me": {
-   "t": "Limbisa ngai",
-   "r": null,
-   "p": "leem-BEE-sah ngai",
-   "n": "Also 'sorry'."
-  },
-  "sorry": {
-   "t": "Limbisa ngai",
-   "r": null,
-   "p": "leem-BEE-sah ngai",
-   "n": null
-  },
-  "how_much": {
-   "t": "Talo boni?",
-   "r": null,
-   "p": "TAH-loh BOH-nee",
-   "n": null
-  },
-  "delicious": {
-   "t": "Elengi!",
-   "r": null,
-   "p": "eh-LEN-gee",
-   "n": null
-  },
-  "yes": {
-   "t": "Ee",
-   "r": null,
-   "p": "EH",
-   "n": null
-  },
-  "no": {
-   "t": "Te",
-   "r": null,
-   "p": "TEH",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Nayoki te",
-   "r": null,
-   "p": "nah-YOH-kee teh",
-   "n": null
-  },
-  "help": {
-   "t": "Salisa ngai!",
-   "r": null,
-   "p": "sah-LEE-sah ngai",
-   "n": null
+  "id": "ln",
+  "name": "Lingala",
+  "endonym": "Lingála",
+  "endonym_roman": null,
+  "bcp47": "ln-CD",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 45 million, most as a second language",
+  "confidence": "medium",
+  "note": "The language of Kinshasa, Brazzaville and Congolese music. French words are mixed in freely.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Mbote",
+      "r": null,
+      "p": "mm-BOH-teh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Ozali malamu?",
+      "r": null,
+      "p": "oh-ZAH-lee mah-LAH-moo",
+      "n": "Answer: Nazali malamu. Also Sango nini? What news?"
+    },
+    "my_name_is": {
+      "t": "Kombo na ngai ...",
+      "r": null,
+      "p": "KOHM-boh nah ngai ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Kende malamu",
+      "r": null,
+      "p": "KEN-deh mah-LAH-moo",
+      "n": "'Go well', to someone leaving. The one leaving says Tikala malamu."
+    },
+    "please": {
+      "t": "Palado",
+      "r": null,
+      "p": "pah-LAH-doh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Matondo",
+      "r": null,
+      "p": "mah-TOHN-doh",
+      "n": "Also Melesi, from French merci."
+    },
+    "excuse_me": {
+      "t": "Limbisa ngai",
+      "r": null,
+      "p": "leem-BEE-sah ngai",
+      "n": "Also 'sorry'."
+    },
+    "sorry": {
+      "t": "Limbisa ngai",
+      "r": null,
+      "p": "leem-BEE-sah ngai",
+      "n": null
+    },
+    "how_much": {
+      "t": "Talo boni?",
+      "r": null,
+      "p": "TAH-loh BOH-nee",
+      "n": null
+    },
+    "delicious": {
+      "t": "Elengi!",
+      "r": null,
+      "p": "eh-LENG-ghee",
+      "n": null
+    },
+    "yes": {
+      "t": "Ee",
+      "r": null,
+      "p": "EH",
+      "n": null
+    },
+    "no": {
+      "t": "Te",
+      "r": null,
+      "p": "TEH",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Nayoki te",
+      "r": null,
+      "p": "nah-YOH-kee teh",
+      "n": null
+    },
+    "help": {
+      "t": "Salisa ngai!",
+      "r": null,
+      "p": "sah-LEE-sah ngai",
+      "n": null
+    }
   }
- }
 }

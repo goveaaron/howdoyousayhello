@@ -1,35 +1,35 @@
 {
- "id": "swb",
- "name": "Comorian (Shikomori)",
- "endonym": "Shikomori",
- "endonym_roman": null,
- "bcp47": "swb-KM",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 800,000",
- "confidence": "low",
- "note": "A cousin of Swahili with four island varieties. Only a few well-attested words are given here.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Jeje?",
-   "r": null,
-   "p": "JEH-jeh",
-   "n": "'How is it?' Answer: Ndjema. To an elder say Kwezi."
-  },
-  "thank_you": {
-   "t": "Marahaba",
-   "r": null,
-   "p": "mah-rah-HAH-bah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Kwaheri",
-   "r": null,
-   "p": "kwah-HEH-ree",
-   "n": null
+  "id": "swb",
+  "name": "Comorian (Shikomori)",
+  "endonym": "Shikomori",
+  "endonym_roman": null,
+  "bcp47": "swb-KM",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 800,000",
+  "confidence": "low",
+  "note": "A cousin of Swahili with four island varieties. Only a few well-attested words are given here.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Jeje?",
+      "r": null,
+      "p": "JEH-jeh",
+      "n": "'How is it?' Answer: Ndjema. To an elder say Kwezi."
+    },
+    "thank_you": {
+      "t": "Marahaba",
+      "r": null,
+      "p": "mah-rah-HAH-bah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Kwaheri",
+      "r": null,
+      "p": "kwah-HEH-ree",
+      "n": null
+    }
   }
- }
 }

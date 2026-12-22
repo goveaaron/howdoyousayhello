@@ -1,59 +1,59 @@
 {
- "id": "rn",
- "name": "Kirundi",
- "endonym": "Ikirundi",
- "endonym_roman": null,
- "bcp47": "rn-BI",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 12 million",
- "confidence": "medium",
- "note": "Close enough to Kinyarwanda that speakers understand each other.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Amahoro",
-   "r": null,
-   "p": "ah-mah-HOH-roh",
-   "n": "'Peace.' In the morning: Bwakeye."
-  },
-  "good_morning": {
-   "t": "Bwakeye",
-   "r": null,
-   "p": "bwah-KEH-yeh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Amakuru?",
-   "r": null,
-   "p": "ah-mah-KOO-roo",
-   "n": "Answer: Ni meza."
-  },
-  "goodbye": {
-   "t": "N'agasaga",
-   "r": null,
-   "p": "nah-gah-SAH-gah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Urakoze",
-   "r": null,
-   "p": "oo-rah-KOH-zeh",
-   "n": null
-  },
-  "yes": {
-   "t": "Ego",
-   "r": null,
-   "p": "EH-goh",
-   "n": null
-  },
-  "no": {
-   "t": "Oya",
-   "r": null,
-   "p": "OH-yah",
-   "n": null
+  "id": "rn",
+  "name": "Kirundi",
+  "endonym": "Ikirundi",
+  "endonym_roman": null,
+  "bcp47": "rn-BI",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 12 million",
+  "confidence": "medium",
+  "note": "Close enough to Kinyarwanda that speakers understand each other.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Amahoro",
+      "r": null,
+      "p": "ah-mah-HOH-roh",
+      "n": "'Peace.' In the morning: Bwakeye."
+    },
+    "good_morning": {
+      "t": "Bwakeye",
+      "r": null,
+      "p": "bwah-KEH-yeh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Amakuru?",
+      "r": null,
+      "p": "ah-mah-KOO-roo",
+      "n": "Answer: Ni meza."
+    },
+    "goodbye": {
+      "t": "N'agasaga",
+      "r": null,
+      "p": "nah-gah-SAH-gah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Urakoze",
+      "r": null,
+      "p": "oo-rah-KOH-zeh",
+      "n": null
+    },
+    "yes": {
+      "t": "Ego",
+      "r": null,
+      "p": "EH-goh",
+      "n": null
+    },
+    "no": {
+      "t": "Oya",
+      "r": null,
+      "p": "OH-yah",
+      "n": null
+    }
   }
- }
 }

@@ -1,155 +1,155 @@
 {
- "id": "sw",
- "name": "Swahili",
- "endonym": "Kiswahili",
- "endonym_roman": null,
- "bcp47": "sw-KE",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 200 million, mostly as a second language",
- "confidence": "high",
- "note": "Greetings are an exchange, not a word: ask for news and answer Nzuri. Stress falls on the second-last syllable.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Habari",
-   "r": null,
-   "p": "hah-BAH-ree",
-   "n": "'News?' Answer: Nzuri. Tourists hear Jambo. To an elder say Shikamoo."
-  },
-  "good_morning": {
-   "t": "Habari za asubuhi",
-   "r": null,
-   "p": "hah-BAH-ree zah ah-soo-BOO-hee",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Habari yako?",
-   "r": null,
-   "p": "hah-BAH-ree YAH-koh",
-   "n": "Answer: Nzuri, good."
-  },
-  "my_name_is": {
-   "t": "Jina langu ni ...",
-   "r": null,
-   "p": "JEE-nah LAHN-goo nee ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Nafurahi kukuona",
-   "r": null,
-   "p": "nah-foo-RAH-hee koo-koo-OH-nah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Kwaheri",
-   "r": null,
-   "p": "kwah-HEH-ree",
-   "n": null
-  },
-  "please": {
-   "t": "Tafadhali",
-   "r": null,
-   "p": "tah-fah-DHAH-lee",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Asante",
-   "r": null,
-   "p": "ah-SAHN-teh",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Karibu",
-   "r": null,
-   "p": "kah-REE-boo",
-   "n": "Also 'welcome' and 'come in'."
-  },
-  "excuse_me": {
-   "t": "Samahani",
-   "r": null,
-   "p": "sah-mah-HAH-nee",
-   "n": null
-  },
-  "sorry": {
-   "t": "Pole",
-   "r": null,
-   "p": "POH-leh",
-   "n": "Sympathy for someone's trouble. For your own mistake: Samahani."
-  },
-  "id_like_this": {
-   "t": "Naomba hii",
-   "r": null,
-   "p": "nah-OHM-bah HEE",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Naomba kahawa moja",
-   "r": null,
-   "p": "nah-OHM-bah kah-HAH-wah MOH-jah",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Naomba bili",
-   "r": null,
-   "p": "nah-OHM-bah BEE-lee",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ni bei gani?",
-   "r": null,
-   "p": "nee BAY GAH-nee",
-   "n": null
-  },
-  "delicious": {
-   "t": "Tamu sana!",
-   "r": null,
-   "p": "TAH-moo SAH-nah",
-   "n": null
-  },
-  "cheers": {
-   "t": "Maisha marefu!",
-   "r": null,
-   "p": "mah-EE-shah mah-REH-foo",
-   "n": "'Long life!'"
-  },
-  "yes": {
-   "t": "Ndiyo",
-   "r": null,
-   "p": "n-DEE-yoh",
-   "n": null
-  },
-  "no": {
-   "t": "Hapana",
-   "r": null,
-   "p": "hah-PAH-nah",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Unasema Kiingereza?",
-   "r": null,
-   "p": "oo-nah-SEH-mah kee-een-geh-REH-zah",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Sielewi",
-   "r": null,
-   "p": "see-eh-LEH-wee",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Choo kiko wapi?",
-   "r": null,
-   "p": "CHOH KEE-koh WAH-pee",
-   "n": null
-  },
-  "help": {
-   "t": "Nisaidie!",
-   "r": null,
-   "p": "nee-sah-ee-DEE-eh",
-   "n": null
+  "id": "sw",
+  "name": "Swahili",
+  "endonym": "Kiswahili",
+  "endonym_roman": null,
+  "bcp47": "sw-KE",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 200 million, mostly as a second language",
+  "confidence": "high",
+  "note": "Greetings are an exchange, not a word: ask for news and answer Nzuri. Stress falls on the second-last syllable.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Habari",
+      "r": null,
+      "p": "hah-BAH-ree",
+      "n": "'News?' Answer: Nzuri. Tourists hear Jambo. To an elder say Shikamoo."
+    },
+    "good_morning": {
+      "t": "Habari za asubuhi",
+      "r": null,
+      "p": "hah-BAH-ree zah ah-soo-BOO-hee",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Habari yako?",
+      "r": null,
+      "p": "hah-BAH-ree YAH-koh",
+      "n": "Answer: Nzuri, good."
+    },
+    "my_name_is": {
+      "t": "Jina langu ni ...",
+      "r": null,
+      "p": "JEE-nah LAHN-goo nee ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Nafurahi kukuona",
+      "r": null,
+      "p": "nah-foo-RAH-hee koo-koo-OH-nah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Kwaheri",
+      "r": null,
+      "p": "kwah-HEH-ree",
+      "n": null
+    },
+    "please": {
+      "t": "Tafadhali",
+      "r": null,
+      "p": "tah-fah-DHAH-lee",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Asante",
+      "r": null,
+      "p": "ah-SAHN-teh",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Karibu",
+      "r": null,
+      "p": "kah-REE-boo",
+      "n": "Also 'welcome' and 'come in'."
+    },
+    "excuse_me": {
+      "t": "Samahani",
+      "r": null,
+      "p": "sah-mah-HAH-nee",
+      "n": null
+    },
+    "sorry": {
+      "t": "Pole",
+      "r": null,
+      "p": "POH-leh",
+      "n": "Sympathy for someone's trouble. For your own mistake: Samahani."
+    },
+    "id_like_this": {
+      "t": "Naomba hii",
+      "r": null,
+      "p": "nah-OHM-bah HEE",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Naomba kahawa moja",
+      "r": null,
+      "p": "nah-OHM-bah kah-HAH-wah MOH-jah",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Naomba bili",
+      "r": null,
+      "p": "nah-OHM-bah BEE-lee",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ni bei gani?",
+      "r": null,
+      "p": "nee BAY GAH-nee",
+      "n": null
+    },
+    "delicious": {
+      "t": "Tamu sana!",
+      "r": null,
+      "p": "TAH-moo SAH-nah",
+      "n": null
+    },
+    "cheers": {
+      "t": "Maisha marefu!",
+      "r": null,
+      "p": "mah-EE-shah mah-REH-foo",
+      "n": "'Long life!'"
+    },
+    "yes": {
+      "t": "Ndiyo",
+      "r": null,
+      "p": "n-DEE-yoh",
+      "n": null
+    },
+    "no": {
+      "t": "Hapana",
+      "r": null,
+      "p": "hah-PAH-nah",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Unasema Kiingereza?",
+      "r": null,
+      "p": "oo-nah-SEH-mah kee-een-geh-REH-zah",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Sielewi",
+      "r": null,
+      "p": "see-eh-LEH-wee",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Choo kiko wapi?",
+      "r": null,
+      "p": "CHOH KEE-koh WAH-pee",
+      "n": null
+    },
+    "help": {
+      "t": "Nisaidie!",
+      "r": null,
+      "p": "nee-sah-ee-DEE-eh",
+      "n": null
+    }
   }
- }
 }

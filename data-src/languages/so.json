@@ -1,107 +1,107 @@
 {
- "id": "so",
- "name": "Somali",
- "endonym": "Af-Soomaali",
- "endonym_roman": null,
- "bcp47": "so-SO",
- "script": "Latin",
- "dir": "ltr",
- "family": "Afro-Asiatic, Cushitic",
- "speakers": "about 22 million",
- "confidence": "medium",
- "note": "X is a breathy h from deep in the throat, c a tight catch. Poetry is the national art.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Salaam alaykum",
-   "r": null,
-   "p": "sah-LAHM ah-LAY-koom",
-   "n": "Reply: Wa alaykum salaam. Casual: Iska warran?"
-  },
-  "good_morning": {
-   "t": "Subax wanaagsan",
-   "r": null,
-   "p": "SOO-bah wah-NAHG-sahn",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Sidee tahay?",
-   "r": null,
-   "p": "sih-DAY tah-HAY",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Magacaygu waa ...",
-   "r": null,
-   "p": "mah-gah-AY-goo wah ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Nabad gelyo",
-   "r": null,
-   "p": "NAH-bahd GEL-yoh",
-   "n": "'Go in peace.'"
-  },
-  "please": {
-   "t": "Fadlan",
-   "r": null,
-   "p": "FAHD-lahn",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Mahadsanid",
-   "r": null,
-   "p": "mah-hahd-SAH-nid",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Adaa mudan",
-   "r": null,
-   "p": "ah-DAH moo-DAHN",
-   "n": null
-  },
-  "sorry": {
-   "t": "Waan ka xumahay",
-   "r": null,
-   "p": "wahn kah HOO-mah-hay",
-   "n": null
-  },
-  "how_much": {
-   "t": "Waa imisa?",
-   "r": null,
-   "p": "wah ih-MEE-sah",
-   "n": null
-  },
-  "delicious": {
-   "t": "Waa macaan!",
-   "r": null,
-   "p": "wah mah-AHN",
-   "n": null
-  },
-  "yes": {
-   "t": "Haa",
-   "r": null,
-   "p": "HAH",
-   "n": null
-  },
-  "no": {
-   "t": "Maya",
-   "r": null,
-   "p": "MAH-yah",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ma fahmin",
-   "r": null,
-   "p": "mah FAH-min",
-   "n": null
-  },
-  "help": {
-   "t": "I caawi!",
-   "r": null,
-   "p": "ee AH-wee",
-   "n": null
+  "id": "so",
+  "name": "Somali",
+  "endonym": "Af-Soomaali",
+  "endonym_roman": null,
+  "bcp47": "so-SO",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Afro-Asiatic, Cushitic",
+  "speakers": "about 22 million",
+  "confidence": "medium",
+  "note": "X is a breathy h from deep in the throat, c a tight catch. Poetry is the national art.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Salaam alaykum",
+      "r": null,
+      "p": "sah-LAHM ah-LAY-koom",
+      "n": "Reply: Wa alaykum salaam. Casual: Iska warran?"
+    },
+    "good_morning": {
+      "t": "Subax wanaagsan",
+      "r": null,
+      "p": "SOO-bah wah-NAHG-sahn",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Sidee tahay?",
+      "r": null,
+      "p": "sih-DAY TAH-hay",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Magacaygu waa ...",
+      "r": null,
+      "p": "mah-gah-AY-goo wah ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Nabad gelyo",
+      "r": null,
+      "p": "NAH-bahd GHEL-yoh",
+      "n": "'Go in peace.'"
+    },
+    "please": {
+      "t": "Fadlan",
+      "r": null,
+      "p": "FAHD-lahn",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Mahadsanid",
+      "r": null,
+      "p": "mah-hahd-SAH-nid",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Adaa mudan",
+      "r": null,
+      "p": "ah-DAH MOO-dahn",
+      "n": null
+    },
+    "sorry": {
+      "t": "Waan ka xumahay",
+      "r": null,
+      "p": "wahn kah HOO-mah-hay",
+      "n": null
+    },
+    "how_much": {
+      "t": "Waa imisa?",
+      "r": null,
+      "p": "wah ih-MEE-sah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Waa macaan!",
+      "r": null,
+      "p": "wah mah-AHN",
+      "n": null
+    },
+    "yes": {
+      "t": "Haa",
+      "r": null,
+      "p": "HAH",
+      "n": null
+    },
+    "no": {
+      "t": "Maya",
+      "r": null,
+      "p": "MAH-yah",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ma fahmin",
+      "r": null,
+      "p": "mah FAH-min",
+      "n": null
+    },
+    "help": {
+      "t": "I caawi!",
+      "r": null,
+      "p": "ee AH-wee",
+      "n": null
+    }
   }
- }
 }

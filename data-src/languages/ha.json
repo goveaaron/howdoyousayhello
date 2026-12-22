@@ -1,95 +1,95 @@
 {
- "id": "ha",
- "name": "Hausa",
- "endonym": "Hausa",
- "endonym_roman": null,
- "bcp47": "ha-NG",
- "script": "Latin",
- "dir": "ltr",
- "family": "Afro-Asiatic, Chadic",
- "speakers": "about 80 million",
- "confidence": "medium",
- "note": "The trade language of the Sahel. Greetings are a long chain of questions, all answered Lafiya, fine.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Sannu",
-   "r": null,
-   "p": "SAHN-noo",
-   "n": "Muslims often open with Salama alaikum."
-  },
-  "good_morning": {
-   "t": "Ina kwana",
-   "r": null,
-   "p": "EE-nah KWAH-nah",
-   "n": "'How was the night?' Answer: Lafiya."
-  },
-  "how_are_you": {
-   "t": "Kana lafiya?",
-   "r": null,
-   "p": "KAH-nah lah-FEE-yah",
-   "n": "To a woman: Kina lafiya? Answer: Lafiya lau."
-  },
-  "my_name_is": {
-   "t": "Sunana ...",
-   "r": null,
-   "p": "soo-NAH-nah ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sai an jima",
-   "r": null,
-   "p": "sai ahn JEE-mah",
-   "n": "'Until later.'"
-  },
-  "please": {
-   "t": "Don Allah",
-   "r": null,
-   "p": "dohn AHL-lah",
-   "n": "'For God's sake', the normal please."
-  },
-  "thank_you": {
-   "t": "Na gode",
-   "r": null,
-   "p": "nah GOH-deh",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Ba komai",
-   "r": null,
-   "p": "bah koh-MAI",
-   "n": null
-  },
-  "sorry": {
-   "t": "Yi hakuri",
-   "r": null,
-   "p": "yee hah-KOO-ree",
-   "n": null
-  },
-  "how_much": {
-   "t": "Nawa ne?",
-   "r": null,
-   "p": "NAH-wah neh",
-   "n": null
-  },
-  "yes": {
-   "t": "Eh",
-   "r": null,
-   "p": "EH",
-   "n": null
-  },
-  "no": {
-   "t": "A'a",
-   "r": null,
-   "p": "AH-ah",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ban gane ba",
-   "r": null,
-   "p": "bahn GAH-neh bah",
-   "n": null
+  "id": "ha",
+  "name": "Hausa",
+  "endonym": "Hausa",
+  "endonym_roman": null,
+  "bcp47": "ha-NG",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Afro-Asiatic, Chadic",
+  "speakers": "about 80 million",
+  "confidence": "medium",
+  "note": "The trade language of the Sahel. Greetings are a long chain of questions, all answered Lafiya, fine.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Sannu",
+      "r": null,
+      "p": "SAHN-noo",
+      "n": "Muslims often open with Salama alaikum."
+    },
+    "good_morning": {
+      "t": "Ina kwana",
+      "r": null,
+      "p": "EE-nah KWAH-nah",
+      "n": "'How was the night?' Answer: Lafiya."
+    },
+    "how_are_you": {
+      "t": "Kana lafiya?",
+      "r": null,
+      "p": "KAH-nah lah-FEE-yah",
+      "n": "To a woman: Kina lafiya? Answer: Lafiya lau."
+    },
+    "my_name_is": {
+      "t": "Sunana ...",
+      "r": null,
+      "p": "soo-NAH-nah ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sai an jima",
+      "r": null,
+      "p": "sai ahn JEE-mah",
+      "n": "'Until later.'"
+    },
+    "please": {
+      "t": "Don Allah",
+      "r": null,
+      "p": "dohn AHL-lah",
+      "n": "'For God's sake', the normal please."
+    },
+    "thank_you": {
+      "t": "Na gode",
+      "r": null,
+      "p": "nah GOH-deh",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Ba komai",
+      "r": null,
+      "p": "bah koh-MAI",
+      "n": null
+    },
+    "sorry": {
+      "t": "Yi hakuri",
+      "r": null,
+      "p": "yee hah-KOO-ree",
+      "n": null
+    },
+    "how_much": {
+      "t": "Nawa ne?",
+      "r": null,
+      "p": "NAH-wah neh",
+      "n": null
+    },
+    "yes": {
+      "t": "Eh",
+      "r": null,
+      "p": "EH",
+      "n": null
+    },
+    "no": {
+      "t": "A'a",
+      "r": null,
+      "p": "AH-ah",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ban gane ba",
+      "r": null,
+      "p": "bahn GAH-neh bah",
+      "n": null
+    }
   }
- }
 }

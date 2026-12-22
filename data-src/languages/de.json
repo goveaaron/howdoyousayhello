@@ -1,155 +1,155 @@
 {
- "id": "de",
- "name": "German",
- "endonym": "Deutsch",
- "endonym_roman": null,
- "bcp47": "de-DE",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Germanic",
- "speakers": "about 130 million",
- "confidence": "high",
- "note": "Use Sie with strangers and du only when invited. Nouns are always capitalised.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Hallo",
-   "r": null,
-   "p": "HAH-loh",
-   "n": "Works everywhere. Guten Tag is the formal version."
-  },
-  "good_morning": {
-   "t": "Guten Morgen",
-   "r": null,
-   "p": "GOO-ten MOR-gen",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Wie geht es Ihnen?",
-   "r": null,
-   "p": "vee GAYT ess EE-nen",
-   "n": "Formal. To a friend: Wie geht's?"
-  },
-  "my_name_is": {
-   "t": "Ich heiße ...",
-   "r": null,
-   "p": "ikh HY-seh ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Freut mich",
-   "r": null,
-   "p": "FROYT mikh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Auf Wiedersehen",
-   "r": null,
-   "p": "owf VEE-der-zayn",
-   "n": "Casual: Tschüss."
-  },
-  "please": {
-   "t": "Bitte",
-   "r": null,
-   "p": "BIT-teh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Danke",
-   "r": null,
-   "p": "DAHN-keh",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Bitte schön",
-   "r": null,
-   "p": "BIT-teh shurn",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Entschuldigung",
-   "r": null,
-   "p": "ent-SHOOL-di-goong",
-   "n": null
-  },
-  "sorry": {
-   "t": "Es tut mir leid",
-   "r": null,
-   "p": "ess toot meer LYT",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Ich hätte gern das hier, bitte",
-   "r": null,
-   "p": "ikh HET-teh gairn dahs heer BIT-teh",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Einen Kaffee, bitte",
-   "r": null,
-   "p": "EYE-nen KAH-feh BIT-teh",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Die Rechnung, bitte",
-   "r": null,
-   "p": "dee REKH-noong BIT-teh",
-   "n": null
-  },
-  "how_much": {
-   "t": "Was kostet das?",
-   "r": null,
-   "p": "vahs KOS-tet dahs",
-   "n": null
-  },
-  "delicious": {
-   "t": "Lecker!",
-   "r": null,
-   "p": "LEK-er",
-   "n": null
-  },
-  "cheers": {
-   "t": "Prost!",
-   "r": null,
-   "p": "PROHST",
-   "n": "Look the other person in the eye as you clink."
-  },
-  "yes": {
-   "t": "Ja",
-   "r": null,
-   "p": "YAH",
-   "n": null
-  },
-  "no": {
-   "t": "Nein",
-   "r": null,
-   "p": "NYN",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Sprechen Sie Englisch?",
-   "r": null,
-   "p": "SHPREKH-en zee ENG-lish",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ich verstehe nicht",
-   "r": null,
-   "p": "ikh fer-SHTAY-eh nikht",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Wo ist die Toilette?",
-   "r": null,
-   "p": "voh ist dee twah-LET-teh",
-   "n": null
-  },
-  "help": {
-   "t": "Hilfe!",
-   "r": null,
-   "p": "HIL-feh",
-   "n": null
+  "id": "de",
+  "name": "German",
+  "endonym": "Deutsch",
+  "endonym_roman": null,
+  "bcp47": "de-DE",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Germanic",
+  "speakers": "about 130 million",
+  "confidence": "high",
+  "note": "Use Sie with strangers and du only when invited. Nouns are always capitalised.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Hallo",
+      "r": null,
+      "p": "HAH-loh",
+      "n": "Works everywhere. Guten Tag is the formal version."
+    },
+    "good_morning": {
+      "t": "Guten Morgen",
+      "r": null,
+      "p": "GOO-ten MOR-gen",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Wie geht es Ihnen?",
+      "r": null,
+      "p": "vee GAYT ess EE-nen",
+      "n": "Formal. To a friend: Wie geht's?"
+    },
+    "my_name_is": {
+      "t": "Ich heiße ...",
+      "r": null,
+      "p": "ikh HY-seh ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Freut mich",
+      "r": null,
+      "p": "FROYT mikh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Auf Wiedersehen",
+      "r": null,
+      "p": "owf VEE-der-zayn",
+      "n": "Casual: Tschüss."
+    },
+    "please": {
+      "t": "Bitte",
+      "r": null,
+      "p": "BIT-teh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Danke",
+      "r": null,
+      "p": "DAHN-keh",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Bitte schön",
+      "r": null,
+      "p": "BIT-teh shurn",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Entschuldigung",
+      "r": null,
+      "p": "ent-SHOOL-dee-goong",
+      "n": null
+    },
+    "sorry": {
+      "t": "Es tut mir leid",
+      "r": null,
+      "p": "ess toot meer LYT",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Ich hätte gern das hier, bitte",
+      "r": null,
+      "p": "ikh HET-teh gairn dahs heer BIT-teh",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Einen Kaffee, bitte",
+      "r": null,
+      "p": "EYE-nen KAH-feh BIT-teh",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Die Rechnung, bitte",
+      "r": null,
+      "p": "dee REKH-noong BIT-teh",
+      "n": null
+    },
+    "how_much": {
+      "t": "Was kostet das?",
+      "r": null,
+      "p": "vahs KOS-tet dahs",
+      "n": null
+    },
+    "delicious": {
+      "t": "Lecker!",
+      "r": null,
+      "p": "LEK-er",
+      "n": null
+    },
+    "cheers": {
+      "t": "Prost!",
+      "r": null,
+      "p": "PROHST",
+      "n": "Look the other person in the eye as you clink."
+    },
+    "yes": {
+      "t": "Ja",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Nein",
+      "r": null,
+      "p": "NYN",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Sprechen Sie Englisch?",
+      "r": null,
+      "p": "SHPREKH-en zee ENG-lish",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ich verstehe nicht",
+      "r": null,
+      "p": "ikh fer-SHTAY-eh nikht",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Wo ist die Toilette?",
+      "r": null,
+      "p": "voh ist dee twah-LET-teh",
+      "n": null
+    },
+    "help": {
+      "t": "Hilfe!",
+      "r": null,
+      "p": "HIL-feh",
+      "n": null
+    }
   }
- }
 }

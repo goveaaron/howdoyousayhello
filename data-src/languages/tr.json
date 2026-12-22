@@ -1,155 +1,155 @@
 {
- "id": "tr",
- "name": "Turkish",
- "endonym": "Türkçe",
- "endonym_roman": null,
- "bcp47": "tr-TR",
- "script": "Latin",
- "dir": "ltr",
- "family": "Turkic",
- "speakers": "about 90 million",
- "confidence": "high",
- "note": "The dotless ı is a short uh, ş is sh, ç is ch, and ğ just stretches the vowel before it.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Merhaba",
-   "r": null,
-   "p": "MEHR-hah-bah",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Günaydın",
-   "r": null,
-   "p": "gew-nai-DUHN",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Nasılsınız?",
-   "r": null,
-   "p": "NAH-suhl-suh-nuhz",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Benim adım ...",
-   "r": null,
-   "p": "beh-NEEM ah-DUHM ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Memnun oldum",
-   "r": null,
-   "p": "mem-NOON ol-DOOM",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Hoşça kalın",
-   "r": null,
-   "p": "HOSH-chah kah-luhn",
-   "n": "Said by the person leaving. The one staying says Güle güle."
-  },
-  "please": {
-   "t": "Lütfen",
-   "r": null,
-   "p": "LEWT-fen",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Teşekkür ederim",
-   "r": null,
-   "p": "teh-shek-KEWR eh-deh-reem",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Rica ederim",
-   "r": null,
-   "p": "ree-JAH eh-deh-reem",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Affedersiniz",
-   "r": null,
-   "p": "ahf-feh-DEHR-see-neez",
-   "n": null
-  },
-  "sorry": {
-   "t": "Özür dilerim",
-   "r": null,
-   "p": "ur-ZEWR dee-leh-reem",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Bunu istiyorum, lütfen",
-   "r": null,
-   "p": "boo-NOO ees-TEE-yoh-room LEWT-fen",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Bir kahve, lütfen",
-   "r": null,
-   "p": "beer kah-VEH LEWT-fen",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Hesap, lütfen",
-   "r": null,
-   "p": "heh-SAHP LEWT-fen",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ne kadar?",
-   "r": null,
-   "p": "NEH kah-dar",
-   "n": null
-  },
-  "delicious": {
-   "t": "Çok lezzetli!",
-   "r": null,
-   "p": "chok lez-zet-LEE",
-   "n": null
-  },
-  "cheers": {
-   "t": "Şerefe!",
-   "r": null,
-   "p": "sheh-reh-FEH",
-   "n": null
-  },
-  "yes": {
-   "t": "Evet",
-   "r": null,
-   "p": "eh-VET",
-   "n": null
-  },
-  "no": {
-   "t": "Hayır",
-   "r": null,
-   "p": "HAH-yuhr",
-   "n": null
-  },
-  "speak_english": {
-   "t": "İngilizce biliyor musunuz?",
-   "r": null,
-   "p": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-nooz",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Anlamıyorum",
-   "r": null,
-   "p": "ahn-LAH-muh-yoh-room",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Tuvalet nerede?",
-   "r": null,
-   "p": "too-vah-LET NEH-reh-deh",
-   "n": null
-  },
-  "help": {
-   "t": "İmdat!",
-   "r": null,
-   "p": "eem-DAHT",
-   "n": null
+  "id": "tr",
+  "name": "Turkish",
+  "endonym": "Türkçe",
+  "endonym_roman": null,
+  "bcp47": "tr-TR",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Turkic",
+  "speakers": "about 90 million",
+  "confidence": "high",
+  "note": "The dotless ı is a short uh, ş is sh, ç is ch, and ğ just stretches the vowel before it.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Merhaba",
+      "r": null,
+      "p": "MEHR-hah-bah",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Günaydın",
+      "r": null,
+      "p": "gew-NAI-duhn",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Nasılsınız?",
+      "r": null,
+      "p": "NAH-suhl-suh-nuhz",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Benim adım ...",
+      "r": null,
+      "p": "beh-NEEM ah-DUHM ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Memnun oldum",
+      "r": null,
+      "p": "mem-NOON ohl-DOOM",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Hoşça kalın",
+      "r": null,
+      "p": "HOSH-chah KAH-luhn",
+      "n": "Said by the person leaving. The one staying says Güle güle."
+    },
+    "please": {
+      "t": "Lütfen",
+      "r": null,
+      "p": "LEWT-fen",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Teşekkür ederim",
+      "r": null,
+      "p": "teh-shek-KEWR eh-deh-reem",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Rica ederim",
+      "r": null,
+      "p": "ree-JAH eh-deh-reem",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Affedersiniz",
+      "r": null,
+      "p": "ahf-feh-DEHR-see-neez",
+      "n": null
+    },
+    "sorry": {
+      "t": "Özür dilerim",
+      "r": null,
+      "p": "uh-ZEWR dee-leh-reem",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Bunu istiyorum, lütfen",
+      "r": null,
+      "p": "boo-NOO ees-TEE-yoh-room LEWT-fen",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Bir kahve, lütfen",
+      "r": null,
+      "p": "beer kah-VEH LEWT-fen",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Hesap, lütfen",
+      "r": null,
+      "p": "heh-SAHP LEWT-fen",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ne kadar?",
+      "r": null,
+      "p": "NEH kah-dahr",
+      "n": null
+    },
+    "delicious": {
+      "t": "Çok lezzetli!",
+      "r": null,
+      "p": "chok lez-zet-LEE",
+      "n": null
+    },
+    "cheers": {
+      "t": "Şerefe!",
+      "r": null,
+      "p": "sheh-reh-FEH",
+      "n": null
+    },
+    "yes": {
+      "t": "Evet",
+      "r": null,
+      "p": "EH-vet",
+      "n": null
+    },
+    "no": {
+      "t": "Hayır",
+      "r": null,
+      "p": "HAH-yuhr",
+      "n": null
+    },
+    "speak_english": {
+      "t": "İngilizce biliyor musunuz?",
+      "r": null,
+      "p": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-nooz",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Anlamıyorum",
+      "r": null,
+      "p": "ahn-LAH-muh-yoh-room",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Tuvalet nerede?",
+      "r": null,
+      "p": "too-vah-LET NEH-reh-deh",
+      "n": null
+    },
+    "help": {
+      "t": "İmdat!",
+      "r": null,
+      "p": "eem-DAHT",
+      "n": null
+    }
   }
- }
 }

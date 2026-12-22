@@ -1,89 +1,89 @@
 {
- "id": "kri",
- "name": "Krio (Sierra Leone)",
- "endonym": "Krio",
- "endonym_roman": null,
- "bcp47": "kri-SL",
- "script": "Latin",
- "dir": "ltr",
- "family": "English-based creole",
- "speakers": "about 8 million, most as a second language",
- "confidence": "medium",
- "note": "An English-based creole that nearly everyone in Sierra Leone shares. Say it aloud and much of it comes clear.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Kushɛ",
-   "r": null,
-   "p": "koo-SHEH",
-   "n": "Also Kushɛ-o. It doubles as 'well done'."
-  },
-  "good_morning": {
-   "t": "Mɔnin-o",
-   "r": null,
-   "p": "MAW-neen oh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Aw di bɔdi?",
-   "r": null,
-   "p": "ow dee BAW-dee",
-   "n": "'How's the body?' Answer: Di bɔdi fayn."
-  },
-  "my_name_is": {
-   "t": "Mi nem na ...",
-   "r": null,
-   "p": "mee NEM nah ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Wi go si bak",
-   "r": null,
-   "p": "wee goh see BAHK",
-   "n": null
-  },
-  "please": {
-   "t": "Duya",
-   "r": null,
-   "p": "DOO-yah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Tɛnki",
-   "r": null,
-   "p": "TEN-kee",
-   "n": null
-  },
-  "sorry": {
-   "t": "Ɔsh ya",
-   "r": null,
-   "p": "awsh YAH",
-   "n": "Sympathy for someone's trouble."
-  },
-  "how_much": {
-   "t": "Ɔmɔs fɔ dis?",
-   "r": null,
-   "p": "aw-MAWS faw DIS",
-   "n": null
-  },
-  "delicious": {
-   "t": "I swit!",
-   "r": null,
-   "p": "ee SWEET",
-   "n": null
-  },
-  "yes": {
-   "t": "Yɛs",
-   "r": null,
-   "p": "YES",
-   "n": null
-  },
-  "no": {
-   "t": "Nɔ",
-   "r": null,
-   "p": "NAW",
-   "n": null
+  "id": "kri",
+  "name": "Krio (Sierra Leone)",
+  "endonym": "Krio",
+  "endonym_roman": null,
+  "bcp47": "kri-SL",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "English-based creole",
+  "speakers": "about 8 million, most as a second language",
+  "confidence": "medium",
+  "note": "An English-based creole that nearly everyone in Sierra Leone shares. Say it aloud and much of it comes clear.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Kushɛ",
+      "r": null,
+      "p": "koo-SHEH",
+      "n": "Also Kushɛ-o. It doubles as 'well done'."
+    },
+    "good_morning": {
+      "t": "Mɔnin-o",
+      "r": null,
+      "p": "MAW-neen-oh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Aw di bɔdi?",
+      "r": null,
+      "p": "ow dee BAW-dee",
+      "n": "'How's the body?' Answer: Di bɔdi fayn."
+    },
+    "my_name_is": {
+      "t": "Mi nem na ...",
+      "r": null,
+      "p": "mee NAYM nah ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Wi go si bak",
+      "r": null,
+      "p": "wee goh see BAHK",
+      "n": null
+    },
+    "please": {
+      "t": "Duya",
+      "r": null,
+      "p": "DOO-yah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Tɛnki",
+      "r": null,
+      "p": "TEN-kee",
+      "n": null
+    },
+    "sorry": {
+      "t": "Ɔsh ya",
+      "r": null,
+      "p": "AWSH yah",
+      "n": "Sympathy for someone's trouble."
+    },
+    "how_much": {
+      "t": "Ɔmɔs fɔ dis?",
+      "r": null,
+      "p": "aw-MAWS faw DIS",
+      "n": null
+    },
+    "delicious": {
+      "t": "I swit!",
+      "r": null,
+      "p": "ee SWEET",
+      "n": null
+    },
+    "yes": {
+      "t": "Yɛs",
+      "r": null,
+      "p": "YES",
+      "n": null
+    },
+    "no": {
+      "t": "Nɔ",
+      "r": null,
+      "p": "NAW",
+      "n": null
+    }
   }
- }
 }

@@ -1,41 +1,41 @@
 {
- "id": "mos",
- "name": "Moore (Burkina Faso)",
- "endonym": "Mòoré",
- "endonym_roman": null,
- "bcp47": "mos-BF",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Gur",
- "speakers": "about 8 million",
- "confidence": "low",
- "note": "The language of the Mossi, about half of Burkina Faso. Greetings follow the time of day.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Ne y yibeoogo",
-   "r": null,
-   "p": "neh ee yee-BEH-oh-goh",
-   "n": "Morning hello. Afternoon: Ne y windga. Evening: Ne y zaabre."
-  },
-  "how_are_you": {
-   "t": "Laafi beme?",
-   "r": null,
-   "p": "LAH-fee BEH-meh",
-   "n": "'Is there health?' Answer: Laafi bala."
-  },
-  "thank_you": {
-   "t": "Barka",
-   "r": null,
-   "p": "BAR-kah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Wend na kõ-d beoogo",
-   "r": null,
-   "p": "wend nah KOHND BEH-oh-goh",
-   "n": "'May God give us tomorrow.'"
+  "id": "mos",
+  "name": "Moore (Burkina Faso)",
+  "endonym": "Mòoré",
+  "endonym_roman": null,
+  "bcp47": "mos-BF",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Gur",
+  "speakers": "about 8 million",
+  "confidence": "low",
+  "note": "The language of the Mossi, about half of Burkina Faso. Greetings follow the time of day.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Ne y yibeoogo",
+      "r": null,
+      "p": "neh ee yee-BEH-oh-goh",
+      "n": "Morning hello. Afternoon: Ne y windga. Evening: Ne y zaabre."
+    },
+    "how_are_you": {
+      "t": "Laafi beme?",
+      "r": null,
+      "p": "LAH-fee BEH-meh",
+      "n": "'Is there health?' Answer: Laafi bala."
+    },
+    "thank_you": {
+      "t": "Barka",
+      "r": null,
+      "p": "BAR-kah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Wend na kõ-d beoogo",
+      "r": null,
+      "p": "wend nah KOHND BEH-oh-goh",
+      "n": "'May God give us tomorrow.'"
+    }
   }
- }
 }

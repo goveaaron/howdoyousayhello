@@ -10,31 +10,123 @@
   "speakers": "about 125 million in India and Pakistan",
   "confidence": "high",
   "note": "Warm, expressive language spoken across Punjab and by a huge global diaspora.",
-  "reviewed": false,
+  "reviewed": true,
   "source": "main-agent",
   "phrases": {
-    "hello": { "t": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "r": "Sat srī akāl", "p": "saht sree ah-KAHL" },
-    "good_morning": { "t": "ਸ਼ੁਭ ਸਵੇਰ", "r": "Shubh saver", "p": "shoobh sah-VEHR" },
-    "how_are_you": { "t": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?", "r": "Tusī̃ kivẽ ho?", "p": "too-seen KEE-ven hoh" },
-    "my_name_is": { "t": "ਮੇਰਾ ਨਾਮ ... ਹੈ", "r": "Merā nām ... hai", "p": "MEH-rah nahm ... heh" },
-    "nice_to_meet_you": { "t": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ", "r": "Tuhānū̃ mil ke khushī hoī", "p": "too-HAH-noo mil keh khoo-SHEE hoy" },
-    "goodbye": { "t": "ਅਲਵਿਦਾ", "r": "Alvidā", "p": "ahl-vee-DAH" },
-    "please": { "t": "ਕਿਰਪਾ ਕਰਕੇ", "r": "Kirpā karke", "p": "keer-PAH kar-keh" },
-    "thank_you": { "t": "ਧੰਨਵਾਦ", "r": "Dhannvād", "p": "dhahn-VAHD" },
-    "youre_welcome": { "t": "ਜੀ ਆਇਆਂ ਨੂੰ", "r": "Jī āiā̃ nū̃", "p": "jee AH-yahn noo" },
-    "excuse_me": { "t": "ਮਾਫ਼ ਕਰਨਾ", "r": "Māf karnā", "p": "mahf KAR-nah" },
-    "sorry": { "t": "ਮੈਨੂੰ ਮਾਫ਼ ਕਰ ਦਿਓ", "r": "Mainū̃ māf kar dio", "p": "meh-NOO mahf kar dee-oh" },
-    "id_like_this": { "t": "ਮੈਨੂੰ ਇਹ ਚਾਹੀਦਾ ਹੈ", "r": "Mainū̃ ih chāhīdā hai", "p": "meh-NOO eh chah-HEE-dah heh" },
-    "one_coffee": { "t": "ਇੱਕ ਕੌਫ਼ੀ, ਕਿਰਪਾ ਕਰਕੇ", "r": "Ikk kaufī, kirpā karke", "p": "ik KAW-fee, keer-PAH kar-keh" },
-    "the_bill": { "t": "ਬਿੱਲ ਦੇ ਦਿਓ", "r": "Bill de dio", "p": "bil deh dee-oh" },
-    "how_much": { "t": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?", "r": "Ih kinne dā hai?", "p": "eh KIN-neh dah heh" },
-    "delicious": { "t": "ਬਹੁਤ ਸਵਾਦ ਹੈ!", "r": "Bahut savād hai!", "p": "bah-HOOT sah-VAHD heh" },
-    "cheers": { "t": "ਚੀਅਰਸ!", "r": "Chīars!", "p": "CHEERZ" },
-    "yes": { "t": "ਹਾਂਜੀ", "r": "Hā̃jī", "p": "HAHN-jee" },
-    "no": { "t": "ਨਹੀਂ", "r": "Nahī̃", "p": "NAH-hee" },
-    "speak_english": { "t": "ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ?", "r": "Kī tusī̃ aṅgrezī bolde ho?", "p": "kee too-seen uhng-REH-zee BOHL-deh hoh" },
-    "dont_understand": { "t": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ", "r": "Mainū̃ samajh nahī̃ āī", "p": "meh-NOO sah-MAHJ nah-hee AH-ee" },
-    "where_toilet": { "t": "ਬਾਥਰੂਮ ਕਿੱਥੇ ਹੈ?", "r": "Bāthrūm kitthe hai?", "p": "BAHTH-room KIT-theh heh" },
-    "help": { "t": "ਮਦਦ ਕਰੋ!", "r": "Madad karo!", "p": "MAH-dad kah-roh" }
+    "hello": {
+      "t": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+      "r": "Sat srī akāl",
+      "p": "sut sree uh-KAHL"
+    },
+    "good_morning": {
+      "t": "ਸ਼ੁਭ ਸਵੇਰ",
+      "r": "Shubh saver",
+      "p": "shoobh suh-VEHR"
+    },
+    "how_are_you": {
+      "t": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+      "r": "Tusī̃ kivẽ ho?",
+      "p": "too-SEEN kee-VEN hoh"
+    },
+    "my_name_is": {
+      "t": "ਮੇਰਾ ਨਾਮ ... ਹੈ",
+      "r": "Merā nām ... hai",
+      "p": "MEH-rah nahm ... heh"
+    },
+    "nice_to_meet_you": {
+      "t": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖੁਸ਼ੀ ਹੋਈ",
+      "r": "Tuhānū̃ mil ke khushī hoī",
+      "p": "too-HAH-noo mil keh khoo-SHEE HOH-ee"
+    },
+    "goodbye": {
+      "t": "ਅਲਵਿਦਾ",
+      "r": "Alvidā",
+      "p": "ul-vee-DAH"
+    },
+    "please": {
+      "t": "ਕਿਰਪਾ ਕਰਕੇ",
+      "r": "Kirpā karke",
+      "p": "keer-PAH kur-keh"
+    },
+    "thank_you": {
+      "t": "ਧੰਨਵਾਦ",
+      "r": "Dhannvād",
+      "p": "dhun-VAHD"
+    },
+    "youre_welcome": {
+      "t": "ਜੀ ਆਇਆਂ ਨੂੰ",
+      "r": "Jī āiā̃ nū̃",
+      "p": "jee AH-yahn noo"
+    },
+    "excuse_me": {
+      "t": "ਮਾਫ਼ ਕਰਨਾ",
+      "r": "Māf karnā",
+      "p": "mahf KUR-nah"
+    },
+    "sorry": {
+      "t": "ਮੈਨੂੰ ਮਾਫ਼ ਕਰ ਦਿਓ",
+      "r": "Mainū̃ māf kar dio",
+      "p": "meh-NOO mahf kur dee-oh"
+    },
+    "id_like_this": {
+      "t": "ਮੈਨੂੰ ਇਹ ਚਾਹੀਦਾ ਹੈ",
+      "r": "Mainū̃ ih chāhīdā hai",
+      "p": "meh-NOO eh chah-HEE-dah heh"
+    },
+    "one_coffee": {
+      "t": "ਇੱਕ ਕੌਫ਼ੀ, ਕਿਰਪਾ ਕਰਕੇ",
+      "r": "Ikk kaufī, kirpā karke",
+      "p": "ik KAW-fee, keer-PAH kur-keh"
+    },
+    "the_bill": {
+      "t": "ਬਿੱਲ ਦੇ ਦਿਓ",
+      "r": "Bill de dio",
+      "p": "BIL deh dee-oh"
+    },
+    "how_much": {
+      "t": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+      "r": "Ih kinne dā hai?",
+      "p": "eh KIN-neh dah heh"
+    },
+    "delicious": {
+      "t": "ਬਹੁਤ ਸਵਾਦ ਹੈ!",
+      "r": "Bahut savād hai!",
+      "p": "buh-HUT suh-VAHD heh"
+    },
+    "cheers": {
+      "t": "ਚੀਅਰਸ!",
+      "r": "Chīars!",
+      "p": "CHEERZ"
+    },
+    "yes": {
+      "t": "ਹਾਂਜੀ",
+      "r": "Hā̃jī",
+      "p": "HAHN-jee"
+    },
+    "no": {
+      "t": "ਨਹੀਂ",
+      "r": "Nahī̃",
+      "p": "nuh-HEE"
+    },
+    "speak_english": {
+      "t": "ਕੀ ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ?",
+      "r": "Kī tusī̃ aṅgrezī bolde ho?",
+      "p": "kee too-seen uhng-REH-zee BOHL-deh hoh"
+    },
+    "dont_understand": {
+      "t": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ",
+      "r": "Mainū̃ samajh nahī̃ āī",
+      "p": "meh-NOO SUH-muhj nah-hee AH-ee"
+    },
+    "where_toilet": {
+      "t": "ਬਾਥਰੂਮ ਕਿੱਥੇ ਹੈ?",
+      "r": "Bāthrūm kitthe hai?",
+      "p": "BAHTH-room KIT-theh heh"
+    },
+    "help": {
+      "t": "ਮਦਦ ਕਰੋ!",
+      "r": "Madad karo!",
+      "p": "MUH-dud kuh-ROH"
+    }
   }
 }

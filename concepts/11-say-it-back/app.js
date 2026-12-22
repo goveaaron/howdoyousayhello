@@ -796,10 +796,10 @@
   // Say one phrase, then wait until the visitor has said it back. Only then go on to the next.
   async function teach(k, slow) {
     const tk = ++token, was = cur;
-    ear.cancel(); H.stop();
+    ear.cancel();
     setCur(k);
     spokeRow = cur;
-    if (cur >= rows.length) return finale(tk, was === rows.length - 1);      // stepping past the last phrase is finishing
+    if (cur >= rows.length) { H.stop(); return finale(tk, was === rows.length - 1); }      // stepping past the last phrase is finishing
     const ph = rows[cur], el = rowEls[cur];
     let misses = 0;
     for (;;) {

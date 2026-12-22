@@ -1,101 +1,101 @@
 {
- "id": "wo",
- "name": "Wolof",
- "endonym": "Wolof",
- "endonym_roman": null,
- "bcp47": "wo-SN",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Senegambian",
- "speakers": "about 12 million",
- "confidence": "medium",
- "note": "Skipping the greeting is unthinkable. Expect to ask after someone's peace, family and work before anything else.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Salaam aleekum",
-   "r": null,
-   "p": "sah-LAHM ah-LAY-koom",
-   "n": "Reply: Maalekum salaam. Then always ask Nanga def?"
-  },
-  "good_morning": {
-   "t": "Jaam nga fanaan",
-   "r": null,
-   "p": "jahm ngah fah-NAHN",
-   "n": "'Did you pass the night in peace?' Answer: Jaam rekk."
-  },
-  "how_are_you": {
-   "t": "Nanga def?",
-   "r": null,
-   "p": "NAHN-gah def",
-   "n": "Answer: Maa ngi fi, I am here."
-  },
-  "my_name_is": {
-   "t": "Maa ngi tudd ...",
-   "r": null,
-   "p": "mahn-gee TOOD ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Ba beneen yoon",
-   "r": null,
-   "p": "bah beh-NEHN yohn",
-   "n": "'Until next time.'"
-  },
-  "thank_you": {
-   "t": "Jërëjëf",
-   "r": null,
-   "p": "jeh-reh-JEF",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Ñoo ko bokk",
-   "r": null,
-   "p": "nyoh koh BOK",
-   "n": "'We share it.'"
-  },
-  "excuse_me": {
-   "t": "Baal ma",
-   "r": null,
-   "p": "BAHL mah",
-   "n": "Also 'sorry'."
-  },
-  "sorry": {
-   "t": "Baal ma",
-   "r": null,
-   "p": "BAHL mah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ñaata la?",
-   "r": null,
-   "p": "NYAH-tah lah",
-   "n": null
-  },
-  "delicious": {
-   "t": "Neex na!",
-   "r": null,
-   "p": "NEKH nah",
-   "n": null
-  },
-  "yes": {
-   "t": "Waaw",
-   "r": null,
-   "p": "WOW",
-   "n": null
-  },
-  "no": {
-   "t": "Déedéet",
-   "r": null,
-   "p": "DAY-dayt",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Dégguma",
-   "r": null,
-   "p": "DEG-goo-mah",
-   "n": null
+  "id": "wo",
+  "name": "Wolof",
+  "endonym": "Wolof",
+  "endonym_roman": null,
+  "bcp47": "wo-SN",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Senegambian",
+  "speakers": "about 12 million",
+  "confidence": "medium",
+  "note": "Skipping the greeting is unthinkable. Expect to ask after someone's peace, family and work before anything else.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Salaam aleekum",
+      "r": null,
+      "p": "sah-LAHM ah-LAY-koom",
+      "n": "Reply: Maalekum salaam. Then always ask Nanga def?"
+    },
+    "good_morning": {
+      "t": "Jàmm nga fanaan?",
+      "r": null,
+      "p": "jahm ngah fah-NAHN",
+      "n": "'Did you pass the night in peace?' Answer: Jàmm rekk."
+    },
+    "how_are_you": {
+      "t": "Nanga def?",
+      "r": null,
+      "p": "NAHN-gah def",
+      "n": "Answer: Maa ngi fi, I am here."
+    },
+    "my_name_is": {
+      "t": "Maa ngi tudd ...",
+      "r": null,
+      "p": "MAH ngee TOOD ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Ba beneen yoon",
+      "r": null,
+      "p": "bah beh-NEHN yohn",
+      "n": "'Until next time.'"
+    },
+    "thank_you": {
+      "t": "Jërëjëf",
+      "r": null,
+      "p": "jeh-reh-JEF",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Ñoo ko bokk",
+      "r": null,
+      "p": "nyoh koh BOK",
+      "n": "'We share it.'"
+    },
+    "excuse_me": {
+      "t": "Baal ma",
+      "r": null,
+      "p": "BAHL mah",
+      "n": "Also 'sorry'."
+    },
+    "sorry": {
+      "t": "Baal ma",
+      "r": null,
+      "p": "BAHL mah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ñaata la?",
+      "r": null,
+      "p": "NYAH-tah lah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Neex na!",
+      "r": null,
+      "p": "NEKH nah",
+      "n": null
+    },
+    "yes": {
+      "t": "Waaw",
+      "r": null,
+      "p": "WOW",
+      "n": null
+    },
+    "no": {
+      "t": "Déedéet",
+      "r": null,
+      "p": "DAY-dayt",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Dégguma",
+      "r": null,
+      "p": "DEG-goo-mah",
+      "n": null
+    }
   }
- }
 }

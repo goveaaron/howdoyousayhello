@@ -1,113 +1,113 @@
 {
- "id": "lo",
- "name": "Lao",
- "endonym": "ພາສາລາວ",
- "endonym_roman": "Phasa Lao",
- "bcp47": "lo-LA",
- "script": "Lao",
- "dir": "ltr",
- "family": "Kra-Dai",
- "speakers": "about 30 million",
- "confidence": "medium",
- "note": "Close enough to Thai that the two are often mutually understood. Bo pen nyang, no worries, sums up the mood.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "ສະບາຍດີ",
-   "r": "Sabaidi",
-   "p": "sah-bai-DEE",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "ສະບາຍດີບໍ່",
-   "r": "Sabaidi bo?",
-   "p": "sah-bai-DEE baw",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "ຂ້ອຍຊື່ ...",
-   "r": "Khoi sue ...",
-   "p": "koy SUH ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "ລາກ່ອນ",
-   "r": "La kon",
-   "p": "lah GAWN",
-   "n": null
-  },
-  "please": {
-   "t": "ກະລຸນາ",
-   "r": "Kaluna",
-   "p": "kah-loo-NAH",
-   "n": null
-  },
-  "thank_you": {
-   "t": "ຂອບໃຈ",
-   "r": "Khop chai",
-   "p": "kawp JAI",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "ບໍ່ເປັນຫຍັງ",
-   "r": "Bo pen nyang",
-   "p": "baw pen NYAHNG",
-   "n": "Also 'no problem'."
-  },
-  "excuse_me": {
-   "t": "ຂໍໂທດ",
-   "r": "Kho thot",
-   "p": "kaw TOHT",
-   "n": null
-  },
-  "sorry": {
-   "t": "ຂໍໂທດ",
-   "r": "Kho thot",
-   "p": "kaw TOHT",
-   "n": null
-  },
-  "how_much": {
-   "t": "ເທົ່າໃດ",
-   "r": "Thao dai?",
-   "p": "tow DAI",
-   "n": null
-  },
-  "delicious": {
-   "t": "ແຊບ",
-   "r": "Saep!",
-   "p": "SAEP",
-   "n": null
-  },
-  "yes": {
-   "t": "ແມ່ນ",
-   "r": "Maen",
-   "p": "MAEN",
-   "n": null
-  },
-  "no": {
-   "t": "ບໍ່",
-   "r": "Bo",
-   "p": "BAW",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "ບໍ່ເຂົ້າໃຈ",
-   "r": "Bo khao chai",
-   "p": "baw kow JAI",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "ຫ້ອງນ້ຳຢູ່ໃສ",
-   "r": "Hong nam yu sai?",
-   "p": "hawng NAHM yoo SAI",
-   "n": null
-  },
-  "help": {
-   "t": "ຊ່ວຍແດ່",
-   "r": "Suay dae!",
-   "p": "SOO-ay dae",
-   "n": null
+  "id": "lo",
+  "name": "Lao",
+  "endonym": "ພາສາລາວ",
+  "endonym_roman": "Phasa Lao",
+  "bcp47": "lo-LA",
+  "script": "Lao",
+  "dir": "ltr",
+  "family": "Kra-Dai",
+  "speakers": "about 30 million",
+  "confidence": "medium",
+  "note": "Close enough to Thai that the two are often mutually understood. Bo pen nyang, no worries, sums up the mood.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "ສະບາຍດີ",
+      "r": "Sabaidi",
+      "p": "sah-bye-DEE",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "ສະບາຍດີບໍ່",
+      "r": "Sabaidi bo?",
+      "p": "sah-bye-DEE baw",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "ຂ້ອຍຊື່ ...",
+      "r": "Khoi sue ...",
+      "p": "koy SUH ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "ລາກ່ອນ",
+      "r": "La kon",
+      "p": "lah GAWN",
+      "n": null
+    },
+    "please": {
+      "t": "ກະລຸນາ",
+      "r": "Kaluna",
+      "p": "kah-loo-NAH",
+      "n": null
+    },
+    "thank_you": {
+      "t": "ຂອບໃຈ",
+      "r": "Khop chai",
+      "p": "kawp JYE",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "ບໍ່ເປັນຫຍັງ",
+      "r": "Bo pen nyang",
+      "p": "baw pen NYAHNG",
+      "n": "Also 'no problem'."
+    },
+    "excuse_me": {
+      "t": "ຂໍໂທດ",
+      "r": "Kho thot",
+      "p": "kaw TOHT",
+      "n": null
+    },
+    "sorry": {
+      "t": "ຂໍໂທດ",
+      "r": "Kho thot",
+      "p": "kaw TOHT",
+      "n": null
+    },
+    "how_much": {
+      "t": "ເທົ່າໃດ",
+      "r": "Thao dai?",
+      "p": "tow DYE",
+      "n": null
+    },
+    "delicious": {
+      "t": "ແຊບ",
+      "r": "Saep!",
+      "p": "SEHP",
+      "n": null
+    },
+    "yes": {
+      "t": "ແມ່ນ",
+      "r": "Maen",
+      "p": "MEHN",
+      "n": null
+    },
+    "no": {
+      "t": "ບໍ່",
+      "r": "Bo",
+      "p": "BAW",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "ບໍ່ເຂົ້າໃຈ",
+      "r": "Bo khao chai",
+      "p": "baw kow JYE",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "ຫ້ອງນ້ຳຢູ່ໃສ",
+      "r": "Hong nam yu sai?",
+      "p": "hawng NAHM yoo SYE",
+      "n": null
+    },
+    "help": {
+      "t": "ຊ່ວຍແດ່",
+      "r": "Suay dae!",
+      "p": "SOO-ay deh",
+      "n": null
+    }
   }
- }
 }

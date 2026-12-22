@@ -1,83 +1,83 @@
 {
- "id": "tk",
- "name": "Turkmen",
- "endonym": "Türkmençe",
- "endonym_roman": null,
- "bcp47": "tk-TM",
- "script": "Latin",
- "dir": "ltr",
- "family": "Turkic",
- "speakers": "about 7 million",
- "confidence": "medium",
- "note": "Sag boluň does double duty as thank you and goodbye. Ý is a y sound, ň is ng.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Salam",
-   "r": null,
-   "p": "sah-LAHM",
-   "n": "More formal: Salawmaleýkim."
-  },
-  "how_are_you": {
-   "t": "Ýagdaýlaryňyz nähili?",
-   "r": null,
-   "p": "yahg-dai-lah-ruh-NGUHZ na-hee-LEE",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Meniň adym ...",
-   "r": null,
-   "p": "meh-NING ah-DUHM ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sag boluň",
-   "r": null,
-   "p": "SAHG boh-loong",
-   "n": "Also the everyday thank you."
-  },
-  "thank_you": {
-   "t": "Sag boluň",
-   "r": null,
-   "p": "SAHG boh-loong",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Bagyşlaň",
-   "r": null,
-   "p": "bah-guhsh-LAHNG",
-   "n": null
-  },
-  "sorry": {
-   "t": "Bagyşlaň",
-   "r": null,
-   "p": "bah-guhsh-LAHNG",
-   "n": null
-  },
-  "how_much": {
-   "t": "Näçe durýar?",
-   "r": null,
-   "p": "na-CHEH door-YAR",
-   "n": null
-  },
-  "yes": {
-   "t": "Hawa",
-   "r": null,
-   "p": "hah-WAH",
-   "n": null
-  },
-  "no": {
-   "t": "Ýok",
-   "r": null,
-   "p": "YOK",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Hajathana nirede?",
-   "r": null,
-   "p": "hah-jaht-hah-NAH nee-reh-DEH",
-   "n": null
+  "id": "tk",
+  "name": "Turkmen",
+  "endonym": "Türkmençe",
+  "endonym_roman": null,
+  "bcp47": "tk-TM",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Turkic",
+  "speakers": "about 7 million",
+  "confidence": "medium",
+  "note": "Sag boluň does double duty as thank you and goodbye. Ý is a y sound, ň is ng.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Salam",
+      "r": null,
+      "p": "sah-LAHM",
+      "n": "More formal: Salawmaleýkim."
+    },
+    "how_are_you": {
+      "t": "Ýagdaýlaryňyz nähili?",
+      "r": null,
+      "p": "yahg-dai-lah-rung-UHZ NAH-hee-lee",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Meniň adym ...",
+      "r": null,
+      "p": "meh-NING ah-DUHM ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sag boluň",
+      "r": null,
+      "p": "SAHG boh-loong",
+      "n": "Also the everyday thank you."
+    },
+    "thank_you": {
+      "t": "Sag boluň",
+      "r": null,
+      "p": "SAHG boh-loong",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Bagyşlaň",
+      "r": null,
+      "p": "bah-guhsh-LAHNG",
+      "n": null
+    },
+    "sorry": {
+      "t": "Bagyşlaň",
+      "r": null,
+      "p": "bah-guhsh-LAHNG",
+      "n": null
+    },
+    "how_much": {
+      "t": "Näçe durýar?",
+      "r": null,
+      "p": "NAH-cheh door-YAHR",
+      "n": null
+    },
+    "yes": {
+      "t": "Hawa",
+      "r": null,
+      "p": "hah-WAH",
+      "n": null
+    },
+    "no": {
+      "t": "Ýok",
+      "r": null,
+      "p": "YOK",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Hajathana nirede?",
+      "r": null,
+      "p": "hah-jaht-hah-NAH NEE-reh-deh",
+      "n": null
+    }
   }
- }
 }

@@ -1,149 +1,149 @@
 {
- "id": "ka",
- "name": "Georgian",
- "endonym": "ქართული",
- "endonym_roman": "Kartuli",
- "bcp47": "ka-GE",
- "script": "Georgian (Mkhedruli)",
- "dir": "ltr",
- "family": "Kartvelian",
- "speakers": "about 3.7 million",
- "confidence": "medium",
- "note": "Its own alphabet with no capital letters, and famous consonant pile-ups. Take them slowly.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "გამარჯობა",
-   "r": "Gamarjoba",
-   "p": "gah-mar-JOH-bah",
-   "n": "Literally 'victory to you'."
-  },
-  "good_morning": {
-   "t": "დილა მშვიდობისა",
-   "r": "Dila mshvidobisa",
-   "p": "DEE-lah mshvee-DOH-bee-sah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "როგორ ხართ?",
-   "r": "Rogor khart?",
-   "p": "ROH-gor khart",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "მე მქვია ...",
-   "r": "Me mkvia ...",
-   "p": "meh MKVEE-ah ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "სასიამოვნოა",
-   "r": "Sasiamovnoa",
-   "p": "sah-see-ah-MOV-noh-ah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "ნახვამდის",
-   "r": "Nakhvamdis",
-   "p": "NAKH-vahm-dees",
-   "n": null
-  },
-  "please": {
-   "t": "თუ შეიძლება",
-   "r": "Tu sheidzleba",
-   "p": "too sheh-eedz-LEH-bah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "მადლობა",
-   "r": "Madloba",
-   "p": "MAHD-loh-bah",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "არაფრის",
-   "r": "Arapris",
-   "p": "ah-RAH-prees",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "უკაცრავად",
-   "r": "Ukatsravad",
-   "p": "oo-KAHTS-rah-vahd",
-   "n": null
-  },
-  "sorry": {
-   "t": "ბოდიში",
-   "r": "Bodishi",
-   "p": "BOH-dee-shee",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "ერთი ყავა, თუ შეიძლება",
-   "r": "Erti qava, tu sheidzleba",
-   "p": "ER-tee KAH-vah too sheh-eedz-LEH-bah",
-   "n": null
-  },
-  "the_bill": {
-   "t": "ანგარიში, თუ შეიძლება",
-   "r": "Angarishi, tu sheidzleba",
-   "p": "AHN-gah-ree-shee too sheh-eedz-LEH-bah",
-   "n": null
-  },
-  "how_much": {
-   "t": "რა ღირს?",
-   "r": "Ra ghirs?",
-   "p": "rah GHEERS",
-   "n": null
-  },
-  "delicious": {
-   "t": "გემრიელია!",
-   "r": "Gemrielia!",
-   "p": "gem-ree-EH-lee-ah",
-   "n": null
-  },
-  "cheers": {
-   "t": "გაუმარჯოს!",
-   "r": "Gaumarjos!",
-   "p": "gah-oo-MAR-jos",
-   "n": "Toasts are long here, led by the tamada, the toastmaster."
-  },
-  "yes": {
-   "t": "დიახ",
-   "r": "Diakh",
-   "p": "DEE-akh",
-   "n": "Casual: კი (ki)."
-  },
-  "no": {
-   "t": "არა",
-   "r": "Ara",
-   "p": "AH-rah",
-   "n": null
-  },
-  "speak_english": {
-   "t": "ინგლისურად ლაპარაკობთ?",
-   "r": "Inglisurad laparakobt?",
-   "p": "een-glee-SOO-rahd lah-pah-RAH-kobt",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "არ მესმის",
-   "r": "Ar mesmis",
-   "p": "ar MES-mees",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "სად არის ტუალეტი?",
-   "r": "Sad aris tualeti?",
-   "p": "sahd AH-rees too-ah-LEH-tee",
-   "n": null
-  },
-  "help": {
-   "t": "დამეხმარეთ!",
-   "r": "Damekhmaret!",
-   "p": "dah-mekh-MAH-ret",
-   "n": null
+  "id": "ka",
+  "name": "Georgian",
+  "endonym": "ქართული",
+  "endonym_roman": "Kartuli",
+  "bcp47": "ka-GE",
+  "script": "Georgian (Mkhedruli)",
+  "dir": "ltr",
+  "family": "Kartvelian",
+  "speakers": "about 3.7 million",
+  "confidence": "medium",
+  "note": "Its own alphabet with no capital letters, and famous consonant pile-ups. Take them slowly.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "გამარჯობა",
+      "r": "Gamarjoba",
+      "p": "gah-mar-JOH-bah",
+      "n": "Literally 'victory to you'."
+    },
+    "good_morning": {
+      "t": "დილა მშვიდობისა",
+      "r": "Dila mshvidobisa",
+      "p": "DEE-lah mshvee-DOH-bee-sah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "როგორ ხართ?",
+      "r": "Rogor khart?",
+      "p": "ROH-gor khart",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "მე მქვია ...",
+      "r": "Me mkvia ...",
+      "p": "meh MKVEE-ah ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "სასიამოვნოა",
+      "r": "Sasiamovnoa",
+      "p": "sah-see-ah-MOV-noh-ah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "ნახვამდის",
+      "r": "Nakhvamdis",
+      "p": "NAKH-vahm-dees",
+      "n": null
+    },
+    "please": {
+      "t": "თუ შეიძლება",
+      "r": "Tu sheidzleba",
+      "p": "too sheh-eedz-LEH-bah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "მადლობა",
+      "r": "Madloba",
+      "p": "MAHD-loh-bah",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "არაფრის",
+      "r": "Arapris",
+      "p": "ah-RAH-prees",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "უკაცრავად",
+      "r": "Ukatsravad",
+      "p": "oo-KAHTS-rah-vahd",
+      "n": null
+    },
+    "sorry": {
+      "t": "ბოდიში",
+      "r": "Bodishi",
+      "p": "BOH-dee-shee",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "ერთი ყავა, თუ შეიძლება",
+      "r": "Erti qava, tu sheidzleba",
+      "p": "EHR-tee KAH-vah too sheh-eedz-LEH-bah",
+      "n": null
+    },
+    "the_bill": {
+      "t": "ანგარიში, თუ შეიძლება",
+      "r": "Angarishi, tu sheidzleba",
+      "p": "ahn-GAH-ree-shee too sheh-eedz-LEH-bah",
+      "n": null
+    },
+    "how_much": {
+      "t": "რა ღირს?",
+      "r": "Ra ghirs?",
+      "p": "rah GHEERS",
+      "n": null
+    },
+    "delicious": {
+      "t": "გემრიელია!",
+      "r": "Gemrielia!",
+      "p": "gehm-ree-EH-lee-ah",
+      "n": null
+    },
+    "cheers": {
+      "t": "გაუმარჯოს!",
+      "r": "Gaumarjos!",
+      "p": "gah-oo-MAR-johs",
+      "n": "Toasts are long here, led by the tamada, the toastmaster."
+    },
+    "yes": {
+      "t": "დიახ",
+      "r": "Diakh",
+      "p": "DEE-akh",
+      "n": "Casual: კი (ki)."
+    },
+    "no": {
+      "t": "არა",
+      "r": "Ara",
+      "p": "AH-rah",
+      "n": null
+    },
+    "speak_english": {
+      "t": "ინგლისურად ლაპარაკობთ?",
+      "r": "Inglisurad laparakobt?",
+      "p": "een-glee-SOO-rahd lah-pah-RAH-kobt",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "არ მესმის",
+      "r": "Ar mesmis",
+      "p": "ahr MES-mees",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "სად არის ტუალეტი?",
+      "r": "Sad aris tualeti?",
+      "p": "sahd AH-rees too-ah-LEH-tee",
+      "n": null
+    },
+    "help": {
+      "t": "დამეხმარეთ!",
+      "r": "Damekhmaret!",
+      "p": "dah-mekh-MAH-ret",
+      "n": null
+    }
   }
- }
 }

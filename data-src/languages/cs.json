@@ -10,29 +10,145 @@
   "speakers": "about 10 million",
   "note": "Stress is always on the first syllable. Accent marks make a vowel longer, they do not move the stress.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "Dobrý den", "r": null, "p": "DOH-bree den", "n": "Literally 'good day'. The polite hello all day. With friends: 'Ahoj'."},
-    "good_morning": {"t": "Dobré ráno", "r": null, "p": "DOH-breh RAH-noh", "n": "Early morning only. Later in the day say 'Dobrý den'."},
-    "how_are_you": {"t": "Jak se máte?", "r": null, "p": "yahk seh MAH-teh", "n": "Polite form. To a friend: 'Jak se máš?'"},
-    "my_name_is": {"t": "Jmenuji se ...", "r": null, "p": "YMEH-noo-yih seh ...", "n": "The first J is very light. In speech you'll also hear 'Jmenuju se'."},
-    "nice_to_meet_you": {"t": "Těší mě", "r": null, "p": "TYEH-shee mnyeh", "n": "Literally 'it pleases me'."},
-    "goodbye": {"t": "Na shledanou", "r": null, "p": "NAH-skhleh-dah-noh", "n": "The 'sh' is s plus a throaty h, not English sh. Short form: 'Nashle'."},
-    "please": {"t": "Prosím", "r": null, "p": "PROH-seem", "n": "Also means 'here you are' and 'you're welcome'."},
-    "thank_you": {"t": "Děkuji", "r": null, "p": "DYEH-koo-yih", "n": "In everyday speech you'll also hear 'Děkuju' and 'Díky'."},
-    "youre_welcome": {"t": "Není zač", "r": null, "p": "NEH-nyee zahch", "n": "Literally 'nothing to thank for'. A plain 'Prosím' works too."},
-    "excuse_me": {"t": "Promiňte", "r": null, "p": "PROH-min-teh", "n": "Also means sorry. To squeeze past someone, say 'S dovolením'."},
-    "sorry": {"t": "Promiňte", "r": null, "p": "PROH-min-teh", "n": "Same word as 'excuse me'. For a small bump, 'Pardon' is fine."},
-    "id_like_this": {"t": "Tohle, prosím", "r": null, "p": "TOH-hleh PROH-seem", "n": "Literally 'this, please'. For food and drink, also 'Dám si tohle'."},
-    "one_coffee": {"t": "Jednu kávu, prosím", "r": null, "p": "YED-noo KAH-voo PROH-seem", "n": null},
-    "the_bill": {"t": "Účet, prosím", "r": null, "p": "OO-chet PROH-seem", "n": "Just as common: 'Zaplatím, prosím' (I'll pay, please)."},
-    "how_much": {"t": "Kolik to stojí?", "r": null, "p": "KOH-lik toh STOH-yee", "n": null},
-    "delicious": {"t": "Výborné!", "r": null, "p": "VEE-bor-neh", "n": "Literally 'excellent'. The usual way to praise food."},
-    "cheers": {"t": "Na zdraví!", "r": null, "p": "NAH zdrah-vee", "n": "Literally 'to health'. Look people in the eye as you clink glasses."},
-    "yes": {"t": "Ano", "r": null, "p": "AH-noh", "n": "Casually 'jo' or 'no'. Careful: a Czech 'no' means yes."},
-    "no": {"t": "Ne", "r": null, "p": "neh", "n": null},
-    "speak_english": {"t": "Mluvíte anglicky?", "r": null, "p": "MLOO-vee-teh AHN-glits-kih", "n": null},
-    "dont_understand": {"t": "Nerozumím", "r": null, "p": "NEH-roh-zoo-meem", "n": null},
-    "where_toilet": {"t": "Kde je toaleta?", "r": null, "p": "gdeh yeh TOH-ah-leh-tah", "n": "Signs usually say WC or 'Toalety'."},
-    "help": {"t": "Pomoc!", "r": null, "p": "POH-mots", "n": null}
+    "hello": {
+      "t": "Dobrý den",
+      "r": null,
+      "p": "DOH-bree den",
+      "n": "Literally 'good day'. The polite hello all day. With friends: 'Ahoj'."
+    },
+    "good_morning": {
+      "t": "Dobré ráno",
+      "r": null,
+      "p": "DOH-breh RAH-noh",
+      "n": "Early morning only. Later in the day say 'Dobrý den'."
+    },
+    "how_are_you": {
+      "t": "Jak se máte?",
+      "r": null,
+      "p": "yahk seh MAH-teh",
+      "n": "Polite form. To a friend: 'Jak se máš?'"
+    },
+    "my_name_is": {
+      "t": "Jmenuji se ...",
+      "r": null,
+      "p": "MEH-noo-yih seh ...",
+      "n": "The first 'j' is silent in everyday speech. You will also hear 'Jmenuju se'."
+    },
+    "nice_to_meet_you": {
+      "t": "Těší mě",
+      "r": null,
+      "p": "TYEH-shee mnyeh",
+      "n": "Literally 'it pleases me'."
+    },
+    "goodbye": {
+      "t": "Na shledanou",
+      "r": null,
+      "p": "NAH skhleh-dah-noh",
+      "n": "The 'sh' is s plus a throaty h, not English sh. Short form: 'Nashle'."
+    },
+    "please": {
+      "t": "Prosím",
+      "r": null,
+      "p": "PROH-seem",
+      "n": "Also means 'here you are' and 'you're welcome'."
+    },
+    "thank_you": {
+      "t": "Děkuji",
+      "r": null,
+      "p": "DYEH-koo-yih",
+      "n": "In everyday speech you'll also hear 'Děkuju' and 'Díky'."
+    },
+    "youre_welcome": {
+      "t": "Není zač",
+      "r": null,
+      "p": "NEH-nyee zahch",
+      "n": "Literally 'nothing to thank for'. A plain 'Prosím' works too."
+    },
+    "excuse_me": {
+      "t": "Promiňte",
+      "r": null,
+      "p": "PROH-min-teh",
+      "n": "Also means sorry. To squeeze past someone, say 'S dovolením'."
+    },
+    "sorry": {
+      "t": "Promiňte",
+      "r": null,
+      "p": "PROH-min-teh",
+      "n": "Same word as 'excuse me'. For a small bump, 'Pardon' is fine."
+    },
+    "id_like_this": {
+      "t": "Tohle, prosím",
+      "r": null,
+      "p": "TOH-hleh PROH-seem",
+      "n": "Literally 'this, please'. For food and drink, also 'Dám si tohle'."
+    },
+    "one_coffee": {
+      "t": "Jednu kávu, prosím",
+      "r": null,
+      "p": "YED-noo KAH-voo PROH-seem",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Účet, prosím",
+      "r": null,
+      "p": "OO-chet PROH-seem",
+      "n": "Just as common: 'Zaplatím, prosím' (I'll pay, please)."
+    },
+    "how_much": {
+      "t": "Kolik to stojí?",
+      "r": null,
+      "p": "KOH-lik toh STOH-yee",
+      "n": null
+    },
+    "delicious": {
+      "t": "Výborné!",
+      "r": null,
+      "p": "VEE-bor-neh",
+      "n": "Literally 'excellent'. The usual way to praise food."
+    },
+    "cheers": {
+      "t": "Na zdraví!",
+      "r": null,
+      "p": "NAH zdrah-vee",
+      "n": "Literally 'to health'. Look people in the eye as you clink glasses."
+    },
+    "yes": {
+      "t": "Ano",
+      "r": null,
+      "p": "AH-noh",
+      "n": "Casually 'jo' or 'no'. Careful: a Czech 'no' means yes."
+    },
+    "no": {
+      "t": "Ne",
+      "r": null,
+      "p": "NEH",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Mluvíte anglicky?",
+      "r": null,
+      "p": "MLOO-vee-teh AHN-glits-kih",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Nerozumím",
+      "r": null,
+      "p": "NEH-roh-zoo-meem",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Kde je toaleta?",
+      "r": null,
+      "p": "gdeh yeh TOH-ah-leh-tah",
+      "n": "Signs usually say WC or 'Toalety'."
+    },
+    "help": {
+      "t": "Pomoc!",
+      "r": null,
+      "p": "POH-mots",
+      "n": null
+    }
   }
 }

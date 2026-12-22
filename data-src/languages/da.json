@@ -10,29 +10,145 @@
   "speakers": "about 6 million",
   "note": "Danish is spoken far softer than it is spelled, so copy what you hear. There is no word for please: just add tak.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "Hej", "r": null, "p": "hi", "n": "Sounds like English 'hi'. Hej hej means bye."},
-    "good_morning": {"t": "Godmorgen", "r": null, "p": "goh-MORN", "n": null},
-    "how_are_you": {"t": "Hvordan går det?", "r": null, "p": "vor-DAN gor deh", "n": "Literally 'how goes it?'."},
-    "my_name_is": {"t": "Jeg hedder ...", "r": null, "p": "yai HEH-thuh ...", "n": null},
-    "nice_to_meet_you": {"t": "Rart at møde dig", "r": null, "p": "raht at MUR-theh dai", "n": null},
-    "goodbye": {"t": "Farvel", "r": null, "p": "fah-VEL", "n": "Hej hej is the casual bye you will hear most."},
-    "please": {"t": "Tak", "r": null, "p": "tahk", "n": "No word for please. End a request with tak."},
-    "thank_you": {"t": "Tak", "r": null, "p": "tahk", "n": "Mange tak is 'many thanks'."},
-    "youre_welcome": {"t": "Selv tak", "r": null, "p": "sel TAHK", "n": "Literally 'thanks yourself'."},
-    "excuse_me": {"t": "Undskyld", "r": null, "p": "OHN-skewl", "n": null},
-    "sorry": {"t": "Undskyld", "r": null, "p": "OHN-skewl", "n": "Same word as excuse me."},
-    "id_like_this": {"t": "Jeg vil gerne have den her, tak", "r": null, "p": "yai vil GAIR-neh ha den HAIR, tahk", "n": null},
-    "one_coffee": {"t": "En kaffe, tak", "r": null, "p": "en KAH-feh, tahk", "n": null},
-    "the_bill": {"t": "Regningen, tak", "r": null, "p": "RYE-ning-en, tahk", "n": null},
-    "how_much": {"t": "Hvad koster det?", "r": null, "p": "va KOS-tuh deh", "n": null},
-    "delicious": {"t": "Lækkert!", "r": null, "p": "LEK-ut", "n": null},
-    "cheers": {"t": "Skål!", "r": null, "p": "skawl", "n": null},
-    "yes": {"t": "Ja", "r": null, "p": "ya", "n": null},
-    "no": {"t": "Nej", "r": null, "p": "nai", "n": "Rhymes with English 'eye'."},
-    "speak_english": {"t": "Taler du engelsk?", "r": null, "p": "TAY-luh doo ENG-elsk", "n": null},
-    "dont_understand": {"t": "Jeg forstår ikke", "r": null, "p": "yai for-STOR IG-eh", "n": null},
-    "where_toilet": {"t": "Hvor er toilettet?", "r": null, "p": "vor air toh-ah-LET-eth", "n": null},
-    "help": {"t": "Hjælp!", "r": null, "p": "yelp", "n": null}
+    "hello": {
+      "t": "Hej",
+      "r": null,
+      "p": "HI",
+      "n": "Sounds like English 'hi'. Hej hej means bye."
+    },
+    "good_morning": {
+      "t": "Godmorgen",
+      "r": null,
+      "p": "goh-MORN",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Hvordan går det?",
+      "r": null,
+      "p": "vor-DAN gor deh",
+      "n": "Literally 'how goes it?'."
+    },
+    "my_name_is": {
+      "t": "Jeg hedder ...",
+      "r": null,
+      "p": "yai HEH-thuh ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Rart at møde dig",
+      "r": null,
+      "p": "raht at MUR-theh dai",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Farvel",
+      "r": null,
+      "p": "fah-VEL",
+      "n": "Hej hej is the casual bye you will hear most."
+    },
+    "please": {
+      "t": "Tak",
+      "r": null,
+      "p": "TAHK",
+      "n": "No word for please. End a request with tak."
+    },
+    "thank_you": {
+      "t": "Tak",
+      "r": null,
+      "p": "TAHK",
+      "n": "Mange tak is 'many thanks'."
+    },
+    "youre_welcome": {
+      "t": "Selv tak",
+      "r": null,
+      "p": "sel TAHK",
+      "n": "Literally 'thanks yourself'."
+    },
+    "excuse_me": {
+      "t": "Undskyld",
+      "r": null,
+      "p": "OHN-skewl",
+      "n": null
+    },
+    "sorry": {
+      "t": "Undskyld",
+      "r": null,
+      "p": "OHN-skewl",
+      "n": "Same word as excuse me."
+    },
+    "id_like_this": {
+      "t": "Jeg vil gerne have den her, tak",
+      "r": null,
+      "p": "yai vil GAIR-neh ha den HAIR, tahk",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "En kaffe, tak",
+      "r": null,
+      "p": "en KAH-feh, tahk",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Regningen, tak",
+      "r": null,
+      "p": "RYE-ning-en, tahk",
+      "n": null
+    },
+    "how_much": {
+      "t": "Hvad koster det?",
+      "r": null,
+      "p": "vah KOS-tuh deh",
+      "n": null
+    },
+    "delicious": {
+      "t": "Lækkert!",
+      "r": null,
+      "p": "LEK-uht",
+      "n": null
+    },
+    "cheers": {
+      "t": "Skål!",
+      "r": null,
+      "p": "SKAWL",
+      "n": null
+    },
+    "yes": {
+      "t": "Ja",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Nej",
+      "r": null,
+      "p": "NAI",
+      "n": "Rhymes with English 'eye'."
+    },
+    "speak_english": {
+      "t": "Taler du engelsk?",
+      "r": null,
+      "p": "TAH-luh doo ENG-elsk",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Jeg forstår ikke",
+      "r": null,
+      "p": "yai for-STOR IG-eh",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Hvor er toilettet?",
+      "r": null,
+      "p": "vor air toh-ah-LET-eth",
+      "n": null
+    },
+    "help": {
+      "t": "Hjælp!",
+      "r": null,
+      "p": "YELP",
+      "n": null
+    }
   }
 }

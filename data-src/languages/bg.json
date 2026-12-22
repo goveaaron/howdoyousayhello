@@ -1,155 +1,155 @@
 {
- "id": "bg",
- "name": "Bulgarian",
- "endonym": "Български",
- "endonym_roman": "Balgarski",
- "bcp47": "bg-BG",
- "script": "Cyrillic",
- "dir": "ltr",
- "family": "Indo-European, Slavic",
- "speakers": "about 8 million",
- "confidence": "high",
- "note": "Cyrillic was born here. Watch the head: a sideways wobble can mean yes and a nod no.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Здравейте",
-   "r": "Zdraveyte",
-   "p": "zdrah-VAY-teh",
-   "n": "Polite or plural. To one friend: Здравей (zdravey)."
-  },
-  "good_morning": {
-   "t": "Добро утро",
-   "r": "Dobro utro",
-   "p": "doh-BROH OO-troh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Как сте?",
-   "r": "Kak ste?",
-   "p": "kahk steh",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Казвам се ...",
-   "r": "Kazvam se ...",
-   "p": "KAHZ-vahm seh ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Приятно ми е",
-   "r": "Priyatno mi e",
-   "p": "pree-YAHT-noh mee eh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Довиждане",
-   "r": "Dovizhdane",
-   "p": "doh-VEEZH-dah-neh",
-   "n": null
-  },
-  "please": {
-   "t": "Моля",
-   "r": "Molya",
-   "p": "MOH-lyah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Благодаря",
-   "r": "Blagodarya",
-   "p": "blah-goh-dah-RYAH",
-   "n": "Everyday: Мерси (mersi)."
-  },
-  "youre_welcome": {
-   "t": "Моля",
-   "r": "Molya",
-   "p": "MOH-lyah",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Извинете",
-   "r": "Izvinete",
-   "p": "eez-vee-NEH-teh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Съжалявам",
-   "r": "Sazhalyavam",
-   "p": "suh-zhah-LYAH-vahm",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Искам това, моля",
-   "r": "Iskam tova, molya",
-   "p": "EES-kahm toh-VAH MOH-lyah",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Едно кафе, моля",
-   "r": "Edno kafe, molya",
-   "p": "ed-NOH kah-FEH MOH-lyah",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Сметката, моля",
-   "r": "Smetkata, molya",
-   "p": "SMET-kah-tah MOH-lyah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Колко струва?",
-   "r": "Kolko struva?",
-   "p": "KOL-koh STROO-vah",
-   "n": null
-  },
-  "delicious": {
-   "t": "Много вкусно!",
-   "r": "Mnogo vkusno!",
-   "p": "MNOH-goh FKOOS-noh",
-   "n": null
-  },
-  "cheers": {
-   "t": "Наздраве!",
-   "r": "Nazdrave!",
-   "p": "nahz-DRAH-veh",
-   "n": null
-  },
-  "yes": {
-   "t": "Да",
-   "r": "Da",
-   "p": "DAH",
-   "n": null
-  },
-  "no": {
-   "t": "Не",
-   "r": "Ne",
-   "p": "NEH",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Говорите ли английски?",
-   "r": "Govorite li angliyski?",
-   "p": "goh-VOH-ree-teh lee ahn-GLEEY-skee",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Не разбирам",
-   "r": "Ne razbiram",
-   "p": "neh rahz-BEE-rahm",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Къде е тоалетната?",
-   "r": "Kade e toaletnata?",
-   "p": "kuh-DEH eh toh-ah-LET-nah-tah",
-   "n": null
-  },
-  "help": {
-   "t": "Помощ!",
-   "r": "Pomosht!",
-   "p": "POH-mosht",
-   "n": null
+  "id": "bg",
+  "name": "Bulgarian",
+  "endonym": "Български",
+  "endonym_roman": "Balgarski",
+  "bcp47": "bg-BG",
+  "script": "Cyrillic",
+  "dir": "ltr",
+  "family": "Indo-European, Slavic",
+  "speakers": "about 8 million",
+  "confidence": "high",
+  "note": "Cyrillic was born here. Watch the head: a sideways wobble can mean yes and a nod no.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Здравейте",
+      "r": "Zdraveyte",
+      "p": "zdrah-VAY-teh",
+      "n": "Polite or plural. To one friend: Здравей (zdravey)."
+    },
+    "good_morning": {
+      "t": "Добро утро",
+      "r": "Dobro utro",
+      "p": "doh-BROH OO-troh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Как сте?",
+      "r": "Kak ste?",
+      "p": "KAHK steh",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Казвам се ...",
+      "r": "Kazvam se ...",
+      "p": "KAHZ-vahm seh ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Приятно ми е",
+      "r": "Priyatno mi e",
+      "p": "pree-YAHT-noh mee eh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Довиждане",
+      "r": "Dovizhdane",
+      "p": "doh-VEEZH-dah-neh",
+      "n": null
+    },
+    "please": {
+      "t": "Моля",
+      "r": "Molya",
+      "p": "MOH-lyah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Благодаря",
+      "r": "Blagodarya",
+      "p": "blah-goh-dah-RYUH",
+      "n": "Everyday: Мерси (mersi)."
+    },
+    "youre_welcome": {
+      "t": "Моля",
+      "r": "Molya",
+      "p": "MOH-lyah",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Извинете",
+      "r": "Izvinete",
+      "p": "eez-vee-NEH-teh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Съжалявам",
+      "r": "Sazhalyavam",
+      "p": "suh-zhah-LYAH-vahm",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Искам това, моля",
+      "r": "Iskam tova, molya",
+      "p": "EES-kahm toh-VAH, MOH-lyah",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Едно кафе, моля",
+      "r": "Edno kafe, molya",
+      "p": "ed-NOH kah-FEH, MOH-lyah",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Сметката, моля",
+      "r": "Smetkata, molya",
+      "p": "SMET-kah-tah, MOH-lyah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Колко струва?",
+      "r": "Kolko struva?",
+      "p": "KOL-koh STROO-vah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Много вкусно!",
+      "r": "Mnogo vkusno!",
+      "p": "MNOH-goh FKOOS-noh",
+      "n": null
+    },
+    "cheers": {
+      "t": "Наздраве!",
+      "r": "Nazdrave!",
+      "p": "nahz-DRAH-veh",
+      "n": null
+    },
+    "yes": {
+      "t": "Да",
+      "r": "Da",
+      "p": "DAH",
+      "n": null
+    },
+    "no": {
+      "t": "Не",
+      "r": "Ne",
+      "p": "NEH",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Говорите ли английски?",
+      "r": "Govorite li angliyski?",
+      "p": "goh-VOH-ree-teh lee ahn-GLEEY-skee",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Не разбирам",
+      "r": "Ne razbiram",
+      "p": "neh rahz-BEE-rahm",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Къде е тоалетната?",
+      "r": "Kade e toaletnata?",
+      "p": "kuh-DEH eh toh-ah-LET-nah-tah",
+      "n": null
+    },
+    "help": {
+      "t": "Помощ!",
+      "r": "Pomosht!",
+      "p": "POH-mosht",
+      "n": null
+    }
   }
- }
 }

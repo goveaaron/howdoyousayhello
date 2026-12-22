@@ -1,143 +1,143 @@
 {
- "id": "hy",
- "name": "Armenian",
- "endonym": "Հայերեն",
- "endonym_roman": "Hayeren",
- "bcp47": "hy-AM",
- "script": "Armenian",
- "dir": "ltr",
- "family": "Indo-European, its own branch",
- "speakers": "about 6.7 million",
- "confidence": "medium",
- "note": "Its own 39-letter alphabet from the year 405. Stress falls on the last syllable.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Բարև ձեզ",
-   "r": "Barev dzez",
-   "p": "bah-REV DZEZ",
-   "n": "Polite. To a friend just Բարև (barev)."
-  },
-  "good_morning": {
-   "t": "Բարի լույս",
-   "r": "Bari luys",
-   "p": "bah-REE LOOYS",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Ինչպե՞ս եք",
-   "r": "Inchpes ek?",
-   "p": "eench-PES ek",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Իմ անունը ... է",
-   "r": "Im anuny ... e",
-   "p": "eem ah-NOO-nuh ... eh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Ցտեսություն",
-   "r": "Tstesutyun",
-   "p": "tsteh-soo-TYOON",
-   "n": null
-  },
-  "please": {
-   "t": "Խնդրում եմ",
-   "r": "Khndrum em",
-   "p": "khun-DROOM em",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Շնորհակալություն",
-   "r": "Shnorhakalutyun",
-   "p": "shnor-hah-kah-loo-TYOON",
-   "n": "Most people just say Մերսի (mersi)."
-  },
-  "youre_welcome": {
-   "t": "Խնդրեմ",
-   "r": "Khndrem",
-   "p": "khun-DREM",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Ներեցեք",
-   "r": "Neretsek",
-   "p": "neh-reh-TSEK",
-   "n": null
-  },
-  "sorry": {
-   "t": "Կներեք",
-   "r": "Knerek",
-   "p": "kuh-neh-REK",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Մեկ սուրճ, խնդրում եմ",
-   "r": "Mek surch, khndrum em",
-   "p": "mek SOORCH khun-DROOM em",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Հաշիվը, խնդրում եմ",
-   "r": "Hashivy, khndrum em",
-   "p": "hah-SHEE-vuh khun-DROOM em",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ի՞նչ արժե",
-   "r": "Inch arzhe?",
-   "p": "eench ar-ZHEH",
-   "n": null
-  },
-  "delicious": {
-   "t": "Համեղ է",
-   "r": "Hamegh e!",
-   "p": "hah-MEGH eh",
-   "n": null
-  },
-  "cheers": {
-   "t": "Կենացդ",
-   "r": "Kenatsd!",
-   "p": "keh-NAHTSD",
-   "n": null
-  },
-  "yes": {
-   "t": "Այո",
-   "r": "Ayo",
-   "p": "ah-YOH",
-   "n": null
-  },
-  "no": {
-   "t": "Ոչ",
-   "r": "Voch",
-   "p": "VOCH",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Անգլերեն խոսո՞ւմ եք",
-   "r": "Angleren khosum ek?",
-   "p": "ahn-gleh-REN khoh-SOOM ek",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Չեմ հասկանում",
-   "r": "Chem haskanum",
-   "p": "chem hahs-kah-NOOM",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Որտե՞ղ է զուգարանը",
-   "r": "Vortegh e zugarany?",
-   "p": "vor-TEGH eh zoo-gah-RAH-nuh",
-   "n": null
-  },
-  "help": {
-   "t": "Օգնեցե՛ք",
-   "r": "Ognetsek!",
-   "p": "og-neh-TSEK",
-   "n": null
+  "id": "hy",
+  "name": "Armenian",
+  "endonym": "Հայերեն",
+  "endonym_roman": "Hayeren",
+  "bcp47": "hy-AM",
+  "script": "Armenian",
+  "dir": "ltr",
+  "family": "Indo-European, its own branch",
+  "speakers": "about 6.7 million",
+  "confidence": "medium",
+  "note": "Its own 39-letter alphabet from the year 405. Stress falls on the last syllable.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Բարև ձեզ",
+      "r": "Barev dzez",
+      "p": "bah-REV DZEZ",
+      "n": "Polite. To a friend just Բարև (barev)."
+    },
+    "good_morning": {
+      "t": "Բարի լույս",
+      "r": "Bari luys",
+      "p": "bah-REE LOOYS",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Ինչպե՞ս եք",
+      "r": "Inchpes ek?",
+      "p": "eench-PES ek",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Իմ անունը ... է",
+      "r": "Im anuny ... e",
+      "p": "eem ah-NOO-nuh ... eh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Ցտեսություն",
+      "r": "Tstesutyun",
+      "p": "tsuh-teh-soo-TYOON",
+      "n": null
+    },
+    "please": {
+      "t": "Խնդրում եմ",
+      "r": "Khndrum em",
+      "p": "khun-DROOM em",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Շնորհակալություն",
+      "r": "Shnorhakalutyun",
+      "p": "shnor-hah-kah-loo-TYOON",
+      "n": "Most people just say Մերսի (mersi)."
+    },
+    "youre_welcome": {
+      "t": "Խնդրեմ",
+      "r": "Khndrem",
+      "p": "khun-DREM",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Ներեցեք",
+      "r": "Neretsek",
+      "p": "neh-reh-TSEK",
+      "n": null
+    },
+    "sorry": {
+      "t": "Կներեք",
+      "r": "Knerek",
+      "p": "kuh-neh-REK",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Մեկ սուրճ, խնդրում եմ",
+      "r": "Mek surch, khndrum em",
+      "p": "mek SOORCH, khun-DROOM em",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Հաշիվը, խնդրում եմ",
+      "r": "Hashivy, khndrum em",
+      "p": "hah-SHEE-vuh, khun-DROOM em",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ի՞նչ արժե",
+      "r": "Inch arzhe?",
+      "p": "eench ar-ZHEH",
+      "n": null
+    },
+    "delicious": {
+      "t": "Համեղ է",
+      "r": "Hamegh e!",
+      "p": "hah-MEGH eh",
+      "n": null
+    },
+    "cheers": {
+      "t": "Կենացդ",
+      "r": "Kenatsd!",
+      "p": "keh-NAHTSD",
+      "n": null
+    },
+    "yes": {
+      "t": "Այո",
+      "r": "Ayo",
+      "p": "ah-YOH",
+      "n": null
+    },
+    "no": {
+      "t": "Ոչ",
+      "r": "Voch",
+      "p": "VOCH",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Անգլերեն խոսո՞ւմ եք",
+      "r": "Angleren khosum ek?",
+      "p": "ahn-gleh-REN khoh-SOOM ek",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Չեմ հասկանում",
+      "r": "Chem haskanum",
+      "p": "chem hahs-kah-NOOM",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Որտե՞ղ է զուգարանը",
+      "r": "Vortegh e zugarany?",
+      "p": "vor-TEGH eh zoo-gah-RAH-nuh",
+      "n": null
+    },
+    "help": {
+      "t": "Օգնեցե՛ք",
+      "r": "Ognetsek!",
+      "p": "og-neh-TSEK",
+      "n": null
+    }
   }
- }
 }

@@ -409,10 +409,12 @@
   /* ------------------------------------------------------------ speaking (text to speech) */
 
   const synth = window.speechSynthesis || null;
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Organ|Pipe Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Kathy|Ralph|Princess|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
   const VOICE_ALIASES = { no: ['nb', 'no', 'nn'], nb: ['nb', 'no'], tl: ['fil', 'tl'], fil: ['fil', 'tl'], he: ['he', 'iw'], zh: ['zh', 'cmn'], yue: ['yue'], prs: ['fa'], fa: ['fa', 'prs'], cnr: ['sr', 'hr', 'bs'], bs: ['bs', 'hr'], hr: ['hr', 'bs'], ms: ['ms', 'id'], id: ['id', 'ms'] };
   let voiceCache = {};
   let speakToken = 0;
+  let lastCancelAt = 0;
   let speechUnlocked = false;
   let current = null; // keeps the utterance alive until it ends
 
@@ -424,7 +426,7 @@
     if (!synth) return done([]);
     if (voices().length) return done(voices());
     const off = Hello.on('voices', (v) => { off(); done(v); });
-    setTimeout(() => done(voices()), 3000);
+    setTimeout(() => done(voices()), 1200);
   });
 
   function pickVoice(tag) {
@@ -477,7 +479,7 @@
   };
 
   Hello.unlockSpeech = function () {
-    if (!synth || speechUnlocked) return;
+    if (!synth || !isIOS || speechUnlocked) return;
     speechUnlocked = true;
     try {
       if (synth.paused) synth.resume();
@@ -539,7 +541,10 @@
   // Stop all sound now. Only cancel when active so iOS WebKit's speech queue does not wedge.
   Hello.stop = function () {
     speakToken++;
-    if (synth && (synth.speaking || synth.pending)) { try { synth.cancel(); } catch (e) { /* nothing to stop */ } }
+    if (synth && (synth.speaking || synth.pending)) {
+      lastCancelAt = performance.now();
+      try { synth.cancel(); } catch (e) { /* nothing to stop */ }
+    }
   };
 
   /* Say one thing. x is a phrase object from Hello.phrases()/Hello.hello(), or plain English text.
@@ -559,13 +564,14 @@
     if (!synth) return Promise.resolve({ ok: false, approx: false });
     const wasBusy = !!(synth.speaking || synth.pending);
     Hello.stop();
+    const justCancelled = wasBusy || (performance.now() - lastCancelAt < 100);
     const token = speakToken;
     const queue = (Array.isArray(parts) ? parts : [parts]).filter(Boolean);
     let approx = false, said = 0;
     hold();
     emit('speakstart', { parts: queue });
-    // Fast synchronous path when idle: preserves iOS Safari/Chrome user activation on the very first tap
-    if (!wasBusy && queue.length === 1 && !(queue[0] && typeof queue[0] === 'object' && queue[0].pause)) {
+    // Fast synchronous path when idle: preserves iOS tap activation and avoids desktop cancel/speak drop
+    if (!justCancelled && queue.length === 1 && !(queue[0] && typeof queue[0] === 'object' && queue[0].pause) && (isIOS || voices().length > 0)) {
       const s = speakable(queue[0], opts);
       if (s) {
         approx = s.approx;
@@ -578,7 +584,7 @@
         });
       }
     }
-    const startDelay = wasBusy ? new Promise((r) => setTimeout(r, 60)) : Promise.resolve(); // Chrome drops speech queued right after cancel()
+    const startDelay = justCancelled ? new Promise((r) => setTimeout(r, 75)) : Promise.resolve(); // Chrome desktop drops speech queued right after cancel()
     return startDelay.then(() => (voices().length ? voices() : Hello.voicesReady)).then(async () => {
       for (const part of queue) {
         if (token !== speakToken) break;

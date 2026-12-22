@@ -1,155 +1,155 @@
 {
- "id": "nl",
- "name": "Dutch",
- "endonym": "Nederlands",
- "endonym_roman": null,
- "bcp47": "nl-NL",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Germanic",
- "speakers": "about 25 million",
- "confidence": "high",
- "note": "The g is a soft scrape at the back of the throat. Nearly everyone speaks English, and still enjoys the effort.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Hallo",
-   "r": null,
-   "p": "HAH-loh",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Goedemorgen",
-   "r": null,
-   "p": "KHOO-duh-MOR-khun",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Hoe gaat het?",
-   "r": null,
-   "p": "hoo KHAHT ut",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Ik heet ...",
-   "r": null,
-   "p": "ik HAYT ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Aangenaam",
-   "r": null,
-   "p": "AHN-khuh-nahm",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tot ziens",
-   "r": null,
-   "p": "tot ZEENS",
-   "n": null
-  },
-  "please": {
-   "t": "Alstublieft",
-   "r": null,
-   "p": "AHL-stoo-bleeft",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Dank u wel",
-   "r": null,
-   "p": "DAHNK oo vel",
-   "n": "Casual: dank je wel."
-  },
-  "youre_welcome": {
-   "t": "Graag gedaan",
-   "r": null,
-   "p": "KHRAHKH khuh-DAHN",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Pardon",
-   "r": null,
-   "p": "par-DON",
-   "n": null
-  },
-  "sorry": {
-   "t": "Sorry",
-   "r": null,
-   "p": "SOR-ee",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Ik wil dit graag",
-   "r": null,
-   "p": "ik vil dit KHRAHKH",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Eén koffie, alstublieft",
-   "r": null,
-   "p": "ayn KOF-ee AHL-stoo-bleeft",
-   "n": null
-  },
-  "the_bill": {
-   "t": "De rekening, alstublieft",
-   "r": null,
-   "p": "duh RAY-kuh-ning AHL-stoo-bleeft",
-   "n": null
-  },
-  "how_much": {
-   "t": "Hoeveel kost het?",
-   "r": null,
-   "p": "HOO-vayl kost ut",
-   "n": null
-  },
-  "delicious": {
-   "t": "Lekker!",
-   "r": null,
-   "p": "LEK-er",
-   "n": null
-  },
-  "cheers": {
-   "t": "Proost!",
-   "r": null,
-   "p": "PROHST",
-   "n": null
-  },
-  "yes": {
-   "t": "Ja",
-   "r": null,
-   "p": "YAH",
-   "n": null
-  },
-  "no": {
-   "t": "Nee",
-   "r": null,
-   "p": "NAY",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Spreekt u Engels?",
-   "r": null,
-   "p": "spraykt oo ENG-uls",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ik begrijp het niet",
-   "r": null,
-   "p": "ik buh-KHRYP ut neet",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Waar is het toilet?",
-   "r": null,
-   "p": "vahr is ut twah-LET",
-   "n": null
-  },
-  "help": {
-   "t": "Help!",
-   "r": null,
-   "p": "HELP",
-   "n": null
+  "id": "nl",
+  "name": "Dutch",
+  "endonym": "Nederlands",
+  "endonym_roman": null,
+  "bcp47": "nl-NL",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Germanic",
+  "speakers": "about 25 million",
+  "confidence": "high",
+  "note": "The g is a soft scrape at the back of the throat. Nearly everyone speaks English, and still enjoys the effort.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Hallo",
+      "r": null,
+      "p": "hah-LOH",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Goedemorgen",
+      "r": null,
+      "p": "KHOO-duh-MOR-khun",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Hoe gaat het?",
+      "r": null,
+      "p": "hoo KHAHT ut",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Ik heet ...",
+      "r": null,
+      "p": "ik HAYT ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Aangenaam",
+      "r": null,
+      "p": "AHN-khuh-nahm",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tot ziens",
+      "r": null,
+      "p": "tot ZEENS",
+      "n": null
+    },
+    "please": {
+      "t": "Alstublieft",
+      "r": null,
+      "p": "ahls-too-BLEEFT",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Dank u wel",
+      "r": null,
+      "p": "DAHNK oo vel",
+      "n": "Casual: dank je wel."
+    },
+    "youre_welcome": {
+      "t": "Graag gedaan",
+      "r": null,
+      "p": "KHRAHKH khuh-DAHN",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Pardon",
+      "r": null,
+      "p": "par-DON",
+      "n": null
+    },
+    "sorry": {
+      "t": "Sorry",
+      "r": null,
+      "p": "SOR-ee",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Ik wil dit graag",
+      "r": null,
+      "p": "ik vil dit KHRAHKH",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Eén koffie, alstublieft",
+      "r": null,
+      "p": "ayn KOF-ee, ahls-too-BLEEFT",
+      "n": null
+    },
+    "the_bill": {
+      "t": "De rekening, alstublieft",
+      "r": null,
+      "p": "duh RAY-kuh-ning, ahls-too-BLEEFT",
+      "n": null
+    },
+    "how_much": {
+      "t": "Hoeveel kost het?",
+      "r": null,
+      "p": "hoo-VAYL kost ut",
+      "n": null
+    },
+    "delicious": {
+      "t": "Lekker!",
+      "r": null,
+      "p": "LEK-er",
+      "n": null
+    },
+    "cheers": {
+      "t": "Proost!",
+      "r": null,
+      "p": "PROHST",
+      "n": null
+    },
+    "yes": {
+      "t": "Ja",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Nee",
+      "r": null,
+      "p": "NAY",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Spreekt u Engels?",
+      "r": null,
+      "p": "spraykt oo ENG-uls",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ik begrijp het niet",
+      "r": null,
+      "p": "ik buh-KHRYP ut neet",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Waar is het toilet?",
+      "r": null,
+      "p": "vahr is ut twah-LET",
+      "n": null
+    },
+    "help": {
+      "t": "Help!",
+      "r": null,
+      "p": "HELP",
+      "n": null
+    }
   }
- }
 }

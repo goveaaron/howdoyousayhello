@@ -1,131 +1,131 @@
 {
- "id": "ga",
- "name": "Irish (Gaeilge)",
- "endonym": "Gaeilge",
- "endonym_roman": null,
- "bcp47": "ga-IE",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Celtic",
- "speakers": "about 1.9 million with some Irish, 70,000 daily speakers",
- "confidence": "medium",
- "note": "Everyone speaks English, but a few words of Irish are warmly received. There are no single words for yes and no.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Dia duit",
-   "r": null,
-   "p": "DEE-uh gwit",
-   "n": "Literally 'God to you'. The reply is Dia is Muire duit."
-  },
-  "good_morning": {
-   "t": "Maidin mhaith",
-   "r": null,
-   "p": "MAH-jin wah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Conas atá tú?",
-   "r": null,
-   "p": "KUN-us uh-TAW too",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "... is ainm dom",
-   "r": null,
-   "p": "... iss AN-im dum",
-   "n": "The name comes first."
-  },
-  "nice_to_meet_you": {
-   "t": "Deas bualadh leat",
-   "r": null,
-   "p": "jass BOO-luh lat",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Slán",
-   "r": null,
-   "p": "SLAWN",
-   "n": null
-  },
-  "please": {
-   "t": "Le do thoil",
-   "r": null,
-   "p": "leh duh HULL",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Go raibh maith agat",
-   "r": null,
-   "p": "guh rev MAH ug-ut",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Tá fáilte romhat",
-   "r": null,
-   "p": "taw FAWL-cheh ROH-ut",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Gabh mo leithscéal",
-   "r": null,
-   "p": "gov muh LESH-kayl",
-   "n": null
-  },
-  "sorry": {
-   "t": "Tá brón orm",
-   "r": null,
-   "p": "taw BROHN UR-um",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Caife amháin, le do thoil",
-   "r": null,
-   "p": "KAF-eh uh-WAWN leh duh HULL",
-   "n": null
-  },
-  "how_much": {
-   "t": "Cé mhéad atá air?",
-   "r": null,
-   "p": "kay VAYD uh-TAW air",
-   "n": null
-  },
-  "delicious": {
-   "t": "Blasta!",
-   "r": null,
-   "p": "BLAHS-tuh",
-   "n": null
-  },
-  "cheers": {
-   "t": "Sláinte!",
-   "r": null,
-   "p": "SLAWN-cheh",
-   "n": "'Health.'"
-  },
-  "speak_english": {
-   "t": "An bhfuil Béarla agat?",
-   "r": null,
-   "p": "un WILL BAYR-luh ug-ut",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ní thuigim",
-   "r": null,
-   "p": "nee HIG-im",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Cá bhfuil an leithreas?",
-   "r": null,
-   "p": "kaw WILL un LEH-russ",
-   "n": null
-  },
-  "help": {
-   "t": "Cabhair!",
-   "r": null,
-   "p": "KOW-ir",
-   "n": null
+  "id": "ga",
+  "name": "Irish (Gaeilge)",
+  "endonym": "Gaeilge",
+  "endonym_roman": null,
+  "bcp47": "ga-IE",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Celtic",
+  "speakers": "about 1.9 million with some Irish, 70,000 daily speakers",
+  "confidence": "medium",
+  "note": "Everyone speaks English, but a few words of Irish are warmly received. There are no single words for yes and no.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Dia duit",
+      "r": null,
+      "p": "DEE-uh gwit",
+      "n": "Literally 'God to you'. The reply is Dia is Muire duit."
+    },
+    "good_morning": {
+      "t": "Maidin mhaith",
+      "r": null,
+      "p": "MAH-jin wah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Conas atá tú?",
+      "r": null,
+      "p": "KUN-us uh-TAW too",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "... is ainm dom",
+      "r": null,
+      "p": "... iss AN-im dum",
+      "n": "The name comes first."
+    },
+    "nice_to_meet_you": {
+      "t": "Deas bualadh leat",
+      "r": null,
+      "p": "jass BOO-luh lat",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Slán",
+      "r": null,
+      "p": "SLAWN",
+      "n": null
+    },
+    "please": {
+      "t": "Le do thoil",
+      "r": null,
+      "p": "leh duh HULL",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Go raibh maith agat",
+      "r": null,
+      "p": "guh rev MAH ug-ut",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Tá fáilte romhat",
+      "r": null,
+      "p": "taw FAWL-chuh ROHT",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Gabh mo leithscéal",
+      "r": null,
+      "p": "gov muh LESH-kayl",
+      "n": null
+    },
+    "sorry": {
+      "t": "Tá brón orm",
+      "r": null,
+      "p": "taw BROHN UR-um",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Caife amháin, le do thoil",
+      "r": null,
+      "p": "KAF-eh uh-WAWN, leh duh HULL",
+      "n": null
+    },
+    "how_much": {
+      "t": "Cé mhéad atá air?",
+      "r": null,
+      "p": "kay VAYD uh-TAW ehr",
+      "n": null
+    },
+    "delicious": {
+      "t": "Blasta!",
+      "r": null,
+      "p": "BLAHS-tuh",
+      "n": null
+    },
+    "cheers": {
+      "t": "Sláinte!",
+      "r": null,
+      "p": "SLAWN-chuh",
+      "n": "'Health.'"
+    },
+    "speak_english": {
+      "t": "An bhfuil Béarla agat?",
+      "r": null,
+      "p": "un WILL BAYR-luh ug-ut",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ní thuigim",
+      "r": null,
+      "p": "nee HIG-im",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Cá bhfuil an leithreas?",
+      "r": null,
+      "p": "kaw WILL un LEH-russ",
+      "n": null
+    },
+    "help": {
+      "t": "Cabhair!",
+      "r": null,
+      "p": "KOW-ir",
+      "n": null
+    }
   }
- }
 }

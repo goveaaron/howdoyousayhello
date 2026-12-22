@@ -1,71 +1,71 @@
 {
- "id": "kea",
- "name": "Cape Verdean Creole (Kriolu)",
- "endonym": "Kriolu",
- "endonym_roman": null,
- "bcp47": "kea-CV",
- "script": "Latin",
- "dir": "ltr",
- "family": "Portuguese-based creole",
- "speakers": "about 1 million",
- "confidence": "medium",
- "note": "Portuguese is for paperwork, Kriolu is for life. Each island has its own flavour.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Olá",
-   "r": null,
-   "p": "oh-LAH",
-   "n": "Casual: Oi. Then: Modi ki bu sta?"
-  },
-  "good_morning": {
-   "t": "Bon dia",
-   "r": null,
-   "p": "bon DEE-ah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Modi ki bu sta?",
-   "r": null,
-   "p": "MOH-dee kee boo STAH",
-   "n": "Answer: N sta dretu."
-  },
-  "goodbye": {
-   "t": "Txau",
-   "r": null,
-   "p": "CHOW",
-   "n": null
-  },
-  "please": {
-   "t": "Pur favor",
-   "r": null,
-   "p": "poor fah-VOR",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Obrigadu",
-   "r": null,
-   "p": "oh-bree-GAH-doo",
-   "n": "Women say obrigada."
-  },
-  "sorry": {
-   "t": "Diskulpa",
-   "r": null,
-   "p": "dees-KOOL-pah",
-   "n": null
-  },
-  "yes": {
-   "t": "Sin",
-   "r": null,
-   "p": "SEEN",
-   "n": null
-  },
-  "no": {
-   "t": "Nau",
-   "r": null,
-   "p": "NOW",
-   "n": null
+  "id": "kea",
+  "name": "Cape Verdean Creole (Kriolu)",
+  "endonym": "Kriolu",
+  "endonym_roman": null,
+  "bcp47": "kea-CV",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Portuguese-based creole",
+  "speakers": "about 1 million",
+  "confidence": "medium",
+  "note": "Portuguese is for paperwork, Kriolu is for life. Each island has its own flavour.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Olá",
+      "r": null,
+      "p": "oh-LAH",
+      "n": "Casual: Oi. Then: Modi ki bu sta?"
+    },
+    "good_morning": {
+      "t": "Bon dia",
+      "r": null,
+      "p": "bohn DEE-ah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Modi ki bu sta?",
+      "r": null,
+      "p": "MOH-dee kee boo STAH",
+      "n": "Answer: N sta dretu."
+    },
+    "goodbye": {
+      "t": "Txau",
+      "r": null,
+      "p": "CHOW",
+      "n": null
+    },
+    "please": {
+      "t": "Pur favor",
+      "r": null,
+      "p": "poor fah-VOR",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Obrigadu",
+      "r": null,
+      "p": "oh-bree-GAH-doo",
+      "n": "Women say obrigada."
+    },
+    "sorry": {
+      "t": "Diskulpa",
+      "r": null,
+      "p": "dees-KOOL-pah",
+      "n": null
+    },
+    "yes": {
+      "t": "Sin",
+      "r": null,
+      "p": "SEEN",
+      "n": null
+    },
+    "no": {
+      "t": "Nau",
+      "r": null,
+      "p": "NOW",
+      "n": null
+    }
   }
- }
 }

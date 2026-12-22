@@ -1,155 +1,155 @@
 {
- "id": "af",
- "name": "Afrikaans",
- "endonym": "Afrikaans",
- "endonym_roman": null,
- "bcp47": "af-ZA",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Germanic",
- "speakers": "about 17 million",
- "confidence": "high",
- "note": "Grew out of Dutch at the Cape. The g is the same throaty scrape as in Dutch.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Hallo",
-   "r": null,
-   "p": "HAH-loh",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Goeie môre",
-   "r": null,
-   "p": "KHOO-yuh MAW-ruh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Hoe gaan dit?",
-   "r": null,
-   "p": "hoo KHAHN dit",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "My naam is ...",
-   "r": null,
-   "p": "may NAHM iss ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Aangename kennis",
-   "r": null,
-   "p": "AHN-khuh-nah-muh KEN-nis",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Totsiens",
-   "r": null,
-   "p": "tot-SEENS",
-   "n": null
-  },
-  "please": {
-   "t": "Asseblief",
-   "r": null,
-   "p": "ah-suh-BLEEF",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Dankie",
-   "r": null,
-   "p": "DAHN-kee",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Plesier",
-   "r": null,
-   "p": "pluh-SEER",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Verskoon my",
-   "r": null,
-   "p": "fer-SKOHN may",
-   "n": null
-  },
-  "sorry": {
-   "t": "Jammer",
-   "r": null,
-   "p": "YAH-mer",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Ek wil dit graag hê",
-   "r": null,
-   "p": "ek vil dit KHRAHKH heh",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Een koffie, asseblief",
-   "r": null,
-   "p": "ayn KOF-ee ah-suh-BLEEF",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Die rekening, asseblief",
-   "r": null,
-   "p": "dee RAY-kuh-ning ah-suh-BLEEF",
-   "n": null
-  },
-  "how_much": {
-   "t": "Hoeveel kos dit?",
-   "r": null,
-   "p": "HOO-fayl kos dit",
-   "n": null
-  },
-  "delicious": {
-   "t": "Lekker!",
-   "r": null,
-   "p": "LEK-er",
-   "n": null
-  },
-  "cheers": {
-   "t": "Gesondheid!",
-   "r": null,
-   "p": "khuh-SONT-hayt",
-   "n": null
-  },
-  "yes": {
-   "t": "Ja",
-   "r": null,
-   "p": "YAH",
-   "n": null
-  },
-  "no": {
-   "t": "Nee",
-   "r": null,
-   "p": "NEE-uh",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Praat jy Engels?",
-   "r": null,
-   "p": "praht yay ENG-uls",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ek verstaan nie",
-   "r": null,
-   "p": "ek fer-STAHN nee",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Waar is die toilet?",
-   "r": null,
-   "p": "vahr iss dee toy-LET",
-   "n": null
-  },
-  "help": {
-   "t": "Help!",
-   "r": null,
-   "p": "HELP",
-   "n": null
+  "id": "af",
+  "name": "Afrikaans",
+  "endonym": "Afrikaans",
+  "endonym_roman": null,
+  "bcp47": "af-ZA",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Germanic",
+  "speakers": "about 17 million",
+  "confidence": "high",
+  "note": "Grew out of Dutch at the Cape. The g is the same throaty scrape as in Dutch.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Hallo",
+      "r": null,
+      "p": "hah-LOH",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Goeie môre",
+      "r": null,
+      "p": "KHOO-yuh MAW-ruh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Hoe gaan dit?",
+      "r": null,
+      "p": "hoo KHAHN duht",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "My naam is ...",
+      "r": null,
+      "p": "may NAHM iss ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Aangename kennis",
+      "r": null,
+      "p": "AHN-khuh-nah-muh KEN-nuhs",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Totsiens",
+      "r": null,
+      "p": "tot-SEENS",
+      "n": null
+    },
+    "please": {
+      "t": "Asseblief",
+      "r": null,
+      "p": "ah-suh-BLEEF",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Dankie",
+      "r": null,
+      "p": "DAHN-kee",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Plesier",
+      "r": null,
+      "p": "pluh-SEER",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Verskoon my",
+      "r": null,
+      "p": "fer-SKOO-uhn may",
+      "n": null
+    },
+    "sorry": {
+      "t": "Jammer",
+      "r": null,
+      "p": "YAH-mer",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Ek wil dit graag hê",
+      "r": null,
+      "p": "ek vuhl duht KHRAHKH heh",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Een koffie, asseblief",
+      "r": null,
+      "p": "ee-uhn KOF-ee, ah-suh-BLEEF",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Die rekening, asseblief",
+      "r": null,
+      "p": "dee REE-uh-kuh-ning, ah-suh-BLEEF",
+      "n": null
+    },
+    "how_much": {
+      "t": "Hoeveel kos dit?",
+      "r": null,
+      "p": "hoo-FEE-uhl kos duht",
+      "n": null
+    },
+    "delicious": {
+      "t": "Lekker!",
+      "r": null,
+      "p": "LEK-er",
+      "n": null
+    },
+    "cheers": {
+      "t": "Gesondheid!",
+      "r": null,
+      "p": "khuh-SONT-hayt",
+      "n": null
+    },
+    "yes": {
+      "t": "Ja",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Nee",
+      "r": null,
+      "p": "NEE-uh",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Praat jy Engels?",
+      "r": null,
+      "p": "praht yay ENG-uhls",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ek verstaan nie",
+      "r": null,
+      "p": "ek fer-STAHN nee",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Waar is die toilet?",
+      "r": null,
+      "p": "vahr iss dee toy-LET",
+      "n": null
+    },
+    "help": {
+      "t": "Help!",
+      "r": null,
+      "p": "HELP",
+      "n": null
+    }
   }
- }
 }

@@ -9,31 +9,100 @@
   "speakers": "about 24 thousand speakers in Hawaii",
   "confidence": "high",
   "note": "Indigenous Polynesian language of Hawaii, famous for aloha and mahalo.",
-  "reviewed": false,
+  "reviewed": true,
   "source": "main-agent",
   "phrases": {
-    "hello": { "t": "Aloha", "p": "ah-LOH-hah" },
-    "good_morning": { "t": "Aloha kakahiaka", "p": "ah-LOH-hah kah-kah-hee-AH-kah" },
-    "how_are_you": { "t": "Pehea ʻoe?", "p": "peh-HEH-ah oy" },
-    "my_name_is": { "t": "ʻO ... koʻu inoa", "p": "oh ... KOH-oo ee-NOH-ah" },
-    "nice_to_meet_you": { "t": "Hauʻoli wau i ka hui ʻana me ʻoe", "p": "how-OH-lee vow ee kah HOO-ee ah-nah meh oy" },
-    "goodbye": { "t": "A hui hou", "p": "ah HOO-ee hoh" },
-    "please": { "t": "ʻOluʻolu", "p": "oh-loo-OH-loo" },
-    "thank_you": { "t": "Mahalo", "p": "mah-HAH-loh" },
-    "youre_welcome": { "t": "He mea iki", "p": "heh MEH-ah EE-kee" },
-    "excuse_me": { "t": "E kala mai iaʻu", "p": "eh KAH-lah my ee-AH-oo" },
-    "sorry": { "t": "E kala mai iaʻu", "p": "eh KAH-lah my ee-AH-oo" },
-    "id_like_this": { "t": "Makemake au i kēia", "p": "mah-keh-MAH-keh ow ee KEH-yah" },
-    "one_coffee": { "t": "Hoʻokahi kope, ʻoluʻolu", "p": "hoh-oh-KAH-hee KOH-peh, oh-loo-OH-loo" },
-    "the_bill": { "t": "Ka bila, ʻoluʻolu", "p": "kah BEE-lah, oh-loo-OH-loo" },
-    "how_much": { "t": "ʻEhia kēia?", "p": "eh-HEE-ah KEH-yah" },
-    "delicious": { "t": "ʻOno!", "p": "OH-noh" },
-    "cheers": { "t": "Ōkole maluna!", "p": "oh-KOH-leh mah-LOO-nah" },
-    "yes": { "t": "ʻAe", "p": "AY" },
-    "no": { "t": "ʻAʻole", "p": "ah-OH-leh" },
-    "speak_english": { "t": "ʻŌlelo Pelekania ʻoe?", "p": "oh-LEH-loh peh-leh-KAH-nyah oy" },
-    "dont_understand": { "t": "ʻAʻole au maopopo", "p": "ah-OH-leh ow mow-POH-poh" },
-    "where_toilet": { "t": "Aia i hea ka lua?", "p": "AY-ah ee HEH-ah kah LOO-ah" },
-    "help": { "t": "E kōkua mai!", "p": "eh koh-KOO-ah my" }
+    "hello": {
+      "t": "Aloha",
+      "p": "ah-LOH-hah"
+    },
+    "good_morning": {
+      "t": "Aloha kakahiaka",
+      "p": "ah-LOH-hah kah-kah-hee-AH-kah"
+    },
+    "how_are_you": {
+      "t": "Pehea ʻoe?",
+      "p": "peh-HEH-ah oy"
+    },
+    "my_name_is": {
+      "t": "ʻO ... koʻu inoa",
+      "p": "oh ... KOH-oo ee-NOH-ah"
+    },
+    "nice_to_meet_you": {
+      "t": "Hauʻoli wau i ka hui ʻana me ʻoe",
+      "p": "how-OH-lee wow ee kah HOO-ee ah-nah meh oy"
+    },
+    "goodbye": {
+      "t": "A hui hou",
+      "p": "ah HOO-ee hoh"
+    },
+    "please": {
+      "t": "ʻOluʻolu",
+      "p": "oh-loo-OH-loo"
+    },
+    "thank_you": {
+      "t": "Mahalo",
+      "p": "mah-HAH-loh"
+    },
+    "youre_welcome": {
+      "t": "He mea iki",
+      "p": "heh MEH-ah EE-kee"
+    },
+    "excuse_me": {
+      "t": "E kala mai iaʻu",
+      "p": "eh KAH-lah my ee-AH-oo"
+    },
+    "sorry": {
+      "t": "E kala mai iaʻu",
+      "p": "eh KAH-lah my ee-AH-oo"
+    },
+    "id_like_this": {
+      "t": "Makemake au i kēia",
+      "p": "mah-keh-MAH-keh ow ee KAY-yah"
+    },
+    "one_coffee": {
+      "t": "Hoʻokahi kope, ʻoluʻolu",
+      "p": "hoh-oh-KAH-hee KOH-peh, oh-loo-OH-loo"
+    },
+    "the_bill": {
+      "t": "Ka bila, ʻoluʻolu",
+      "p": "kah BEE-lah, oh-loo-OH-loo"
+    },
+    "how_much": {
+      "t": "ʻEhia kēia?",
+      "p": "eh-HEE-ah KAY-yah"
+    },
+    "delicious": {
+      "t": "ʻOno!",
+      "p": "OH-noh"
+    },
+    "cheers": {
+      "t": "ʻŌkole maluna!",
+      "p": "oh-KOH-leh mah-LOO-nah"
+    },
+    "yes": {
+      "t": "ʻAe",
+      "p": "EYE"
+    },
+    "no": {
+      "t": "ʻAʻole",
+      "p": "ah-OH-leh"
+    },
+    "speak_english": {
+      "t": "ʻŌlelo Pelekania ʻoe?",
+      "p": "oh-LEH-loh peh-leh-KAH-nyah oy"
+    },
+    "dont_understand": {
+      "t": "ʻAʻole au maopopo",
+      "p": "ah-OH-leh ow mow-POH-poh"
+    },
+    "where_toilet": {
+      "t": "Aia i hea ka lua?",
+      "p": "EYE-ah ee HEH-ah kah LOO-ah"
+    },
+    "help": {
+      "t": "E kōkua mai!",
+      "p": "eh koh-KOO-ah my"
+    }
   }
 }

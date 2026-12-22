@@ -1,155 +1,155 @@
 {
- "id": "ru",
- "name": "Russian",
- "endonym": "Русский",
- "endonym_roman": "Russkiy",
- "bcp47": "ru-RU",
- "script": "Cyrillic",
- "dir": "ltr",
- "family": "Indo-European, Slavic",
- "speakers": "about 255 million",
- "confidence": "high",
- "note": "Unstressed o sounds like a. Use вы (vy) with strangers and ты (ty) only with friends.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Здравствуйте",
-   "r": "Zdravstvuyte",
-   "p": "ZDRAHST-vooy-tyeh",
-   "n": "Polite hello. With friends: Привет (privet)."
-  },
-  "good_morning": {
-   "t": "Доброе утро",
-   "r": "Dobroye utro",
-   "p": "DOH-bruh-yeh OO-truh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Как дела?",
-   "r": "Kak dela?",
-   "p": "kahk dee-LAH",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Меня зовут ...",
-   "r": "Menya zovut ...",
-   "p": "mee-NYAH zah-VOOT ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Очень приятно",
-   "r": "Ochen priyatno",
-   "p": "OH-chen pree-YAHT-nuh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "До свидания",
-   "r": "Do svidaniya",
-   "p": "duh svee-DAH-nee-yah",
-   "n": null
-  },
-  "please": {
-   "t": "Пожалуйста",
-   "r": "Pozhaluysta",
-   "p": "pah-ZHAH-loo-stah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Спасибо",
-   "r": "Spasibo",
-   "p": "spah-SEE-buh",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Пожалуйста",
-   "r": "Pozhaluysta",
-   "p": "pah-ZHAH-loo-stah",
-   "n": "The same word as please."
-  },
-  "excuse_me": {
-   "t": "Извините",
-   "r": "Izvinite",
-   "p": "eez-vee-NEE-tyeh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Простите",
-   "r": "Prostite",
-   "p": "prah-STEE-tyeh",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Мне вот это, пожалуйста",
-   "r": "Mne vot eto, pozhaluysta",
-   "p": "mnyeh voht EH-tuh pah-ZHAH-loo-stah",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Один кофе, пожалуйста",
-   "r": "Odin kofe, pozhaluysta",
-   "p": "ah-DEEN KOH-fyeh pah-ZHAH-loo-stah",
-   "n": null
-  },
-  "the_bill": {
-   "t": "Счёт, пожалуйста",
-   "r": "Schyot, pozhaluysta",
-   "p": "SHYOHT pah-ZHAH-loo-stah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Сколько стоит?",
-   "r": "Skolko stoit?",
-   "p": "SKOHL-kuh STOH-eet",
-   "n": null
-  },
-  "delicious": {
-   "t": "Очень вкусно!",
-   "r": "Ochen vkusno!",
-   "p": "OH-chen FKOOS-nuh",
-   "n": null
-  },
-  "cheers": {
-   "t": "За здоровье!",
-   "r": "Za zdorovye!",
-   "p": "zah zdah-ROH-vyeh",
-   "n": null
-  },
-  "yes": {
-   "t": "Да",
-   "r": "Da",
-   "p": "DAH",
-   "n": null
-  },
-  "no": {
-   "t": "Нет",
-   "r": "Net",
-   "p": "NYET",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Вы говорите по-английски?",
-   "r": "Vy govorite po-angliyski?",
-   "p": "vih guh-vah-REE-tyeh puh ahn-GLEE-skee",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Я не понимаю",
-   "r": "Ya ne ponimayu",
-   "p": "yah nyeh puh-nee-MAH-yoo",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Где туалет?",
-   "r": "Gde tualet?",
-   "p": "gdyeh too-ah-LYET",
-   "n": null
-  },
-  "help": {
-   "t": "Помогите!",
-   "r": "Pomogite!",
-   "p": "puh-mah-GEE-tyeh",
-   "n": null
+  "id": "ru",
+  "name": "Russian",
+  "endonym": "Русский",
+  "endonym_roman": "Russkiy",
+  "bcp47": "ru-RU",
+  "script": "Cyrillic",
+  "dir": "ltr",
+  "family": "Indo-European, Slavic",
+  "speakers": "about 255 million",
+  "confidence": "high",
+  "note": "Unstressed o sounds like a. Use вы (vy) with strangers and ты (ty) only with friends.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Здравствуйте",
+      "r": "Zdravstvuyte",
+      "p": "ZDRAHST-vooy-tyeh",
+      "n": "Polite hello. With friends: Привет (privet)."
+    },
+    "good_morning": {
+      "t": "Доброе утро",
+      "r": "Dobroye utro",
+      "p": "DOH-bruh-yeh OO-truh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Как дела?",
+      "r": "Kak dela?",
+      "p": "kahk dee-LAH",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Меня зовут ...",
+      "r": "Menya zovut ...",
+      "p": "mee-NYAH zah-VOOT ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Очень приятно",
+      "r": "Ochen priyatno",
+      "p": "OH-chen pree-YAHT-nuh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "До свидания",
+      "r": "Do svidaniya",
+      "p": "duh svee-DAH-nee-yah",
+      "n": null
+    },
+    "please": {
+      "t": "Пожалуйста",
+      "r": "Pozhaluysta",
+      "p": "pah-ZHAH-loo-stah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Спасибо",
+      "r": "Spasibo",
+      "p": "spah-SEE-buh",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Пожалуйста",
+      "r": "Pozhaluysta",
+      "p": "pah-ZHAH-loo-stah",
+      "n": "The same word as please."
+    },
+    "excuse_me": {
+      "t": "Извините",
+      "r": "Izvinite",
+      "p": "eez-vee-NEE-tyeh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Простите",
+      "r": "Prostite",
+      "p": "prah-STEE-tyeh",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Мне вот это, пожалуйста",
+      "r": "Mne vot eto, pozhaluysta",
+      "p": "mnyeh voht EH-tuh pah-ZHAH-loo-stah",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Один кофе, пожалуйста",
+      "r": "Odin kofe, pozhaluysta",
+      "p": "ah-DEEN KOH-fyeh pah-ZHAH-loo-stah",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Счёт, пожалуйста",
+      "r": "Schyot, pozhaluysta",
+      "p": "SHYOHT pah-ZHAH-loo-stah",
+      "n": null
+    },
+    "how_much": {
+      "t": "Сколько стоит?",
+      "r": "Skolko stoit?",
+      "p": "SKOHL-kuh STOH-eet",
+      "n": null
+    },
+    "delicious": {
+      "t": "Очень вкусно!",
+      "r": "Ochen vkusno!",
+      "p": "OH-chen FKOOS-nuh",
+      "n": null
+    },
+    "cheers": {
+      "t": "За здоровье!",
+      "r": "Za zdorovye!",
+      "p": "zah zdah-ROH-vyeh",
+      "n": null
+    },
+    "yes": {
+      "t": "Да",
+      "r": "Da",
+      "p": "DAH",
+      "n": null
+    },
+    "no": {
+      "t": "Нет",
+      "r": "Net",
+      "p": "NYET",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Вы говорите по-английски?",
+      "r": "Vy govorite po-angliyski?",
+      "p": "vih guh-vah-REE-tyeh puh ahn-GLEE-skee",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Я не понимаю",
+      "r": "Ya ne ponimayu",
+      "p": "yah nyeh puh-nee-MAH-yoo",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Где туалет?",
+      "r": "Gde tualet?",
+      "p": "gdyeh too-ah-LYET",
+      "n": null
+    },
+    "help": {
+      "t": "Помогите!",
+      "r": "Pomogite!",
+      "p": "puh-mah-GEE-tyeh",
+      "n": null
+    }
   }
- }
 }

@@ -1,53 +1,53 @@
 {
- "id": "nd",
- "name": "Northern Ndebele",
- "endonym": "isiNdebele",
- "endonym_roman": null,
- "bcp47": "nd-ZW",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 2.5 million",
- "confidence": "medium",
- "note": "Close to Zulu, with the same click sounds written c, q and x.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Salibonani",
-   "r": null,
-   "p": "sah-lee-boh-NAH-nee",
-   "n": "To one person: Sawubona."
-  },
-  "how_are_you": {
-   "t": "Linjani?",
-   "r": null,
-   "p": "leen-JAH-nee",
-   "n": "Answer: Sikhona."
-  },
-  "goodbye": {
-   "t": "Lisale kuhle",
-   "r": null,
-   "p": "lee-SAH-leh KOO-hleh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Ngiyabonga",
-   "r": null,
-   "p": "ngee-yah-BOHN-gah",
-   "n": null
-  },
-  "yes": {
-   "t": "Yebo",
-   "r": null,
-   "p": "YEH-boh",
-   "n": null
-  },
-  "no": {
-   "t": "Hatshi",
-   "r": null,
-   "p": "HAH-chee",
-   "n": null
+  "id": "nd",
+  "name": "Northern Ndebele",
+  "endonym": "isiNdebele",
+  "endonym_roman": null,
+  "bcp47": "nd-ZW",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 2.5 million",
+  "confidence": "medium",
+  "note": "Close to Zulu, with the same click sounds written c, q and x.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Salibonani",
+      "r": null,
+      "p": "sah-lee-boh-NAH-nee",
+      "n": "To one person: Sawubona."
+    },
+    "how_are_you": {
+      "t": "Linjani?",
+      "r": null,
+      "p": "leen-JAH-nee",
+      "n": "Answer: Sikhona."
+    },
+    "goodbye": {
+      "t": "Lisale kuhle",
+      "r": null,
+      "p": "lee-SAH-leh KOO-hleh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Ngiyabonga",
+      "r": null,
+      "p": "ngee-yah-BOHN-gah",
+      "n": null
+    },
+    "yes": {
+      "t": "Yebo",
+      "r": null,
+      "p": "YEH-boh",
+      "n": null
+    },
+    "no": {
+      "t": "Hatshi",
+      "r": null,
+      "p": "HAH-chee",
+      "n": null
+    }
   }
- }
 }

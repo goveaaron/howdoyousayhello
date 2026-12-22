@@ -10,29 +10,145 @@
   "speakers": "about 400 million",
   "note": "Every country has its own dialect, but these standard forms are understood everywhere. Some words change for men and women.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "مرحبًا", "r": "Marḥaban", "p": "MAR-ha-ban", "n": "Often said marḥaba. As-salāmu ʿalaykum (peace be upon you) works everywhere too."},
-    "good_morning": {"t": "صباح الخير", "r": "Ṣabāḥ al-khayr", "p": "sa-BAAH al-KHAYR", "n": "The reply is ṣabāḥ an-nūr, 'morning of light'."},
-    "how_are_you": {"t": "كيف حالك؟", "r": "Kayfa ḥālak?", "p": "KAY-fa HAA-lak", "n": "To a man. To a woman: kayfa ḥālik? The spelling is the same."},
-    "my_name_is": {"t": "اسمي ...", "r": "Ismī ...", "p": "ISS-mee ...", "n": null},
-    "nice_to_meet_you": {"t": "تشرّفنا", "r": "Tasharrafnā", "p": "ta-shar-RAF-na", "n": "Literally 'we are honoured'."},
-    "goodbye": {"t": "مع السلامة", "r": "Maʿa s-salāma", "p": "MA-as sa-LAA-ma", "n": "Literally 'with peace'."},
-    "please": {"t": "من فضلك", "r": "Min faḍlak", "p": "min FAD-lak", "n": "To a man. To a woman: min faḍlik. The spelling is the same."},
-    "thank_you": {"t": "شكرًا", "r": "Shukran", "p": "SHOOK-ran", "n": null},
-    "youre_welcome": {"t": "عفوًا", "r": "ʿAfwan", "p": "AF-wan", "n": null},
-    "excuse_me": {"t": "لو سمحت", "r": "Law samaḥt", "p": "law sa-MAHT", "n": "To get attention or get past someone. To a woman: law samaḥti."},
-    "sorry": {"t": "آسف", "r": "Āsif", "p": "AA-sif", "n": "Said by a man. A woman says āsifa (آسفة)."},
-    "id_like_this": {"t": "أريد هذا، من فضلك", "r": "Urīdu hādhā, min faḍlak", "p": "oo-REE-doo HAA-tha, min FAD-lak", "n": "Literally 'I want this, please'. The 'th' is the sound in 'this'."},
-    "one_coffee": {"t": "قهوة واحدة، من فضلك", "r": "Qahwa wāḥida, min faḍlak", "p": "KAH-wa WAA-hi-da, min FAD-lak", "n": null},
-    "the_bill": {"t": "الحساب، من فضلك", "r": "Al-ḥisāb, min faḍlak", "p": "al-hi-SAAB, min FAD-lak", "n": null},
-    "how_much": {"t": "بكم هذا؟", "r": "Bikam hādhā?", "p": "bi-KAM HAA-tha", "n": null},
-    "delicious": {"t": "لذيذ!", "r": "Ladhīdh!", "p": "la-THEETH", "n": "Both 'th' sounds are as in 'this'."},
-    "cheers": {"t": "في صحتك!", "r": "Fī ṣiḥḥatak!", "p": "fee SIH-ha-tak", "n": "'To your health'. Many Arabic speakers do not drink alcohol, so toasts are rare."},
-    "yes": {"t": "نعم", "r": "Naʿam", "p": "NA-am", "n": null},
-    "no": {"t": "لا", "r": "Lā", "p": "laa", "n": null},
-    "speak_english": {"t": "هل تتكلم الإنجليزية؟", "r": "Hal tatakallam al-injilīziyya?", "p": "hal ta-ta-KAL-lam al-in-ji-lee-ZEE-ya", "n": "To a man. To a woman: hal tatakallamīn (هل تتكلمين)."},
-    "dont_understand": {"t": "لا أفهم", "r": "Lā afham", "p": "laa AF-ham", "n": null},
-    "where_toilet": {"t": "أين الحمّام؟", "r": "Ayna l-ḥammām?", "p": "AY-nal ham-MAAM", "n": null},
-    "help": {"t": "النجدة!", "r": "An-najda!", "p": "an-NAJ-da", "n": "Or sāʿidūnī (ساعدوني), 'help me'."}
+    "hello": {
+      "t": "مرحبًا",
+      "r": "Marḥaban",
+      "p": "MAR-ha-ban",
+      "n": "Often said marḥaba. As-salāmu ʿalaykum (peace be upon you) works everywhere too."
+    },
+    "good_morning": {
+      "t": "صباح الخير",
+      "r": "Ṣabāḥ al-khayr",
+      "p": "sa-BAAH al-KHAYR",
+      "n": "The reply is ṣabāḥ an-nūr, 'morning of light'."
+    },
+    "how_are_you": {
+      "t": "كيف حالك؟",
+      "r": "Kayfa ḥālak?",
+      "p": "KAY-fa HAA-lak",
+      "n": "To a man. To a woman: kayfa ḥālik? The spelling is the same."
+    },
+    "my_name_is": {
+      "t": "اسمي ...",
+      "r": "Ismī ...",
+      "p": "ISS-mee ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "تشرّفنا",
+      "r": "Tasharrafnā",
+      "p": "ta-shar-RAF-na",
+      "n": "Literally 'we are honoured'."
+    },
+    "goodbye": {
+      "t": "مع السلامة",
+      "r": "Maʿa s-salāma",
+      "p": "mah-as sah-LAA-ma",
+      "n": "Literally 'with peace'."
+    },
+    "please": {
+      "t": "من فضلك",
+      "r": "Min faḍlak",
+      "p": "min FAD-lak",
+      "n": "To a man. To a woman: min faḍlik. The spelling is the same."
+    },
+    "thank_you": {
+      "t": "شكرًا",
+      "r": "Shukran",
+      "p": "SHOOK-ran",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "عفوًا",
+      "r": "ʿAfwan",
+      "p": "AF-wan",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "لو سمحت",
+      "r": "Law samaḥt",
+      "p": "law sa-MAHT",
+      "n": "To get attention or get past someone. To a woman: law samaḥti."
+    },
+    "sorry": {
+      "t": "آسف",
+      "r": "Āsif",
+      "p": "AA-sif",
+      "n": "Said by a man. A woman says āsifa (آسفة)."
+    },
+    "id_like_this": {
+      "t": "أريد هذا، من فضلك",
+      "r": "Urīdu hādhā, min faḍlak",
+      "p": "oo-REE-doo HAA-tha, min FAD-lak",
+      "n": "Literally 'I want this, please'. The 'th' is the sound in 'this'."
+    },
+    "one_coffee": {
+      "t": "قهوة واحدة، من فضلك",
+      "r": "Qahwa wāḥida, min faḍlak",
+      "p": "KAH-wa WAA-hi-da, min FAD-lak",
+      "n": null
+    },
+    "the_bill": {
+      "t": "الحساب، من فضلك",
+      "r": "Al-ḥisāb, min faḍlak",
+      "p": "al-hi-SAAB, min FAD-lak",
+      "n": null
+    },
+    "how_much": {
+      "t": "بكم هذا؟",
+      "r": "Bikam hādhā?",
+      "p": "bi-KAM HAA-tha",
+      "n": null
+    },
+    "delicious": {
+      "t": "لذيذ!",
+      "r": "Ladhīdh!",
+      "p": "la-THEETH",
+      "n": "Both 'th' sounds are as in 'this'."
+    },
+    "cheers": {
+      "t": "في صحتك!",
+      "r": "Fī ṣiḥḥatak!",
+      "p": "fee SIH-ha-tak",
+      "n": "'To your health'. Many Arabic speakers do not drink alcohol, so toasts are rare."
+    },
+    "yes": {
+      "t": "نعم",
+      "r": "Naʿam",
+      "p": "NAH-am",
+      "n": null
+    },
+    "no": {
+      "t": "لا",
+      "r": "Lā",
+      "p": "LAA",
+      "n": null
+    },
+    "speak_english": {
+      "t": "هل تتكلم الإنجليزية؟",
+      "r": "Hal tatakallam al-injilīziyya?",
+      "p": "hal ta-ta-KAL-lam al-in-ji-lee-ZEE-ya",
+      "n": "To a man. To a woman: hal tatakallamīn (هل تتكلمين)."
+    },
+    "dont_understand": {
+      "t": "لا أفهم",
+      "r": "Lā afham",
+      "p": "laa AF-ham",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "أين الحمّام؟",
+      "r": "Ayna l-ḥammām?",
+      "p": "AY-nal ham-MAAM",
+      "n": null
+    },
+    "help": {
+      "t": "النجدة!",
+      "r": "An-najda!",
+      "p": "an-NAJ-da",
+      "n": "Or sāʿidūnī (ساعدوني), 'help me'."
+    }
   }
 }

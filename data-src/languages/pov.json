@@ -1,59 +1,59 @@
 {
- "id": "pov",
- "name": "Guinea-Bissau Creole (Kriol)",
- "endonym": "Kriol",
- "endonym_roman": null,
- "bcp47": "pov-GW",
- "script": "Latin",
- "dir": "ltr",
- "family": "Portuguese-based creole",
- "speakers": "about 1.5 million",
- "confidence": "low",
- "note": "The language almost everyone in Guinea-Bissau shares, whatever they speak at home.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Kuma?",
-   "r": null,
-   "p": "KOO-mah",
-   "n": "Short for Kuma di kurpu? How is the body? Answer: N sta bon."
-  },
-  "good_morning": {
-   "t": "Bon dia",
-   "r": null,
-   "p": "bon DEE-ah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Kuma di kurpu?",
-   "r": null,
-   "p": "KOO-mah dee KOOR-poo",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Te logu",
-   "r": null,
-   "p": "teh LOH-goo",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Obrigadu",
-   "r": null,
-   "p": "oh-bree-GAH-doo",
-   "n": null
-  },
-  "yes": {
-   "t": "Sin",
-   "r": null,
-   "p": "SEEN",
-   "n": null
-  },
-  "no": {
-   "t": "Nau",
-   "r": null,
-   "p": "NOW",
-   "n": null
+  "id": "pov",
+  "name": "Guinea-Bissau Creole (Kriol)",
+  "endonym": "Kriol",
+  "endonym_roman": null,
+  "bcp47": "pov-GW",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Portuguese-based creole",
+  "speakers": "about 1.5 million",
+  "confidence": "low",
+  "note": "The language almost everyone in Guinea-Bissau shares, whatever they speak at home.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Kuma?",
+      "r": null,
+      "p": "KOO-mah",
+      "n": "Short for Kuma di kurpu? How is the body? Answer: N sta bon."
+    },
+    "good_morning": {
+      "t": "Bon dia",
+      "r": null,
+      "p": "bon DEE-ah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Kuma di kurpu?",
+      "r": null,
+      "p": "KOO-mah dee KOOR-poo",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Te logu",
+      "r": null,
+      "p": "teh LOH-goo",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Obrigadu",
+      "r": null,
+      "p": "oh-bree-GAH-doo",
+      "n": null
+    },
+    "yes": {
+      "t": "Sin",
+      "r": null,
+      "p": "SEEN",
+      "n": null
+    },
+    "no": {
+      "t": "Nau",
+      "r": null,
+      "p": "NOW",
+      "n": null
+    }
   }
- }
 }

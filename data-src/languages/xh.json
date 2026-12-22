@@ -1,89 +1,89 @@
 {
- "id": "xh",
- "name": "Xhosa",
- "endonym": "isiXhosa",
- "endonym_roman": null,
- "bcp47": "xh-ZA",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 19 million",
- "confidence": "medium",
- "note": "The X in Xhosa is itself a click. Nelson Mandela's mother tongue.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Molo",
-   "r": null,
-   "p": "MOH-loh",
-   "n": "To several people: Molweni."
-  },
-  "how_are_you": {
-   "t": "Unjani?",
-   "r": null,
-   "p": "oon-JAH-nee",
-   "n": "Answer: Ndiphilile."
-  },
-  "my_name_is": {
-   "t": "Igama lam ngu ...",
-   "r": null,
-   "p": "ee-GAH-mah lahm ngoo ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sala kakuhle",
-   "r": null,
-   "p": "SAH-lah kah-KOO-hleh",
-   "n": "Said by the one leaving. To someone leaving: Hamba kakuhle."
-  },
-  "please": {
-   "t": "Nceda",
-   "r": null,
-   "p": "n-TSEH-dah",
-   "n": "The c is a soft tutting click."
-  },
-  "thank_you": {
-   "t": "Enkosi",
-   "r": null,
-   "p": "en-KOH-see",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Uxolo",
-   "r": null,
-   "p": "oo-KOH-loh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Ndiyaxolisa",
-   "r": null,
-   "p": "n-dee-yah-koh-LEE-sah",
-   "n": null
-  },
-  "how_much": {
-   "t": "Yimalini?",
-   "r": null,
-   "p": "yee-mah-LEE-nee",
-   "n": null
-  },
-  "yes": {
-   "t": "Ewe",
-   "r": null,
-   "p": "EH-weh",
-   "n": null
-  },
-  "no": {
-   "t": "Hayi",
-   "r": null,
-   "p": "HAH-yee",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Andiqondi",
-   "r": null,
-   "p": "ahn-dee-KOHN-dee",
-   "n": "The q is a popping click."
+  "id": "xh",
+  "name": "Xhosa",
+  "endonym": "isiXhosa",
+  "endonym_roman": null,
+  "bcp47": "xh-ZA",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 19 million",
+  "confidence": "medium",
+  "note": "The X in Xhosa is itself a click. Nelson Mandela's mother tongue.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Molo",
+      "r": null,
+      "p": "MOH-loh",
+      "n": "To several people: Molweni."
+    },
+    "how_are_you": {
+      "t": "Unjani?",
+      "r": null,
+      "p": "oon-JAH-nee",
+      "n": "Answer: Ndiphilile."
+    },
+    "my_name_is": {
+      "t": "Igama lam ngu ...",
+      "r": null,
+      "p": "ee-GAH-mah lahm ngoo ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sala kakuhle",
+      "r": null,
+      "p": "SAH-lah kah-KOO-hleh",
+      "n": "Said by the one leaving. To someone leaving: Hamba kakuhle."
+    },
+    "please": {
+      "t": "Nceda",
+      "r": null,
+      "p": "NTSEH-dah",
+      "n": "The c is a soft tutting click."
+    },
+    "thank_you": {
+      "t": "Enkosi",
+      "r": null,
+      "p": "en-KOH-see",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Uxolo",
+      "r": null,
+      "p": "oo-KOH-loh",
+      "n": "The x is a click at the side of the mouth."
+    },
+    "sorry": {
+      "t": "Ndiyaxolisa",
+      "r": null,
+      "p": "ndee-yah-koh-LEE-sah",
+      "n": "The x is a click at the side of the mouth."
+    },
+    "how_much": {
+      "t": "Yimalini?",
+      "r": null,
+      "p": "yee-mah-LEE-nee",
+      "n": null
+    },
+    "yes": {
+      "t": "Ewe",
+      "r": null,
+      "p": "EH-weh",
+      "n": null
+    },
+    "no": {
+      "t": "Hayi",
+      "r": null,
+      "p": "HAH-yee",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Andiqondi",
+      "r": null,
+      "p": "ahn-dee-KOHN-dee",
+      "n": "The q is a popping click."
+    }
   }
- }
 }

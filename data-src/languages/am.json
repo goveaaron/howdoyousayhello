@@ -1,137 +1,137 @@
 {
- "id": "am",
- "name": "Amharic",
- "endonym": "አማርኛ",
- "endonym_roman": "Amarinya",
- "bcp47": "am-ET",
- "script": "Ge'ez (Ethiopic)",
- "dir": "ltr",
- "family": "Afro-Asiatic, Semitic",
- "speakers": "about 57 million",
- "confidence": "medium",
- "note": "Each character is a whole syllable. Many forms change depending on whether you speak to a man or a woman.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "ሰላም",
-   "r": "Selam",
-   "p": "seh-LAHM",
-   "n": "'Peace.' More formal: ጤና ይስጥልኝ (tena yistilign)."
-  },
-  "good_morning": {
-   "t": "እንደምን አደሩ",
-   "r": "Endemin aderu",
-   "p": "en-deh-MIN ah-deh-ROO",
-   "n": "Polite form."
-  },
-  "how_are_you": {
-   "t": "እንደምን ነህ?",
-   "r": "Endemin neh?",
-   "p": "en-deh-MIN neh",
-   "n": "To a woman: እንደምን ነሽ (endemin nesh)."
-  },
-  "my_name_is": {
-   "t": "ስሜ ... ነው",
-   "r": "Sime ... new",
-   "p": "sih-MEH ... noh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "ቻው",
-   "r": "Chaw",
-   "p": "CHOW",
-   "n": "Everyday. Formal: ደህና ሁኑ (dehna hunu)."
-  },
-  "please": {
-   "t": "እባክህ",
-   "r": "Ebakih",
-   "p": "uh-BAH-kih",
-   "n": "To a woman: እባክሽ (ebakish)."
-  },
-  "thank_you": {
-   "t": "አመሰግናለሁ",
-   "r": "Ameseginalehu",
-   "p": "ah-meh-seh-gih-NAH-leh-hoo",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "ምንም አይደል",
-   "r": "Minim aydel",
-   "p": "mih-NIM eye-DEL",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "ይቅርታ",
-   "r": "Yikirta",
-   "p": "yih-KIR-tah",
-   "n": null
-  },
-  "sorry": {
-   "t": "ይቅርታ",
-   "r": "Yikirta",
-   "p": "yih-KIR-tah",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "አንድ ቡና እባክህ",
-   "r": "And buna ebakih",
-   "p": "ahnd BOO-nah uh-BAH-kih",
-   "n": "Coffee was born here, and the coffee ceremony is an honour."
-  },
-  "the_bill": {
-   "t": "ሂሳብ እባክህ",
-   "r": "Hisab ebakih",
-   "p": "hee-SAHB uh-BAH-kih",
-   "n": null
-  },
-  "how_much": {
-   "t": "ስንት ነው?",
-   "r": "Sint new?",
-   "p": "SINT noh",
-   "n": null
-  },
-  "delicious": {
-   "t": "ይጣፍጣል",
-   "r": "Yitafital!",
-   "p": "yih-TAH-fih-tahl",
-   "n": null
-  },
-  "cheers": {
-   "t": "ለጤናችን",
-   "r": "Letenachin!",
-   "p": "leh-TEH-nah-chin",
-   "n": "'To our health.'"
-  },
-  "yes": {
-   "t": "አዎ",
-   "r": "Awo",
-   "p": "AH-woh",
-   "n": null
-  },
-  "no": {
-   "t": "አይ",
-   "r": "Ay",
-   "p": "EYE",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "አልገባኝም",
-   "r": "Algebanyim",
-   "p": "ahl-geh-BAH-nyim",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "ሽንት ቤት የት ነው?",
-   "r": "Shint bet yet new?",
-   "p": "SHINT bet YET noh",
-   "n": null
-  },
-  "help": {
-   "t": "እርዳኝ",
-   "r": "Erdagn!",
-   "p": "uhr-DAHNY",
-   "n": null
+  "id": "am",
+  "name": "Amharic",
+  "endonym": "አማርኛ",
+  "endonym_roman": "Amarinya",
+  "bcp47": "am-ET",
+  "script": "Ge'ez (Ethiopic)",
+  "dir": "ltr",
+  "family": "Afro-Asiatic, Semitic",
+  "speakers": "about 57 million",
+  "confidence": "medium",
+  "note": "Each character is a whole syllable. Many forms change depending on whether you speak to a man or a woman.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "ሰላም",
+      "r": "Selam",
+      "p": "seh-LAHM",
+      "n": "'Peace.' More formal: ጤና ይስጥልኝ (tena yistilign)."
+    },
+    "good_morning": {
+      "t": "እንደምን አደሩ",
+      "r": "Endemin aderu",
+      "p": "in-deh-MIN ah-DEH-roo",
+      "n": "Polite form."
+    },
+    "how_are_you": {
+      "t": "እንደምን ነህ?",
+      "r": "Endemin neh?",
+      "p": "in-deh-MIN neh",
+      "n": "To a woman: እንደምን ነሽ (endemin nesh)."
+    },
+    "my_name_is": {
+      "t": "ስሜ ... ነው",
+      "r": "Sime ... new",
+      "p": "sih-MEH ... noh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "ቻው",
+      "r": "Chaw",
+      "p": "CHOW",
+      "n": "Everyday. Formal: ደህና ሁኑ (dehna hunu)."
+    },
+    "please": {
+      "t": "እባክህ",
+      "r": "Ebakih",
+      "p": "uh-BAH-kih",
+      "n": "To a woman: እባክሽ (ebakish)."
+    },
+    "thank_you": {
+      "t": "አመሰግናለሁ",
+      "r": "Ameseginalehu",
+      "p": "ah-meh-seh-gih-NAH-leh-hoo",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "ምንም አይደል",
+      "r": "Minim aydel",
+      "p": "mih-NIM eye-DEL",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "ይቅርታ",
+      "r": "Yikirta",
+      "p": "yih-KIR-tah",
+      "n": null
+    },
+    "sorry": {
+      "t": "ይቅርታ",
+      "r": "Yikirta",
+      "p": "yih-KIR-tah",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "አንድ ቡና እባክህ",
+      "r": "And buna ebakih",
+      "p": "ahnd BOO-nah uh-BAH-kih",
+      "n": "Coffee was born here, and the coffee ceremony is an honour."
+    },
+    "the_bill": {
+      "t": "ሂሳብ እባክህ",
+      "r": "Hisab ebakih",
+      "p": "hee-SAHB uh-BAH-kih",
+      "n": null
+    },
+    "how_much": {
+      "t": "ስንት ነው?",
+      "r": "Sint new?",
+      "p": "SINT noh",
+      "n": null
+    },
+    "delicious": {
+      "t": "ይጣፍጣል",
+      "r": "Yitafital!",
+      "p": "yih-TAH-fih-tahl",
+      "n": null
+    },
+    "cheers": {
+      "t": "ለጤናችን",
+      "r": "Letenachin!",
+      "p": "leh-TEH-nah-chin",
+      "n": "'To our health.'"
+    },
+    "yes": {
+      "t": "አዎ",
+      "r": "Awo",
+      "p": "AH-woh",
+      "n": null
+    },
+    "no": {
+      "t": "አይ",
+      "r": "Ay",
+      "p": "EYE",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "አልገባኝም",
+      "r": "Algebanyim",
+      "p": "ahl-geh-BAH-nyim",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "ሽንት ቤት የት ነው?",
+      "r": "Shint bet yet new?",
+      "p": "SHINT bet YET noh",
+      "n": null
+    },
+    "help": {
+      "t": "እርዳኝ",
+      "r": "Erdagn!",
+      "p": "uhr-DAHNY",
+      "n": null
+    }
   }
- }
 }

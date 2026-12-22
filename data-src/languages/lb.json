@@ -1,143 +1,143 @@
 {
- "id": "lb",
- "name": "Luxembourgish",
- "endonym": "Lëtzebuergesch",
- "endonym_roman": null,
- "bcp47": "lb-LU",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Germanic",
- "speakers": "about 400,000",
- "confidence": "medium",
- "note": "People switch between Luxembourgish, French and German all day. A Moien in Luxembourgish is always noticed.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Moien",
-   "r": null,
-   "p": "MOY-en",
-   "n": "Said all day, not just in the morning."
-  },
-  "good_morning": {
-   "t": "Gudde Moien",
-   "r": null,
-   "p": "GOO-duh MOY-en",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Wéi geet et?",
-   "r": null,
-   "p": "vay GAYT et",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "Ech heeschen ...",
-   "r": null,
-   "p": "esh HAY-shen ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Freet mech",
-   "r": null,
-   "p": "FRAYT mesh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Äddi",
-   "r": null,
-   "p": "AH-dee",
-   "n": null
-  },
-  "please": {
-   "t": "Wann ech gelift",
-   "r": null,
-   "p": "vahn esh guh-LIFT",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Merci",
-   "r": null,
-   "p": "MAIR-see",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Gär geschitt",
-   "r": null,
-   "p": "gair guh-SHIT",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Entschëllegt",
-   "r": null,
-   "p": "ent-SHUL-esht",
-   "n": null
-  },
-  "sorry": {
-   "t": "Pardon",
-   "r": null,
-   "p": "par-DOHN",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Ee Kaffi, wann ech gelift",
-   "r": null,
-   "p": "ay KAH-fee vahn esh guh-LIFT",
-   "n": null
-  },
-  "the_bill": {
-   "t": "D'Rechnung, wann ech gelift",
-   "r": null,
-   "p": "d REKH-noong vahn esh guh-LIFT",
-   "n": null
-  },
-  "how_much": {
-   "t": "Wéi vill kascht dat?",
-   "r": null,
-   "p": "vay fil KAHSHT daht",
-   "n": null
-  },
-  "cheers": {
-   "t": "Prost!",
-   "r": null,
-   "p": "PROHST",
-   "n": null
-  },
-  "yes": {
-   "t": "Jo",
-   "r": null,
-   "p": "YOH",
-   "n": null
-  },
-  "no": {
-   "t": "Neen",
-   "r": null,
-   "p": "NAYN",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Schwätzt Dir Englesch?",
-   "r": null,
-   "p": "shvetst deer ENG-lesh",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Ech verstinn net",
-   "r": null,
-   "p": "esh fer-SHTIN net",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Wou ass d'Toilette?",
-   "r": null,
-   "p": "voh ahs d twah-LET",
-   "n": null
-  },
-  "help": {
-   "t": "Hëllef!",
-   "r": null,
-   "p": "HUL-ef",
-   "n": null
+  "id": "lb",
+  "name": "Luxembourgish",
+  "endonym": "Lëtzebuergesch",
+  "endonym_roman": null,
+  "bcp47": "lb-LU",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Germanic",
+  "speakers": "about 400,000",
+  "confidence": "medium",
+  "note": "People switch between Luxembourgish, French and German all day. A Moien in Luxembourgish is always noticed.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Moien",
+      "r": null,
+      "p": "MOY-en",
+      "n": "Said all day, not just in the morning."
+    },
+    "good_morning": {
+      "t": "Gudde Moien",
+      "r": null,
+      "p": "GOO-duh MOY-en",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Wéi geet et?",
+      "r": null,
+      "p": "vay GAYT et",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "Ech heeschen ...",
+      "r": null,
+      "p": "esh HAY-shen ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Freet mech",
+      "r": null,
+      "p": "FRAYT mesh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Äddi",
+      "r": null,
+      "p": "AH-dee",
+      "n": null
+    },
+    "please": {
+      "t": "Wann ech gelift",
+      "r": null,
+      "p": "vahn esh guh-LIFT",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Merci",
+      "r": null,
+      "p": "MAIR-see",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Gär geschitt",
+      "r": null,
+      "p": "gair guh-SHIHT",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Entschëllegt",
+      "r": null,
+      "p": "ent-SHUL-esht",
+      "n": null
+    },
+    "sorry": {
+      "t": "Pardon",
+      "r": null,
+      "p": "par-DOHN",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Ee Kaffi, wann ech gelift",
+      "r": null,
+      "p": "ay KAH-fee, vahn esh guh-LIFT",
+      "n": null
+    },
+    "the_bill": {
+      "t": "D'Rechnung, wann ech gelift",
+      "r": null,
+      "p": "DREKH-noong, vahn esh guh-LIFT",
+      "n": null
+    },
+    "how_much": {
+      "t": "Wéi vill kascht dat?",
+      "r": null,
+      "p": "vay fil KAHSHT daht",
+      "n": null
+    },
+    "cheers": {
+      "t": "Prost!",
+      "r": null,
+      "p": "PROHST",
+      "n": null
+    },
+    "yes": {
+      "t": "Jo",
+      "r": null,
+      "p": "YOH",
+      "n": null
+    },
+    "no": {
+      "t": "Neen",
+      "r": null,
+      "p": "NAYN",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Schwätzt Dir Englesch?",
+      "r": null,
+      "p": "shvetst deer ENG-lesh",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ech verstinn net",
+      "r": null,
+      "p": "esh fer-SHTIN net",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Wou ass d'Toilette?",
+      "r": null,
+      "p": "voh ahss twah-LET",
+      "n": null
+    },
+    "help": {
+      "t": "Hëllef!",
+      "r": null,
+      "p": "HUL-ef",
+      "n": null
+    }
   }
- }
 }

@@ -1,89 +1,89 @@
 {
- "id": "ny",
- "name": "Chichewa (Nyanja)",
- "endonym": "Chichewa",
- "endonym_roman": null,
- "bcp47": "ny-MW",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 15 million",
- "confidence": "medium",
- "note": "Zikomo does the work of thank you, excuse me and hello-is-anyone-home.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Moni",
-   "r": null,
-   "p": "MOH-nee",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Mwadzuka bwanji?",
-   "r": null,
-   "p": "mwah-DZOO-kah BWAHN-jee",
-   "n": "'How did you wake?' Answer: Ndadzuka bwino."
-  },
-  "how_are_you": {
-   "t": "Muli bwanji?",
-   "r": null,
-   "p": "MOO-lee BWAHN-jee",
-   "n": "Answer: Ndili bwino."
-  },
-  "my_name_is": {
-   "t": "Dzina langa ndi ...",
-   "r": null,
-   "p": "DZEE-nah LAHN-gah n-dee ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tionana",
-   "r": null,
-   "p": "tee-oh-NAH-nah",
-   "n": "'We'll see each other.'"
-  },
-  "please": {
-   "t": "Chonde",
-   "r": null,
-   "p": "CHOHN-deh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Zikomo",
-   "r": null,
-   "p": "zee-KOH-moh",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Zikomo",
-   "r": null,
-   "p": "zee-KOH-moh",
-   "n": null
-  },
-  "sorry": {
-   "t": "Pepani",
-   "r": null,
-   "p": "peh-PAH-nee",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ndi zingati?",
-   "r": null,
-   "p": "n-dee zeen-GAH-tee",
-   "n": null
-  },
-  "yes": {
-   "t": "Inde",
-   "r": null,
-   "p": "EEN-deh",
-   "n": null
-  },
-  "no": {
-   "t": "Ayi",
-   "r": null,
-   "p": "AH-yee",
-   "n": null
+  "id": "ny",
+  "name": "Chichewa (Nyanja)",
+  "endonym": "Chichewa",
+  "endonym_roman": null,
+  "bcp47": "ny-MW",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 15 million",
+  "confidence": "medium",
+  "note": "Zikomo does the work of thank you, excuse me and hello-is-anyone-home.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Moni",
+      "r": null,
+      "p": "MOH-nee",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Mwadzuka bwanji?",
+      "r": null,
+      "p": "mwah-DZOO-kah BWAHN-jee",
+      "n": "'How did you wake?' Answer: Ndadzuka bwino."
+    },
+    "how_are_you": {
+      "t": "Muli bwanji?",
+      "r": null,
+      "p": "MOO-lee BWAHN-jee",
+      "n": "Answer: Ndili bwino."
+    },
+    "my_name_is": {
+      "t": "Dzina langa ndi ...",
+      "r": null,
+      "p": "DZEE-nah LAHN-gah n-dee ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tionana",
+      "r": null,
+      "p": "tee-oh-NAH-nah",
+      "n": "'We'll see each other.'"
+    },
+    "please": {
+      "t": "Chonde",
+      "r": null,
+      "p": "CHOHN-deh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Zikomo",
+      "r": null,
+      "p": "zee-KOH-moh",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Zikomo",
+      "r": null,
+      "p": "zee-KOH-moh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Pepani",
+      "r": null,
+      "p": "peh-PAH-nee",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ndi zingati?",
+      "r": null,
+      "p": "n-dee zeen-GAH-tee",
+      "n": null
+    },
+    "yes": {
+      "t": "Inde",
+      "r": null,
+      "p": "EEN-deh",
+      "n": null
+    },
+    "no": {
+      "t": "Ayi",
+      "r": null,
+      "p": "AH-yee",
+      "n": null
+    }
   }
- }
 }

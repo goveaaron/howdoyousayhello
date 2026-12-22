@@ -1,77 +1,77 @@
 {
- "id": "sm",
- "name": "Samoan",
- "endonym": "Gagana Sāmoa",
- "endonym_roman": null,
- "bcp47": "sm-WS",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Polynesian",
- "speakers": "about 500,000",
- "confidence": "medium",
- "note": "G is said ng. The apostrophe is a small catch in the throat.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Tālofa",
-   "r": null,
-   "p": "tah-LOH-fah",
-   "n": "Fuller: Tālofa lava. Casual: Mālō."
-  },
-  "how_are_you": {
-   "t": "O ā mai 'oe?",
-   "r": null,
-   "p": "oh AH my oh-eh",
-   "n": "Answer: Manuia, fa'afetai."
-  },
-  "my_name_is": {
-   "t": "O lo'u igoa o ...",
-   "r": null,
-   "p": "oh LOH-oo ee-NGOH-ah oh ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tōfā",
-   "r": null,
-   "p": "toh-FAH",
-   "n": "Fuller: Tōfā soifua."
-  },
-  "please": {
-   "t": "Fa'amolemole",
-   "r": null,
-   "p": "fah-ah-moh-leh-MOH-leh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Fa'afetai",
-   "r": null,
-   "p": "fah-ah-feh-TAI",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Tulou",
-   "r": null,
-   "p": "too-LOH",
-   "n": "Said as you pass in front of someone."
-  },
-  "cheers": {
-   "t": "Manuia!",
-   "r": null,
-   "p": "mah-noo-EE-ah",
-   "n": null
-  },
-  "yes": {
-   "t": "Ioe",
-   "r": null,
-   "p": "ee-OH-eh",
-   "n": null
-  },
-  "no": {
-   "t": "Leai",
-   "r": null,
-   "p": "leh-AI",
-   "n": null
+  "id": "sm",
+  "name": "Samoan",
+  "endonym": "Gagana Sāmoa",
+  "endonym_roman": null,
+  "bcp47": "sm-WS",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Polynesian",
+  "speakers": "about 500,000",
+  "confidence": "medium",
+  "note": "G is said ng. The apostrophe is a small catch in the throat.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Tālofa",
+      "r": null,
+      "p": "tah-LOH-fah",
+      "n": "Fuller: Tālofa lava. Casual: Mālō."
+    },
+    "how_are_you": {
+      "t": "O ā mai 'oe?",
+      "r": null,
+      "p": "oh AH my OH-eh",
+      "n": "Answer: Manuia, fa'afetai."
+    },
+    "my_name_is": {
+      "t": "O lo'u igoa o ...",
+      "r": null,
+      "p": "oh LOH-oo ee-NGOH-ah oh ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tōfā",
+      "r": null,
+      "p": "toh-FAH",
+      "n": "Fuller: Tōfā soifua."
+    },
+    "please": {
+      "t": "Fa'amolemole",
+      "r": null,
+      "p": "fah-ah-moh-leh-MOH-leh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Fa'afetai",
+      "r": null,
+      "p": "fah-ah-feh-TAI",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Tulou",
+      "r": null,
+      "p": "too-LOH",
+      "n": "Said as you pass in front of someone."
+    },
+    "cheers": {
+      "t": "Manuia!",
+      "r": null,
+      "p": "mah-noo-EE-ah",
+      "n": null
+    },
+    "yes": {
+      "t": "Ioe",
+      "r": null,
+      "p": "ee-OH-eh",
+      "n": null
+    },
+    "no": {
+      "t": "Leai",
+      "r": null,
+      "p": "leh-EYE",
+      "n": null
+    }
   }
- }
 }

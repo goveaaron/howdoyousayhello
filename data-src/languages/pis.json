@@ -1,77 +1,77 @@
 {
- "id": "pis",
- "name": "Solomon Islands Pijin",
- "endonym": "Pijin",
- "endonym_roman": null,
- "bcp47": "pis-SB",
- "script": "Latin",
- "dir": "ltr",
- "family": "English-based creole",
- "speakers": "about 550,000",
- "confidence": "medium",
- "note": "A sister of Tok Pisin and Bislama, shared across the Solomons' 70 languages.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Halo",
-   "r": null,
-   "p": "hah-LOH",
-   "n": null
-  },
-  "good_morning": {
-   "t": "Gud moning",
-   "r": null,
-   "p": "good MOH-ning",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Hao nao iu?",
-   "r": null,
-   "p": "how now YOO",
-   "n": "Answer: Mi oraet nomoa."
-  },
-  "my_name_is": {
-   "t": "Nem blong mi ...",
-   "r": null,
-   "p": "nem blong mee ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Lukim iu",
-   "r": null,
-   "p": "LOOK-im yoo",
-   "n": null
-  },
-  "please": {
-   "t": "Plis",
-   "r": null,
-   "p": "PLEES",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Tanggio tumas",
-   "r": null,
-   "p": "TANG-gee-oh too-MAHS",
-   "n": null
-  },
-  "sorry": {
-   "t": "Sore",
-   "r": null,
-   "p": "SOH-reh",
-   "n": null
-  },
-  "yes": {
-   "t": "Ia",
-   "r": null,
-   "p": "ee-AH",
-   "n": null
-  },
-  "no": {
-   "t": "Nomoa",
-   "r": null,
-   "p": "noh-MOH-ah",
-   "n": null
+  "id": "pis",
+  "name": "Solomon Islands Pijin",
+  "endonym": "Pijin",
+  "endonym_roman": null,
+  "bcp47": "pis-SB",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "English-based creole",
+  "speakers": "about 550,000",
+  "confidence": "medium",
+  "note": "A sister of Tok Pisin and Bislama, shared across the Solomons' 70 languages.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Halo",
+      "r": null,
+      "p": "hah-LOH",
+      "n": null
+    },
+    "good_morning": {
+      "t": "Gud moning",
+      "r": null,
+      "p": "good MOH-ning",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Hao nao iu?",
+      "r": null,
+      "p": "how now YOO",
+      "n": "Answer: Mi oraet nomoa."
+    },
+    "my_name_is": {
+      "t": "Nem blong mi ...",
+      "r": null,
+      "p": "NEM blong mee ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Lukim iu",
+      "r": null,
+      "p": "LOOK-im yoo",
+      "n": null
+    },
+    "please": {
+      "t": "Plis",
+      "r": null,
+      "p": "PLEES",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Tanggio tumas",
+      "r": null,
+      "p": "TAHNG-gee-oh too-MAHS",
+      "n": null
+    },
+    "sorry": {
+      "t": "Sore",
+      "r": null,
+      "p": "SOH-reh",
+      "n": null
+    },
+    "yes": {
+      "t": "Ia",
+      "r": null,
+      "p": "ee-AH",
+      "n": null
+    },
+    "no": {
+      "t": "Nomoa",
+      "r": null,
+      "p": "noh-MOH-ah",
+      "n": null
+    }
   }
- }
 }

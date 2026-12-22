@@ -1,35 +1,35 @@
 {
- "id": "na",
- "name": "Nauruan",
- "endonym": "Dorerin Naoero",
- "endonym_roman": null,
- "bcp47": "na-NR",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Micronesian",
- "speakers": "about 9,000",
- "confidence": "low",
- "note": "Spoken by almost nobody outside Nauru. Only a few well-attested words are given here.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Ekamawir omo",
-   "r": null,
-   "p": "eh-kah-mah-WEER OH-moh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Tubwa",
-   "r": null,
-   "p": "TOOB-wah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tarawong",
-   "r": null,
-   "p": "tah-rah-WONG",
-   "n": null
+  "id": "na",
+  "name": "Nauruan",
+  "endonym": "Dorerin Naoero",
+  "endonym_roman": null,
+  "bcp47": "na-NR",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Micronesian",
+  "speakers": "about 9,000",
+  "confidence": "low",
+  "note": "Spoken by almost nobody outside Nauru. Only a few well-attested words are given here.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Ekamawir omo",
+      "r": null,
+      "p": "eh-kah-mah-WEER OH-moh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Tubwa",
+      "r": null,
+      "p": "TOOB-wah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tarawong",
+      "r": null,
+      "p": "tah-rah-WONG",
+      "n": null
+    }
   }
- }
 }

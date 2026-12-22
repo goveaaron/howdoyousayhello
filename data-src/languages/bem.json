@@ -1,59 +1,59 @@
 {
- "id": "bem",
- "name": "Bemba",
- "endonym": "Ichibemba",
- "endonym_roman": null,
- "bcp47": "bem-ZM",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 4 million",
- "confidence": "medium",
- "note": "The everyday language of Lusaka's streets and the Copperbelt.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Muli shani",
-   "r": null,
-   "p": "MOO-lee SHAH-nee",
-   "n": "'How are you?' is the hello. Answer: Bwino."
-  },
-  "good_morning": {
-   "t": "Mwashibukeni",
-   "r": null,
-   "p": "mwah-shee-boo-KEH-nee",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Muli shani?",
-   "r": null,
-   "p": "MOO-lee SHAH-nee",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Shalenipo",
-   "r": null,
-   "p": "shah-leh-NEE-poh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Natotela",
-   "r": null,
-   "p": "nah-toh-TEH-lah",
-   "n": null
-  },
-  "yes": {
-   "t": "Ee",
-   "r": null,
-   "p": "EH",
-   "n": null
-  },
-  "no": {
-   "t": "Awe",
-   "r": null,
-   "p": "AH-weh",
-   "n": null
+  "id": "bem",
+  "name": "Bemba",
+  "endonym": "Ichibemba",
+  "endonym_roman": null,
+  "bcp47": "bem-ZM",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 4 million",
+  "confidence": "medium",
+  "note": "The everyday language of Lusaka's streets and the Copperbelt.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Muli shani",
+      "r": null,
+      "p": "MOO-lee SHAH-nee",
+      "n": "'How are you?' is the hello. Answer: Bwino."
+    },
+    "good_morning": {
+      "t": "Mwashibukeni",
+      "r": null,
+      "p": "mwah-shee-boo-KEH-nee",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Muli shani?",
+      "r": null,
+      "p": "MOO-lee SHAH-nee",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Shalenipo",
+      "r": null,
+      "p": "shah-leh-NEE-poh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Natotela",
+      "r": null,
+      "p": "nah-toh-TEH-lah",
+      "n": null
+    },
+    "yes": {
+      "t": "Ee",
+      "r": null,
+      "p": "EH",
+      "n": null
+    },
+    "no": {
+      "t": "Awe",
+      "r": null,
+      "p": "AH-weh",
+      "n": null
+    }
   }
- }
 }

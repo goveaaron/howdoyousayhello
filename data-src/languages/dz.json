@@ -1,47 +1,47 @@
 {
- "id": "dz",
- "name": "Dzongkha (Bhutan)",
- "endonym": "རྫོང་ཁ",
- "endonym_roman": "Dzongkha",
- "bcp47": "dz-BT",
- "script": "Tibetan",
- "dir": "ltr",
- "family": "Sino-Tibetan",
- "speakers": "about 640,000",
- "confidence": "medium",
- "note": "Ending a sentence with 'la' makes it polite. Many letters in the spelling are silent.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "སྐུ་གཟུགས་བཟང་པོ་ལགས།",
-   "r": "Kuzu zangpo la",
-   "p": "koo-zoo ZAHNG-poh lah",
-   "n": null
-  },
-  "thank_you": {
-   "t": "བཀའ་དྲིན་ཆེ་ལགས།",
-   "r": "Kadrin chhe la",
-   "p": "kah-drin CHEH lah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "ལོག་མཇལ་གེ།",
-   "r": "Log jay ge",
-   "p": "lohg JAY geh",
-   "n": "'We will meet again.'"
-  },
-  "yes": {
-   "t": "ཨིན།",
-   "r": "Ing",
-   "p": "ING",
-   "n": null
-  },
-  "no": {
-   "t": "མེན།",
-   "r": "Men",
-   "p": "MEN",
-   "n": null
+  "id": "dz",
+  "name": "Dzongkha (Bhutan)",
+  "endonym": "རྫོང་ཁ",
+  "endonym_roman": "Dzongkha",
+  "bcp47": "dz-BT",
+  "script": "Tibetan",
+  "dir": "ltr",
+  "family": "Sino-Tibetan",
+  "speakers": "about 640,000",
+  "confidence": "medium",
+  "note": "Ending a sentence with 'la' makes it polite. Many letters in the spelling are silent.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "སྐུ་གཟུགས་བཟང་པོ་ལགས།",
+      "r": "Kuzu zangpo la",
+      "p": "koo-zoo ZAHNG-poh lah",
+      "n": null
+    },
+    "thank_you": {
+      "t": "བཀའ་དྲིན་ཆེ་ལགས།",
+      "r": "Kadrin chhe la",
+      "p": "kah-drin CHEH lah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "ལོག་མཇལ་གེ།",
+      "r": "Log jay ge",
+      "p": "lohg JAY geh",
+      "n": "'We will meet again.'"
+    },
+    "yes": {
+      "t": "ཨིན།",
+      "r": "Ing",
+      "p": "ING",
+      "n": null
+    },
+    "no": {
+      "t": "མེན།",
+      "r": "Men",
+      "p": "MEN",
+      "n": null
+    }
   }
- }
 }

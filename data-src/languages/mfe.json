@@ -1,77 +1,77 @@
 {
- "id": "mfe",
- "name": "Mauritian Creole",
- "endonym": "Kreol Morisien",
- "endonym_roman": null,
- "bcp47": "mfe-MU",
- "script": "Latin",
- "dir": "ltr",
- "family": "French-based creole",
- "speakers": "about 1.3 million",
- "confidence": "medium",
- "note": "The home language of nearly everyone on the island, whatever their background.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Bonzour",
-   "r": null,
-   "p": "bon-ZOOR",
-   "n": "Casual: Alo, or Ki manier?"
-  },
-  "good_morning": {
-   "t": "Bonzour",
-   "r": null,
-   "p": "bon-ZOOR",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Ki manier?",
-   "r": null,
-   "p": "kee mah-NYEHR",
-   "n": "Answer: Korek, all good."
-  },
-  "my_name_is": {
-   "t": "Mo apel ...",
-   "r": null,
-   "p": "moh ah-PEL ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Orevwar",
-   "r": null,
-   "p": "oh-reh-VWAR",
-   "n": "Casual: Salam."
-  },
-  "please": {
-   "t": "Silvouple",
-   "r": null,
-   "p": "seel-voo-PLEH",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Mersi",
-   "r": null,
-   "p": "mair-SEE",
-   "n": null
-  },
-  "how_much": {
-   "t": "Komie sa?",
-   "r": null,
-   "p": "koh-MYEH sah",
-   "n": null
-  },
-  "yes": {
-   "t": "Wi",
-   "r": null,
-   "p": "WEE",
-   "n": null
-  },
-  "no": {
-   "t": "Non",
-   "r": null,
-   "p": "NOHN",
-   "n": null
+  "id": "mfe",
+  "name": "Mauritian Creole",
+  "endonym": "Kreol Morisien",
+  "endonym_roman": null,
+  "bcp47": "mfe-MU",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "French-based creole",
+  "speakers": "about 1.3 million",
+  "confidence": "medium",
+  "note": "The home language of nearly everyone on the island, whatever their background.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Bonzour",
+      "r": null,
+      "p": "bohn-ZOOR",
+      "n": "Casual: Alo, or Ki manier?"
+    },
+    "good_morning": {
+      "t": "Bonzour",
+      "r": null,
+      "p": "bohn-ZOOR",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Ki manier?",
+      "r": null,
+      "p": "kee mah-NYEHR",
+      "n": "Answer: Korek, all good."
+    },
+    "my_name_is": {
+      "t": "Mo apel ...",
+      "r": null,
+      "p": "moh ah-PEL ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Orevwar",
+      "r": null,
+      "p": "oh-reh-VWAHR",
+      "n": "Casual: Salam."
+    },
+    "please": {
+      "t": "Silvouple",
+      "r": null,
+      "p": "seel-voo-PLEH",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Mersi",
+      "r": null,
+      "p": "mair-SEE",
+      "n": null
+    },
+    "how_much": {
+      "t": "Komie sa?",
+      "r": null,
+      "p": "koh-MYEH sah",
+      "n": null
+    },
+    "yes": {
+      "t": "Wi",
+      "r": null,
+      "p": "WEE",
+      "n": null
+    },
+    "no": {
+      "t": "Non",
+      "r": null,
+      "p": "NOHN",
+      "n": null
+    }
   }
- }
 }

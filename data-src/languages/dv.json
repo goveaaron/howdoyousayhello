@@ -1,59 +1,59 @@
 {
- "id": "dv",
- "name": "Dhivehi (Maldivian)",
- "endonym": "ދިވެހި",
- "endonym_roman": "Dhivehi",
- "bcp47": "dv-MV",
- "script": "Thaana",
- "dir": "rtl",
- "family": "Indo-European, Indo-Aryan",
- "speakers": "about 400,000",
- "confidence": "medium",
- "note": "Written right to left in Thaana, a script found nowhere else. Its closest relative is Sinhala.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "އައްސަލާމު ޢަލައިކުމް",
-   "r": "Assalāmu alaikum",
-   "p": "ahs-sah-LAH-moo ah-LAI-koom",
-   "n": "'Peace be upon you.'"
-  },
-  "how_are_you": {
-   "t": "ހާލު ކިހިނެއް؟",
-   "r": "Hālu kihineh?",
-   "p": "HAH-loo kee-hee-NEH",
-   "n": null
-  },
-  "thank_you": {
-   "t": "ޝުކުރިއްޔާ",
-   "r": "Shukuriyyā",
-   "p": "shoo-koo-REE-yah",
-   "n": null
-  },
-  "goodbye": {
-   "t": "ދަނީ",
-   "r": "Danī",
-   "p": "dah-NEE",
-   "n": "'I'm going.' The everyday goodbye."
-  },
-  "sorry": {
-   "t": "މާފުކުރޭ",
-   "r": "Māfu kurē",
-   "p": "MAH-foo koo-REH",
-   "n": null
-  },
-  "yes": {
-   "t": "އާނ",
-   "r": "Ān",
-   "p": "AHN",
-   "n": null
-  },
-  "no": {
-   "t": "ނޫން",
-   "r": "Nūn",
-   "p": "NOON",
-   "n": null
+  "id": "dv",
+  "name": "Dhivehi (Maldivian)",
+  "endonym": "ދިވެހި",
+  "endonym_roman": "Dhivehi",
+  "bcp47": "dv-MV",
+  "script": "Thaana",
+  "dir": "rtl",
+  "family": "Indo-European, Indo-Aryan",
+  "speakers": "about 400,000",
+  "confidence": "medium",
+  "note": "Written right to left in Thaana, a script found nowhere else. Its closest relative is Sinhala.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "އައްސަލާމު ޢަލައިކުމް",
+      "r": "Assalāmu alaikum",
+      "p": "ahs-sah-LAH-moo ah-LYE-koom",
+      "n": "'Peace be upon you.'"
+    },
+    "how_are_you": {
+      "t": "ހާލު ކިހިނެއް؟",
+      "r": "Hālu kihineh?",
+      "p": "HAH-loo kee-hee-NEH",
+      "n": null
+    },
+    "thank_you": {
+      "t": "ޝުކުރިއްޔާ",
+      "r": "Shukuriyyā",
+      "p": "shoo-koo-ree-YAH",
+      "n": null
+    },
+    "goodbye": {
+      "t": "ދަނީ",
+      "r": "Danī",
+      "p": "dah-NEE",
+      "n": "'I'm going.' The everyday goodbye."
+    },
+    "sorry": {
+      "t": "މާފުކުރޭ",
+      "r": "Māfu kurē",
+      "p": "MAH-foo koo-RAY",
+      "n": null
+    },
+    "yes": {
+      "t": "އާނ",
+      "r": "Ān",
+      "p": "AHN",
+      "n": null
+    },
+    "no": {
+      "t": "ނޫން",
+      "r": "Nūn",
+      "p": "NOON",
+      "n": null
+    }
   }
- }
 }

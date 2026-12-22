@@ -1,119 +1,119 @@
 {
- "id": "ta",
- "name": "Tamil",
- "endonym": "தமிழ்",
- "endonym_roman": "Tamil",
- "bcp47": "ta-IN",
- "script": "Tamil",
- "dir": "ltr",
- "family": "Dravidian",
- "speakers": "about 85 million",
- "confidence": "medium",
- "note": "One of the oldest living languages. The zh in Tamil is a curled r-like sound found almost nowhere else.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "வணக்கம்",
-   "r": "Vanakkam",
-   "p": "vah-NAHK-kahm",
-   "n": null
-  },
-  "good_morning": {
-   "t": "காலை வணக்கம்",
-   "r": "Kālai vanakkam",
-   "p": "KAH-lai vah-NAHK-kahm",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "எப்படி இருக்கிறீர்கள்?",
-   "r": "Eppadi irukkirīrkal?",
-   "p": "EP-pah-dee ee-ROOK-kee-reer-gahl",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "என் பெயர் ...",
-   "r": "En peyar ...",
-   "p": "en PEH-yar ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "போய் வருகிறேன்",
-   "r": "Pōy varukirēn",
-   "p": "poy vah-ROO-gee-rehn",
-   "n": "'I will go and come back.'"
-  },
-  "please": {
-   "t": "தயவு செய்து",
-   "r": "Tayavu seydu",
-   "p": "TAH-yah-voo SAY-doo",
-   "n": null
-  },
-  "thank_you": {
-   "t": "நன்றி",
-   "r": "Nandri",
-   "p": "NAHN-dree",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "மன்னிக்கவும்",
-   "r": "Mannikkavum",
-   "p": "MAHN-nik-kah-voom",
-   "n": null
-  },
-  "sorry": {
-   "t": "மன்னிக்கவும்",
-   "r": "Mannikkavum",
-   "p": "MAHN-nik-kah-voom",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "எனக்கு இது வேண்டும்",
-   "r": "Enakku idu vēndum",
-   "p": "eh-NAHK-koo EE-doo VEHN-doom",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "ஒரு காபி கொடுங்கள்",
-   "r": "Oru kāpi kodungal",
-   "p": "OH-roo KAH-pee koh-DOONG-gahl",
-   "n": null
-  },
-  "how_much": {
-   "t": "இது எவ்வளவு?",
-   "r": "Idu evvalavu?",
-   "p": "EE-doo EV-vah-lah-voo",
-   "n": null
-  },
-  "yes": {
-   "t": "ஆம்",
-   "r": "Ām",
-   "p": "AHM",
-   "n": "In speech: ஆமா (āmā)."
-  },
-  "no": {
-   "t": "இல்லை",
-   "r": "Illai",
-   "p": "IL-lai",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "எனக்கு புரியவில்லை",
-   "r": "Enakku puriyavillai",
-   "p": "eh-NAHK-koo POO-ree-yah-vil-lai",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "கழிப்பறை எங்கே?",
-   "r": "Kazhipparai engē?",
-   "p": "kah-ZHIP-pah-rai ENG-geh",
-   "n": null
-  },
-  "help": {
-   "t": "உதவி!",
-   "r": "Udavi!",
-   "p": "OO-dah-vee",
-   "n": null
+  "id": "ta",
+  "name": "Tamil",
+  "endonym": "தமிழ்",
+  "endonym_roman": "Tamil",
+  "bcp47": "ta-IN",
+  "script": "Tamil",
+  "dir": "ltr",
+  "family": "Dravidian",
+  "speakers": "about 85 million",
+  "confidence": "medium",
+  "note": "One of the oldest living languages. The zh in Tamil is a curled r-like sound found almost nowhere else.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "வணக்கம்",
+      "r": "Vanakkam",
+      "p": "vah-NAHK-kahm",
+      "n": null
+    },
+    "good_morning": {
+      "t": "காலை வணக்கம்",
+      "r": "Kālai vanakkam",
+      "p": "KAH-lai vah-NAHK-kahm",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "எப்படி இருக்கிறீர்கள்?",
+      "r": "Eppadi irukkirīrkal?",
+      "p": "EP-pah-dee ee-rook-kee-REER-gahl",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "என் பெயர் ...",
+      "r": "En peyar ...",
+      "p": "ehn PEH-yahr ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "போய் வருகிறேன்",
+      "r": "Pōy varukirēn",
+      "p": "poy vah-roo-gee-REHN",
+      "n": "'I will go and come back.'"
+    },
+    "please": {
+      "t": "தயவு செய்து",
+      "r": "Tayavu seydu",
+      "p": "TAH-yah-voo SAY-doo",
+      "n": null
+    },
+    "thank_you": {
+      "t": "நன்றி",
+      "r": "Nandri",
+      "p": "NAHN-dree",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "மன்னிக்கவும்",
+      "r": "Mannikkavum",
+      "p": "MAHN-nik-kah-voom",
+      "n": null
+    },
+    "sorry": {
+      "t": "மன்னிக்கவும்",
+      "r": "Mannikkavum",
+      "p": "MAHN-nik-kah-voom",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "எனக்கு இது வேண்டும்",
+      "r": "Enakku idu vēndum",
+      "p": "eh-NAHK-koo EE-doo VEHN-doom",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "ஒரு காபி கொடுங்கள்",
+      "r": "Oru kāpi kodungal",
+      "p": "OH-roo KAH-pee koh-DOONG-gahl",
+      "n": null
+    },
+    "how_much": {
+      "t": "இது எவ்வளவு?",
+      "r": "Idu evvalavu?",
+      "p": "EE-doo EV-vah-lah-voo",
+      "n": null
+    },
+    "yes": {
+      "t": "ஆம்",
+      "r": "Ām",
+      "p": "AHM",
+      "n": "In speech: ஆமா (āmā)."
+    },
+    "no": {
+      "t": "இல்லை",
+      "r": "Illai",
+      "p": "IHL-lai",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "எனக்கு புரியவில்லை",
+      "r": "Enakku puriyavillai",
+      "p": "eh-NAHK-koo POO-ree-yah-vil-lai",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "கழிப்பறை எங்கே?",
+      "r": "Kazhipparai engē?",
+      "p": "kah-ZHIP-pah-rai ENG-geh",
+      "n": null
+    },
+    "help": {
+      "t": "உதவி!",
+      "r": "Udavi!",
+      "p": "OO-dah-vee",
+      "n": null
+    }
   }
- }
 }

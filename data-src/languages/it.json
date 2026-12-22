@@ -1,155 +1,155 @@
 {
- "id": "it",
- "name": "Italian",
- "endonym": "Italiano",
- "endonym_roman": null,
- "bcp47": "it-IT",
- "script": "Latin",
- "dir": "ltr",
- "family": "Indo-European, Romance",
- "speakers": "about 68 million",
- "confidence": "high",
- "note": "Double consonants are really held: caffè has a long f. Use Lei with strangers.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Ciao",
-   "r": null,
-   "p": "CHOW",
-   "n": "Friendly. With strangers use Buongiorno."
-  },
-  "good_morning": {
-   "t": "Buongiorno",
-   "r": null,
-   "p": "bwon-JOR-noh",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Come sta?",
-   "r": null,
-   "p": "KOH-meh STAH",
-   "n": "To a friend: Come stai?"
-  },
-  "my_name_is": {
-   "t": "Mi chiamo ...",
-   "r": null,
-   "p": "mee KYAH-moh ...",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "Piacere",
-   "r": null,
-   "p": "pyah-CHEH-reh",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Arrivederci",
-   "r": null,
-   "p": "ah-ree-veh-DEHR-chee",
-   "n": null
-  },
-  "please": {
-   "t": "Per favore",
-   "r": null,
-   "p": "pehr fah-VOH-reh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Grazie",
-   "r": null,
-   "p": "GRAH-tsyeh",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "Prego",
-   "r": null,
-   "p": "PREH-goh",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "Mi scusi",
-   "r": null,
-   "p": "mee SKOO-zee",
-   "n": null
-  },
-  "sorry": {
-   "t": "Mi dispiace",
-   "r": null,
-   "p": "mee dees-PYAH-cheh",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "Vorrei questo, per favore",
-   "r": null,
-   "p": "vor-RAY KWES-toh pehr fah-VOH-reh",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "Un caffè, per favore",
-   "r": null,
-   "p": "oon kahf-FEH pehr fah-VOH-reh",
-   "n": "Un caffè is an espresso."
-  },
-  "the_bill": {
-   "t": "Il conto, per favore",
-   "r": null,
-   "p": "eel KOHN-toh pehr fah-VOH-reh",
-   "n": null
-  },
-  "how_much": {
-   "t": "Quanto costa?",
-   "r": null,
-   "p": "KWAHN-toh KOS-tah",
-   "n": null
-  },
-  "delicious": {
-   "t": "Buonissimo!",
-   "r": null,
-   "p": "bwoh-NEES-see-moh",
-   "n": null
-  },
-  "cheers": {
-   "t": "Salute!",
-   "r": null,
-   "p": "sah-LOO-teh",
-   "n": "Cin cin is just as common."
-  },
-  "yes": {
-   "t": "Sì",
-   "r": null,
-   "p": "SEE",
-   "n": null
-  },
-  "no": {
-   "t": "No",
-   "r": null,
-   "p": "NOH",
-   "n": null
-  },
-  "speak_english": {
-   "t": "Parla inglese?",
-   "r": null,
-   "p": "PAR-lah een-GLEH-zeh",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "Non capisco",
-   "r": null,
-   "p": "nohn kah-PEES-koh",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "Dov'è il bagno?",
-   "r": null,
-   "p": "doh-VEH eel BAH-nyoh",
-   "n": null
-  },
-  "help": {
-   "t": "Aiuto!",
-   "r": null,
-   "p": "ah-YOO-toh",
-   "n": null
+  "id": "it",
+  "name": "Italian",
+  "endonym": "Italiano",
+  "endonym_roman": null,
+  "bcp47": "it-IT",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Indo-European, Romance",
+  "speakers": "about 68 million",
+  "confidence": "high",
+  "note": "Double consonants are really held: caffè has a long f. Use Lei with strangers.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Ciao",
+      "r": null,
+      "p": "CHOW",
+      "n": "Friendly. With strangers use Buongiorno."
+    },
+    "good_morning": {
+      "t": "Buongiorno",
+      "r": null,
+      "p": "bwon-JOR-noh",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Come sta?",
+      "r": null,
+      "p": "KOH-meh STAH",
+      "n": "To a friend: Come stai?"
+    },
+    "my_name_is": {
+      "t": "Mi chiamo ...",
+      "r": null,
+      "p": "mee KYAH-moh ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Piacere",
+      "r": null,
+      "p": "pyah-CHEH-reh",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Arrivederci",
+      "r": null,
+      "p": "ah-ree-veh-DEHR-chee",
+      "n": null
+    },
+    "please": {
+      "t": "Per favore",
+      "r": null,
+      "p": "pehr fah-VOH-reh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Grazie",
+      "r": null,
+      "p": "GRAH-tsyeh",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Prego",
+      "r": null,
+      "p": "PREH-goh",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "Mi scusi",
+      "r": null,
+      "p": "mee SKOO-zee",
+      "n": null
+    },
+    "sorry": {
+      "t": "Mi dispiace",
+      "r": null,
+      "p": "mee dees-PYAH-cheh",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Vorrei questo, per favore",
+      "r": null,
+      "p": "vor-RAY KWES-toh pehr fah-VOH-reh",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Un caffè, per favore",
+      "r": null,
+      "p": "oon kahf-FEH pehr fah-VOH-reh",
+      "n": "Un caffè is an espresso."
+    },
+    "the_bill": {
+      "t": "Il conto, per favore",
+      "r": null,
+      "p": "eel KOHN-toh pehr fah-VOH-reh",
+      "n": null
+    },
+    "how_much": {
+      "t": "Quanto costa?",
+      "r": null,
+      "p": "KWAHN-toh KOS-tah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Buonissimo!",
+      "r": null,
+      "p": "bwoh-NEES-see-moh",
+      "n": null
+    },
+    "cheers": {
+      "t": "Salute!",
+      "r": null,
+      "p": "sah-LOO-teh",
+      "n": "Cin cin is just as common."
+    },
+    "yes": {
+      "t": "Sì",
+      "r": null,
+      "p": "SEE",
+      "n": null
+    },
+    "no": {
+      "t": "No",
+      "r": null,
+      "p": "NOH",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Parla inglese?",
+      "r": null,
+      "p": "PAR-lah een-GLEH-zeh",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Non capisco",
+      "r": null,
+      "p": "nohn kah-PEES-koh",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Dov'è il bagno?",
+      "r": null,
+      "p": "doh-VEH eel BAH-nyoh",
+      "n": null
+    },
+    "help": {
+      "t": "Aiuto!",
+      "r": null,
+      "p": "ah-YOO-toh",
+      "n": null
+    }
   }
- }
 }

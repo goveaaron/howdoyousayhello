@@ -10,31 +10,125 @@
   "speakers": "about 85 million in Hong Kong, Macau, and Guangdong",
   "confidence": "high",
   "note": "Six tones give Cantonese its lively musical rhythm. Used every day across Hong Kong.",
-  "reviewed": false,
+  "reviewed": true,
   "source": "main-agent",
   "phrases": {
-    "hello": { "t": "你好", "r": "Néih hóu", "p": "nay HOH" },
-    "good_morning": { "t": "早晨", "r": "Jóusàhn", "p": "joh SAHN" },
-    "how_are_you": { "t": "你好嗎？", "r": "Néih hóu ma?", "p": "nay HOH mah" },
-    "my_name_is": { "t": "我叫 ...", "r": "Ngóh giu ...", "p": "ngaw gyoo ..." },
-    "nice_to_meet_you": { "t": "好高興識到你", "r": "Hóu gōuhing sīk dóu néih", "p": "HOH goh-hing sik doh nay" },
-    "goodbye": { "t": "拜拜", "r": "Bāaibāai", "p": "BYE-bye" },
-    "please": { "t": "唔該", "r": "M̀h'gōi", "p": "mm-GOY", "n": "Used for please, excuse me, and thanks for a service." },
-    "thank_you": { "t": "唔該", "r": "M̀h'gōi", "p": "mm-GOY", "n": "Say 多謝 (doh-JEH) for a gift or big favour." },
-    "youre_welcome": { "t": "唔使客氣", "r": "M̀h'sái haakhei", "p": "mm-SAI hahk-hay" },
-    "excuse_me": { "t": "唔該借借", "r": "M̀h'gōi jeh jeh", "p": "mm-GOY jeh jeh" },
-    "sorry": { "t": "對唔住", "r": "Deui m̀h'jyuh", "p": "duy mm-JYOO" },
-    "id_like_this": { "t": "我要呢個", "r": "Ngóh yiu nī go", "p": "ngaw yoo NEE goh" },
-    "one_coffee": { "t": "唔該一杯咖啡", "r": "M̀h'gōi yāt būi gāfē", "p": "mm-GOY yaht booy gah-FEH" },
-    "the_bill": { "t": "埋單，唔該", "r": "Màaih dāan, m̀h'gōi", "p": "MY dahn, mm-GOY" },
-    "how_much": { "t": "幾多錢？", "r": "Géidō chín?", "p": "GAY-doh cheen" },
-    "delicious": { "t": "好好食！", "r": "Hóu hóu sihk!", "p": "HOH hoh sik" },
-    "cheers": { "t": "乾杯！", "r": "Gōnbūi!", "p": "GOHN-booy" },
-    "yes": { "t": "係", "r": "Haih", "p": "hai" },
-    "no": { "t": "唔係", "r": "M̀h'haih", "p": "mm-HAI" },
-    "speak_english": { "t": "你識唔識講英文？", "r": "Néih sīk m̀h'sīk góng Yīngmàhn?", "p": "nay sik mm-sik gawng ying-MAHN" },
-    "dont_understand": { "t": "我唔明", "r": "Ngóh m̀h'mìhng", "p": "ngaw mm-MING" },
-    "where_toilet": { "t": "洗手間喺邊度？", "r": "Sáisáu'gāan hái bīndouh?", "p": "sai-SOW-gahn hai BEEN-doh" },
-    "help": { "t": "救命！", "r": "Gaumehng!", "p": "gow-MENG" }
+    "hello": {
+      "t": "你好",
+      "r": "Néih hóu",
+      "p": "nay HOH"
+    },
+    "good_morning": {
+      "t": "早晨",
+      "r": "Jóusàhn",
+      "p": "joh SAHN"
+    },
+    "how_are_you": {
+      "t": "你好嗎？",
+      "r": "Néih hóu ma?",
+      "p": "nay HOH mah"
+    },
+    "my_name_is": {
+      "t": "我叫 ...",
+      "r": "Ngóh giu ...",
+      "p": "ngaw gyoo ..."
+    },
+    "nice_to_meet_you": {
+      "t": "好高興識到你",
+      "r": "Hóu gōuhing sīk dóu néih",
+      "p": "HOH goh-hing sik doh nay"
+    },
+    "goodbye": {
+      "t": "拜拜",
+      "r": "Bāaibāai",
+      "p": "BYE-bye"
+    },
+    "please": {
+      "t": "唔該",
+      "r": "M̀h'gōi",
+      "p": "mm-GOY",
+      "n": "Used for please, excuse me, and thanks for a service."
+    },
+    "thank_you": {
+      "t": "唔該",
+      "r": "M̀h'gōi",
+      "p": "mm-GOY",
+      "n": "Say 多謝 (doh-JEH) for a gift or big favour."
+    },
+    "youre_welcome": {
+      "t": "唔使客氣",
+      "r": "M̀h'sái haakhei",
+      "p": "mm-SAI hahk-hay"
+    },
+    "excuse_me": {
+      "t": "唔該借借",
+      "r": "M̀h'gōi jeh jeh",
+      "p": "mm-GOY jeh jeh"
+    },
+    "sorry": {
+      "t": "對唔住",
+      "r": "Deui m̀h'jyuh",
+      "p": "doy mm-JYOO"
+    },
+    "id_like_this": {
+      "t": "我要呢個",
+      "r": "Ngóh yiu nī go",
+      "p": "ngaw yoo NEE goh"
+    },
+    "one_coffee": {
+      "t": "唔該一杯咖啡",
+      "r": "M̀h'gōi yāt būi gāfē",
+      "p": "mm-GOY yaht booy gah-FEH"
+    },
+    "the_bill": {
+      "t": "埋單，唔該",
+      "r": "Màaih dāan, m̀h'gōi",
+      "p": "MY dahn, mm-GOY"
+    },
+    "how_much": {
+      "t": "幾多錢？",
+      "r": "Géidō chín?",
+      "p": "GAY-doh cheen"
+    },
+    "delicious": {
+      "t": "好好食！",
+      "r": "Hóu hóu sihk!",
+      "p": "HOH hoh sik"
+    },
+    "cheers": {
+      "t": "乾杯！",
+      "r": "Gōnbūi!",
+      "p": "GOHN-booy"
+    },
+    "yes": {
+      "t": "係",
+      "r": "Haih",
+      "p": "HAI"
+    },
+    "no": {
+      "t": "唔係",
+      "r": "M̀h'haih",
+      "p": "mm-HAI"
+    },
+    "speak_english": {
+      "t": "你識唔識講英文？",
+      "r": "Néih sīk m̀h'sīk góng Yīngmàhn?",
+      "p": "nay sik mm-sik gawng ying-MAHN"
+    },
+    "dont_understand": {
+      "t": "我唔明",
+      "r": "Ngóh m̀h'mìhng",
+      "p": "ngaw mm-MING"
+    },
+    "where_toilet": {
+      "t": "洗手間喺邊度？",
+      "r": "Sáisáu'gāan hái bīndouh?",
+      "p": "sai-SOW-gahn hai BEEN-doh"
+    },
+    "help": {
+      "t": "救命！",
+      "r": "Gaumehng!",
+      "p": "gow-MENG"
+    }
   }
 }

@@ -1,65 +1,65 @@
 {
- "id": "qu",
- "name": "Quechua (Southern / Cusco)",
- "endonym": "Runa Simi",
- "endonym_roman": null,
- "bcp47": "qu-PE",
- "script": "Latin",
- "dir": "ltr",
- "family": "Quechuan",
- "speakers": "about 8 million",
- "confidence": "medium",
- "note": "The language of the Inca empire, still spoken across the Andes. Only three vowels: a, i, u.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Rimaykullayki",
-   "r": null,
-   "p": "ree-my-kool-YAI-kee",
-   "n": "Formal. Everyday: Allillanchu? Are you well?"
-  },
-  "how_are_you": {
-   "t": "Allillanchu?",
-   "r": null,
-   "p": "ah-yee-YAHN-choo",
-   "n": "Answer: Allillanmi."
-  },
-  "my_name_is": {
-   "t": "Sutiymi ...",
-   "r": null,
-   "p": "soo-TEE-mee ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Tupananchiskama",
-   "r": null,
-   "p": "too-pah-nahn-chees-KAH-mah",
-   "n": "'Until we meet again.'"
-  },
-  "thank_you": {
-   "t": "Sulpayki",
-   "r": null,
-   "p": "sool-PAI-kee",
-   "n": "Also Añay."
-  },
-  "how_much": {
-   "t": "Hayk'an?",
-   "r": null,
-   "p": "HAI-kahn",
-   "n": null
-  },
-  "yes": {
-   "t": "Arí",
-   "r": null,
-   "p": "ah-REE",
-   "n": null
-  },
-  "no": {
-   "t": "Manan",
-   "r": null,
-   "p": "MAH-nahn",
-   "n": null
+  "id": "qu",
+  "name": "Quechua (Southern / Cusco)",
+  "endonym": "Runa Simi",
+  "endonym_roman": null,
+  "bcp47": "qu-PE",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Quechuan",
+  "speakers": "about 8 million",
+  "confidence": "medium",
+  "note": "The language of the Inca empire, still spoken across the Andes. Only three vowels: a, i, u.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Rimaykullayki",
+      "r": null,
+      "p": "ree-my-kool-YAI-kee",
+      "n": "Formal. Everyday: Allillanchu? Are you well?"
+    },
+    "how_are_you": {
+      "t": "Allillanchu?",
+      "r": null,
+      "p": "ah-yee-YAHN-choo",
+      "n": "Answer: Allillanmi."
+    },
+    "my_name_is": {
+      "t": "Sutiymi ...",
+      "r": null,
+      "p": "soo-TEE-mee ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Tupananchiskama",
+      "r": null,
+      "p": "too-pah-nahn-chees-KAH-mah",
+      "n": "'Until we meet again.'"
+    },
+    "thank_you": {
+      "t": "Sulpayki",
+      "r": null,
+      "p": "sool-PAI-kee",
+      "n": "Also Añay."
+    },
+    "how_much": {
+      "t": "Hayk'an?",
+      "r": null,
+      "p": "HAI-kahn",
+      "n": null
+    },
+    "yes": {
+      "t": "Arí",
+      "r": null,
+      "p": "ah-REE",
+      "n": null
+    },
+    "no": {
+      "t": "Manan",
+      "r": null,
+      "p": "MAH-nahn",
+      "n": null
+    }
   }
- }
 }

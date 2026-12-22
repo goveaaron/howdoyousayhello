@@ -10,29 +10,145 @@
   "speakers": "about 5 million",
   "note": "Stress is always on the first syllable, and double letters are held twice as long. Short pauses are normal, not rude.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "Hei", "r": null, "p": "hay", "n": "Moi is just as common and a little more casual."},
-    "good_morning": {"t": "Hyvää huomenta", "r": null, "p": "HEW-vaa HWOH-men-tah", "n": null},
-    "how_are_you": {"t": "Mitä kuuluu?", "r": null, "p": "MIH-ta KOO-loo", "n": "Literally 'what is heard?'. Expect an honest answer."},
-    "my_name_is": {"t": "Nimeni on ...", "r": null, "p": "NIH-meh-nih on ...", "n": null},
-    "nice_to_meet_you": {"t": "Hauska tutustua", "r": null, "p": "HOWS-kah TOO-toos-too-ah", "n": null},
-    "goodbye": {"t": "Näkemiin", "r": null, "p": "NAK-eh-meen", "n": "Polite. Hei hei or moi moi is the everyday bye."},
-    "please": {"t": "Kiitos", "r": null, "p": "KEE-tos", "n": "No word for please. End a request with kiitos."},
-    "thank_you": {"t": "Kiitos", "r": null, "p": "KEE-tos", "n": null},
-    "youre_welcome": {"t": "Ole hyvä", "r": null, "p": "OH-leh HEW-va", "n": "Also said when handing something over."},
-    "excuse_me": {"t": "Anteeksi", "r": null, "p": "AHN-tehk-sih", "n": null},
-    "sorry": {"t": "Anteeksi", "r": null, "p": "AHN-tehk-sih", "n": "Same word as excuse me."},
-    "id_like_this": {"t": "Ottaisin tämän, kiitos", "r": null, "p": "OHT-tie-sin TA-man, KEE-tos", "n": "Literally 'I would take this, thanks'."},
-    "one_coffee": {"t": "Yksi kahvi, kiitos", "r": null, "p": "EWK-sih KAH-vih, KEE-tos", "n": null},
-    "the_bill": {"t": "Lasku, kiitos", "r": null, "p": "LAHS-koo, KEE-tos", "n": null},
-    "how_much": {"t": "Paljonko tämä maksaa?", "r": null, "p": "PAHL-yon-ko TA-ma MAHK-sah", "n": null},
-    "delicious": {"t": "Herkullista!", "r": null, "p": "HEHR-kool-lis-tah", "n": null},
-    "cheers": {"t": "Kippis!", "r": null, "p": "KIP-pis", "n": null},
-    "yes": {"t": "Kyllä", "r": null, "p": "KEWL-la", "n": "In everyday speech most people just say joo (yaw)."},
-    "no": {"t": "Ei", "r": null, "p": "ay", "n": null},
-    "speak_english": {"t": "Puhutko englantia?", "r": null, "p": "POO-hoot-ko ENG-lahn-tih-ah", "n": null},
-    "dont_understand": {"t": "En ymmärrä", "r": null, "p": "en EWM-mar-ra", "n": null},
-    "where_toilet": {"t": "Missä on vessa?", "r": null, "p": "MIS-sa on VES-sah", "n": null},
-    "help": {"t": "Apua!", "r": null, "p": "AH-poo-ah", "n": null}
+    "hello": {
+      "t": "Hei",
+      "r": null,
+      "p": "HAY",
+      "n": "Moi is just as common and a little more casual."
+    },
+    "good_morning": {
+      "t": "Hyvää huomenta",
+      "r": null,
+      "p": "HEW-vah HOO-oh-men-tah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Mitä kuuluu?",
+      "r": null,
+      "p": "MIH-tah KOO-loo",
+      "n": "Literally 'what is heard?'. Expect an honest answer."
+    },
+    "my_name_is": {
+      "t": "Nimeni on ...",
+      "r": null,
+      "p": "NIH-meh-nih on ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Hauska tutustua",
+      "r": null,
+      "p": "HOWS-kah TOO-toos-too-ah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Näkemiin",
+      "r": null,
+      "p": "NAK-eh-meen",
+      "n": "Polite. Hei hei or moi moi is the everyday bye."
+    },
+    "please": {
+      "t": "Kiitos",
+      "r": null,
+      "p": "KEE-tohs",
+      "n": "No word for please. End a request with kiitos."
+    },
+    "thank_you": {
+      "t": "Kiitos",
+      "r": null,
+      "p": "KEE-tohs",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "Ole hyvä",
+      "r": null,
+      "p": "OH-leh HEW-vah",
+      "n": "Also said when handing something over."
+    },
+    "excuse_me": {
+      "t": "Anteeksi",
+      "r": null,
+      "p": "AHN-tehk-sih",
+      "n": null
+    },
+    "sorry": {
+      "t": "Anteeksi",
+      "r": null,
+      "p": "AHN-tehk-sih",
+      "n": "Same word as excuse me."
+    },
+    "id_like_this": {
+      "t": "Ottaisin tämän, kiitos",
+      "r": null,
+      "p": "OHT-tie-sihn TAM-an, KEE-tohs",
+      "n": "Literally 'I would take this, thanks'."
+    },
+    "one_coffee": {
+      "t": "Yksi kahvi, kiitos",
+      "r": null,
+      "p": "EWK-sih KAH-vih, KEE-tohs",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Lasku, kiitos",
+      "r": null,
+      "p": "LAHS-koo, KEE-tohs",
+      "n": null
+    },
+    "how_much": {
+      "t": "Paljonko tämä maksaa?",
+      "r": null,
+      "p": "PAHL-yohn-koh TAM-ah MAHK-sah",
+      "n": null
+    },
+    "delicious": {
+      "t": "Herkullista!",
+      "r": null,
+      "p": "HEHR-kool-lihs-tah",
+      "n": null
+    },
+    "cheers": {
+      "t": "Kippis!",
+      "r": null,
+      "p": "KIP-pihs",
+      "n": null
+    },
+    "yes": {
+      "t": "Kyllä",
+      "r": null,
+      "p": "KEWL-lah",
+      "n": "In everyday speech most people just say joo (yaw)."
+    },
+    "no": {
+      "t": "Ei",
+      "r": null,
+      "p": "AY",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Puhutko englantia?",
+      "r": null,
+      "p": "POO-hoot-koh ENG-lahn-tih-ah",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "En ymmärrä",
+      "r": null,
+      "p": "en EWM-mar-rah",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Missä on vessa?",
+      "r": null,
+      "p": "MIS-sah on VES-sah",
+      "n": null
+    },
+    "help": {
+      "t": "Apua!",
+      "r": null,
+      "p": "AH-poo-ah",
+      "n": null
+    }
   }
 }

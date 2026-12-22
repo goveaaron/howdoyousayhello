@@ -10,29 +10,145 @@
   "speakers": "about 1.1 million",
   "note": "Stress is on the first syllable and long vowels really are long. Estonians are reserved, so a simple tere goes far.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "Tere", "r": null, "p": "TEH-reh", "n": "Works at any time of day."},
-    "good_morning": {"t": "Tere hommikust", "r": null, "p": "TEH-reh HOM-mi-koost", "n": null},
-    "how_are_you": {"t": "Kuidas läheb?", "r": null, "p": "KOOY-dahs LA-heb", "n": "Literally 'how is it going?'."},
-    "my_name_is": {"t": "Minu nimi on ...", "r": null, "p": "MIH-noo NIH-mih on ...", "n": null},
-    "nice_to_meet_you": {"t": "Meeldiv tutvuda", "r": null, "p": "MEHL-div TOOT-voo-dah", "n": null},
-    "goodbye": {"t": "Head aega", "r": null, "p": "HEH-ahd EYE-gah", "n": "Literally 'good time'. Nägemist, 'see you', is more casual."},
-    "please": {"t": "Palun", "r": null, "p": "PAH-loon", "n": "Also means 'you're welcome' and 'here you go'."},
-    "thank_you": {"t": "Aitäh", "r": null, "p": "eye-TAH", "n": "Unusually for Estonian, the stress is on the second syllable."},
-    "youre_welcome": {"t": "Palun", "r": null, "p": "PAH-loon", "n": "Same word as please."},
-    "excuse_me": {"t": "Vabandage", "r": null, "p": "VAH-bahn-dah-geh", "n": null},
-    "sorry": {"t": "Vabandust", "r": null, "p": "VAH-bahn-doost", "n": null},
-    "id_like_this": {"t": "Ma sooviksin seda, palun", "r": null, "p": "mah SOH-vik-sin SEH-dah, PAH-loon", "n": null},
-    "one_coffee": {"t": "Üks kohv, palun", "r": null, "p": "ewks kohv, PAH-loon", "n": null},
-    "the_bill": {"t": "Arve, palun", "r": null, "p": "AR-veh, PAH-loon", "n": null},
-    "how_much": {"t": "Kui palju see maksab?", "r": null, "p": "kooy PAHL-yoo seh MAHK-sahb", "n": null},
-    "delicious": {"t": "Väga maitsev!", "r": null, "p": "VAG-ah MITE-sev", "n": "Literally 'very tasty'."},
-    "cheers": {"t": "Terviseks!", "r": null, "p": "TEHR-vih-seks", "n": "Literally 'to your health'."},
-    "yes": {"t": "Jah", "r": null, "p": "yah", "n": null},
-    "no": {"t": "Ei", "r": null, "p": "ay", "n": null},
-    "speak_english": {"t": "Kas te räägite inglise keelt?", "r": null, "p": "kahs teh RAA-gi-teh ING-li-seh kehlt", "n": null},
-    "dont_understand": {"t": "Ma ei saa aru", "r": null, "p": "mah ay sah AH-roo", "n": null},
-    "where_toilet": {"t": "Kus on tualett?", "r": null, "p": "koos on too-ah-LET", "n": "Signs usually say WC."},
-    "help": {"t": "Appi!", "r": null, "p": "AHP-pih", "n": null}
+    "hello": {
+      "t": "Tere",
+      "r": null,
+      "p": "TEH-reh",
+      "n": "Works at any time of day."
+    },
+    "good_morning": {
+      "t": "Tere hommikust",
+      "r": null,
+      "p": "TEH-reh HOM-mih-koost",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Kuidas läheb?",
+      "r": null,
+      "p": "KOOY-dahs LAH-heb",
+      "n": "Literally 'how is it going?'."
+    },
+    "my_name_is": {
+      "t": "Minu nimi on ...",
+      "r": null,
+      "p": "MIH-noo NIH-mih on ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Meeldiv tutvuda",
+      "r": null,
+      "p": "MEHL-deev TOOT-voo-dah",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Head aega",
+      "r": null,
+      "p": "HEH-ahd EYE-gah",
+      "n": "Literally 'good time'. Nägemist, 'see you', is more casual."
+    },
+    "please": {
+      "t": "Palun",
+      "r": null,
+      "p": "PAH-loon",
+      "n": "Also means 'you're welcome' and 'here you go'."
+    },
+    "thank_you": {
+      "t": "Aitäh",
+      "r": null,
+      "p": "eye-TAH",
+      "n": "Unusually for Estonian, the stress is on the second syllable."
+    },
+    "youre_welcome": {
+      "t": "Palun",
+      "r": null,
+      "p": "PAH-loon",
+      "n": "Same word as please."
+    },
+    "excuse_me": {
+      "t": "Vabandage",
+      "r": null,
+      "p": "VAH-bahn-dah-geh",
+      "n": null
+    },
+    "sorry": {
+      "t": "Vabandust",
+      "r": null,
+      "p": "VAH-bahn-doost",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Ma sooviksin seda, palun",
+      "r": null,
+      "p": "mah SOH-vik-sin SEH-dah, PAH-loon",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "Üks kohv, palun",
+      "r": null,
+      "p": "EWKS kohv, PAH-loon",
+      "n": "For ü, say 'ee' with rounded lips."
+    },
+    "the_bill": {
+      "t": "Arve, palun",
+      "r": null,
+      "p": "AHR-veh, PAH-loon",
+      "n": null
+    },
+    "how_much": {
+      "t": "Kui palju see maksab?",
+      "r": null,
+      "p": "kooy PAHL-yoo seh MAHK-sahb",
+      "n": null
+    },
+    "delicious": {
+      "t": "Väga maitsev!",
+      "r": null,
+      "p": "VAG-ah MITE-sev",
+      "n": "Literally 'very tasty'."
+    },
+    "cheers": {
+      "t": "Terviseks!",
+      "r": null,
+      "p": "TEHR-vih-seks",
+      "n": "Literally 'to your health'."
+    },
+    "yes": {
+      "t": "Jah",
+      "r": null,
+      "p": "YAH",
+      "n": null
+    },
+    "no": {
+      "t": "Ei",
+      "r": null,
+      "p": "AY",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Kas te räägite inglise keelt?",
+      "r": null,
+      "p": "kahs teh RAH-gih-teh ING-lih-seh kehlt",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Ma ei saa aru",
+      "r": null,
+      "p": "mah ay sah AH-roo",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Kus on tualett?",
+      "r": null,
+      "p": "koos on too-ah-LET",
+      "n": "Signs usually say WC."
+    },
+    "help": {
+      "t": "Appi!",
+      "r": null,
+      "p": "AHP-pih",
+      "n": null
+    }
   }
 }

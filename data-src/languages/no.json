@@ -10,29 +10,145 @@
   "speakers": "about 5 million",
   "note": "There is no everyday word for please, so say takk often. Dialects vary a lot, but everyone understands these forms.",
   "confidence": "high",
+  "reviewed": true,
   "phrases": {
-    "hello": {"t": "Hei", "r": null, "p": "hay", "n": null},
-    "good_morning": {"t": "God morgen", "r": null, "p": "goo MOR-en", "n": null},
-    "how_are_you": {"t": "Hvordan går det?", "r": null, "p": "VOOR-dahn gor deh", "n": "Literally 'how goes it?'."},
-    "my_name_is": {"t": "Jeg heter ...", "r": null, "p": "yay HEH-ter ...", "n": null},
-    "nice_to_meet_you": {"t": "Hyggelig å møte deg", "r": null, "p": "HIG-geh-lee oh MUR-teh day", "n": null},
-    "goodbye": {"t": "Ha det bra", "r": null, "p": "hah deh BRAH", "n": "Literally 'have it good'. Usually shortened to ha det."},
-    "please": {"t": "Vær så snill", "r": null, "p": "var shoh SNIL", "n": "Means 'be so kind', for real favours. When ordering, just end with takk."},
-    "thank_you": {"t": "Takk", "r": null, "p": "tahk", "n": "Tusen takk, 'a thousand thanks', is warmer."},
-    "youre_welcome": {"t": "Bare hyggelig", "r": null, "p": "BAH-reh HIG-geh-lee", "n": "Literally 'just a pleasure'."},
-    "excuse_me": {"t": "Unnskyld", "r": null, "p": "OON-shil", "n": null},
-    "sorry": {"t": "Beklager", "r": null, "p": "beh-KLAH-ger", "n": null},
-    "id_like_this": {"t": "Jeg tar denne, takk", "r": null, "p": "yay tar DEN-neh, tahk", "n": "Literally 'I'll take this one, thanks'."},
-    "one_coffee": {"t": "En kaffe, takk", "r": null, "p": "en KAHF-feh, tahk", "n": null},
-    "the_bill": {"t": "Regningen, takk", "r": null, "p": "RAY-ning-en, tahk", "n": null},
-    "how_much": {"t": "Hvor mye koster det?", "r": null, "p": "voor MEE-eh KOS-ter deh", "n": null},
-    "delicious": {"t": "Nydelig!", "r": null, "p": "NEE-deh-lee", "n": "Said of food all the time. Also means lovely."},
-    "cheers": {"t": "Skål!", "r": null, "p": "skohl", "n": null},
-    "yes": {"t": "Ja", "r": null, "p": "yah", "n": null},
-    "no": {"t": "Nei", "r": null, "p": "nay", "n": null},
-    "speak_english": {"t": "Snakker du engelsk?", "r": null, "p": "SNAHK-ker doo ENG-elsk", "n": null},
-    "dont_understand": {"t": "Jeg forstår ikke", "r": null, "p": "yay for-SHTOHR IK-keh", "n": null},
-    "where_toilet": {"t": "Hvor er toalettet?", "r": null, "p": "voor air too-ah-LET-teh", "n": null},
-    "help": {"t": "Hjelp!", "r": null, "p": "yelp", "n": null}
+    "hello": {
+      "t": "Hei",
+      "r": null,
+      "p": "hay",
+      "n": null
+    },
+    "good_morning": {
+      "t": "God morgen",
+      "r": null,
+      "p": "goo MOR-en",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Hvordan går det?",
+      "r": null,
+      "p": "VOOR-dahn gor deh",
+      "n": "Literally 'how goes it?'."
+    },
+    "my_name_is": {
+      "t": "Jeg heter ...",
+      "r": null,
+      "p": "yay HEH-ter ...",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "Hyggelig å møte deg",
+      "r": null,
+      "p": "HIG-geh-lee oh MUR-teh day",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Ha det bra",
+      "r": null,
+      "p": "hah deh BRAH",
+      "n": "Literally 'have it good'. Usually shortened to ha det."
+    },
+    "please": {
+      "t": "Vær så snill",
+      "r": null,
+      "p": "vair shoh SNIL",
+      "n": "Means 'be so kind', for real favours. When ordering, just end with takk."
+    },
+    "thank_you": {
+      "t": "Takk",
+      "r": null,
+      "p": "tahk",
+      "n": "Tusen takk, 'a thousand thanks', is warmer."
+    },
+    "youre_welcome": {
+      "t": "Bare hyggelig",
+      "r": null,
+      "p": "BAH-reh HIG-geh-lee",
+      "n": "Literally 'just a pleasure'."
+    },
+    "excuse_me": {
+      "t": "Unnskyld",
+      "r": null,
+      "p": "OON-shil",
+      "n": null
+    },
+    "sorry": {
+      "t": "Beklager",
+      "r": null,
+      "p": "beh-KLAH-ger",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "Jeg tar denne, takk",
+      "r": null,
+      "p": "yay tar DEN-neh, tahk",
+      "n": "Literally 'I'll take this one, thanks'."
+    },
+    "one_coffee": {
+      "t": "En kaffe, takk",
+      "r": null,
+      "p": "en KAHF-feh, tahk",
+      "n": null
+    },
+    "the_bill": {
+      "t": "Regningen, takk",
+      "r": null,
+      "p": "RAY-ning-en, tahk",
+      "n": null
+    },
+    "how_much": {
+      "t": "Hvor mye koster det?",
+      "r": null,
+      "p": "voor MEE-eh KOS-ter deh",
+      "n": null
+    },
+    "delicious": {
+      "t": "Nydelig!",
+      "r": null,
+      "p": "NEE-deh-lee",
+      "n": "Said of food all the time. Also means lovely."
+    },
+    "cheers": {
+      "t": "Skål!",
+      "r": null,
+      "p": "skohl",
+      "n": null
+    },
+    "yes": {
+      "t": "Ja",
+      "r": null,
+      "p": "yah",
+      "n": null
+    },
+    "no": {
+      "t": "Nei",
+      "r": null,
+      "p": "nay",
+      "n": null
+    },
+    "speak_english": {
+      "t": "Snakker du engelsk?",
+      "r": null,
+      "p": "SNAHK-ker doo ENG-elsk",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "Jeg forstår ikke",
+      "r": null,
+      "p": "yay for-SHTOHR IK-keh",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "Hvor er toalettet?",
+      "r": null,
+      "p": "voor air too-ah-LET-teh",
+      "n": null
+    },
+    "help": {
+      "t": "Hjelp!",
+      "r": null,
+      "p": "yelp",
+      "n": null
+    }
   }
 }

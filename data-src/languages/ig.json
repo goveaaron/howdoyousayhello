@@ -1,83 +1,83 @@
 {
- "id": "ig",
- "name": "Igbo",
- "endonym": "Asụsụ Igbo",
- "endonym_roman": null,
- "bcp47": "ig-NG",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Volta-Niger",
- "speakers": "about 30 million",
- "confidence": "medium",
- "note": "Tonal, with dotted vowels (ị, ọ, ụ) that sound more open. Kedu is the all-round hello.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Ndewo",
-   "r": null,
-   "p": "n-DEH-woh",
-   "n": "Casual: Kedu, which also asks 'how are you?'."
-  },
-  "good_morning": {
-   "t": "Ụtụtụ ọma",
-   "r": null,
-   "p": "oo-too-too AW-mah",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "Kedu ka ị mere?",
-   "r": null,
-   "p": "keh-DOO kah ee MEH-reh",
-   "n": "Answer: Ọ dị mma."
-  },
-  "my_name_is": {
-   "t": "Aha m bụ ...",
-   "r": null,
-   "p": "AH-hah m boo ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Ka ọ dị",
-   "r": null,
-   "p": "kah aw DEE",
-   "n": null
-  },
-  "please": {
-   "t": "Biko",
-   "r": null,
-   "p": "BEE-koh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Daalụ",
-   "r": null,
-   "p": "DAH-loo",
-   "n": "Also Imeela."
-  },
-  "sorry": {
-   "t": "Ndo",
-   "r": null,
-   "p": "n-DOH",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ego ole?",
-   "r": null,
-   "p": "EH-goh OH-leh",
-   "n": null
-  },
-  "yes": {
-   "t": "Ee",
-   "r": null,
-   "p": "EH",
-   "n": null
-  },
-  "no": {
-   "t": "Mba",
-   "r": null,
-   "p": "m-BAH",
-   "n": null
+  "id": "ig",
+  "name": "Igbo",
+  "endonym": "Asụsụ Igbo",
+  "endonym_roman": null,
+  "bcp47": "ig-NG",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Volta-Niger",
+  "speakers": "about 30 million",
+  "confidence": "medium",
+  "note": "Tonal, with dotted vowels (ị, ọ, ụ) that sound more open. Kedu is the all-round hello.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Ndewo",
+      "r": null,
+      "p": "n-DEH-woh",
+      "n": "Casual: Kedu, which also asks 'how are you?'."
+    },
+    "good_morning": {
+      "t": "Ụtụtụ ọma",
+      "r": null,
+      "p": "oo-TOO-too AW-mah",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "Kedu ka ị mere?",
+      "r": null,
+      "p": "keh-DOO kah ee MEH-reh",
+      "n": "Answer: Ọ dị mma."
+    },
+    "my_name_is": {
+      "t": "Aha m bụ ...",
+      "r": null,
+      "p": "AH-hahm boo ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Ka ọ dị",
+      "r": null,
+      "p": "kah aw DEE",
+      "n": null
+    },
+    "please": {
+      "t": "Biko",
+      "r": null,
+      "p": "BEE-koh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Daalụ",
+      "r": null,
+      "p": "DAH-loo",
+      "n": "Also Imeela."
+    },
+    "sorry": {
+      "t": "Ndo",
+      "r": null,
+      "p": "n-DOH",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ego ole?",
+      "r": null,
+      "p": "EH-goh OH-leh",
+      "n": null
+    },
+    "yes": {
+      "t": "Ee",
+      "r": null,
+      "p": "EH",
+      "n": null
+    },
+    "no": {
+      "t": "Mba",
+      "r": null,
+      "p": "m-BAH",
+      "n": null
+    }
   }
- }
 }

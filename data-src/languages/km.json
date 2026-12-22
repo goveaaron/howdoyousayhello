@@ -1,125 +1,125 @@
 {
- "id": "km",
- "name": "Khmer",
- "endonym": "ភាសាខ្មែរ",
- "endonym_roman": "Pheasa Khmer",
- "bcp47": "km-KH",
- "script": "Khmer",
- "dir": "ltr",
- "family": "Austroasiatic",
- "speakers": "about 18 million",
- "confidence": "medium",
- "note": "No tones, unlike its neighbours, but the longest alphabet in the world. Men say bat for yes, women chas.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "សួស្តី",
-   "r": "Suostei",
-   "p": "soo-uh-s-DAY",
-   "n": "Casual. The respectful hello is ជម្រាបសួរ (chumreap suor), palms together."
-  },
-  "good_morning": {
-   "t": "អរុណសួស្តី",
-   "r": "Arun suostei",
-   "p": "ah-ROON soo-uh-s-DAY",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "សុខសប្បាយទេ?",
-   "r": "Sok sabbay te?",
-   "p": "sok sah-BAI tay",
-   "n": null
-  },
-  "my_name_is": {
-   "t": "ខ្ញុំឈ្មោះ ...",
-   "r": "Khnhom chhmuoh ...",
-   "p": "k-NYOM chmoo-uh ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "លាហើយ",
-   "r": "Lea haey",
-   "p": "lee-uh HAI",
-   "n": "Respectful: ជម្រាបលា (chumreap lea)."
-  },
-  "please": {
-   "t": "សូម",
-   "r": "Soum",
-   "p": "SOHM",
-   "n": null
-  },
-  "thank_you": {
-   "t": "អរគុណ",
-   "r": "Arkoun",
-   "p": "aw-KOON",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "មិនអីទេ",
-   "r": "Min ei te",
-   "p": "min EYE tay",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "សុំទោស",
-   "r": "Som tos",
-   "p": "sohm TOH",
-   "n": null
-  },
-  "sorry": {
-   "t": "សុំទោស",
-   "r": "Som tos",
-   "p": "sohm TOH",
-   "n": null
-  },
-  "how_much": {
-   "t": "ថ្លៃប៉ុន្មាន?",
-   "r": "Thlai ponman?",
-   "p": "t-LAI pon-MAHN",
-   "n": null
-  },
-  "delicious": {
-   "t": "ឆ្ងាញ់",
-   "r": "Chhnganh!",
-   "p": "ch-NGAHN",
-   "n": null
-  },
-  "cheers": {
-   "t": "ជល់មួយ",
-   "r": "Chol muoy!",
-   "p": "chol MOOY",
-   "n": null
-  },
-  "yes": {
-   "t": "បាទ",
-   "r": "Bat",
-   "p": "BAHT",
-   "n": "Men say bat, women say ចាស (chas)."
-  },
-  "no": {
-   "t": "ទេ",
-   "r": "Te",
-   "p": "TAY",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "ខ្ញុំមិនយល់ទេ",
-   "r": "Khnhom min yol te",
-   "p": "k-NYOM min YOL tay",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "បន្ទប់ទឹកនៅឯណា?",
-   "r": "Bantob tuek nov ae na?",
-   "p": "bon-TOP tuk nuhv ai NAH",
-   "n": null
-  },
-  "help": {
-   "t": "ជួយផង",
-   "r": "Chuoy phang!",
-   "p": "JOO-ay pawng",
-   "n": null
+  "id": "km",
+  "name": "Khmer",
+  "endonym": "ភាសាខ្មែរ",
+  "endonym_roman": "Pheasa Khmer",
+  "bcp47": "km-KH",
+  "script": "Khmer",
+  "dir": "ltr",
+  "family": "Austroasiatic",
+  "speakers": "about 18 million",
+  "confidence": "medium",
+  "note": "No tones, unlike its neighbours, but the longest alphabet in the world. Men say bat for yes, women chas.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "សួស្តី",
+      "r": "Suostei",
+      "p": "soo-uhs-DAY",
+      "n": "Casual. The respectful hello is ជម្រាបសួរ (chumreap suor), palms together."
+    },
+    "good_morning": {
+      "t": "អរុណសួស្តី",
+      "r": "Arun suostei",
+      "p": "ah-ROON soo-uhs-DAY",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "សុខសប្បាយទេ?",
+      "r": "Sok sabbay te?",
+      "p": "sok sah-BAI tay",
+      "n": null
+    },
+    "my_name_is": {
+      "t": "ខ្ញុំឈ្មោះ ...",
+      "r": "Khnhom chhmuoh ...",
+      "p": "kuh-NYOM chmoo-uh ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "លាហើយ",
+      "r": "Lea haey",
+      "p": "lee-uh HUH-ee",
+      "n": "Respectful: ជម្រាបលា (chumreap lea)."
+    },
+    "please": {
+      "t": "សូម",
+      "r": "Soum",
+      "p": "SOHM",
+      "n": null
+    },
+    "thank_you": {
+      "t": "អរគុណ",
+      "r": "Arkoun",
+      "p": "aw-KOON",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "មិនអីទេ",
+      "r": "Min ei te",
+      "p": "min EYE tay",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "សុំទោស",
+      "r": "Som tos",
+      "p": "sohm TOH",
+      "n": null
+    },
+    "sorry": {
+      "t": "សុំទោស",
+      "r": "Som tos",
+      "p": "sohm TOH",
+      "n": null
+    },
+    "how_much": {
+      "t": "ថ្លៃប៉ុន្មាន?",
+      "r": "Thlai ponman?",
+      "p": "tuh-LAI pon-MAHN",
+      "n": null
+    },
+    "delicious": {
+      "t": "ឆ្ងាញ់",
+      "r": "Chhnganh!",
+      "p": "chuh-NGAHN",
+      "n": null
+    },
+    "cheers": {
+      "t": "ជល់មួយ",
+      "r": "Chol muoy!",
+      "p": "chol MOOY",
+      "n": null
+    },
+    "yes": {
+      "t": "បាទ",
+      "r": "Bat",
+      "p": "BAHT",
+      "n": "Men say bat, women say ចាស (chas)."
+    },
+    "no": {
+      "t": "ទេ",
+      "r": "Te",
+      "p": "TAY",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "ខ្ញុំមិនយល់ទេ",
+      "r": "Khnhom min yol te",
+      "p": "kuh-NYOM min YOL tay",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "បន្ទប់ទឹកនៅឯណា?",
+      "r": "Bantob tuek nov ae na?",
+      "p": "bon-TOP tuk nuhv eye NAH",
+      "n": null
+    },
+    "help": {
+      "t": "ជួយផង",
+      "r": "Chuoy phang!",
+      "p": "JOO-ay pawng",
+      "n": null
+    }
   }
- }
 }

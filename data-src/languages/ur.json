@@ -1,149 +1,149 @@
 {
- "id": "ur",
- "name": "Urdu",
- "endonym": "اردو",
- "endonym_roman": "Urdū",
- "bcp47": "ur-PK",
- "script": "Arabic (Nastaliq)",
- "dir": "rtl",
- "family": "Indo-European, Indo-Aryan",
- "speakers": "about 230 million",
- "confidence": "high",
- "note": "Spoken Urdu and Hindi are close to one language. The script and the formal vocabulary differ.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "السلام علیکم",
-   "r": "As-salāmu alaykum",
-   "p": "ahs-sah-LAH-moo ah-LAY-koom",
-   "n": "'Peace be upon you.' Reply: wa alaykum as-salām."
-  },
-  "good_morning": {
-   "t": "صبح بخیر",
-   "r": "Subah bakhair",
-   "p": "SOO-bah bah-KHAIR",
-   "n": null
-  },
-  "how_are_you": {
-   "t": "آپ کیسے ہیں؟",
-   "r": "Āp kaise hain?",
-   "p": "ahp KAY-seh hain",
-   "n": "To a woman: āp kaisī hain?"
-  },
-  "my_name_is": {
-   "t": "میرا نام ... ہے",
-   "r": "Merā nām ... hai",
-   "p": "MAY-rah nahm ... hay",
-   "n": null
-  },
-  "nice_to_meet_you": {
-   "t": "آپ سے مل کر خوشی ہوئی",
-   "r": "Āp se mil kar khushī huī",
-   "p": "ahp seh MIL kar khoo-SHEE hoo-ee",
-   "n": null
-  },
-  "goodbye": {
-   "t": "خدا حافظ",
-   "r": "Khudā hāfiz",
-   "p": "khoo-DAH HAH-fiz",
-   "n": "'May God protect you.'"
-  },
-  "please": {
-   "t": "براہ مہربانی",
-   "r": "Barāh-e-mehrbānī",
-   "p": "bah-RAH-eh meh-r-bah-NEE",
-   "n": null
-  },
-  "thank_you": {
-   "t": "شکریہ",
-   "r": "Shukriyā",
-   "p": "SHOOK-ree-yah",
-   "n": null
-  },
-  "youre_welcome": {
-   "t": "کوئی بات نہیں",
-   "r": "Koī bāt nahīn",
-   "p": "KOH-ee baht nuh-HEEN",
-   "n": null
-  },
-  "excuse_me": {
-   "t": "معاف کیجیے",
-   "r": "Māf kījie",
-   "p": "mahf KEE-jee-yeh",
-   "n": null
-  },
-  "sorry": {
-   "t": "معاف کیجیے",
-   "r": "Māf kījie",
-   "p": "mahf KEE-jee-yeh",
-   "n": null
-  },
-  "id_like_this": {
-   "t": "مجھے یہ چاہیے",
-   "r": "Mujhe yeh chāhie",
-   "p": "MOO-jheh yeh CHAH-hee-yeh",
-   "n": null
-  },
-  "one_coffee": {
-   "t": "ایک کافی دیجیے",
-   "r": "Ek kāfī dījie",
-   "p": "ek KAH-fee DEE-jee-yeh",
-   "n": null
-  },
-  "the_bill": {
-   "t": "بل دیجیے",
-   "r": "Bil dījie",
-   "p": "BIL DEE-jee-yeh",
-   "n": null
-  },
-  "how_much": {
-   "t": "یہ کتنے کا ہے؟",
-   "r": "Yeh kitne kā hai?",
-   "p": "yeh KIT-neh kah hay",
-   "n": null
-  },
-  "delicious": {
-   "t": "بہت مزیدار!",
-   "r": "Bahut mazedār!",
-   "p": "buh-HOOT muh-zeh-DAHR",
-   "n": null
-  },
-  "yes": {
-   "t": "جی ہاں",
-   "r": "Jī hān",
-   "p": "jee HAHN",
-   "n": null
-  },
-  "no": {
-   "t": "جی نہیں",
-   "r": "Jī nahīn",
-   "p": "jee nuh-HEEN",
-   "n": null
-  },
-  "speak_english": {
-   "t": "کیا آپ انگریزی بولتے ہیں؟",
-   "r": "Kyā āp angrezī bolte hain?",
-   "p": "kyah ahp un-GRAY-zee BOL-teh hain",
-   "n": null
-  },
-  "dont_understand": {
-   "t": "مجھے سمجھ نہیں آئی",
-   "r": "Mujhe samajh nahīn āī",
-   "p": "MOO-jheh suh-MUJH nuh-HEEN AH-ee",
-   "n": null
-  },
-  "where_toilet": {
-   "t": "باتھ روم کہاں ہے؟",
-   "r": "Bāthrūm kahān hai?",
-   "p": "BAHTH-room kuh-HAHN hay",
-   "n": null
-  },
-  "help": {
-   "t": "بچاؤ!",
-   "r": "Bachāo!",
-   "p": "buh-CHOW",
-   "n": null
+  "id": "ur",
+  "name": "Urdu",
+  "endonym": "اردو",
+  "endonym_roman": "Urdū",
+  "bcp47": "ur-PK",
+  "script": "Arabic (Nastaliq)",
+  "dir": "rtl",
+  "family": "Indo-European, Indo-Aryan",
+  "speakers": "about 230 million",
+  "confidence": "high",
+  "note": "Spoken Urdu and Hindi are close to one language. The script and the formal vocabulary differ.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "السلام علیکم",
+      "r": "As-salāmu alaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "'Peace be upon you.' Reply: wa alaykum as-salām."
+    },
+    "good_morning": {
+      "t": "صبح بخیر",
+      "r": "Subah bakhair",
+      "p": "SOO-bah bah-KHAIR",
+      "n": null
+    },
+    "how_are_you": {
+      "t": "آپ کیسے ہیں؟",
+      "r": "Āp kaise hain?",
+      "p": "ahp KAY-seh hayn",
+      "n": "To a woman: āp kaisī hain?"
+    },
+    "my_name_is": {
+      "t": "میرا نام ... ہے",
+      "r": "Merā nām ... hai",
+      "p": "MAY-rah nahm ... hay",
+      "n": null
+    },
+    "nice_to_meet_you": {
+      "t": "آپ سے مل کر خوشی ہوئی",
+      "r": "Āp se mil kar khushī huī",
+      "p": "ahp seh MIL kur khoo-SHEE hoo-ee",
+      "n": null
+    },
+    "goodbye": {
+      "t": "خدا حافظ",
+      "r": "Khudā hāfiz",
+      "p": "khoo-DAH HAH-fiz",
+      "n": "'May God protect you.'"
+    },
+    "please": {
+      "t": "براہ مہربانی",
+      "r": "Barāh-e-mehrbānī",
+      "p": "bah-RAH-eh mehr-bah-NEE",
+      "n": null
+    },
+    "thank_you": {
+      "t": "شکریہ",
+      "r": "Shukriyā",
+      "p": "SHOOK-ree-yah",
+      "n": null
+    },
+    "youre_welcome": {
+      "t": "کوئی بات نہیں",
+      "r": "Koī bāt nahīn",
+      "p": "KOH-ee baht nuh-HEEN",
+      "n": null
+    },
+    "excuse_me": {
+      "t": "معاف کیجیے",
+      "r": "Māf kījie",
+      "p": "mahf KEE-jee-yeh",
+      "n": null
+    },
+    "sorry": {
+      "t": "معاف کیجیے",
+      "r": "Māf kījie",
+      "p": "mahf KEE-jee-yeh",
+      "n": null
+    },
+    "id_like_this": {
+      "t": "مجھے یہ چاہیے",
+      "r": "Mujhe yeh chāhie",
+      "p": "MOO-jheh yeh CHAH-hee-yeh",
+      "n": null
+    },
+    "one_coffee": {
+      "t": "ایک کافی دیجیے",
+      "r": "Ek kāfī dījie",
+      "p": "ek KAH-fee DEE-jee-yeh",
+      "n": null
+    },
+    "the_bill": {
+      "t": "بل دیجیے",
+      "r": "Bil dījie",
+      "p": "BIL DEE-jee-yeh",
+      "n": null
+    },
+    "how_much": {
+      "t": "یہ کتنے کا ہے؟",
+      "r": "Yeh kitne kā hai?",
+      "p": "yeh KIT-neh kah hay",
+      "n": null
+    },
+    "delicious": {
+      "t": "بہت مزیدار!",
+      "r": "Bahut mazedār!",
+      "p": "buh-HOT muh-zeh-DAHR",
+      "n": null
+    },
+    "yes": {
+      "t": "جی ہاں",
+      "r": "Jī hān",
+      "p": "jee HAHN",
+      "n": null
+    },
+    "no": {
+      "t": "جی نہیں",
+      "r": "Jī nahīn",
+      "p": "jee nuh-HEEN",
+      "n": null
+    },
+    "speak_english": {
+      "t": "کیا آپ انگریزی بولتے ہیں؟",
+      "r": "Kyā āp angrezī bolte hain?",
+      "p": "kyah ahp un-GRAY-zee BOL-teh hayn",
+      "n": null
+    },
+    "dont_understand": {
+      "t": "مجھے سمجھ نہیں آئی",
+      "r": "Mujhe samajh nahīn āī",
+      "p": "MOO-jheh suh-MUJH nuh-HEEN AH-ee",
+      "n": null
+    },
+    "where_toilet": {
+      "t": "باتھ روم کہاں ہے؟",
+      "r": "Bāthrūm kahān hai?",
+      "p": "BAHTH-room kuh-HAHN hay",
+      "n": null
+    },
+    "help": {
+      "t": "بچاؤ!",
+      "r": "Bachāo!",
+      "p": "buh-CHOW",
+      "n": null
+    }
   }
- }
 }

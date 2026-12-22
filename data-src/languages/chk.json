@@ -1,35 +1,35 @@
 {
- "id": "chk",
- "name": "Chuukese (Micronesia)",
- "endonym": "Chuuk",
- "endonym_roman": null,
- "bcp47": "chk-FM",
- "script": "Latin",
- "dir": "ltr",
- "family": "Austronesian, Micronesian",
- "speakers": "about 50,000",
- "confidence": "medium",
- "note": "The most spoken of the Federated States' languages. Each of the four states has its own.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Ran annim",
-   "r": null,
-   "p": "rahn ahn-NEEM",
-   "n": "'Good day.' Morning: Neesor annim."
-  },
-  "thank_you": {
-   "t": "Kinisou",
-   "r": null,
-   "p": "kee-nee-SOW",
-   "n": "Stronger: Kinisou chapur."
-  },
-  "goodbye": {
-   "t": "Kene nom",
-   "r": null,
-   "p": "keh-neh NOM",
-   "n": "'You stay', said by the one leaving."
+  "id": "chk",
+  "name": "Chuukese (Micronesia)",
+  "endonym": "Chuuk",
+  "endonym_roman": null,
+  "bcp47": "chk-FM",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Austronesian, Micronesian",
+  "speakers": "about 50,000",
+  "confidence": "medium",
+  "note": "The most spoken of the Federated States' languages. Each of the four states has its own.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Ran annim",
+      "r": null,
+      "p": "rahn ahn-NEEM",
+      "n": "'Good day.' Morning: Neesor annim."
+    },
+    "thank_you": {
+      "t": "Kinisou",
+      "r": null,
+      "p": "kee-nee-SOW",
+      "n": "Stronger: Kinisou chapur."
+    },
+    "goodbye": {
+      "t": "Kene nom",
+      "r": null,
+      "p": "keh-neh NOHM",
+      "n": "'You stay', said by the one leaving."
+    }
   }
- }
 }

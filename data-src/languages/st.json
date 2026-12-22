@@ -1,83 +1,83 @@
 {
- "id": "st",
- "name": "Sesotho",
- "endonym": "Sesotho",
- "endonym_roman": null,
- "bcp47": "st-LS",
- "script": "Latin",
- "dir": "ltr",
- "family": "Niger-Congo, Bantu",
- "speakers": "about 14 million",
- "confidence": "medium",
- "note": "An l before i or u sounds like d, so Lumela is said doo-MEH-lah.",
- "reviewed": false,
- "source": "main-agent",
- "phrases": {
-  "hello": {
-   "t": "Lumela",
-   "r": null,
-   "p": "doo-MEH-lah",
-   "n": "To several people: Lumelang. Add ntate to a man, 'm'e to a woman."
-  },
-  "how_are_you": {
-   "t": "U phela joang?",
-   "r": null,
-   "p": "oo PEH-lah JWAHNG",
-   "n": "Answer: Ke phela hantle."
-  },
-  "my_name_is": {
-   "t": "Lebitso la ka ke ...",
-   "r": null,
-   "p": "leh-BEE-tsoh lah kah keh ...",
-   "n": null
-  },
-  "goodbye": {
-   "t": "Sala hantle",
-   "r": null,
-   "p": "SAH-lah HAHN-tleh",
-   "n": "Said by the one leaving. To someone leaving: Tsamaea hantle."
-  },
-  "please": {
-   "t": "Ka kopo",
-   "r": null,
-   "p": "kah KOH-poh",
-   "n": null
-  },
-  "thank_you": {
-   "t": "Kea leboha",
-   "r": null,
-   "p": "keh-ah leh-BOH-hah",
-   "n": null
-  },
-  "sorry": {
-   "t": "Ke masoabi",
-   "r": null,
-   "p": "keh mah-SWAH-bee",
-   "n": null
-  },
-  "how_much": {
-   "t": "Ke bokae?",
-   "r": null,
-   "p": "keh boh-KAI",
-   "n": null
-  },
-  "yes": {
-   "t": "E",
-   "r": null,
-   "p": "EH",
-   "n": null
-  },
-  "no": {
-   "t": "Che",
-   "r": null,
-   "p": "CHEH",
-   "n": null
-  },
-  "help": {
-   "t": "Thusa!",
-   "r": null,
-   "p": "TOO-sah",
-   "n": null
+  "id": "st",
+  "name": "Sesotho",
+  "endonym": "Sesotho",
+  "endonym_roman": null,
+  "bcp47": "st-LS",
+  "script": "Latin",
+  "dir": "ltr",
+  "family": "Niger-Congo, Bantu",
+  "speakers": "about 14 million",
+  "confidence": "medium",
+  "note": "An l before i or u sounds like d, so Lumela is said doo-MEH-lah.",
+  "reviewed": true,
+  "source": "main-agent",
+  "phrases": {
+    "hello": {
+      "t": "Lumela",
+      "r": null,
+      "p": "doo-MEH-lah",
+      "n": "To several people: Lumelang. Add ntate to a man, 'm'e to a woman."
+    },
+    "how_are_you": {
+      "t": "U phela joang?",
+      "r": null,
+      "p": "oo PEH-lah JWAHNG",
+      "n": "Answer: Ke phela hantle."
+    },
+    "my_name_is": {
+      "t": "Lebitso la ka ke ...",
+      "r": null,
+      "p": "leh-BEE-tsoh lah kah keh ...",
+      "n": null
+    },
+    "goodbye": {
+      "t": "Sala hantle",
+      "r": null,
+      "p": "SAH-lah HAHN-tleh",
+      "n": "Said by the one leaving. To someone leaving: Tsamaea hantle."
+    },
+    "please": {
+      "t": "Ka kopo",
+      "r": null,
+      "p": "kah KOH-poh",
+      "n": null
+    },
+    "thank_you": {
+      "t": "Kea leboha",
+      "r": null,
+      "p": "keh-ah leh-BOH-hah",
+      "n": null
+    },
+    "sorry": {
+      "t": "Ke masoabi",
+      "r": null,
+      "p": "keh mah-SWAH-bee",
+      "n": null
+    },
+    "how_much": {
+      "t": "Ke bokae?",
+      "r": null,
+      "p": "keh boh-KAI",
+      "n": null
+    },
+    "yes": {
+      "t": "E",
+      "r": null,
+      "p": "EH",
+      "n": null
+    },
+    "no": {
+      "t": "Che",
+      "r": null,
+      "p": "CHEH",
+      "n": null
+    },
+    "help": {
+      "t": "Thusa!",
+      "r": null,
+      "p": "TOO-sah",
+      "n": null
+    }
   }
- }
 }
