@@ -11,7 +11,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands, then touch your right hand to your heart. Friends of the same sex kiss both cheeks. With the opposite sex, wait to see if a hand is offered.",
-    "tz": "Africa/Algiers"
+    "tz": "Africa/Algiers",
+    "reviewed": true
   },
   {
     "code": "AO",
@@ -25,7 +26,8 @@
     ],
     "gesture": "handshake",
     "tip": "Always say bom dia or boa tarde before asking for anything. Shake hands, greet elders first, and expect two cheek kisses once you know someone.",
-    "tz": "Africa/Luanda"
+    "tz": "Africa/Luanda",
+    "reviewed": true
   },
   {
     "code": "BJ",
@@ -39,7 +41,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with everyone, right hand only, and ask about health and family first. Among friends the handshake ends with a finger snap.",
-    "tz": "Africa/Porto-Novo"
+    "tz": "Africa/Porto-Novo",
+    "reviewed": true
   },
   {
     "code": "BW",
@@ -53,7 +56,8 @@
     ],
     "gesture": "handshake",
     "tip": "Greet people before anything else, even strangers. Shake hands lightly with your right hand while your left hand holds your right forearm or elbow.",
-    "tz": "Africa/Gaborone"
+    "tz": "Africa/Gaborone",
+    "reviewed": true
   },
   {
     "code": "BF",
@@ -66,7 +70,8 @@
     ],
     "gesture": "handshake",
     "tip": "Greetings take time: shake hands, then ask about health, family and work in turn. Going straight to the point is rude. Use your right hand.",
-    "tz": "Africa/Ouagadougou"
+    "tz": "Africa/Ouagadougou",
+    "reviewed": true
   },
   {
     "code": "BI",
@@ -80,7 +85,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with everyone, touching your left hand to your right forearm as a sign of respect. Handshakes last, and friends often keep holding hands as they talk.",
-    "tz": "Africa/Bujumbura"
+    "tz": "Africa/Bujumbura",
+    "reviewed": true
   },
   {
     "code": "CV",
@@ -94,7 +100,8 @@
     ],
     "gesture": "handshake",
     "tip": "A handshake when you first meet. After that, one kiss on each cheek between women and between men and women. Men stick to handshakes.",
-    "tz": "Atlantic/Cape_Verde"
+    "tz": "Atlantic/Cape_Verde",
+    "reviewed": true
   },
   {
     "code": "CM",
@@ -108,7 +115,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with each person when you arrive and again when you leave. Friends finish with a finger snap. Let a chief or an elder offer their hand first.",
-    "tz": "Africa/Douala"
+    "tz": "Africa/Douala",
+    "reviewed": true
   },
   {
     "code": "CF",
@@ -122,7 +130,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with each person present, oldest first. Friends end the handshake with a finger snap. A greeting in Sango gets a warmer welcome than French.",
-    "tz": "Africa/Bangui"
+    "tz": "Africa/Bangui",
+    "reviewed": true
   },
   {
     "code": "TD",
@@ -135,11 +144,12 @@
     ],
     "gesture": "handshake",
     "tip": "Greetings are long: shake hands, touch your chest, and ask after health and family several times. Men should wait for a woman to offer her hand.",
-    "tz": "Africa/Ndjamena"
+    "tz": "Africa/Ndjamena",
+    "reviewed": true
   },
   {
     "code": "KM",
-    "langs": ["swb", "fr"],
+    "langs": ["swb", "fr", "ar"],
     "voice": null,
     "hello": null,
     "local": [
@@ -149,7 +159,8 @@
     ],
     "gesture": "handshake",
     "tip": "Greet elders first, with Kwezi. Men shake hands and may touch the hand to the heart. A man waits for a woman to offer her hand before shaking it.",
-    "tz": "Indian/Comoro"
+    "tz": "Indian/Comoro",
+    "reviewed": true
   },
   {
     "code": "CG",
@@ -162,7 +173,8 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with everyone you meet. If your hand is wet or dirty, offer your wrist instead. Older people are addressed as papa or maman out of respect.",
-    "tz": "Africa/Brazzaville"
+    "tz": "Africa/Brazzaville",
+    "reviewed": true
   },
   {
     "code": "CI",
@@ -176,11 +188,12 @@
     ],
     "gesture": "handshake",
     "tip": "Shake hands with each person, elders first. At someone's home you are seated, given water and asked for 'les nouvelles' before any real talk begins.",
-    "tz": "Africa/Abidjan"
+    "tz": "Africa/Abidjan",
+    "reviewed": true
   },
   {
     "code": "CD",
-    "langs": ["fr", "ln", "sw"],
+    "langs": ["fr", "ln", "sw", "kg"],
     "voice": null,
     "hello": null,
     "local": [
@@ -190,6 +203,7 @@
     ],
     "gesture": "handshake",
     "tip": "Mbote opens doors in Kinshasa and the west, Jambo in the east. Men who are friends shake hands, then touch temples three times, side to side.",
-    "tz": "Africa/Kinshasa"
+    "tz": "Africa/Kinshasa",
+    "reviewed": true
   }
 ]

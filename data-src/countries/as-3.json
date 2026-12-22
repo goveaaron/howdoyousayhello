@@ -1,12 +1,26 @@
 [
   {
     "code": "MM",
-    "langs": ["my"],
+    "langs": [
+      "my"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "ထမင်းစားပြီးပြီလား", "r": "htamin sa pi bi la", "p": "tuh-MIN sah pee bee LAH", "means": "Have you eaten? The everyday hello between people who know each other.", "lang": "my"},
-      {"t": "သွားမယ်နော်", "r": "thwa me naw", "p": "thwah meh NAW", "means": "I'm off, OK? The normal casual goodbye when you leave.", "lang": "my"}
+      {
+        "t": "ထမင်းစားပြီးပြီလား",
+        "r": "htamin sa pi bi la",
+        "p": "tuh-MIN sah pee bee LAH",
+        "means": "Have you eaten? The everyday hello between people who know each other.",
+        "lang": "my"
+      },
+      {
+        "t": "သွားမယ်နော်",
+        "r": "thwa me naw",
+        "p": "thwah meh NAW",
+        "means": "I'm off, OK? The normal casual goodbye when you leave.",
+        "lang": "my"
+      }
     ],
     "gesture": "nod",
     "tip": "A smile and a small nod is the usual hello; handshakes are mostly between men in business. Call older men U and older women Daw, followed by their name.",
@@ -15,13 +29,33 @@
   },
   {
     "code": "NP",
-    "langs": ["ne"],
+    "langs": [
+      "ne"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "नमस्कार", "r": "namaskār", "p": "nuh-muh-SKAR", "means": "A more formal namaste, for elders, officials and anyone you want to honour.", "lang": "ne"},
-      {"t": "खाना खानुभयो?", "r": "khānā khānubhayo?", "p": "KAH-nah KAH-noo-buh-yoh", "means": "Have you eaten? A friendly everyday greeting, not a dinner invitation.", "lang": "ne"},
-      {"t": "दाइ, दिदी", "r": "dāi, didī", "p": "DYE, DEE-dee", "means": "Older brother, older sister. How you address shopkeepers, drivers and guides.", "lang": "ne"}
+      {
+        "t": "नमस्कार",
+        "r": "namaskār",
+        "p": "nuh-muh-SKAR",
+        "means": "A more formal namaste, for elders, officials and anyone you want to honour.",
+        "lang": "ne"
+      },
+      {
+        "t": "खाना खानुभयो?",
+        "r": "khānā khānubhayo?",
+        "p": "KAH-nah KAH-noo-buh-yoh",
+        "means": "Have you eaten? A friendly everyday greeting, not a dinner invitation.",
+        "lang": "ne"
+      },
+      {
+        "t": "दाइ, दिदी",
+        "r": "dāi, didī",
+        "p": "DYE, DEE-dee",
+        "means": "Older brother, older sister. How you address shopkeepers, drivers and guides.",
+        "lang": "ne"
+      }
     ],
     "gesture": "namaste",
     "tip": "Press your palms together at chest height, bow your head a little and say namaste. Hand things over with your right hand, never the left.",
@@ -30,13 +64,39 @@
   },
   {
     "code": "KP",
-    "langs": ["ko"],
+    "langs": [
+      "ko"
+    ],
     "voice": null,
-    "hello": {"t": "안녕하십니까", "r": "annyeonghasimnikka", "p": "ahn-nyong-hah-SHIM-nee-kah", "n": "The formal hello. The North prefers it to annyeonghaseyo with strangers and visitors.", "lang": "ko"},
+    "hello": {
+      "t": "안녕하십니까",
+      "r": "annyeonghasimnikka",
+      "p": "ahn-nyong-hah-SHIM-nee-kah",
+      "n": "The formal hello. The North prefers it to annyeonghaseyo with strangers and visitors.",
+      "lang": "ko"
+    },
     "local": [
-      {"t": "반갑습니다", "r": "bangapseumnida", "p": "bahn-gahp-SOOM-nee-dah", "means": "Pleased to meet you. Also the welcome song that is sung for visitors.", "lang": "ko"},
-      {"t": "일없습니다", "r": "ireopseumnida", "p": "ee-RUP-soom-nee-dah", "means": "It's fine, no problem. Polite in the North; in the South it sounds like a brush-off.", "lang": "ko"},
-      {"t": "동무", "r": "dongmu", "p": "DOHNG-moo", "means": "Comrade. How North Koreans address their peers. You will hear it, but don't use it.", "lang": "ko"}
+      {
+        "t": "반갑습니다",
+        "r": "bangapseumnida",
+        "p": "bahn-gahp-SOOM-nee-dah",
+        "means": "Pleased to meet you. Also the welcome song that is sung for visitors.",
+        "lang": "ko"
+      },
+      {
+        "t": "일없습니다",
+        "r": "ireopseumnida",
+        "p": "ee-RUP-soom-nee-dah",
+        "means": "It's fine, no problem. Polite in the North; in the South it sounds like a brush-off.",
+        "lang": "ko"
+      },
+      {
+        "t": "동무",
+        "r": "dongmu",
+        "p": "DOHNG-moo",
+        "means": "Comrade. How North Koreans address their peers. You will hear it, but don't use it.",
+        "lang": "ko"
+      }
     ],
     "gesture": "bow",
     "tip": "A slight bow is the norm, and guides will usually shake a visitor's hand too. Keep it formal: address people as Mr or Ms plus family name, or by their title.",
@@ -45,12 +105,32 @@
   },
   {
     "code": "OM",
-    "langs": ["ar"],
+    "langs": [
+      "ar"
+    ],
     "voice": "ar-OM",
-    "hello": {"t": "السلام عليكم", "r": "as-salāmu ʿalaykum", "p": "ahs-sah-LAH-moo ah-LAY-koom", "n": "Peace be upon you. The hello for everyone, answered wa alaykum as-salam.", "lang": "ar"},
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "as-salāmu ʿalaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "Peace be upon you. The hello for everyone, answered wa alaykum as-salam.",
+      "lang": "ar"
+    },
     "local": [
-      {"t": "شحالك؟", "r": "shḥālak?", "p": "ish-HAH-lak", "means": "How are you? (to a man). The Gulf form heard all over Oman, often asked more than once.", "lang": "ar"},
-      {"t": "شي علوم؟", "r": "shay ʿulūm?", "p": "shay oo-LOOM", "means": "Any news? Part of the long Omani hello. The polite answer is ma shay ulum: no news.", "lang": "ar"}
+      {
+        "t": "شحالك؟",
+        "r": "shḥālak?",
+        "p": "ish-HAH-lak",
+        "means": "How are you? (to a man). The Gulf form heard all over Oman, often asked more than once.",
+        "lang": "ar"
+      },
+      {
+        "t": "شي علوم؟",
+        "r": "shay ʿulūm?",
+        "p": "shay oo-LOOM",
+        "means": "Any news? Part of the long Omani hello. The polite answer is ma shay ulum: no news.",
+        "lang": "ar"
+      }
     ],
     "gesture": "handshake",
     "tip": "Greetings are slow here: several how-are-yous come before anything else. Men shake hands gently; with a woman, wait for her hand or put yours on your heart.",
@@ -59,13 +139,34 @@
   },
   {
     "code": "PK",
-    "langs": ["ur", "en"],
+    "langs": [
+      "ur",
+      "en"
+    ],
     "voice": "ur-PK",
     "hello": null,
     "local": [
-      {"t": "وعلیکم السلام", "r": "wa ʿalaikum as-salām", "p": "wah ah-LAY-koom ahs-sah-LAHM", "means": "And peace be upon you. The reply when someone greets you with as-salamu alaikum.", "lang": "ur"},
-      {"t": "کیا حال ہے؟", "r": "kyā hāl hai?", "p": "kyah HAHL hay", "means": "How's it going? The relaxed how-are-you that follows every salam.", "lang": "ur"},
-      {"t": "اللہ حافظ", "r": "Allāh hāfiz", "p": "ul-LAH HAH-fiz", "means": "Goodbye, may God protect you. Now more common in Pakistan than Khuda hafiz.", "lang": "ur"}
+      {
+        "t": "وعلیکم السلام",
+        "r": "wa ʿalaikum as-salām",
+        "p": "wah ah-LAY-koom ahs-sah-LAHM",
+        "means": "And peace be upon you. The reply when someone greets you with as-salamu alaikum.",
+        "lang": "ur"
+      },
+      {
+        "t": "کیا حال ہے؟",
+        "r": "kyā hāl hai?",
+        "p": "kyah HAHL hay",
+        "means": "How's it going? The relaxed how-are-you that follows every salam.",
+        "lang": "ur"
+      },
+      {
+        "t": "اللہ حافظ",
+        "r": "Allāh hāfiz",
+        "p": "ul-LAH HAH-fiz",
+        "means": "Goodbye, may God protect you. Now more common in Pakistan than Khuda hafiz.",
+        "lang": "ur"
+      }
     ],
     "gesture": "handshake",
     "tip": "Men shake hands, often touching the heart afterwards. Don't offer your hand to a woman unless she offers hers; say salam with a nod instead.",
@@ -74,13 +175,39 @@
   },
   {
     "code": "PS",
-    "langs": ["ar"],
+    "langs": [
+      "ar"
+    ],
     "voice": null,
-    "hello": {"t": "مرحبا", "r": "marḥaba", "p": "MAR-hah-bah", "n": "The easy everyday hello for anyone. People answer ahlan or marhabtein.", "lang": "ar"},
+    "hello": {
+      "t": "مرحبا",
+      "r": "marḥaba",
+      "p": "MAR-hah-bah",
+      "n": "The easy everyday hello for anyone. People answer ahlan or marhabtein.",
+      "lang": "ar"
+    },
     "local": [
-      {"t": "أهلا وسهلا", "r": "ahlan wa sahlan", "p": "AH-lan wah SAH-lan", "means": "Welcome. You will hear it constantly; answer ahlan fik (fiki to a woman).", "lang": "ar"},
-      {"t": "كيفك؟", "r": "kīfak?", "p": "KEE-fak", "means": "How are you? The short everyday form. To a woman say keefik.", "lang": "ar"},
-      {"t": "يعطيك العافية", "r": "yaʿṭīk il-ʿāfye", "p": "YAH-teek il-AHF-yeh", "means": "May God give you strength. Said to anyone at work: a shopkeeper, a driver, a waiter.", "lang": "ar"}
+      {
+        "t": "أهلا وسهلا",
+        "r": "ahlan wa sahlan",
+        "p": "AH-lan wah SAH-lan",
+        "means": "Welcome. You will hear it constantly; answer ahlan fik (fiki to a woman).",
+        "lang": "ar"
+      },
+      {
+        "t": "كيفك؟",
+        "r": "kīfak?",
+        "p": "KEE-fak",
+        "means": "How are you? The short everyday form. To a woman say keefik.",
+        "lang": "ar"
+      },
+      {
+        "t": "يعطيك العافية",
+        "r": "yaʿṭīk il-ʿāfye",
+        "p": "YAH-teek il-AHF-yeh",
+        "means": "May God give you strength. Said to anyone at work: a shopkeeper, a driver, a waiter.",
+        "lang": "ar"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands with the right hand, and expect to be welcomed more than once. Friends of the same sex kiss cheeks; with the opposite sex, wait for a hand to be offered.",
@@ -89,13 +216,34 @@
   },
   {
     "code": "PH",
-    "langs": ["tl", "en"],
+    "langs": [
+      "tl",
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Mabuhay", "r": null, "p": "mah-BOO-high", "means": "Welcome, long life! The formal welcome at airports and hotels, and a toast.", "lang": "tl"},
-      {"t": "Kain tayo!", "r": null, "p": "KAH-in TAH-yoh", "means": "Let's eat! Said to anyone who turns up while you're eating. A polite no is fine.", "lang": "tl"},
-      {"t": "Kuya, Ate", "r": null, "p": "KOO-yah, AH-teh", "means": "Older brother, older sister. How you address drivers, vendors and waiters.", "lang": "tl"}
+      {
+        "t": "Mabuhay",
+        "r": null,
+        "p": "mah-BOO-high",
+        "means": "Welcome, long life! The formal welcome at airports and hotels, and a toast.",
+        "lang": "tl"
+      },
+      {
+        "t": "Kain tayo!",
+        "r": null,
+        "p": "KAH-in TAH-yoh",
+        "means": "Let's eat! Said to anyone who turns up while you're eating. A polite no is fine.",
+        "lang": "tl"
+      },
+      {
+        "t": "Kuya, Ate",
+        "r": null,
+        "p": "KOO-yah, AH-teh",
+        "means": "Older brother, older sister. How you address drivers, vendors and waiters.",
+        "lang": "tl"
+      }
     ],
     "gesture": "handshake",
     "tip": "Smile, shake hands lightly, and add po to anything you say to someone older. A quick raise of the eyebrows is a silent hello.",
@@ -104,13 +252,40 @@
   },
   {
     "code": "QA",
-    "langs": ["ar", "en"],
+    "langs": [
+      "ar",
+      "en"
+    ],
     "voice": "ar-QA",
-    "hello": {"t": "السلام عليكم", "r": "as-salāmu ʿalaykum", "p": "ahs-sah-LAH-moo ah-LAY-koom", "n": "Peace be upon you. Say it as you walk in; the reply is wa alaykum as-salam.", "lang": "ar"},
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "as-salāmu ʿalaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "Peace be upon you. Say it as you walk in; the reply is wa alaykum as-salam.",
+      "lang": "ar"
+    },
     "local": [
-      {"t": "هلا والله", "r": "hala wallāh", "p": "HAH-lah wal-LAH", "means": "A warm, casual hi between friends, and a friendly answer to any greeting.", "lang": "ar"},
-      {"t": "شلونك؟", "r": "shlōnak?", "p": "SHLOH-nak", "means": "How are you? in Gulf Arabic. To a woman say shlonich.", "lang": "ar"},
-      {"t": "مشكور", "r": "mashkūr", "p": "mash-KOOR", "means": "Thanks, the Gulf way. To a woman say mashkoora.", "lang": "ar"}
+      {
+        "t": "هلا والله",
+        "r": "hala wallāh",
+        "p": "HAH-lah wal-LAH",
+        "means": "A warm, casual hi between friends, and a friendly answer to any greeting.",
+        "lang": "ar"
+      },
+      {
+        "t": "شلونك؟",
+        "r": "shlōnak?",
+        "p": "SHLOH-nak",
+        "means": "How are you? in Gulf Arabic. To a woman say shlonich.",
+        "lang": "ar"
+      },
+      {
+        "t": "مشكور",
+        "r": "mashkūr",
+        "p": "mash-KOOR",
+        "means": "Thanks, the Gulf way. To a woman say mashkoora.",
+        "lang": "ar"
+      }
     ],
     "gesture": "handshake",
     "tip": "Men shake hands lightly with the right hand; let a woman offer hers first. Qatari men who are close also touch noses, a greeting visitors should not start.",
@@ -119,13 +294,39 @@
   },
   {
     "code": "SA",
-    "langs": ["ar"],
+    "langs": [
+      "ar"
+    ],
     "voice": "ar-SA",
-    "hello": {"t": "السلام عليكم", "r": "as-salāmu ʿalaykum", "p": "ahs-sah-LAH-moo ah-LAY-koom", "n": "Peace be upon you. The greeting for everyone. Reply: wa alaykum as-salam.", "lang": "ar"},
+    "hello": {
+      "t": "السلام عليكم",
+      "r": "as-salāmu ʿalaykum",
+      "p": "ahs-sah-LAH-moo ah-LAY-koom",
+      "n": "Peace be upon you. The greeting for everyone. Reply: wa alaykum as-salam.",
+      "lang": "ar"
+    },
     "local": [
-      {"t": "يا هلا", "r": "yā hala", "p": "yah HAH-lah", "means": "Hi there, welcome. The warm casual greeting and the usual reply to a hello.", "lang": "ar"},
-      {"t": "كيف الحال؟", "r": "kayf al-ḥāl?", "p": "kayf al-HAHL", "means": "How are things? Works for anyone, with no ending to change for men or women.", "lang": "ar"},
-      {"t": "حياك الله", "r": "ḥayyāk Allāh", "p": "high-YAHK al-LAH", "means": "May God give you life. Said to welcome you in or invite you to join.", "lang": "ar"}
+      {
+        "t": "يا هلا",
+        "r": "yā hala",
+        "p": "yah HAH-lah",
+        "means": "Hi there, welcome. The warm casual greeting and the usual reply to a hello.",
+        "lang": "ar"
+      },
+      {
+        "t": "كيف الحال؟",
+        "r": "kayf al-ḥāl?",
+        "p": "kayf al-HAHL",
+        "means": "How are things? Works for anyone, with no ending to change for men or women.",
+        "lang": "ar"
+      },
+      {
+        "t": "حياك الله",
+        "r": "ḥayyāk Allāh",
+        "p": "high-YAHK al-LAH",
+        "means": "May God give you life. Said to welcome you in or invite you to join.",
+        "lang": "ar"
+      }
     ],
     "gesture": "handshake",
     "tip": "Men shake hands with the right hand, and friends add cheek kisses. Between men and women, wait for an offered hand; otherwise put your right hand on your heart.",
@@ -134,13 +335,36 @@
   },
   {
     "code": "SG",
-    "langs": ["en", "zh", "ms"],
+    "langs": [
+      "en",
+      "zh",
+      "ms",
+      "ta"
+    ],
     "voice": "en-SG",
     "hello": null,
     "local": [
-      {"t": "Makan already?", "r": null, "p": "MAH-kahn awl-RED-ee", "means": "Have you eaten? A friendly Singlish hello. Makan is Malay for eat.", "lang": "en"},
-      {"t": "Uncle, Auntie", "r": null, "p": "UNG-kul, AHN-tee", "means": "How you address any older stranger: the taxi driver, the hawker, the shopkeeper.", "lang": "en"},
-      {"t": "Yam seng!", "r": null, "p": "yum SENG", "means": "Cheers! Shouted at banquets and weddings, dragging out the yam as long as you can.", "lang": "en"}
+      {
+        "t": "Makan already?",
+        "r": null,
+        "p": "MAH-kahn awl-RED-ee",
+        "means": "Have you eaten? A friendly Singlish hello. Makan is Malay for eat.",
+        "lang": "en"
+      },
+      {
+        "t": "Uncle, Auntie",
+        "r": null,
+        "p": "UNG-kul, AHN-tee",
+        "means": "How you address any older stranger: the taxi driver, the hawker, the shopkeeper.",
+        "lang": "en"
+      },
+      {
+        "t": "Yam seng!",
+        "r": null,
+        "p": "yum SENG",
+        "means": "Cheers! Shouted at banquets and weddings, dragging out the yam as long as you can.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "A light handshake and a smile is the norm. Some Muslim Singaporeans don't shake hands with the opposite sex, so let them reach out first.",
@@ -149,13 +373,33 @@
   },
   {
     "code": "KR",
-    "langs": ["ko"],
+    "langs": [
+      "ko"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "안녕", "r": "annyeong", "p": "AHN-nyong", "means": "Casual hi and bye, for friends and children only. Not for strangers or elders.", "lang": "ko"},
-      {"t": "수고하세요", "r": "sugohaseyo", "p": "soo-goh-hah-SEH-yoh", "means": "Keep up the good work. What you say as you leave a shop, taxi or restaurant.", "lang": "ko"},
-      {"t": "짠", "r": "jjan", "p": "JAHN", "means": "Clink! The casual cheers among friends. The formal toast is geonbae.", "lang": "ko"}
+      {
+        "t": "안녕",
+        "r": "annyeong",
+        "p": "AHN-nyong",
+        "means": "Casual hi and bye, for friends and children only. Not for strangers or elders.",
+        "lang": "ko"
+      },
+      {
+        "t": "수고하세요",
+        "r": "sugohaseyo",
+        "p": "soo-goh-hah-SEH-yoh",
+        "means": "Keep up the good work. What you say as you leave a shop, taxi or restaurant.",
+        "lang": "ko"
+      },
+      {
+        "t": "짠",
+        "r": "jjan",
+        "p": "JAHN",
+        "means": "Clink! The casual cheers among friends. The formal toast is geonbae.",
+        "lang": "ko"
+      }
     ],
     "gesture": "bow",
     "tip": "Bow your head slightly as you say hello; the younger person bows first. If you shake hands, support your right forearm with your left hand to show respect.",
@@ -164,13 +408,35 @@
   },
   {
     "code": "LK",
-    "langs": ["si", "ta", "en"],
+    "langs": [
+      "si",
+      "ta",
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "வணக்கம்", "r": "vaṇakkam", "p": "vuh-NUK-kum", "means": "The Tamil hello. Use it in Jaffna, on the east coast and in the tea country.", "lang": "ta"},
-      {"t": "හරි හරි", "r": "hari hari", "p": "HUH-ree HUH-ree", "means": "OK, OK. All right. Usually comes with a side-to-side wobble of the head.", "lang": "si"},
-      {"t": "මචං", "r": "machan", "p": "MUH-chung", "means": "Mate, bro. What friends call each other in any language here. Not for strangers.", "lang": "si"}
+      {
+        "t": "வணக்கம்",
+        "r": "vaṇakkam",
+        "p": "vuh-NUK-kum",
+        "means": "The Tamil hello. Use it in Jaffna, on the east coast and in the tea country.",
+        "lang": "ta"
+      },
+      {
+        "t": "හරි හරි",
+        "r": "hari hari",
+        "p": "HUH-ree HUH-ree",
+        "means": "OK, OK. All right. Usually comes with a side-to-side wobble of the head.",
+        "lang": "si"
+      },
+      {
+        "t": "මචං",
+        "r": "machan",
+        "p": "MUH-chung",
+        "means": "Mate, bro. What friends call each other in any language here. Not for strangers.",
+        "lang": "si"
+      }
     ],
     "gesture": "namaste",
     "tip": "Say ayubowan with your palms together at chest height and a small bow. Handshakes are also common in Colombo, and a head wobble means yes or OK.",
@@ -179,13 +445,39 @@
   },
   {
     "code": "SY",
-    "langs": ["ar"],
+    "langs": [
+      "ar"
+    ],
     "voice": "ar-SY",
-    "hello": {"t": "مرحبا", "r": "marḥaba", "p": "MAR-hah-bah", "n": "The everyday hello for anyone. The usual answers are ahlein or marhabtein.", "lang": "ar"},
+    "hello": {
+      "t": "مرحبا",
+      "r": "marḥaba",
+      "p": "MAR-hah-bah",
+      "n": "The everyday hello for anyone. The usual answers are ahlein or marhabtein.",
+      "lang": "ar"
+    },
     "local": [
-      {"t": "شلونك؟", "r": "shlōnak?", "p": "SHLOH-nak", "means": "How are you? Literally: what's your colour. To a woman say shlonik.", "lang": "ar"},
-      {"t": "يسلمو", "r": "yislamu", "p": "YIS-lah-moo", "means": "Thanks. Short for 'bless your hands', said when someone serves or hands you something.", "lang": "ar"},
-      {"t": "تكرم", "r": "tikram", "p": "TIK-ram", "means": "With pleasure, you're welcome. To a woman say tikrami.", "lang": "ar"}
+      {
+        "t": "شلونك؟",
+        "r": "shlōnak?",
+        "p": "SHLOH-nak",
+        "means": "How are you? Literally: what's your colour. To a woman say shlonik.",
+        "lang": "ar"
+      },
+      {
+        "t": "يسلمو",
+        "r": "yislamu",
+        "p": "YIS-lah-moo",
+        "means": "Thanks. Short for 'bless your hands', said when someone serves or hands you something.",
+        "lang": "ar"
+      },
+      {
+        "t": "تكرم",
+        "r": "tikram",
+        "p": "TIK-ram",
+        "means": "With pleasure, you're welcome. To a woman say tikrami.",
+        "lang": "ar"
+      }
     ],
     "gesture": "handshake",
     "tip": "Shake hands and ask after someone's health before anything else. Friends kiss on both cheeks; if no hand is offered, put your right hand on your heart.",

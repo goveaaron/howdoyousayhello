@@ -2,11 +2,9 @@ countries: 198 (198 complete, 0 placeholder)
 languages: 144 of 133 expected, 2326 phrases
 confidence: high 56, medium 80, low 8
 reviewed languages: 144
-reviewed country records: 140 of 198
+reviewed country records: 198 of 198
 countries with their own local hello: 38
 countries with local expressions: 190
 warnings: 0
 size: 397 KB
 
-NOTE  language ig (Igbo) is not used by any country
-NOTE  language xh (Xhosa) is not used by any country

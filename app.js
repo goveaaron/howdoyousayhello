@@ -20,7 +20,7 @@
   const START = 'JP';                       // where a first-time visitor lands
   const PASS = 0.44, PASS_EARLY = 0.72;     // how close a heard phrase must be: when you stop talking, and while you are still talking
   // the basics, in the order they are taught
-  const ORDER = ['hello', 'goodbye', 'my_name_is', 'how_are_you', 'nice_to_meet_you', 'please', 'thank_you', 'youre_welcome', 'yes', 'no',
+  const ORDER = ['hello', 'thank_you', 'goodbye', 'my_name_is', 'how_are_you', 'nice_to_meet_you', 'please', 'youre_welcome', 'yes', 'no',
     'excuse_me', 'sorry', 'good_morning', 'id_like_this', 'one_coffee', 'how_much', 'the_bill', 'delicious', 'cheers',
     'speak_english', 'dont_understand', 'where_toilet', 'help'];
   const N = H.countries.length;

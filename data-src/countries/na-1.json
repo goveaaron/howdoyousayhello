@@ -1,13 +1,33 @@
 [
   {
     "code": "AG",
-    "langs": ["en"],
+    "langs": [
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Good night", "r": null, "p": "good NITE", "means": "A hello after dark, not only a goodbye. Say it as you walk in.", "lang": "en"},
-      {"t": "Wa gwaan?", "r": null, "p": "wah GWAHN", "means": "What's going on? Casual hello in Antiguan Creole, between friends.", "lang": "en"},
-      {"t": "Wadadli", "r": null, "p": "wah-DAD-lee", "means": "The old Indigenous name for Antigua, now its nickname and its local beer.", "lang": "en"}
+      {
+        "t": "Good night",
+        "r": null,
+        "p": "good NITE",
+        "means": "A hello after dark, not only a goodbye. Say it as you walk in.",
+        "lang": "en"
+      },
+      {
+        "t": "Wa gwaan?",
+        "r": null,
+        "p": "wah GWAHN",
+        "means": "What's going on? Casual hello in Antiguan Creole, between friends.",
+        "lang": "en"
+      },
+      {
+        "t": "Wadadli",
+        "r": null,
+        "p": "wah-DAD-lee",
+        "means": "The old Indigenous name for Antigua, now its nickname and its local beer.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Good morning or Good afternoon to whoever is there when you step into a shop or onto a bus. Asking a question without it comes across as rude.",
@@ -16,13 +36,33 @@
   },
   {
     "code": "BS",
-    "langs": ["en"],
+    "langs": [
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "What da wybe is?", "r": null, "p": "wot dah WHYB iz", "means": "What's up? Casual Bahamian hello, mostly among younger people.", "lang": "en"},
-      {"t": "I straight", "r": null, "p": "eye STRAYT", "means": "I'm good. The easy answer when someone asks what da wybe is.", "lang": "en"},
-      {"t": "Well mudda sick!", "r": null, "p": "wel MUH-dah SIK", "means": "Wow or no way. Said at news that is very good or very bad.", "lang": "en"}
+      {
+        "t": "What da wybe is?",
+        "r": null,
+        "p": "wot dah WHYB iz",
+        "means": "What's up? Casual Bahamian hello, mostly among younger people.",
+        "lang": "en"
+      },
+      {
+        "t": "I straight",
+        "r": null,
+        "p": "eye STRAYT",
+        "means": "I'm good. The easy answer when someone asks what da wybe is.",
+        "lang": "en"
+      },
+      {
+        "t": "Well mudda sick!",
+        "r": null,
+        "p": "wel MUH-dah SIK",
+        "means": "Wow or no way. Said at news that is very good or very bad.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "Open with Good morning or Good afternoon before you ask for anything, on a jitney, at a food stall, anywhere. Shake hands when you are introduced.",
@@ -31,13 +71,33 @@
   },
   {
     "code": "BB",
-    "langs": ["en"],
+    "langs": [
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Wuh gine on?", "r": null, "p": "wuh guyn ON", "means": "What's going on? The everyday Bajan hello between friends.", "lang": "en"},
-      {"t": "Good night", "r": null, "p": "good NITE", "means": "How you say hello after dark, in a shop or on a bus. It is not only a goodbye.", "lang": "en"},
-      {"t": "Cheese on bread!", "r": null, "p": "cheez on BRED", "means": "Bajan for wow or oh no. Surprise, not an order.", "lang": "en"}
+      {
+        "t": "Wuh gine on?",
+        "r": null,
+        "p": "wuh guyn ON",
+        "means": "What's going on? The everyday Bajan hello between friends.",
+        "lang": "en"
+      },
+      {
+        "t": "Good night",
+        "r": null,
+        "p": "good NITE",
+        "means": "How you say hello after dark, in a shop or on a bus. It is not only a goodbye.",
+        "lang": "en"
+      },
+      {
+        "t": "Cheese on bread!",
+        "r": null,
+        "p": "cheez on BRED",
+        "means": "Bajan for wow or oh no. Surprise, not an order.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Good morning to the driver and passengers when you board a bus or ZR van, and to the room when you walk into a shop. Shake hands when introduced.",
@@ -46,13 +106,34 @@
   },
   {
     "code": "BZ",
-    "langs": ["en", "es"],
+    "langs": [
+      "en",
+      "es"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Gud maanin", "r": null, "p": "gud MAH-nin", "means": "Good morning in Belizean Kriol, the language most people share.", "lang": "en"},
-      {"t": "Weh di go aan?", "r": null, "p": "weh dee go AHN", "means": "What's going on? The everyday Kriol hello between friends.", "lang": "en"},
-      {"t": "Aarait", "r": null, "p": "ah-RITE", "means": "All right. A quick Kriol hello in passing, and the answer to it.", "lang": "en"}
+      {
+        "t": "Gud maanin",
+        "r": null,
+        "p": "gud MAH-nin",
+        "means": "Good morning in Belizean Kriol, the language most people share.",
+        "lang": "en"
+      },
+      {
+        "t": "Weh di go aan?",
+        "r": null,
+        "p": "weh dee go AHN",
+        "means": "What's going on? The everyday Kriol hello between friends.",
+        "lang": "en"
+      },
+      {
+        "t": "Aarait",
+        "r": null,
+        "p": "ah-RITE",
+        "means": "All right. A quick Kriol hello in passing, and the answer to it.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "Start with Good morning or Good afternoon; Belizeans say it to strangers on the street too. In the north and west, Buenos días is just as common.",
@@ -61,13 +142,34 @@
   },
   {
     "code": "CA",
-    "langs": ["en", "fr"],
+    "langs": [
+      "en",
+      "fr"
+    ],
     "voice": "en-CA",
     "hello": null,
     "local": [
-      {"t": "Bonjour-Hi", "r": null, "p": "bohn-ZHOOR hi", "means": "The two-language hello you get in Montreal shops. Answer in either one.", "lang": "fr"},
-      {"t": "Allô", "r": null, "p": "ah-LOH", "means": "Casual hi in Quebec, said face to face and not only on the phone.", "lang": "fr"},
-      {"t": "Bienvenue", "r": null, "p": "byahn-vuh-NEW", "means": "In Quebec this also means you're welcome, the usual reply to merci.", "lang": "fr"}
+      {
+        "t": "Bonjour-Hi",
+        "r": null,
+        "p": "bohn-ZHOOR hi",
+        "means": "The two-language hello you get in Montreal shops. Answer in either one.",
+        "lang": "fr"
+      },
+      {
+        "t": "Allô",
+        "r": null,
+        "p": "ah-LOH",
+        "means": "Casual hi in Quebec, said face to face and not only on the phone.",
+        "lang": "fr"
+      },
+      {
+        "t": "Bienvenue",
+        "r": null,
+        "p": "byen-vuh-NEW",
+        "means": "In Quebec this also means you're welcome, the usual reply to merci.",
+        "lang": "fr"
+      }
     ],
     "gesture": "handshake",
     "tip": "A handshake and eye contact do the job. In Quebec, open with Bonjour even if you then switch to English; friends there kiss once on each cheek.",
@@ -76,13 +178,39 @@
   },
   {
     "code": "CR",
-    "langs": ["es"],
+    "langs": [
+      "es"
+    ],
     "voice": "es-CR",
-    "hello": {"t": "Pura vida", "r": null, "p": "POO-rah VEE-dah", "n": "Casual hello, goodbye, thanks and all good, in two words. Literally pure life.", "lang": "es"},
+    "hello": {
+      "t": "Pura vida",
+      "r": null,
+      "p": "POO-rah VEE-dah",
+      "n": "Casual hello, goodbye, thanks and all good, in two words. Literally pure life.",
+      "lang": "es"
+    },
     "local": [
-      {"t": "Con mucho gusto", "r": null, "p": "kohn MOO-choh GOOS-toh", "means": "You're welcome. Ticos say this instead of de nada.", "lang": "es"},
-      {"t": "Mae", "r": null, "p": "MAH-eh", "means": "Dude or mate. Constant among friends, not for elders or strangers.", "lang": "es"},
-      {"t": "¡Upe!", "r": null, "p": "OO-peh", "means": "Anyone home? Called out at a gate or front door instead of knocking.", "lang": "es"}
+      {
+        "t": "Con mucho gusto",
+        "r": null,
+        "p": "kohn MOO-choh GOOS-toh",
+        "means": "You're welcome. Ticos say this instead of de nada.",
+        "lang": "es"
+      },
+      {
+        "t": "Mae",
+        "r": null,
+        "p": "MAH-eh",
+        "means": "Dude or mate. Constant among friends, not for elders or strangers.",
+        "lang": "es"
+      },
+      {
+        "t": "¡Upe!",
+        "r": null,
+        "p": "OO-peh",
+        "means": "Anyone home? Called out at a gate or front door instead of knocking.",
+        "lang": "es"
+      }
     ],
     "gesture": "handshake",
     "tip": "With strangers, open with Buenas and use usted, as Ticos do even with friends. Handshake first; later, one light kiss on the right cheek, except between men.",
@@ -91,13 +219,33 @@
   },
   {
     "code": "CU",
-    "langs": ["es"],
+    "langs": [
+      "es"
+    ],
     "voice": "es-CU",
     "hello": null,
     "local": [
-      {"t": "¿Qué bolá?", "r": null, "p": "keh boh-LAH", "means": "What's up? Street-level Cuban hello, for friends and people your own age.", "lang": "es"},
-      {"t": "Asere", "r": null, "p": "ah-SEH-reh", "means": "Mate or bro. Often paired up: ¿Qué bolá, asere?", "lang": "es"},
-      {"t": "¿El último?", "r": null, "p": "el OOL-tee-moh", "means": "Who's last? What you ask when you join any queue, so you know who you follow.", "lang": "es"}
+      {
+        "t": "¿Qué bolá?",
+        "r": null,
+        "p": "keh boh-LAH",
+        "means": "What's up? Street-level Cuban hello, for friends and people your own age.",
+        "lang": "es"
+      },
+      {
+        "t": "Asere",
+        "r": null,
+        "p": "ah-SEH-reh",
+        "means": "Mate or bro. Often paired up: ¿Qué bolá, asere?",
+        "lang": "es"
+      },
+      {
+        "t": "¿El último?",
+        "r": null,
+        "p": "el OOL-tee-moh",
+        "means": "Who's last? What you ask when you join any queue, so you know who you follow.",
+        "lang": "es"
+      }
     ],
     "gesture": "handshake",
     "tip": "Men shake hands. Women, and men greeting women, give one kiss on the right cheek, often at a first introduction. Say Buenas when you walk into a room.",
@@ -106,13 +254,33 @@
   },
   {
     "code": "DM",
-    "langs": ["en"],
+    "langs": [
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Bonjou", "r": null, "p": "bon-ZHOO", "means": "Good morning in Kwéyòl, the French-based Creole spoken alongside English.", "lang": "fr"},
-      {"t": "Sa ka fèt?", "r": null, "p": "sah kah FET", "means": "What's happening? The everyday Kwéyòl hello between friends.", "lang": "fr"},
-      {"t": "Mwen la", "r": null, "p": "mwen LAH", "means": "I'm here, meaning I'm fine. The usual answer to Sa ka fèt?", "lang": "fr"}
+      {
+        "t": "Bonjou",
+        "r": null,
+        "p": "bon-ZHOO",
+        "means": "Good morning in Kwéyòl, the French-based Creole spoken alongside English.",
+        "lang": "fr"
+      },
+      {
+        "t": "Sa ka fèt?",
+        "r": null,
+        "p": "sah kah FET",
+        "means": "What's happening? The everyday Kwéyòl hello between friends.",
+        "lang": "fr"
+      },
+      {
+        "t": "Mwen la",
+        "r": null,
+        "p": "mwen LAH",
+        "means": "I'm here, meaning I'm fine. The usual answer to Sa ka fèt?",
+        "lang": "fr"
+      }
     ],
     "gesture": "handshake",
     "tip": "Greet the people you pass with Good morning or Good afternoon, in Roseau and on village roads alike. Shake hands when introduced.",
@@ -121,13 +289,33 @@
   },
   {
     "code": "DO",
-    "langs": ["es"],
+    "langs": [
+      "es"
+    ],
     "voice": "es-DO",
     "hello": null,
     "local": [
-      {"t": "¿Qué lo qué?", "r": null, "p": "keh loh KEH", "means": "What's up? The Dominican street hello, written KLK in texts. Friends only.", "lang": "es"},
-      {"t": "Dime a ver", "r": null, "p": "DEE-meh ah VEHR", "means": "Tell me, what's new? A friendly opener with someone you know.", "lang": "es"},
-      {"t": "Ta' to'", "r": null, "p": "tah TOH", "means": "All good, OK. Short for está todo bien. Also works as a goodbye.", "lang": "es"}
+      {
+        "t": "¿Qué lo qué?",
+        "r": null,
+        "p": "keh loh KEH",
+        "means": "What's up? The Dominican street hello, written KLK in texts. Friends only.",
+        "lang": "es"
+      },
+      {
+        "t": "Dime a ver",
+        "r": null,
+        "p": "DEE-meh ah VEHR",
+        "means": "Tell me, what's new? A friendly opener with someone you know.",
+        "lang": "es"
+      },
+      {
+        "t": "Ta' to'",
+        "r": null,
+        "p": "tah TOH",
+        "means": "All good, OK. Short for está todo bien. Also works as a goodbye.",
+        "lang": "es"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Buenas to the whole room when you walk into a shop, colmado or waiting room. Men shake hands; women give one kiss on the right cheek to people they know.",
@@ -136,13 +324,33 @@
   },
   {
     "code": "SV",
-    "langs": ["es"],
+    "langs": [
+      "es"
+    ],
     "voice": "es-SV",
     "hello": null,
     "local": [
-      {"t": "¿Qué ondas?", "r": null, "p": "keh OHN-dahs", "means": "What's up? Salvadorans add the final s. Casual, between friends.", "lang": "es"},
-      {"t": "Vaya pues", "r": null, "p": "VAH-yah pwehs", "means": "OK then. Agrees, wraps things up and says goodbye all at once.", "lang": "es"},
-      {"t": "Salú", "r": null, "p": "sah-LOO", "means": "Casual bye, and also cheers. A clipped salud.", "lang": "es"}
+      {
+        "t": "¿Qué ondas?",
+        "r": null,
+        "p": "keh OHN-dahs",
+        "means": "What's up? Salvadorans add the final s. Casual, between friends.",
+        "lang": "es"
+      },
+      {
+        "t": "Vaya pues",
+        "r": null,
+        "p": "VAH-yah pwehs",
+        "means": "OK then. Agrees, wraps things up and says goodbye all at once.",
+        "lang": "es"
+      },
+      {
+        "t": "Salú",
+        "r": null,
+        "p": "sah-LOO",
+        "means": "Casual bye, and also cheers. A clipped salud.",
+        "lang": "es"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Buenas when you walk in anywhere. Shake hands, and let a woman offer hers first. Use usted with strangers; older people are Don or Doña plus first name.",
@@ -151,13 +359,33 @@
   },
   {
     "code": "GD",
-    "langs": ["en"],
+    "langs": [
+      "en"
+    ],
     "voice": null,
     "hello": null,
     "local": [
-      {"t": "Good night", "r": null, "p": "good NITE", "means": "A hello once it is dark, in a bar or a shop. Not only a goodbye.", "lang": "en"},
-      {"t": "Ah dey", "r": null, "p": "ah DAY", "means": "I'm here, meaning I'm fine. A common answer when someone asks how you are.", "lang": "en"},
-      {"t": "Lime", "r": null, "p": "LIME", "means": "To hang out with friends, usually with a drink and no plan.", "lang": "en"}
+      {
+        "t": "Good night",
+        "r": null,
+        "p": "good NITE",
+        "means": "A hello once it is dark, in a bar or a shop. Not only a goodbye.",
+        "lang": "en"
+      },
+      {
+        "t": "Ah dey",
+        "r": null,
+        "p": "ah DAY",
+        "means": "I'm here, meaning I'm fine. A common answer when someone asks how you are.",
+        "lang": "en"
+      },
+      {
+        "t": "Lime",
+        "r": null,
+        "p": "LIME",
+        "means": "To hang out with friends, usually with a drink and no plan.",
+        "lang": "en"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Good morning or Good afternoon to people you pass and when you get on a bus. Walking by in silence reads as rude. Shake hands when introduced.",
@@ -166,13 +394,33 @@
   },
   {
     "code": "GT",
-    "langs": ["es"],
+    "langs": [
+      "es"
+    ],
     "voice": "es-GT",
     "hello": null,
     "local": [
-      {"t": "¿Qué onda, vos?", "r": null, "p": "keh OHN-dah vohs", "means": "What's up, mate? Casual hello between friends.", "lang": "es"},
-      {"t": "Chilero", "r": null, "p": "chee-LEH-roh", "means": "Cool, nice. What you say when you like something.", "lang": "es"},
-      {"t": "Chapín", "r": null, "p": "chah-PEEN", "means": "Guatemalan. What people call themselves, said with pride.", "lang": "es"}
+      {
+        "t": "¿Qué onda, vos?",
+        "r": null,
+        "p": "keh OHN-dah vohs",
+        "means": "What's up, mate? Casual hello between friends.",
+        "lang": "es"
+      },
+      {
+        "t": "Chilero",
+        "r": null,
+        "p": "chee-LEH-roh",
+        "means": "Cool, nice. What you say when you like something.",
+        "lang": "es"
+      },
+      {
+        "t": "Chapín",
+        "r": null,
+        "p": "chah-PEEN",
+        "means": "Guatemalan. What people call themselves, said with pride.",
+        "lang": "es"
+      }
     ],
     "gesture": "handshake",
     "tip": "Say Buenos días or Buenas tardes to people you pass, strangers included. Shake hands when introduced. Wish other diners Buen provecho as you leave a restaurant.",

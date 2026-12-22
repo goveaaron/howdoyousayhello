@@ -150,7 +150,7 @@
   },
   {
     "code": "NG",
-    "langs": ["en", "ha", "yo"],
+    "langs": ["en", "ha", "yo", "ig"],
     "voice": "en-NG",
     "hello": null,
     "local": [

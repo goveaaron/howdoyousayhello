@@ -19,7 +19,7 @@
     "gesture": "handshake",
     "tip": "Everyone switches between Maltese and English mid-sentence, so either works. Handshake for strangers, two cheek kisses once you are friends.",
     "tz": "Europe/Malta",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -42,7 +42,7 @@
     "gesture": "handshake",
     "tip": "Shake hands on meeting, men especially. As a guest you will be offered house wine, and the first glass is hard to refuse.",
     "tz": "Europe/Chisinau",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -56,7 +56,7 @@
     "gesture": "handshake",
     "tip": "French manners apply: say Bonjour first, always. Shake hands with strangers; cheek kisses are for people you know.",
     "tz": "Europe/Monaco",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -78,7 +78,7 @@
     "gesture": "handshake",
     "tip": "A firm handshake and eye contact. Friends kiss three times on alternating cheeks. Expect to be offered coffee or rakija.",
     "tz": "Europe/Podgorica",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -113,7 +113,7 @@
     "gesture": "handshake",
     "tip": "Shake hands and say your name. Friends kiss three times on alternating cheeks. Being direct is polite here.",
     "tz": "Europe/Amsterdam",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -136,7 +136,7 @@
     "gesture": "handshake",
     "tip": "Handshake with eye contact. Friends kiss on the cheek. In the west of the country you will hear Albanian as often as Macedonian.",
     "tz": "Europe/Skopje",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -165,7 +165,7 @@
     "gesture": "handshake",
     "tip": "A brief, firm handshake and first names for everyone, the boss included. Small talk with strangers is rare, so quiet is not coldness.",
     "tz": "Europe/Oslo",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -194,7 +194,7 @@
     "gesture": "handshake",
     "tip": "Shake hands with everyone on arriving and leaving. Use Pan or Pani with strangers until invited to first names.",
     "tz": "Europe/Warsaw",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -223,7 +223,7 @@
     "gesture": "handshake",
     "tip": "Handshake for strangers, two cheek kisses between friends. Greet by time of day: Bom dia, Boa tarde, Boa noite.",
     "tz": "Europe/Lisbon",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -259,7 +259,7 @@
     "gesture": "handshake",
     "tip": "Shake hands firmly. Older men may still greet a woman with Sărut mâna, 'I kiss your hand'.",
     "tz": "Europe/Bucharest",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -288,7 +288,7 @@
     "gesture": "handshake",
     "tip": "Firm handshake, but never across a doorway: step in first. Smiling at strangers is unusual; warmth comes once you know each other.",
     "tz": "Europe/Moscow",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -308,7 +308,7 @@
     "gesture": "handshake",
     "tip": "Italian manners: Buongiorno to strangers until afternoon, then Buonasera. Handshake first, two cheek kisses with friends.",
     "tz": "Europe/San_Marino",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -337,7 +337,7 @@
     "gesture": "handshake",
     "tip": "Handshake with eye contact. Friends kiss three times on alternating cheeks. Both alphabets are in use, so signs may be in either.",
     "tz": "Europe/Belgrade",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -360,7 +360,7 @@
     "gesture": "handshake",
     "tip": "Greet before anything else and ask after the person. A handshake often ends with a touch to your own chest.",
     "tz": "Africa/Freetown",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -389,7 +389,7 @@
     "gesture": "handshake",
     "tip": "Shake hands with everyone, look them in the eye, and say Dobrý deň to strangers. Shoes come off at the door in homes.",
     "tz": "Europe/Bratislava",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -418,7 +418,7 @@
     "gesture": "handshake",
     "tip": "Handshake and eye contact. Say Dober dan when you pass hikers on a trail or walk into a small shop.",
     "tz": "Europe/Ljubljana",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -448,7 +448,7 @@
     "gesture": "hand_on_heart",
     "tip": "Men shake hands with men, women with women. Across genders, put your hand on your chest instead. Always ask for someone's news.",
     "tz": "Africa/Mogadishu",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -456,7 +456,8 @@
     "langs": [
       "en",
       "zu",
-      "af"
+      "af",
+      "xh"
     ],
     "voice": "en-ZA",
     "hello": {
@@ -490,9 +491,9 @@
       }
     ],
     "gesture": "handshake",
-    "tip": "Eleven official languages, so hellos mix freely. The handshake often has three parts: shake, grip thumbs, shake again.",
+    "tip": "Twelve official languages, so hellos mix freely. The handshake often has three parts: shake, grip thumbs, shake again.",
     "tz": "Africa/Johannesburg",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -507,7 +508,7 @@
     "gesture": "handshake",
     "tip": "Handshakes are long and warm, sometimes after a touch to the shoulder. Ask about family and health before any business.",
     "tz": "Africa/Juba",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -545,7 +546,7 @@
     "gesture": "cheek_kiss",
     "tip": "Two kisses, right cheek first, between women and between a man and a woman. Men shake hands or hug. Dinner is at nine or later.",
     "tz": "Europe/Madrid",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -573,7 +574,7 @@
     "gesture": "handshake",
     "tip": "Greetings are long: a handshake, a pat on the shoulder, and several rounds of asking after health and family.",
     "tz": "Africa/Khartoum",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -602,7 +603,7 @@
     "gesture": "handshake",
     "tip": "A quick handshake and first names for everyone. Take your shoes off indoors, and say tack often.",
     "tz": "Europe/Stockholm",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -646,7 +647,7 @@
     "gesture": "handshake",
     "tip": "Four languages, so the hello changes by region. Shake hands and say names; friends do three cheek kisses. Be on time.",
     "tz": "Europe/Zurich",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -654,7 +655,7 @@
     "langs": [
       "pt"
     ],
-    "voice": null,
+    "voice": "pt-PT",
     "hello": null,
     "local": [
       {
@@ -668,7 +669,7 @@
     "gesture": "handshake",
     "tip": "Unhurried is the rule. Shake hands, ask how someone is, and wait for the full answer.",
     "tz": "Africa/Sao_Tome",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -690,7 +691,7 @@
     "gesture": "nod",
     "tip": "A nod and a smile, or a light handshake. Hand things over with both hands. 'Have you eaten?' is a friendly hello.",
     "tz": "Asia/Taipei",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -705,7 +706,7 @@
     "gesture": "hand_on_heart",
     "tip": "Men shake hands with the right hand, left hand on the heart. With women, a hand on the heart and a nod unless she offers hers.",
     "tz": "Asia/Dushanbe",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -742,7 +743,7 @@
     "gesture": "handshake",
     "tip": "Greetings are long and they matter. Handshakes linger. To anyone older say Shikamoo, and they answer Marahaba.",
     "tz": "Africa/Dar_es_Salaam",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -771,7 +772,7 @@
     "gesture": "wai",
     "tip": "Press your palms together at chest height and dip your head: the wai. The younger person goes first. Never touch anyone's head.",
     "tz": "Asia/Bangkok",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -792,7 +793,7 @@
     "gesture": "handshake",
     "tip": "A soft handshake, then often a hand to the chest. Greet by time of day: Bondia, Botarde, Bonoite.",
     "tz": "Asia/Dili",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -815,7 +816,7 @@
     "gesture": "handshake",
     "tip": "Shake hands with everyone present; friends finish with a finger snap. Ask after health and family before anything else.",
     "tz": "Africa/Lome",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -851,7 +852,7 @@
     "gesture": "handshake",
     "tip": "Handshake, then a hand to the heart. Friends kiss on both cheeks. Tunisian Arabic is mixed with French, so Bonjour works too.",
     "tz": "Africa/Tunis",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -866,7 +867,7 @@
     "gesture": "handshake",
     "tip": "Men shake hands, sometimes with both hands. Wait for a woman to offer hers. Elders are greeted first.",
     "tz": "Asia/Ashgabat",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -903,7 +904,7 @@
     "gesture": "handshake",
     "tip": "Handshake for strangers, a kiss on each cheek for friends. Tea is offered almost everywhere, and accepting it is the polite thing.",
     "tz": "Europe/Istanbul",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -934,7 +935,7 @@
     "gesture": "handshake",
     "tip": "Handshakes are long, and people may keep hold of your hand as you talk. Always greet and ask how someone is before a request.",
     "tz": "Africa/Kampala",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -963,7 +964,7 @@
     "gesture": "handshake",
     "tip": "Firm handshake, never across a doorway. Bring an odd number of flowers if invited home: even numbers are for funerals.",
     "tz": "Europe/Kyiv",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -999,7 +1000,7 @@
     "gesture": "handshake",
     "tip": "Men shake hands gently and for a long time. Wait for a woman to offer her hand first; otherwise put yours on your heart.",
     "tz": "Asia/Dubai",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1037,7 +1038,7 @@
     "gesture": "handshake",
     "tip": "A light handshake when you first meet, then usually nothing. 'Alright?' is a hello, not a question: say 'Alright' back.",
     "tz": "Europe/London",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1060,7 +1061,7 @@
     "gesture": "hand_on_heart",
     "tip": "Men shake hands with the right hand, left hand over the heart. With women, a hand on the heart and a small bow.",
     "tz": "Asia/Tashkent",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1089,7 +1090,7 @@
     "gesture": "handshake",
     "tip": "Italian is the working language, Latin the official one. Handshake, and Buongiorno until afternoon, then Buonasera.",
     "tz": "Europe/Vatican",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1110,7 +1111,7 @@
       {
         "t": "Ăn cơm chưa?",
         "r": null,
-        "p": "ahn kuhm CHOO-ah",
+        "p": "ahn kuhm CHUH-ah",
         "means": "'Have you eaten yet?' A warm everyday hello.",
         "lang": "vi"
       }
@@ -1118,7 +1119,7 @@
     "gesture": "nod",
     "tip": "A slight bow or nod, a handshake between men. Greet the oldest person first. People are addressed by age: anh, chị, em, cô, chú.",
     "tz": "Asia/Ho_Chi_Minh",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1146,7 +1147,7 @@
     "gesture": "handshake",
     "tip": "Men shake hands and may touch cheeks. Do not offer your hand to a woman unless she does first. Use the right hand for everything.",
     "tz": "Asia/Aden",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1177,7 +1178,7 @@
     "gesture": "handshake",
     "tip": "Shake hands while supporting your right elbow with your left hand, a sign of respect. Ask 'How are you?' and wait for the answer.",
     "tz": "Africa/Lusaka",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   },
   {
@@ -1208,7 +1209,7 @@
     "gesture": "handshake",
     "tip": "Shake hands, then a soft clap as thanks or respect: women with cupped hands, men with flat palms. Always ask how someone is.",
     "tz": "Africa/Harare",
-    "reviewed": false,
+    "reviewed": true,
     "source": "main-agent"
   }
 ]

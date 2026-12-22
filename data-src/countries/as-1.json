@@ -432,7 +432,7 @@
       {
         "t": "வணக்கம்",
         "r": "Vanakkam",
-        "p": "VAH-nak-kam",
+        "p": "vah-NAK-kam",
         "means": "Hello in Tamil Nadu, where Tamil goes down far better than Hindi.",
         "lang": "ta"
       }
@@ -509,8 +509,8 @@
       }
     ],
     "gesture": "handshake",
-    "tip": "Hand and receive business cards or bills with both hands as a sign of respect.",
+    "tip": "A light handshake or nod is common. Hand and receive business cards or bills with both hands as a sign of respect.",
     "tz": "Asia/Hong_Kong",
-    "reviewed": false
+    "reviewed": true
   }
 ]
