@@ -467,11 +467,12 @@
   }
 
   // Highlight words in reading order with smooth per-word liquid fill (LTR 90deg, RTL 270deg).
-  function fill(el, f) {
+  function paintFill(el, f) {
     if (!el) return;
     const ws = el.querySelectorAll('.t .w');
     if (!ws.length) return;
     const v = clamp(f, 0, 1);
+    el._fillF = v;
     if (v <= 0.001) {
       for (let i = 0; i < ws.length; i++) ws[i].classList.remove('is-lit', 'is-sweep');
       return;
@@ -493,7 +494,33 @@
       }
     }
   }
-  // Smoothly fill each word left-to-right (or right-to-left for RTL) in sync with spoken boundary events.
+  function stopFillAnim(el) {
+    if (el && el._fillRaf) { cancelAnimationFrame(el._fillRaf); el._fillRaf = 0; }
+  }
+  function fill(el, f, ms) {
+    if (!el) return;
+    if (ms && !reduce) return smoothFill(el, f, ms);
+    stopFillAnim(el);
+    paintFill(el, f);
+  }
+  function smoothFill(el, targetF, ms) {
+    if (!el) return;
+    stopFillAnim(el);
+    const to = clamp(targetF, 0, 1);
+    if (reduce || !ms) { paintFill(el, to); return; }
+    const from = typeof el._fillF === 'number' ? el._fillF : 0;
+    if (Math.abs(to - from) < 0.005) { paintFill(el, to); return; }
+    const t0 = performance.now();
+    const step = (now) => {
+      const p = clamp((now - t0) / ms, 0, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      paintFill(el, from + (to - from) * ease);
+      if (p < 1) el._fillRaf = requestAnimationFrame(step);
+      else el._fillRaf = 0;
+    };
+    el._fillRaf = requestAnimationFrame(step);
+  }
+  // Smoothly fill each word left-to-right (or right-to-left for RTL) locked to utterstart + boundary events.
   function sweepSpeech(el, ph, rate) {
     const ws = el ? Array.from(el.querySelectorAll('.t .w')) : [];
     fill(el, 0);
@@ -504,13 +531,14 @@
     ws.forEach((w) => {
       const txt = w.textContent || '';
       const chars = Array.from(txt).length;
-      const pause = /[,،、;；]/.test(txt) ? 200 : /[.!?。！？]/.test(txt) ? 240 : 0;
-      durs.push(clamp((120 + chars * 72) / sp, 140, 950));
+      const pause = /[,،、;；]/.test(txt) ? 180 : /[.!?。！？]/.test(txt) ? 220 : 0;
+      durs.push(clamp((90 + chars * 62) / sp, 110, 820));
       pauses.push(pause / sp);
     });
-    let stopped = false, gotBoundary = false, rafId = 0;
-    let activeIdx = 0, wordStart = performance.now() + 40, lastBAt = 0, lastBIdx = -1, speedScale = 1;
+    let stopped = false, started = false, gotBoundary = false, rafId = 0;
+    let activeIdx = 0, wordStart = 0, lastBAt = 0, lastBIdx = -1, speedScale = 1;
     const setWordStates = (idxNow, pct) => {
+      el._fillF = clamp((idxNow + pct / 100) / ws.length, 0, 1);
       for (let i = 0; i < ws.length; i++) {
         const w = ws[i];
         if (i < idxNow) { w.classList.remove('is-sweep'); w.classList.add('is-lit'); }
@@ -522,9 +550,19 @@
         }
       }
     };
-    const off = H.on('boundary', (e) => {
+    const startT = setTimeout(() => {
+      if (!stopped && !started) { started = true; wordStart = performance.now(); }
+    }, 420);
+    const offStart = H.on('utterstart', () => {
+      if (stopped || started) return;
+      clearTimeout(startT);
+      started = true;
+      wordStart = performance.now();
+    });
+    const offBoundary = H.on('boundary', (e) => {
       if (stopped) return;
       const ci = e.charIndex || 0, now = performance.now();
+      if (!started) { clearTimeout(startT); started = true; }
       let wi = 0;
       for (let i = 0; i < ws.length; i++) { if ((+ws[i].dataset.s) <= ci) wi = i; }
       if (gotBoundary && wi > lastBIdx && lastBAt > 0) {
@@ -533,7 +571,7 @@
         for (let k = lastBIdx; k < wi; k++) expected += durs[k] + pauses[k];
         if (expected > 80 && actual > 80 && actual < 2500) {
           const ratio = clamp(actual / expected, 0.5, 2.0);
-          speedScale += (ratio - speedScale) * 0.45;
+          speedScale += (ratio - speedScale) * 0.6;
         }
       }
       gotBoundary = true;
@@ -543,7 +581,7 @@
     });
     function frame(now) {
       if (stopped) return;
-      if (now >= wordStart) {
+      if (started && now >= wordStart) {
         const dur = durs[activeIdx] * speedScale;
         const elapsed = now - wordStart;
         const pct = clamp((elapsed / Math.max(1, dur)) * 100, 0, 100);
@@ -558,8 +596,10 @@
     rafId = requestAnimationFrame(frame);
     return () => {
       stopped = true;
+      clearTimeout(startT);
       if (rafId) cancelAnimationFrame(rafId);
-      off();
+      offStart();
+      offBoundary();
     };
   }
   function progress() {
@@ -766,7 +806,13 @@
       const badCantonese = this.ph && this.ph.lang === 'yue' && best.score < 0.25 && /^[A-Za-z\s'.,!?-]+$/.test(best.heard);
       this.lastHeard = badCantonese ? '' : best.heard;
       caption(badCantonese ? t('turn') : '“' + best.heard + '”');
-      fill(rowEls[cur], clamp(badCantonese ? 0.35 : best.score, 0.06, 0.94), 110);        // your voice fills the word in
+      const curRow = rowEls[cur];
+      const targetWords = Math.max(1, curRow ? curRow.querySelectorAll('.t .w').length : 1);
+      const heardWords = this.lastHeard ? this.lastHeard.trim().split(/\s+/).filter(Boolean).length : 0;
+      const wordRatio = heardWords > 0 ? clamp(heardWords / targetWords, 0, 0.96) : 0;
+      const rawNext = badCantonese ? 0.35 : Math.max(best.score, wordRatio * 0.92);
+      const nextF = clamp(Math.max(curRow && typeof curRow._fillF === 'number' ? curRow._fillF : 0, rawNext), 0.08, 0.96);
+      smoothFill(curRow, nextF, 120);        // your voice smoothly fills the words in
       if (best.score >= PASS_EARLY || (final && (best.score >= PASS || this.lenient))) this.finish({ ok: true, heard: this.lastHeard, score: best.score, exact: best.score >= PASS });
       else if (final) this.finish({ ok: false, heard: this.lastHeard, score: best.score });
       else if (this.lenient) {
@@ -827,7 +873,7 @@
       const r = await ear.phrase(ph, misses >= easyAfter, () => fill(el, 0, 140)); // drain white only once the mic is actually live
       if (tk !== token || r.cancel) return;
       if (r.ok) {
-        fill(el, 1, 180);
+        smoothFill(el, 1, 140);
         el.classList.remove('is-pop'); void el.offsetWidth; el.classList.add('is-pop');
         markDone(cur);
         blip(660, 0, 0.09, 0.07); setTimeout(() => blip(990, 0, 0.14, 0.07), 90);
@@ -930,8 +976,15 @@
     if (run && view === 'main') teach(0);
   }
   // The strip has come to rest on a country.
+  let glideRaf = 0, glideToIdx = -1, glidePreviewIdx = -1;
+  function stopGlide() {
+    if (glideRaf) { cancelAnimationFrame(glideRaf); glideRaf = 0; }
+    if (glidePreviewIdx >= 0 && glidePreviewIdx !== idx && names[glidePreviewIdx]) names[glidePreviewIdx].classList.remove('is-on');
+    glidePreviewIdx = -1;
+    glideToIdx = -1;
+  }
   function settle() {
-    if (locked) return;
+    if (locked || glideRaf) return;
     ticker.style.scrollSnapType = '';
     const i = nearest(ticker.scrollLeft);
     if (i !== idx) show(i);
@@ -941,6 +994,7 @@
   }
   // Put the strip exactly on the current country, with no animation and without it counting as a move.
   function park() {
+    stopGlide();
     locked = true;
     ticker.style.scrollSnapType = 'none';
     ticker.scrollLeft = offsets[idx] - margin;
@@ -952,11 +1006,71 @@
   }
   function go(i) {
     if (locked) return;
+    stopGlide();
     i = ((i % N) + N) % N;
     aim = i;
-    const left = offsets[i] - margin;
-    if (Math.abs(ticker.scrollLeft - left) < 2) { if (i !== idx) { show(i); tick(); } dirty = true; settle(); return; }
-    ticker.scrollTo({ left: left, behavior: reduce ? 'auto' : 'smooth' });
+    const to = offsets[i] - margin;
+    if (Math.abs(ticker.scrollLeft - to) < 2) {
+      if (i !== idx) { show(i); tick(); }
+      dirty = true; settle(); return;
+    }
+    if (reduce) {
+      locked = true;
+      ticker.style.scrollSnapType = 'none';
+      ticker.scrollLeft = to;
+      locked = false;
+      show(i); tick();
+      ticker.style.scrollSnapType = '';
+      commit();
+      return;
+    }
+    glideToIdx = i;
+    clearTimeout(settleT);
+    ticker.style.scrollSnapType = 'none';
+    let from = ticker.scrollLeft;
+    if (Math.abs(i - idx) > 5) {
+      const pre = i > idx ? Math.max(0, i - 3) : Math.min(N - 1, i + 3);
+      from = offsets[pre] - margin;
+      locked = true;
+      ticker.scrollLeft = from;
+      locked = false;
+    }
+    const dist = Math.abs(to - from);
+    const dur = clamp(200 + dist * 0.06, 220, 320);
+    const t0 = performance.now();
+    glidePreviewIdx = idx;
+    const step = (now) => {
+      if (glideToIdx !== i) return;
+      const p = clamp((now - t0) / dur, 0, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      locked = true;
+      ticker.scrollLeft = from + (to - from) * ease;
+      locked = false;
+      if (p < 1) {
+        const curI = nearest(ticker.scrollLeft);
+        if (curI !== glidePreviewIdx) {
+          if (names[glidePreviewIdx]) names[glidePreviewIdx].classList.remove('is-on');
+          if (names[curI]) names[curI].classList.add('is-on');
+          glidePreviewIdx = curI;
+          paintSoon(list[curI].code);
+          tick();
+        }
+        glideRaf = requestAnimationFrame(step);
+      } else {
+        glideRaf = 0;
+        glideToIdx = -1;
+        if (names[glidePreviewIdx] && glidePreviewIdx !== i) names[glidePreviewIdx].classList.remove('is-on');
+        glidePreviewIdx = -1;
+        locked = true;
+        ticker.scrollLeft = to;
+        locked = false;
+        show(i); tick();
+        ticker.style.scrollSnapType = '';
+        aim = idx;
+        commit();
+      }
+    };
+    glideRaf = requestAnimationFrame(step);
   }
   // Straight to a country with no travelling in between (from the map).
   function jumpTo(i) {
@@ -995,8 +1109,8 @@
 
   let raf = 0, settleT = 0, wheeling = false, wheelSnapT = 0;
   ticker.addEventListener('scroll', () => {
-    if (locked) return;
-    if (!raf) raf = requestAnimationFrame(() => { raf = 0; if (locked) return; const i = nearest(ticker.scrollLeft); if (i !== idx) { show(i, true); tick(); } });
+    if (locked || glideRaf) return;
+    if (!raf) raf = requestAnimationFrame(() => { raf = 0; if (locked || glideRaf) return; const i = nearest(ticker.scrollLeft); if (i !== idx) { show(i, true); tick(); } });
     if (wheeling) return;
     clearTimeout(settleT);
     settleT = setTimeout(settle, 80);
@@ -1004,7 +1118,7 @@
 
   // drag the strip with a mouse (a finger scrolls it natively)
   let drag = null, justDragged = false;
-  ticker.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse' && !e.button) drag = { x: e.clientX, left: ticker.scrollLeft, moved: false, last: e.clientX, t: performance.now(), v: 0 }; });
+  ticker.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse' && !e.button) { stopGlide(); drag = { x: e.clientX, left: ticker.scrollLeft, moved: false, last: e.clientX, t: performance.now(), v: 0 }; } });
   window.addEventListener('pointermove', (e) => {
     if (!drag) return;
     const dx = e.clientX - drag.x;
@@ -1036,6 +1150,7 @@
     e.preventDefault();
     if (locked) return;
     clearTimeout(settleT);
+    stopGlide();
     wheeling = true;
     ticker.style.scrollSnapType = 'none';
     const d = (sideways ? e.deltaX : e.deltaY) * (e.deltaMode ? 32 : 1.15);

@@ -501,6 +501,7 @@
       let finished = false;
       const end = (ok) => { if (finished) return; finished = true; clearTimeout(guard); if (current === u) current = null; done(ok && token === speakToken); };
       const guard = setTimeout(() => end(true), 5000 + text.length * 260);
+      u.onstart = () => { if (token === speakToken && !finished) emit('utterstart', { text: text }); };
       u.onend = () => end(true);
       u.onerror = () => end(false);
       u.onboundary = (e) => {
